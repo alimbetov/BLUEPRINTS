@@ -1,34 +1,26 @@
-# BLUEPRINTS · Unreal Engine 5
+# BLUEPRINTS — Unreal Engine 5
 
-![Обложка курса](assets/course-cover.svg)
+> **DRAFT · НЕТ ПРОВЕРЕННЫХ СКРИНШОТОВ.** Предыдущие SVG-графы не соответствовали настоящему Blueprint Editor и удалены. Приносим их в жертву точности, а не оформлению.
 
-**Изучаем Blueprint глазами и руками.** Короткие визуальные уроки с конкретной практикой; минимум теории. Конечная цель — интерактивная лаборатория **PHY-001 «Электрическая цепь»**.
+**Цель:** практический курс Blueprint для образовательных VR-уроков. Пока это 12 текстовых заготовок, требующих реальной проверки в UE5. Готовых визуальных уроков — **0/12**.
 
-> Иллюстрации — специально созданные **учебные схемы**. Это не скриншоты Unreal Engine. Названия узлов и действий приведены для воспроизведения в редакторе.
+## Начало
 
-## Начать
+[Программа курса](CURRICULUM.md) · [Урок 01](lessons/01-basics/01-actor.md) · [Проект PHY-001](projects/PHY-001.md) · [Стандарт скриншотов](SCREENSHOT-STANDARD.md)
 
-[Программа курса →](CURRICULUM.md) · [Урок 01 →](lessons/01-basics/01-actor.md) · [Практический проект PHY-001 →](projects/PHY-001.md)
+## Уроки
 
-### Первая ступень: 12 практических уроков
+- [01 — 01-actor](lessons/01-basics/01-actor.md)
+- [02 — 02-components](lessons/01-basics/02-components.md)
+- [03 — 03-events](lessons/01-basics/03-events.md)
+- [04 — 04-boolean](lessons/01-basics/04-boolean.md)
+- [05 — 05-branch](lessons/01-basics/05-branch.md)
+- [06 — 06-functions](lessons/01-basics/06-functions.md)
+- [07 — 07-interface](lessons/02-interaction/07-interface.md)
+- [08 — 08-trace](lessons/02-interaction/08-trace.md)
+- [09 — 09-overlap](lessons/02-interaction/09-overlap.md)
+- [10 — 10-widgets](lessons/02-interaction/10-widgets.md)
+- [11 — 11-validator](lessons/03-physics-lab/11-validator.md)
+- [12 — 12-savegame](lessons/03-physics-lab/12-savegame.md)
 
-- [01. Actor и первый Blueprint](lessons/01-basics/01-actor.md)
-- [02. Components: собираем лампу](lessons/01-basics/02-components.md)
-- [03. События и Delay](lessons/01-basics/03-events.md)
-- [04. Boolean и переключение](lessons/01-basics/04-boolean.md)
-- [05. Branch: проверяем условие](lessons/01-basics/05-branch.md)
-- [06. Functions: убираем повторения](lessons/01-basics/06-functions.md)
-- [07. Blueprint Interface: взаимодействие](lessons/02-interaction/07-interface.md)
-- [08. Line Trace: выбрать предмет](lessons/02-interaction/08-trace.md)
-- [09. Overlap: зона подсказки](lessons/02-interaction/09-overlap.md)
-- [10. Widget Blueprint: экран задания](lessons/02-interaction/10-widgets.md)
-- [11. PHY-001: проверяем цепь](lessons/03-physics-lab/11-validator.md)
-- [12. Сохранение результата](lessons/03-physics-lab/12-savegame.md)
-
-**Устройство:** Windows PC для начальной практики; VR-шлем для последующего тестирования взаимодействий. **Рекомендуемый проект:** UE5 VR Template.
-
-## Как читать урок
-
-🧭 **Цель** → 🖼️ **Картинка** → 🖱️ **Собери** → ▶️ **Проверь** → ⭐ **Вызов**.
-
-Приоритет курса — навыки, а не количество страниц. Все шаги должны быть повторены в Unreal Editor. В репозитории пока нет скомпилированных `.uasset` и тестов на настоящем VR-шлеме.
+**Правило публикации:** реальный снимок редактора → реальный граф с пинами → результат в Play → проверка. Не заменять их схемами, созданными генератором.
