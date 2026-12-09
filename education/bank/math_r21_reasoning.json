@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "notes": "26 independently authored problem statements, not independently reviewed; editorial difficulty.",
+  "items": [
+    {
+      "id": "BP-M-R21-REASON-001",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "У Алии 6 красных и 7 синих бусин. Сколько всего бусин?",
+        "kk": "Әлияда 6 қызыл және 7 көк моншақ бар. Барлығы неше моншақ?",
+        "en": "Aliya has 6 red and 7 blue beads. How many in total?"
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "Решение: 6+7=13",
+        "kk": "Шешуі: 6+7=13",
+        "en": "Solution: 6+7=13"
+      },
+      "family_id": "R21-reason-1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-002",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "На полке 5 книг. Положили ещё 4, затем ещё 6. Сколько книг стало?",
+        "kk": "Сөреде 5 кітап бар. Тағы 4, содан кейін 6 кітап қойылды. Неше кітап болды?",
+        "en": "There are 5 books on a shelf. Add 4, then 6 more. How many now?"
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Решение: 5+4+6=15",
+        "kk": "Шешуі: 5+4+6=15",
+        "en": "Solution: 5+4+6=15"
+      },
+      "family_id": "R21-reason-2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-003",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В двух коробках 17 кубиков. В первой 9. Сколько во второй?",
+        "kk": "Екі қорапта 17 текше бар. Біріншісінде 9 текше. Екіншісінде неше текше?",
+        "en": "Two boxes contain 17 blocks. The first has 9. How many are in the second?"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Решение: 9+8=17",
+        "kk": "Шешуі: 9+8=17",
+        "en": "Solution: 9+8=17"
+      },
+      "family_id": "R21-reason-3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-004",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Три разных положительных однозначных числа в сумме дают 6. Найдите наибольшее из них.",
+        "kk": "Үш әртүрлі оң біртаңбалы санның қосындысы 6. Ең үлкенін табыңыз.",
+        "en": "Three distinct positive one-digit numbers sum to 6. Find the largest."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Минимальная сумма трёх различных положительных чисел равна 1+2+3; любое увеличение нарушит условие. 1+2+3=6; 1+2+4=7>6",
+        "kk": "Үш әртүрлі оң санның ең кіші қосындысы 1+2+3; кез келгенін арттырсақ шарт бұзылады. 1+2+3=6; 1+2+4=7>6",
+        "en": "The minimum sum of three distinct positive integers is 1+2+3; increasing any term exceeds 6. 1+2+3=6; 1+2+4=7>6"
+      },
+      "family_id": "R21-reason-4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-005",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Из 18 карандашей подарили 5. Сколько осталось?",
+        "kk": "18 қарындаштың 5-еуін сыйға берді. Нешеуі қалды?",
+        "en": "Five of 18 pencils were given away. How many remain?"
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "Решение: 18−5=13",
+        "kk": "Шешуі: 18−5=13",
+        "en": "Solution: 18−5=13"
+      },
+      "family_id": "R21-reason-5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-006",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Было 19 конфет. Сначала съели 4, потом 3. Сколько осталось?",
+        "kk": "19 кәмпит болды. Алдымен 4, кейін 3 кәмпит желінді. Нешеуі қалды?",
+        "en": "There were 19 sweets. First 4, then 3 were eaten. How many remain?"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Решение: 19−4−3=12",
+        "kk": "Шешуі: 19−4−3=12",
+        "en": "Solution: 19−4−3=12"
+      },
+      "family_id": "R21-reason-6",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-007",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "После того как 7 птиц улетели, осталось 8. Сколько птиц было сначала?",
+        "kk": "7 құс ұшып кеткен соң 8 құс қалды. Бастапқыда неше құс болды?",
+        "en": "After 7 birds flew away, 8 remained. How many were there originally?"
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Решение: 8+7=15; 15−7=8",
+        "kk": "Шешуі: 8+7=15; 15−7=8",
+        "en": "Solution: 8+7=15; 15−7=8"
+      },
+      "family_id": "R21-reason-7",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-008",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "У Даны на 4 жетона больше, чем у Ани. Дана отдаёт Ане 2 жетона. На сколько теперь у Даны больше жетонов?",
+        "kk": "Данада Аняға қарағанда 4 жетон артық. Дана Аняға 2 жетон береді. Енді Данада неше жетон артық?",
+        "en": "Dana has 4 more tokens than Anya. Dana gives Anya 2 tokens. How many more does Dana now have?"
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "После передачи разница уменьшается дважды: у Даны на 2 меньше, у Ани на 2 больше. 4−2−2=0",
+        "kk": "Бергеннен кейін айырма екі рет азаяды: Данада 2-ге кем, Аняда 2-ге артық. 4−2−2=0",
+        "en": "The transfer decreases the difference twice: Dana loses 2 and Anya gains 2. 4−2−2=0"
+      },
+      "family_id": "R21-reason-8",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-009",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "На 4 тарелках лежит по 6 яблок. Сколько яблок всего?",
+        "kk": "4 тәрелкенің әрқайсысында 6 алма бар. Барлығы неше алма?",
+        "en": "Four plates hold 6 apples each. How many apples in total?"
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "Решение: 4×6=24",
+        "kk": "Шешуі: 4×6=24",
+        "en": "Solution: 4×6=24"
+      },
+      "family_id": "R21-reason-9",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-010",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Есть 3 коробки по 4 карандаша и 2 коробки по 5 карандашей. Сколько всего?",
+        "kk": "Әрқайсысында 4 қарындаш бар 3 қорап және әрқайсысында 5 қарындаш бар 2 қорап бар. Барлығы неше қарындаш?",
+        "en": "There are 3 boxes of 4 pencils and 2 boxes of 5 pencils. How many pencils in total?"
+      },
+      "answer": "22",
+      "explanation": {
+        "ru": "Решение: 3×4+2×5=12+10=22",
+        "kk": "Шешуі: 3×4+2×5=12+10=22",
+        "en": "Solution: 3×4+2×5=12+10=22"
+      },
+      "family_id": "R21-reason-10",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-011",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Число умножили на 4 и получили 28. Какое число умножили?",
+        "kk": "Санды 4-ке көбейткенде 28 шықты. Қандай сан көбейтілді?",
+        "en": "A number multiplied by 4 gives 28. Find the number."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Решение: 28÷4=7",
+        "kk": "Шешуі: 28÷4=7",
+        "en": "Solution: 28÷4=7"
+      },
+      "family_id": "R21-reason-11",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-012",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В прямоугольнике из 24 клеток не менее 2 строк и 2 столбцов. Сколько строк, если строк и столбцов вместе 10? Строк меньше, чем столбцов.",
+        "kk": "24 торкөзден тұратын тіктөртбұрышта кемінде 2 жол және 2 баған бар. Жол мен баған санының қосындысы 10. Жол саны баған санынан аз. Неше жол бар?",
+        "en": "A rectangle of 24 cells has at least 2 rows and 2 columns. The number of rows plus columns is 10. There are fewer rows than columns. How many rows?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Переберём пары множителей 24 с меньшим числом не меньше 2. Только 4 и 6 дают сумму 10. 2×12=24, 3×8=24, 4×6=24; 4+6=10",
+        "kk": "24-тің кіші көбейткіші кемінде 2 болатын көбейткіштер жұптарын қараймыз. Тек 4 пен 6 қосындысы 10. 2×12=24, 3×8=24, 4×6=24; 4+6=10",
+        "en": "List factor pairs of 24 with smaller factor at least 2. Only 4 and 6 sum to 10. 2×12=24, 3×8=24, 4×6=24; 4+6=10"
+      },
+      "family_id": "R21-reason-12",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-013",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "30 яблок поровну разложили в 5 корзин. Сколько в каждой?",
+        "kk": "30 алма 5 себетке тең бөлінді. Әр себетте неше алма?",
+        "en": "30 apples are shared equally among 5 baskets. How many per basket?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Решение: 30÷5=6",
+        "kk": "Шешуі: 30÷5=6",
+        "en": "Solution: 30÷5=6"
+      },
+      "family_id": "R21-reason-13",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-014",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "24 карандаша разделили поровну между 4 детьми. Каждый отдал по 2 карандаша. Сколько осталось у каждого?",
+        "kk": "24 қарындаш 4 балаға тең бөлінді. Әр бала 2 қарындаштан берді. Әрқайсысында нешеуі қалды?",
+        "en": "24 pencils are shared equally among 4 children. Each gives away 2. How many does each have left?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Решение: 24÷4−2=4",
+        "kk": "Шешуі: 24÷4−2=4",
+        "en": "Solution: 24÷4−2=4"
+      },
+      "family_id": "R21-reason-14",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-015",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В каждом пакете по 5 конфет. После раздачи двух пакетов осталось 15 конфет в полных пакетах. Сколько полных пакетов было сначала?",
+        "kk": "Әр пакетте 5 кәмпит бар. Екі пакет таратылғаннан кейін толық пакеттерде 15 кәмпит қалды. Бастапқыда неше толық пакет болды?",
+        "en": "Each bag contains 5 sweets. After giving away 2 bags, 15 sweets remain in full bags. How many full bags were there originally?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Решение: 15÷5+2=5",
+        "kk": "Шешуі: 15÷5+2=5",
+        "en": "Solution: 15÷5+2=5"
+      },
+      "family_id": "R21-reason-15",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-016",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Есть 24 фишки. Их можно разделить поровну и между 4, и между 6 детьми. На сколько больше фишек получит ребёнок в первом случае?",
+        "kk": "24 фишканы 4 балаға да, 6 балаға да тең бөлуге болады. Бірінші жағдайда әр бала неше фишка артық алады?",
+        "en": "24 counters can be shared equally among either 4 or 6 children. How many more counters does each child get in the first case?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Решение: 24÷4−24÷6=6−4=2",
+        "kk": "Шешуі: 24÷4−24÷6=6−4=2",
+        "en": "Solution: 24÷4−24÷6=6−4=2"
+      },
+      "family_id": "R21-reason-16",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-017",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее трёхзначное число, кратное 6.",
+        "kk": "6-ға еселік ең кіші үштаңбалы санды табыңыз.",
+        "en": "Find the smallest three-digit multiple of 6."
+      },
+      "answer": "102",
+      "explanation": {
+        "ru": "Решение: 6×16=96; 6×17=102",
+        "kk": "Шешуі: 6×16=96; 6×17=102",
+        "en": "Solution: 6×16=96; 6×17=102"
+      },
+      "family_id": "R21-reason-17",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-018",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В числе 47□ замените квадрат цифрой так, чтобы число делилось на 9.",
+        "kk": "47□ санындағы шаршыны сан 9-ға бөлінетіндей цифрмен алмастырыңыз.",
+        "en": "Replace the box in 47□ with a digit so the number is divisible by 9."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Сумма цифр должна делиться на 9. Сейчас сумма 11, ближайшее достижимое кратное — 18. 4+7+7=18",
+        "kk": "Цифрлар қосындысы 9-ға бөлінуі керек. Қазір 11; жетуге болатын ең жақын еселік — 18. 4+7+7=18",
+        "en": "The digit sum must be divisible by 9. Starting at 11, the next reachable multiple is 18. 4+7+7=18"
+      },
+      "family_id": "R21-reason-18",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-019",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, которое при делении на 4 и на 6 даёт остаток 1 и больше 1.",
+        "kk": "4-ке де, 6-ға да бөлгенде қалдығы 1 болатын, 1-ден үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive integer greater than 1 that leaves remainder 1 when divided by both 4 and 6."
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "Если вычесть 1, получится общее кратное 4 и 6. Берём минимальное положительное. LCM(4,6)=12; 12+1=13",
+        "kk": "1-ді азайтсақ, 4 пен 6-ның ортақ еселігі шығады. Ең кіші оң еселікті аламыз. LCM(4,6)=12; 12+1=13",
+        "en": "Subtracting 1 produces a common multiple of 4 and 6. Choose the least positive one. LCM(4,6)=12; 12+1=13"
+      },
+      "family_id": "R21-reason-19",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-020",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 8 и 12.",
+        "kk": "8 және 12 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the GCD of 8 and 12."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Решение: 8=2×4; 12=3×4; GCD=4",
+        "kk": "Шешуі: 8=2×4; 12=3×4; GCD=4",
+        "en": "Solution: 8=2×4; 12=3×4; GCD=4"
+      },
+      "family_id": "R21-reason-20",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-021",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Две ленты длиной 36 и 48 см режут на равные максимально длинные куски без остатка. Найдите длину куска в см.",
+        "kk": "Ұзындығы 36 және 48 см екі таспаны қалдықсыз, ұзындығы бірдей ең ұзын бөліктерге бөледі. Бөлік ұзындығын см-мен табыңыз.",
+        "en": "Ribbons of 36 and 48 cm are cut into equal pieces of maximum length with no waste. Find the piece length in cm."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Длина должна делить обе исходные длины; максимальная длина — их НОД. GCD(36,48)=12",
+        "kk": "Бөлік ұзындығы екі бастапқы ұзындықты да бөлуі керек; ең үлкені — ЕҮОБ. GCD(36,48)=12",
+        "en": "The piece length must divide both original lengths; maximize it using the GCD. GCD(36,48)=12"
+      },
+      "family_id": "R21-reason-21",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-022",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Два автобуса отправляются одновременно. Один каждые 12 минут, другой каждые 18 минут. Через сколько минут после первого повторного совпадения отправлений произойдёт следующее?",
+        "kk": "Екі автобус бір мезгілде жөнеледі. Бірі әр 12 минутта, екіншісі әр 18 минутта жүреді. Бірінші қайталанған сәйкестіктен кейін келесі сәйкестік неше минуттан соң болады?",
+        "en": "Two buses depart together. One departs every 12 minutes, the other every 18. How many minutes after their first subsequent joint departure will the next joint departure occur?"
+      },
+      "answer": "36",
+      "explanation": {
+        "ru": "Совпадения повторяются через НОК интервалов. LCM(12,18)=36; 72−36=36",
+        "kk": "Сәйкестіктер аралықтардың ЕКОЕ-і сайын қайталанады. LCM(12,18)=36; 72−36=36",
+        "en": "Joint departures repeat at the LCM of the intervals. LCM(12,18)=36; 72−36=36"
+      },
+      "family_id": "R21-reason-22",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-023",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какое наименьшее простое число больше 30?",
+        "kk": "30-дан үлкен ең кіші жай сан қандай?",
+        "en": "What is the smallest prime greater than 30?"
+      },
+      "answer": "31",
+      "explanation": {
+        "ru": "Достаточно проверить простые делители не больше квадратного корня из 31. 31: 31 mod 2=1; 31 mod 3=1; 31 mod 5=1; √31<6",
+        "kk": "31-дің квадрат түбірінен аспайтын жай бөлгіштерді тексеру жеткілікті. 31: 31 mod 2=1; 31 mod 3=1; 31 mod 5=1; √31<6",
+        "en": "Check prime divisors no greater than the square root of 31. 31: 31 mod 2=1; 31 mod 3=1; 31 mod 5=1; √31<6"
+      },
+      "family_id": "R21-reason-23",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-024",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите сумму различных простых делителей числа 42.",
+        "kk": "42 санының әртүрлі жай бөлгіштерінің қосындысын табыңыз.",
+        "en": "Find the sum of the distinct prime factors of 42."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Решение: 42=2×3×7; 2+3+7=12",
+        "kk": "Шешуі: 42=2×3×7; 2+3+7=12",
+        "en": "Solution: 42=2×3×7; 2+3+7=12"
+      },
+      "family_id": "R21-reason-24",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-025",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Два различных простых числа дают произведение 77. Найдите большее.",
+        "kk": "Екі әртүрлі жай санның көбейтіндісі 77. Үлкенін табыңыз.",
+        "en": "Two distinct primes have product 77. Find the larger."
+      },
+      "answer": "11",
+      "explanation": {
+        "ru": "Решение: 77=7×11",
+        "kk": "Шешуі: 77=7×11",
+        "en": "Solution: 77=7×11"
+      },
+      "family_id": "R21-reason-25",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-REASON-026",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сумма двух простых чисел равна 19. Найдите большее.",
+        "kk": "Екі жай санның қосындысы 19. Үлкенін табыңыз.",
+        "en": "Two primes sum to 19. Find the larger."
+      },
+      "answer": "17",
+      "explanation": {
+        "ru": "Сумма двух нечётных чисел чётна. Единственное чётное простое число — 2. 19−2=17",
+        "kk": "Екі тақ санның қосындысы жұп. Жалғыз жұп жай сан — 2. 19−2=17",
+        "en": "The sum of two odd numbers is even. The only even prime is 2. 19−2=17"
+      },
+      "family_id": "R21-reason-26",
+      "status": "draft"
+    }
+  ]
+}
