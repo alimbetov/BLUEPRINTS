@@ -191,3 +191,15 @@ Exact-content audit at `0a80604627cdcd95ed4187145df5738266b4d278`: all 36 item/l
 Updated canonical SAT inventory: 206 (166 Math, 40 RW), 104 Math MCQ. Domain totals: Algebra 43, Advanced Math 35, Problem-Solving and Data Analysis 51, Geometry and Trigonometry 37; Information and Ideas 11, Craft and Structure 12, Expression of Ideas 7, Standard English Conventions 10. Editorial difficulty L1–L5: 6/26/115/51/8. Aggregate SAT lessons: 206; main steps 609, alternate routes 27 (63 steps), MCQ rationales 576, diagrams 31. Six staged transfer exercises remain separate. Project inventory: 989 canonical questions (771 school math + 206 SAT + 12 General English), 580 linked deep explanations including 374 school math and 206 SAT.
 
 Remaining priorities: statistical claims (2 items), text purpose, central ideas and rhetorical synthesis (3 each), linear equations in two variables, nonlinear systems, ratios/rates/units, and cross-text connections (4 each); additional L1 and L5 items, original RW passages, full lesson V2 migration, transfer exercises, and independent qualification. The previous proposed +600 expansion is not complete. All items remain draft; no independent semantic deduplication, native-language review, learner-readability, rendered SVG inspection, calibrated difficulty, full CI, or simulator implementation.
+
+
+## EDU-SAT-BANK-GAZ-R9–R12 — audit and targeted expansion (partial)
+
+[Audit report](pedagogy/SAT_AUDIT_R9_R12.md) records the baseline checks of all 206 SAT items/lessons, missing option snapshot remediation (7), and remaining V1/short-lesson review work.
+
+- [R9 statistics](bank/sat_math_r9_statistics.json) / [V2 lessons](pedagogy/sat_math_deep_r9_statistics.json): 8 new tasks.
+- [R10 academic English](bank/sat_rw_r5_academic.json) / [lessons](pedagogy/sat_rw_deep_r5_academic.json): 6 new original tasks.
+- [R11 combined mathematics](bank/sat_math_r11_combined.json) / [V2 lessons](pedagogy/sat_math_deep_r11_combined.json): 4 new L5 tasks.
+- [R12 paired transfer](pedagogy/sat_math_transfer_r12.json): 3 learning-only exercises, outside canonical counts and independent reserve.
+
+224 canonical SAT tasks (178 Math, 46 RW; 107 Math MCQ), 224 deep lessons, 673 primary steps, 612 option rationales. 90/150 skill-level cells occupied (64/100 Math, 26/50 RW); L1–L5 10/30/116/51/17. Exact-content incremental audit at `9be2a99b4ce6bb2569f7bec8f45cb357855ed895`: 18 item/lesson pairs and 3 transfer items, 384 localized field groups, zero structural errors; manual expected-key cross-check matched. Full SAT bank identity/coverage recount at `8c66561290ce91ba914ba47f662cf3ed0220d932`: 224 unique IDs and normalized English prompts, zero exact duplicates, confirms 90 cells. 1007 project items and 598 linked deep lessons based on previous school/general English counts. 28 V1 math lessons and 29 baseline short lessons need further review. Draft only, no full CI, no independent editorial/psychometric review or simulator work. Proposed +300 expansion is incomplete; prioritize the remaining 60 empty skill-level cells before further same-family numeric variants.
