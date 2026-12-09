@@ -43,3 +43,17 @@ Each localized text contains kk/ru/en. Each method has id, title, when, steps[{a
 - IES Organizing Instruction and Study to Improve Student Learning: https://ies.ed.gov/ncee/wwc/PracticeGuide/1
 - EEF Using worked examples to support mathematical problem-solving: https://educationendowmentfoundation.org.uk/news/eef-blog-using-worked-examples-to-support-mathematical-problem-solving
 These sources support worked examples, multiple strategies and practice design; the G−1 rule, quotas and 12-layer architecture are project-specific design decisions, not research-established thresholds.
+
+
+## Mandatory trilingual explanation gate (KK / RU / EN)
+
+All learner-facing explanatory content MUST be independently available in Kazakh (`kk`), Russian (`ru`), and English (`en`). This is a release-blocking requirement across all grades, levels and tracks, including school mathematics, geometry, SAT and English. Missing, empty or placeholder translations are not acceptable. No fallback to another language may qualify a record as complete.
+
+- Canonical short explanations must contain natural-language reasoning in all three languages, not merely copied equations.
+- Every deep explanation, including G−1 prerequisite recap, goal, given information, each method, every step's action/reason/result, verification, hints, mistakes/corrections, takeaway and self-explanation, must be localized.
+- Proofs, constructions, grading rubrics, visual captions and accessible alternatives follow the same rule. Mathematical notation and symbolic expressions can be shared; natural-language labels must be localized. If a diagram contains prose, supply localized diagram variants or a separate localized label layer.
+- Preserve the same mathematical meaning, assumptions, domain, units, answer and rigor across languages. Keep test passages and target-language English exercises in English where translation would invalidate assessment; localize instructions and explanations.
+- G−1 is a pedagogical target in EACH locale, not merely a grade metadata check. Use age-appropriate terminology and explain new concepts explicitly.
+- Structural field-presence checks are necessary but insufficient. Native-language review, independent mathematical equivalence review and learner readability evidence are separate acceptance gates. Drafts cannot be marked qualified solely because all keys exist.
+
+Audit of baseline `6bf59e4a30c93275fa5f728dcf4cf8cc9992a49a`: 772 canonical explanations and 6,479 localized field groups across 237 deep records, 15 staged geometry tasks, 35 methods and 100 prerequisites had all three nonempty values. 34 canonical formula-only/partly identical explanations were enriched with localized prose; one intermediate English-only colour label was localized. Other shared mathematical notation is permitted. This is not independent semantic or linguistic qualification. Simulator remains deferred.
