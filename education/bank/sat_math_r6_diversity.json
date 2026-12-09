@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R6-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_two",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R6-1",
+      "prompt": {
+        "ru": "Найдите y, если 2x+y=13 и x=4.",
+        "kk": "2x+y=13 және x=4 болса, y-ті табыңыз.",
+        "en": "Find y if 2x+y=13 and x=4."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Решением уравнения с двумя переменными является пара чисел, удовлетворяющая равенству. Заменим x числом 4. Значение x известно, поэтому остаётся только одна неизвестная величина. 2×4+y=13 Выполним умножение. По порядку действий умножение выполняется до сложения. 8+y=13 Вычтем 8 из обеих частей. Одинаковое действие сохраняет равенство и оставляет y отдельно. y=13−8=5 Проверка: 2×4+5=13",
+        "kk": "Екі айнымалысы бар теңдеудің шешімі — теңдікті қанағаттандыратын сандар жұбы. x орнына 4 қоямыз. x мәні белгілі, сондықтан бір ғана белгісіз шама қалады. 2×4+y=13 Көбейтуді орындаймыз. Амалдар реті бойынша көбейту қосудан бұрын орындалады. 8+y=13 Екі жақтан 8-ді азайтамыз. Бірдей амал теңдікті сақтап, y-ті жеке қалдырады. y=13−8=5 Тексеру: 2×4+5=13",
+        "en": "A solution to a two-variable equation is a pair of numbers satisfying the equality. Replace x with 4. Since x is known, only one unknown remains. 2×4+y=13 Multiply first. Multiplication precedes addition. 8+y=13 Subtract 8 from both sides. The same operation preserves equality and isolates y. y=13−8=5 Check: 2×4+5=13"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_two",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-R6-2",
+      "prompt": {
+        "ru": "Прямая 3x+4y=24 пересекает ось x в точке (a,0), а ось y в точке (0,b). Найдите a+b.",
+        "kk": "3x+4y=24 түзуі x осін (a,0), y осін (0,b) нүктесінде қиып өтеді. a+b-ны табыңыз.",
+        "en": "The line 3x+4y=24 intersects the x-axis at (a,0) and the y-axis at (0,b). Find a+b."
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "На оси x координата y равна нулю, на оси y координата x равна нулю. Подставим y=0 для первого пересечения. Точка на оси x не имеет вертикального смещения. 3a+4×0=24; a=8 Подставим x=0 для второго пересечения. Точка на оси y не имеет горизонтального смещения. 3×0+4b=24; b=6 Сложим найденные координаты. Вопрос требует сумму двух значений, а не наклон прямой. 8+6=14 Проверка: 3×8=24; 4×6=24",
+        "kk": "x осінде y координатасы нөл, y осінде x координатасы нөл. Бірінші қиылысу үшін y=0 қоямыз. x осіндегі нүктенің тік ығысуы жоқ. 3a+4×0=24; a=8 Екінші қиылысу үшін x=0 қоямыз. y осіндегі нүктенің көлденең ығысуы жоқ. 3×0+4b=24; b=6 Табылған координаталарды қосамыз. Сұрақ түзу көлбеулігін емес, екі мәннің қосындысын талап етеді. 8+6=14 Тексеру: 3×8=24; 4×6=24",
+        "en": "On the x-axis y is zero; on the y-axis x is zero. Set y=0 for the first intercept. A point on the x-axis has no vertical displacement. 3a+4×0=24; a=8 Set x=0 for the second intercept. A point on the y-axis has no horizontal displacement. 3×0+4b=24; b=6 Add the intercept coordinates. The question asks for their sum, not the slope. 8+6=14 Check: 3×8=24; 4×6=24"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_two",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R6-3",
+      "prompt": {
+        "ru": "В кинотеатре взрослый билет стоит 12 долларов, детский 7 долларов. За один заказ заплачено 84 доллара. Если куплено 5 взрослых билетов, сколько детских билетов куплено? Если целое решение невозможно, введите −1.",
+        "kk": "Кинотеатрда ересек билет 12 доллар, бала билеті 7 доллар. Бір тапсырысқа 84 доллар төленді. 5 ересек билет алынса, неше бала билеті алынды? Бүтін шешім болмаса, −1 енгізіңіз.",
+        "en": "Adult tickets cost $12 and child tickets $7. One order costs $84. If it includes 5 adult tickets, how many child tickets were bought? Enter −1 if no integer solution exists."
+      },
+      "answer": "-1",
+      "explanation": {
+        "ru": "Число билетов должно быть неотрицательным целым. Алгебраическое решение не всегда допустимо в реальной задаче. Обозначим число детских билетов y. Стоимость равна сумме произведений количества на цену. 12×5+7y=84 Вычтем стоимость взрослых билетов. Остаток должен полностью состоять из стоимости детских билетов. 7y=84−60=24 Разделим на 7 и проверим целочисленность. Дробное число билетов недопустимо; округление меняет общую цену. y=24/7; 7×3=21; 7×4=28 Проверка: 60+21=81; 60+28=88",
+        "kk": "Билет саны теріс емес бүтін сан болуы керек. Алгебралық шешім нақты есепте әрқашан жарамды емес. Бала билеттерінің санын y деп белгілейміз. Құн сан мен баға көбейтінділерінің қосындысына тең. 12×5+7y=84 Ересек билеттерінің құнын азайтамыз. Қалдық толығымен бала билеттерінің құнынан тұруы керек. 7y=84−60=24 7-ге бөліп, бүтіндігін тексереміз. Бөлшек билет саны жарамсыз; дөңгелектеу жалпы бағаны өзгертеді. y=24/7; 7×3=21; 7×4=28 Тексеру: 60+21=81; 60+28=88",
+        "en": "Ticket counts must be nonnegative integers. An algebraic solution need not be valid in context. Let y be the child ticket count. Cost is the sum of each quantity times its price. 12×5+7y=84 Subtract the adult ticket cost. The remainder must consist entirely of child ticket costs. 7y=84−60=24 Divide by 7 and test integrality. A fractional ticket count is invalid; rounding changes the total. y=24/7; 7×3=21; 7×4=28 Check: 60+21=81; 60+28=88"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R6-4",
+      "prompt": {
+        "ru": "Графики y=x² и y=9 пересекаются. Найдите положительную x-координату пересечения.",
+        "kk": "y=x² және y=9 графиктері қиылысады. Қиылысудың оң x координатасын табыңыз.",
+        "en": "The graphs y=x² and y=9 intersect. Find the positive x-coordinate of an intersection."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "В общей точке графиков их значения y равны. Приравняем выражения для y. В точке пересечения одна пара координат удовлетворяет обоим уравнениям. x²=9 Найдём оба числа, квадрат которых равен 9. Положительное и отрицательное числа противоположных знаков имеют одинаковый квадрат. x₁=−3; x₂=3 Выберем положительное значение. Требуется не число точек, а их положительная абсцисса. x=3 Проверка: 3²=9",
+        "kk": "Графиктердің ортақ нүктесінде y мәндері тең. y өрнектерін теңестіреміз. Қиылысуда бір координата жұбы екі теңдеуді де қанағаттандырады. x²=9 Квадраты 9 болатын екі санды табамыз. Таңбалары қарама-қарсы сандардың квадраттары бірдей. x₁=−3; x₂=3 Оң мәнді таңдаймыз. Нүктелер саны емес, оң абсцисса қажет. x=3 Тексеру: 3²=9",
+        "en": "At a shared point, the graphs have equal y-values. Set the expressions for y equal. At an intersection one coordinate pair satisfies both equations. x²=9 Find both numbers whose square is 9. Opposite numbers have the same square. x₁=−3; x₂=3 Choose the positive value. The requested quantity is the positive x-coordinate, not the number of points. x=3 Check: 3²=9"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R6-5",
+      "prompt": {
+        "ru": "Для какого k прямая y=2x+k имеет ровно одну общую точку с параболой y=x²−4x+8?",
+        "kk": "Қандай k кезінде y=2x+k түзуінің y=x²−4x+8 параболасымен дәл бір ортақ нүктесі бар?",
+        "en": "For what value of k does y=2x+k intersect y=x²−4x+8 at exactly one point?"
+      },
+      "answer": "-1",
+      "explanation": {
+        "ru": "Одна общая точка означает один различный действительный корень уравнения, полученного приравниванием функций. Приравняем значения y и соберём члены слева. В каждой общей точке обе функции возвращают одно и то же значение. x²−6x+8−k=0 Выпишем коэффициенты и дискриминант. Старший коэффициент равен 1, поэтому это квадратное уравнение при любом k. D=(−6)²−4(8−k)=4+4k Потребуем D=0. При D>0 две точки, при D<0 ни одной, при D=0 ровно одна. 4+4k=0; k=−1 Проверим уравнение после подстановки параметра. Получаем квадрат, равный нулю лишь при одном x. x²−6x+9=(x−3)²=0; x=3 Проверка: 2×3−1=5; 3²−4×3+8=5",
+        "kk": "Бір ортақ нүкте функцияларды теңестіруден алынған теңдеудің бір ғана әртүрлі нақты түбірін білдіреді. y мәндерін теңестіріп, мүшелерді сол жаққа жинаймыз. Әр ортақ нүктеде екі функция бірдей мән береді. x²−6x+8−k=0 Коэффициенттер мен дискриминантты жазамыз. Бас коэффициент 1, сондықтан кез келген k үшін квадрат теңдеу. D=(−6)²−4(8−k)=4+4k D=0 талабын қоямыз. D>0 болса екі нүкте, D<0 болса жоқ, D=0 болса бір нүкте. 4+4k=0; k=−1 Параметрді қойғаннан кейін теңдеуді тексереміз. Тек бір x кезінде нөл болатын квадрат аламыз. x²−6x+9=(x−3)²=0; x=3 Тексеру: 2×3−1=5; 3²−4×3+8=5",
+        "en": "One intersection means exactly one distinct real root of the equation obtained by equating the functions. Equate y-values and collect terms. At any intersection both functions return the same output. x²−6x+8−k=0 Identify coefficients and discriminant. The leading coefficient is 1 for every k, so it remains quadratic. D=(−6)²−4(8−k)=4+4k Require D=0. Positive D gives two intersections, negative D none, zero D exactly one. 4+4k=0; k=−1 Check the equation after inserting k. The resulting square vanishes at only one x. x²−6x+9=(x−3)²=0; x=3 Check: 2×3−1=5; 3²−4×3+8=5"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R6-6",
+      "prompt": {
+        "ru": "Упростите 4(2x−3)−3(x+2). Найдите коэффициент при x.",
+        "kk": "4(2x−3)−3(x+2) өрнегін ықшамдаңыз. x коэффициентін табыңыз.",
+        "en": "Simplify 4(2x−3)−3(x+2). What is the coefficient of x?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Распределительное свойство умножения действует на каждый член скобок, включая отрицательные множители. Раскроем первые скобки. Четыре умножается и на 2x, и на −3. 4(2x−3)=8x−12 Раскроем вторые скобки вместе со знаком минус. Множитель −3 относится к обоим членам. −3(x+2)=−3x−6 Соберём подобные члены. Коэффициент при x и свободный член — разные части выражения. 8x−12−3x−6=5x−18 Проверка: 4(2×1−3)−3(1+2)=−13=5−18",
+        "kk": "Көбейтудің үлестірімділік қасиеті жақшаның әр мүшесіне, теріс көбейткішке де қолданылады. Бірінші жақшаны ашамыз. Төрт 2x-ке де, −3-ке де көбейтіледі. 4(2x−3)=8x−12 Екінші жақшаны минус таңбасымен ашамыз. −3 көбейткіші екі мүшеге де қатысты. −3(x+2)=−3x−6 Ұқсас мүшелерді біріктіреміз. x коэффициенті мен бос мүше — өрнектің әртүрлі бөліктері. 8x−12−3x−6=5x−18 Тексеру: 4(2×1−3)−3(1+2)=−13=5−18",
+        "en": "The distributive property applies to every term, including negative multipliers. Expand the first parentheses. Four multiplies both 2x and −3. 4(2x−3)=8x−12 Expand the second parentheses including the negative sign. The factor −3 applies to both terms. −3(x+2)=−3x−6 Combine like terms. The x coefficient and constant are separate parts. 8x−12−3x−6=5x−18 Check: 4(2×1−3)−3(1+2)=−13=5−18"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R6-7",
+      "prompt": {
+        "ru": "При x≠0 и x≠2 выражение (x³−4x)/(x²−2x) равно x+c. Найдите c.",
+        "kk": "x≠0 және x≠2 кезінде (x³−4x)/(x²−2x) өрнегі x+c-ға тең. c-ны табыңыз.",
+        "en": "For x≠0 and x≠2, (x³−4x)/(x²−2x) equals x+c. Find c."
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Сокращать разрешается только общие ненулевые множители; ограничения исходной дроби остаются в силе. Вынесем x из числителя. Оба слагаемых содержат x, а внутри скобок возникает разность квадратов. x³−4x=x(x²−4)=x(x−2)(x+2) Разложим знаменатель. Знаменатель показывает, почему x=0 и x=2 запрещены. x²−2x=x(x−2) Сократим общий множитель при допустимом x. Оба сокращаемых множителя ненулевые по условию. x(x−2)(x+2)/(x(x−2))=x+2 Сравним свободные члены и сохраним ограничения. Равносильность доказана только на исходной области определения. c=2; x≠0; x≠2 Проверка: x=3: (27−12)/(9−6)=5=3+2",
+        "kk": "Тек ортақ нөлден өзге көбейткіштерді қысқартуға болады; бастапқы бөлшектің шектеулері сақталады. Алымнан x-ті ортақ көбейткіш ретінде шығарамыз. Екі қосылғышта x бар, жақшада квадраттар айырмасы шығады. x³−4x=x(x²−4)=x(x−2)(x+2) Бөлімді көбейткіштерге жіктейміз. Бөлім x=0 және x=2 неге жарамсыз екенін көрсетеді. x²−2x=x(x−2) Жарамды x кезінде ортақ көбейткішті қысқартамыз. Қысқартылатын екі көбейткіш те шарт бойынша нөл емес. x(x−2)(x+2)/(x(x−2))=x+2 Бос мүшелерді салыстырып, шектеулерді сақтаймыз. Мәндестік тек бастапқы анықталу облысында дәлелденді. c=2; x≠0; x≠2 Тексеру: x=3: (27−12)/(9−6)=5=3+2",
+        "en": "Only common nonzero factors may be canceled; original domain restrictions remain. Factor x from the numerator. Both terms contain x, leaving a difference of squares. x³−4x=x(x²−4)=x(x−2)(x+2) Factor the denominator. The denominator explains why x=0 and x=2 are forbidden. x²−2x=x(x−2) Cancel the common factor on the allowed domain. Both canceled factors are nonzero by the given restrictions. x(x−2)(x+2)/(x(x−2))=x+2 Compare constants and retain the restrictions. Equivalence is established only on the original domain. c=2; x≠0; x≠2 Check: x=3: (27−12)/(9−6)=5=3+2"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "ratios_rates_units",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R6-8",
+      "prompt": {
+        "ru": "Автомобиль проезжает 180 миль за 3 часа с постоянной скоростью. Сколько миль он проедет за 1 час?",
+        "kk": "Автомобиль тұрақты жылдамдықпен 3 сағатта 180 миль жүреді. 1 сағатта неше миль жүреді?",
+        "en": "A car travels 180 miles in 3 hours at a constant speed. How many miles does it travel in 1 hour?"
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "При постоянной скорости за одинаковое время проходят одинаковое расстояние. Разобьём три часа на три равных часовых интервала. Каждый интервал имеет одинаковую длину по времени. 3=1+1+1 Разделим весь путь на три равные части. Постоянная скорость означает одинаковый путь за каждый час. 180÷3=60 Проверка: 60×3=180",
+        "kk": "Тұрақты жылдамдықта бірдей уақытта бірдей қашықтық жүріледі. Үш сағатты үш бірдей сағаттық аралыққа бөлеміз. Әр аралықтың уақыт ұзақтығы бірдей. 3=1+1+1 Бүкіл жолды үш тең бөлікке бөлеміз. Тұрақты жылдамдық әр сағатта бірдей жолды білдіреді. 180÷3=60 Тексеру: 60×3=180",
+        "en": "At constant speed, equal time intervals cover equal distances. Split three hours into three equal one-hour intervals. Each interval has the same duration. 3=1+1+1 Divide total distance into three equal parts. Constant speed means equal distance per hour. 180÷3=60 Check: 60×3=180"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-009",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "ratios_rates_units",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R6-9",
+      "prompt": {
+        "ru": "Один кран наполняет бак за 6 часов, другой за 3 часа. За сколько часов они наполнят пустой бак вместе при постоянных расходах?",
+        "kk": "Бір кран бакты 6 сағатта, екіншісі 3 сағатта толтырады. Тұрақты шығынмен бірге бос бакты неше сағатта толтырады?",
+        "en": "One tap fills a tank in 6 hours and another in 3 hours. How many hours will they take together at constant rates?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Складывать нужно производительности, а не времена выполнения работы. Примем весь объём бака за 1. Тогда доля, заполняемая за час, равна единице, делённой на время заполнения. r₁=1/6; r₂=1/3 Сложим часовые доли. Краны работают одновременно и независимо, поэтому объёмы складываются. 1/6+1/3=1/6+2/6=1/2 Найдём время заполнения целого бака. За час заполняется половина, поэтому целое требует двух часов. 1÷(1/2)=2 Проверка: 2×1/6+2×1/3=1",
+        "kk": "Жұмыс уақыттарын емес, өнімділіктерді қосу керек. Бактың толық көлемін 1 деп аламыз. Сонда бір сағатта толатын үлес бірдің толтыру уақытына қатынасына тең. r₁=1/6; r₂=1/3 Сағаттық үлестерді қосамыз. Крандар бір уақытта және тәуелсіз жұмыс істейді, сондықтан көлемдер қосылады. 1/6+1/3=1/6+2/6=1/2 Бүкіл бактың толу уақытын табамыз. Бір сағатта жартысы толады, сондықтан бүтінге екі сағат қажет. 1÷(1/2)=2 Тексеру: 2×1/6+2×1/3=1",
+        "en": "Add work rates, not completion times. Treat the full tank as 1 unit. The fraction filled per hour is one divided by completion time. r₁=1/6; r₂=1/3 Add hourly fractions. The taps operate simultaneously and their volumes add. 1/6+1/3=1/6+2/6=1/2 Find time for the full tank. Half fills each hour, so the whole takes two hours. 1÷(1/2)=2 Check: 2×1/6+2×1/3=1"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-010",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R6-10",
+      "prompt": {
+        "ru": "В случайной выборке из 200 жителей 56 предпочитают автобус. Если в городе 5000 жителей, сколько приблизительно предпочитают автобус согласно выборке?",
+        "kk": "200 тұрғынның кездейсоқ іріктемесінде 56 адам автобусты қалайды. Қалада 5000 тұрғын болса, іріктеме бойынша шамамен нешеуі автобусты қалайды?",
+        "en": "In a random sample of 200 residents, 56 prefer the bus. Estimate how many of 5,000 residents prefer the bus."
+      },
+      "answer": "1400",
+      "explanation": {
+        "ru": "Выборочная доля служит оценкой доли в совокупности, а не точным подсчётом. Найдём долю в выборке. Число подходящих наблюдений делим на число всех наблюдений выборки. 56/200=0.28 Перенесём оценённую долю на совокупность. Случайная выборка позволяет делать приближённое обобщение. 5000×0.28=1400 Интерпретируем результат как оценку. Реальная доля может отличаться из-за случайной ошибки выборки. 1400≈N Проверка: 1400/5000=56/200",
+        "kk": "Іріктеме үлесі бас жиынтық үлесін бағалайды, нақты санақ емес. Іріктеме үлесін табамыз. Қолайлы бақылаулар санын барлық іріктеме бақылауына бөлеміз. 56/200=0.28 Бағаланған үлесті бас жиынтыққа қолданамыз. Кездейсоқ іріктеме жуық жалпылауға мүмкіндік береді. 5000×0.28=1400 Нәтижені бағалау ретінде түсіндіреміз. Нақты үлес іріктеменің кездейсоқ қатесінен өзгеше болуы мүмкін. 1400≈N Тексеру: 1400/5000=56/200",
+        "en": "A sample proportion estimates a population proportion, not an exact count. Find the sample proportion. Divide favourable observations by all sampled observations. 56/200=0.28 Apply the estimated proportion to the population. Random sampling supports approximate generalization. 5000×0.28=1400 Interpret the result as an estimate. The actual proportion may differ due to sampling variability. 1400≈N Check: 1400/5000=56/200"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-011",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "lines_angles_triangles",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R6-11",
+      "prompt": {
+        "ru": "Два смежных угла относятся как 4:5. Найдите меньший угол в градусах.",
+        "kk": "Екі сыбайлас бұрыштың қатынасы 4:5. Кіші бұрышты градуспен табыңыз.",
+        "en": "Two angles form a linear pair and have ratio 4:5. Find the smaller angle in degrees."
+      },
+      "answer": "80",
+      "explanation": {
+        "ru": "Смежные углы образуют развёрнутый угол, поэтому их сумма 180°. Обозначим одну долю x. Четыре и пять долей описывают два угла одного целого. 4x+5x=180 Найдём величину одной доли. Всего девять равных долей составляют 180°. 9x=180; x=20 Умножим на 4 для меньшего угла. Четыре доли меньше пяти. 4×20=80° Проверка: 80+100=180",
+        "kk": "Сыбайлас бұрыштар жазыңқы бұрыш құрайды, сондықтан қосындысы 180°. Бір үлесті x деп белгілейміз. Төрт және бес үлес бір бүтіннің екі бұрышын сипаттайды. 4x+5x=180 Бір үлестің шамасын табамыз. Барлығы тоғыз тең үлес 180° құрайды. 9x=180; x=20 Кіші бұрыш үшін 4-ке көбейтеміз. Төрт үлес бестен кіші. 4×20=80° Тексеру: 80+100=180",
+        "en": "A linear pair forms a straight angle, so its measures sum to 180°. Let one ratio part be x. Four and five parts describe the two angles of the whole. 4x+5x=180 Find one part. Nine equal parts make 180°. 9x=180; x=20 Multiply by 4 for the smaller angle. Four parts are fewer than five. 4×20=80° Check: 80+100=180"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R6-012",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "lines_angles_triangles",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R6-12",
+      "prompt": {
+        "ru": "Два подобных треугольника имеют площади 36 и 81. Сторона меньшего треугольника равна 10. Найдите соответствующую сторону большего.",
+        "kk": "Екі ұқсас үшбұрыштың аудандары 36 және 81. Кіші үшбұрыш қабырғасы 10. Үлкенінің сәйкес қабырғасын табыңыз.",
+        "en": "Two similar triangles have areas 36 and 81. A side of the smaller triangle is 10. Find the corresponding side of the larger."
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "При подобии длины увеличиваются в k раз, площади — в k² раз, поскольку площадь зависит от двух линейных измерений. Найдём отношение большей площади к меньшей. Направление отношения важно: ищем увеличение от меньшей фигуры к большей. 81/36=9/4 Извлечём положительный корень для коэффициента длин. Отношение площадей равно квадрату коэффициента подобия, а длины положительны. k=√(9/4)=3/2 Умножим известную сторону на коэффициент. Все соответствующие стороны подобных фигур масштабируются одинаково. 10×3/2=15 Проверим обратное отношение площадей. Квадрат отношения найденных длин должен совпасть с отношением площадей. (15/10)²=9/4=81/36 Проверка: (15/10)²=81/36",
+        "kk": "Ұқсастықта ұзындықтар k есе, аудандар k² есе артады, себебі аудан екі сызықтық өлшемге тәуелді. Үлкен ауданның кіші ауданға қатынасын табамыз. Қатынас бағыты маңызды: кіші фигурадан үлкенге үлкейтуді іздейміз. 81/36=9/4 Ұзындық коэффициенті үшін оң түбір аламыз. Аудандар қатынасы ұқсастық коэффициентінің квадратына тең, ұзындықтар оң. k=√(9/4)=3/2 Белгілі қабырғаны коэффициентке көбейтеміз. Ұқсас фигуралардың барлық сәйкес қабырғалары бірдей масштабталады. 10×3/2=15 Аудандардың кері тексерісін орындаймыз. Табылған ұзындықтар қатынасының квадраты аудандар қатынасына тең болуы тиіс. (15/10)²=9/4=81/36 Тексеру: (15/10)²=81/36",
+        "en": "Under similarity, lengths scale by k and areas by k² because area involves two linear dimensions. Find the larger-to-smaller area ratio. Direction matters: we are scaling from smaller to larger. 81/36=9/4 Take the positive square root for the length scale. Area ratio equals the square of the similarity factor; lengths are positive. k=√(9/4)=3/2 Multiply the known side by the scale factor. All corresponding sides scale by the same factor. 10×3/2=15 Verify the area relationship. The squared length ratio must equal the area ratio. (15/10)²=9/4=81/36 Check: (15/10)²=81/36"
+      },
+      "status": "draft"
+    }
+  ]
+}
