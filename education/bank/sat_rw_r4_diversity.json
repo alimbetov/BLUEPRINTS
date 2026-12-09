@@ -11,7 +11,7 @@
       "format": "mcq",
       "family_id": "SAT-RW-R4-1",
       "prompt": {
-        "en": "Although the two instruments measured different physical properties, their readings converged after the researchers corrected a calibration error. As used in the text, converged most nearly means:"
+        "en": "Although the two instruments initially gave different readings of the same physical property, their readings converged after the researchers corrected a calibration error. As used in the text, converged most nearly means:"
       },
       "instruction": {
         "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
@@ -27,11 +27,12 @@
       "answer_index": 0,
       "answer": "Became more similar",
       "explanation": {
-        "ru": "Значение слова определяют по изменению, которое описывается в контексте. Сначала выделите although: несмотря на различие измеряемых свойств, показания изменились после исправления ошибки. Исправление ошибки калибровки связывается со сближением показаний, а не с исчезновением данных. Подставьте became more similar и проверьте, остаётся ли предложение логичным. Converged означает сблизились; это согласуется с контекстом.",
-        "kk": "Сөздің мағынасы контексте сипатталған өзгеріске қарай анықталады. Алдымен although сөзін белгілеңіз: өлшенетін қасиеттер әртүрлі болса да, қате түзетілген соң көрсеткіштер өзгерді. Калибрлеу қатесін түзету деректердің жоғалуымен емес, көрсеткіштердің жақындауымен байланысты. Became more similar тіркесін қойып, сөйлемнің логикасы сақталатынын тексеріңіз. Converged жақындады дегенді білдіреді; контекске сәйкес.",
-        "en": "Identify the change described by the context to infer the word's meaning. Identify although: despite different measured properties, readings changed after correction. Correcting calibration is linked to readings becoming closer, not disappearing. Substitute became more similar and check the sentence's logic. Converged means came closer; this fits."
+        "ru": "Значение слова определяют по изменению, которое описывается в контексте. Сначала выделите although: два прибора первоначально дали разные показания одной и той же величины, но после исправления ошибки ситуация изменилась. Исправление ошибки калибровки связывается со сближением показаний, а не с исчезновением данных. Подставьте became more similar и проверьте, остаётся ли предложение логичным. Converged означает сблизились; это согласуется с контекстом.",
+        "kk": "Сөздің мағынасы контексте сипатталған өзгеріске қарай анықталады. Алдымен although сөзін белгілеңіз: екі аспап бастапқыда бір шаманың әртүрлі көрсеткішін берді, бірақ қате түзетілген соң жағдай өзгерді. Калибрлеу қатесін түзету деректердің жоғалуымен емес, көрсеткіштердің жақындауымен байланысты. Became more similar тіркесін қойып, сөйлемнің логикасы сақталатынын тексеріңіз. Converged жақындады дегенді білдіреді; контекске сәйкес.",
+        "en": "Identify the change described by the context to infer the word's meaning. Identify although: the two instruments initially gave different readings of the same quantity, but the situation changed after correction. Correcting calibration is linked to readings becoming closer, not disappearing. Substitute became more similar and check the sentence's logic. Converged means came closer; this fits."
       },
-      "status": "draft"
+      "status": "draft",
+      "revision": 2
     },
     {
       "id": "BP-SAT-RW-R4-002",
@@ -107,7 +108,7 @@
       "format": "mcq",
       "family_id": "SAT-RW-R4-4",
       "prompt": {
-        "en": "A historical record lists the number of books sold in three towns but does not report their populations. A scholar wants to compare how common book purchasing was among residents. Which additional information would be most useful?"
+        "en": "A historical record lists the number of books sold in three towns but does not report their populations. A scholar wants to compare book purchasing intensity, measured as books sold per resident. Which additional information would be most useful?"
       },
       "instruction": {
         "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
@@ -125,9 +126,10 @@
       "explanation": {
         "ru": "Для сравнения частоты явления в группах разных размеров необходимы сопоставимые знаменатели. Определите числитель: количество проданных книг в каждом городе. Для показателя на жителя нужен знаменатель — население за тот же период. Отметьте ограничение: книги на жителя — показатель интенсивности покупок, не доля уникальных покупателей. Население даёт нужный знаменатель для сравнения продаж на жителя.",
         "kk": "Әртүрлі көлемдегі топтарда құбылыс жиілігін салыстыру үшін салыстырмалы бөлімдер керек. Алымды анықтаңыз: әр қалада сатылған кітап саны. Бір тұрғынға шаққан көрсеткіш үшін сол кезеңдегі халық саны бөлім болады. Шектеуді белгілеңіз: бір тұрғынға кітап саны сатып алу қарқыны, бірегей сатып алушылар үлесі емес. Халық саны тұрғынға шаққан сатуды салыстыруға қажетті бөлімді береді.",
-        "en": "To compare rates across groups of different sizes, use comparable denominators. Identify the numerator: books sold in each town. For books per resident, the denominator is population in the same period. Note that books per resident measures purchasing intensity, not the share of unique buyers. Population provides the denominator for per-resident sales."
+        "en": "To compare rates across groups of different sizes, use comparable denominators. Identify the numerator: books sold in each town. For books per resident, the denominator is population in the same period. Books per resident measures purchasing intensity, not the share of unique buyers. Population provides the denominator for per-resident sales."
       },
-      "status": "draft"
+      "status": "draft",
+      "revision": 2
     },
     {
       "id": "BP-SAT-RW-R4-005",
