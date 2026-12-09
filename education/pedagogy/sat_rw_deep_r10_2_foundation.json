@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R102-001",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A library extended its opening hours on weekends. During the following month, weekend visits increased. The library decided to keep the longer hours. Which choice best states the main idea?"
+      },
+      "source_answer": "Longer weekend hours were followed by more visits, so the library kept them.",
+      "source_options": [
+        "The library shortened its weekend hours.",
+        "Longer weekend hours were followed by more visits, so the library kept them.",
+        "The library stopped recording visits.",
+        "Most visitors stopped using the library."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "Главная мысль объединяет событие и главный результат.",
+        "kk": "Негізгі ой оқиға мен басты нәтижені біріктіреді.",
+        "en": "A main idea combines the event and its main outcome."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите действие: extended opening hours — увеличили время работы.",
+          "kk": "Әрекетті табыңыз: extended opening hours — жұмыс уақытын ұзартты.",
+          "en": "Find the action: extended opening hours."
+        },
+        {
+          "ru": "Найдите результат: weekend visits increased — посещений стало больше.",
+          "kk": "Нәтижені табыңыз: weekend visits increased — келушілер саны артты.",
+          "en": "Find the result: weekend visits increased."
+        },
+        {
+          "ru": "Последнее предложение сообщает решение сохранить новый график. Выберите вариант, объединяющий все три факта.",
+          "kk": "Соңғы сөйлем жаңа кестені сақтау шешімін айтады. Үш деректі біріктіретін нұсқаны таңдаңыз.",
+          "en": "The final sentence reports the decision to retain the schedule. Choose the answer combining the three facts."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Противоположно extended.",
+            "kk": "Extended сөзіне қарама-қарсы.",
+            "en": "Contradicts extended."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Передаёт изменение, наблюдение и решение.",
+            "kk": "Өзгерісті, бақылауды және шешімді жеткізеді.",
+            "en": "Captures the change, observation, and decision."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Прекращение учёта не упоминается.",
+            "kk": "Есеп жүргізуді тоқтату айтылмаған.",
+            "en": "No end to recording is mentioned."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Посещений стало больше, а не меньше.",
+            "kk": "Келушілер саны азайған жоқ, артты.",
+            "en": "Visits increased, not decreased."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "extend = продлевать; visit = посещение",
+        "kk": "extend = ұзарту; visit = келу",
+        "en": "extend = make longer; visit = attendance"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "Главная мысль объединяет событие и главный результат.",
+        "kk": "Негізгі ой оқиға мен басты нәтижені біріктіреді.",
+        "en": "A main idea combines the event and its main outcome."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    },
+    {
+      "question_id": "BP-SAT-RW-R102-002",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Mia packed an umbrella before leaving home. Dark clouds had appeared, and the forecast predicted rain. Which inference is best supported?"
+      },
+      "source_answer": "Mia expected that it might rain.",
+      "source_options": [
+        "Mia expected that it might rain.",
+        "Mia had lost her umbrella.",
+        "It had already rained all day.",
+        "The forecast predicted snow."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "Вывод должен опираться на текст, а не на придуманную деталь.",
+        "kk": "Қорытынды ойдан шығарылған дерекке емес, мәтінге негізделуі керек.",
+        "en": "An inference must be supported by the text, not invented detail."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите признаки возможного дождя: тёмные облака и прогноз.",
+          "kk": "Жаңбыр мүмкіндігінің белгілерін табыңыз: қара бұлттар және болжам.",
+          "en": "Find clues of possible rain: dark clouds and the forecast."
+        },
+        {
+          "ru": "Зонт подходит для защиты от дождя. Это связывает действие Мии с прогнозом.",
+          "kk": "Қолшатыр жаңбырдан қорғайды. Бұл Мияның әрекетін болжаммен байланыстырады.",
+          "en": "An umbrella protects against rain, connecting Mia's action to the forecast."
+        },
+        {
+          "ru": "Вывод касается ожидания дождя, но не утверждает, что дождь действительно пошёл.",
+          "kk": "Қорытынды жаңбырды күтуге қатысты, бірақ жаңбыр жауды деп айтпайды.",
+          "en": "Infer an expectation of rain, not that rain actually occurred."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Поддерживается всеми тремя деталями.",
+            "kk": "Үш деректің бәрі қолдайды.",
+            "en": "Supported by all three clues."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Она взяла зонт, а не потеряла его.",
+            "kk": "Ол қолшатырды алды, жоғалтқан жоқ.",
+            "en": "She packed the umbrella; she did not lose it."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "В тексте описан прогноз, а не дождь весь день.",
+            "kk": "Мәтінде күні бойғы жаңбыр емес, болжам берілген.",
+            "en": "The text reports a forecast, not all-day rain."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "В прогнозе дождь, не снег.",
+            "kk": "Болжамда қар емес, жаңбыр.",
+            "en": "Rain, not snow, was predicted."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "forecast = прогноз; pack = положить в сумку",
+        "kk": "forecast = болжам; pack = сөмкеге салу",
+        "en": "forecast = prediction; pack = put into a bag"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "Вывод должен опираться на текст, а не на придуманную деталь.",
+        "kk": "Қорытынды ойдан шығарылған дерекке емес, мәтінге негізделуі керек.",
+        "en": "An inference must be supported by the text, not invented detail."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    },
+    {
+      "question_id": "BP-SAT-RW-R102-003",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The first bus was full. ___, Lena waited for the next bus. Which transition best completes the text?"
+      },
+      "source_answer": "Therefore",
+      "source_options": [
+        "However",
+        "Therefore",
+        "For example",
+        "Similarly"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "Переход может показывать причину и следствие.",
+        "kk": "Байланыстырғыш себеп пен салдарды көрсете алады.",
+        "en": "A transition can indicate cause and effect."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первый автобус был переполнен — это причина.",
+          "kk": "Бірінші автобус толы болды — бұл себеп.",
+          "en": "The first bus was full: the cause."
+        },
+        {
+          "ru": "Лена ждала следующий автобус — это следствие.",
+          "kk": "Лена келесі автобусты күтті — бұл салдар.",
+          "en": "Lena waited for the next bus: the effect."
+        },
+        {
+          "ru": "Therefore означает «поэтому» и связывает две мысли.",
+          "kk": "Therefore «сондықтан» дегенді білдіреді және екі ойды байланыстырады.",
+          "en": "Therefore means as a result and connects the two ideas."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Однако обозначает противопоставление, которого нет.",
+            "kk": "Алайда жоқ қарама-қарсылықты білдіреді.",
+            "en": "However signals contrast, which is absent."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Поэтому выражает следствие.",
+            "kk": "Сондықтан салдарды білдіреді.",
+            "en": "Therefore expresses the consequence."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Вторая фраза не является примером переполненного автобуса.",
+            "kk": "Екінші сөйлем толы автобустың мысалы емес.",
+            "en": "The second sentence is not an example of a full bus."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Сходство двух ситуаций не описано.",
+            "kk": "Екі жағдайдың ұқсастығы сипатталмаған.",
+            "en": "No similarity between situations is described."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "full = заполненный; therefore = поэтому",
+        "kk": "full = толы; therefore = сондықтан",
+        "en": "full = without space; therefore = as a result"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "Переход может показывать причину и следствие.",
+        "kk": "Байланыстырғыш себеп пен салдарды көрсете алады.",
+        "en": "A transition can indicate cause and effect."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    },
+    {
+      "question_id": "BP-SAT-RW-R102-004",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The rain stopped___ the children went outside. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ";",
+      "source_options": [
+        ",",
+        ";",
+        "",
+        "; and,"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "Самостоятельное предложение содержит законченную мысль. Две такие части можно разделить точкой с запятой.",
+        "kk": "Дербес сөйлем аяқталған ойды қамтиды. Мұндай екі бөлікті нүктелі үтірмен бөлуге болады.",
+        "en": "An independent clause expresses a complete thought. A semicolon can separate two such clauses."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите первое подлежащее и сказуемое: rain stopped.",
+          "kk": "Бірінші бастауыш пен баяндауышты табыңыз: rain stopped.",
+          "en": "Identify the first subject and verb: rain stopped."
+        },
+        {
+          "ru": "Найдите вторую основу: children went. Она тоже самостоятельна.",
+          "kk": "Екінші негізді табыңыз: children went. Ол да дербес.",
+          "en": "Identify the second subject and verb: children went. It is also independent."
+        },
+        {
+          "ru": "Точка с запятой корректно разделяет две самостоятельные части.",
+          "kk": "Нүктелі үтір екі дербес бөлікті дұрыс бөледі.",
+          "en": "A semicolon properly separates the independent clauses."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одна запятая не соединяет независимые части без союза.",
+            "kk": "Бір үтір жалғаулықсыз дербес бөліктерді қоса алмайды.",
+            "en": "A comma alone cannot join independent clauses."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точка с запятой допустима между полными предложениями.",
+            "kk": "Нүктелі үтір толық сөйлемдер арасында жарамды.",
+            "en": "A semicolon is valid between complete clauses."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака две части слиты неправильно.",
+            "kk": "Белгісіз екі бөлік қате біріктірілген.",
+            "en": "Without punctuation the clauses are fused."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Запятая после and лишняя.",
+            "kk": "And кейінгі үтір артық.",
+            "en": "The comma after and is unnecessary."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "clause = часть предложения; semicolon = точка с запятой",
+        "kk": "clause = сөйлем бөлігі; semicolon = нүктелі үтір",
+        "en": "clause = grammatical unit; semicolon = punctuation mark (;)"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "Самостоятельное предложение содержит законченную мысль. Две такие части можно разделить точкой с запятой.",
+        "kk": "Дербес сөйлем аяқталған ойды қамтиды. Мұндай екі бөлікті нүктелі үтірмен бөлуге болады.",
+        "en": "An independent clause expresses a complete thought. A semicolon can separate two such clauses."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    },
+    {
+      "question_id": "BP-SAT-RW-R102-005",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The students ___ their notebooks every morning. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": "open",
+      "source_options": [
+        "opens",
+        "open",
+        "opening",
+        "has opened"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "В настоящем простом времени глагол после подлежащего во множественном числе употребляется в базовой форме.",
+        "kk": "Жай осы шақта көпше бастауыштан кейін етістік негізгі түрде қолданылады.",
+        "en": "In the simple present, a plural subject takes the base verb form."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите подлежащее students. Это множественное число.",
+          "kk": "Students бастауышын табыңыз. Ол көпше түрде.",
+          "en": "Find the subject students. It is plural."
+        },
+        {
+          "ru": "Every morning обозначает повторяющееся действие, для которого подходит simple present.",
+          "kk": "Every morning қайталанатын әрекетті білдіреді, оған simple present сәйкес.",
+          "en": "Every morning signals a habitual action, suitable for the simple present."
+        },
+        {
+          "ru": "Подставьте open: The students open their notebooks every morning.",
+          "kk": "Open қойыңыз: The students open their notebooks every morning.",
+          "en": "Insert open: The students open their notebooks every morning."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Opens требует подлежащего третьего лица единственного числа.",
+            "kk": "Opens үшінші жақ жекеше бастауышты қажет етеді.",
+            "en": "Opens takes a third-person singular subject."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Open согласуется с students и описывает привычку.",
+            "kk": "Open students-пен қиысып, әдетті сипаттайды.",
+            "en": "Open agrees with students and describes a habit."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Opening без вспомогательного глагола не образует сказуемого.",
+            "kk": "Opening көмекші етістіксіз баяндауыш құрмайды.",
+            "en": "Opening alone is not a finite verb."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Has opened не согласуется с множественным students.",
+            "kk": "Has opened көпше students-пен қиыспайды.",
+            "en": "Has opened does not agree with plural students."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "every morning = каждое утро; notebook = тетрадь",
+        "kk": "every morning = әр таң сайын; notebook = дәптер",
+        "en": "every morning = each morning; notebook = book for notes"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "В настоящем простом времени глагол после подлежащего во множественном числе употребляется в базовой форме.",
+        "kk": "Жай осы шақта көпше бастауыштан кейін етістік негізгі түрде қолданылады.",
+        "en": "In the simple present, a plural subject takes the base verb form."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    },
+    {
+      "question_id": "BP-SAT-RW-R102-006",
+      "source_path": "education/bank/sat_rw_r10_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A scholar argues that early printed manuals enabled artisans to transmit techniques across regions, reducing dependence on local apprenticeship. Text 2: A historian finds that artisans who owned manuals often still sought experienced mentors when unfamiliar materials changed the results of a procedure. The historian does not dispute that manuals spread knowledge, but emphasizes that their instructions rarely captured every local variation. Which choice best describes the relationship between the texts?"
+      },
+      "source_answer": "Text 2 extends Text 1's argument by identifying circumstances in which transmitted instructions still require practical judgment.",
+      "source_options": [
+        "Text 2 rejects the existence of printed manuals.",
+        "Text 2 extends Text 1's argument by identifying circumstances in which transmitted instructions still require practical judgment.",
+        "Text 2 shows that manuals always prevented artisans from adapting techniques.",
+        "Text 2 agrees that apprenticeship became completely unnecessary."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "concept": {
+        "ru": "Уточнение аргумента может сохранять его исходный тезис, одновременно ограничивая область применимости.",
+        "kk": "Аргументті нақтылау бастапқы тезисті сақтап, оның қолданылу аясын шектей алады.",
+        "en": "A qualification may preserve the original claim while limiting its scope."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Текст 1: руководства расширили передачу знаний и уменьшили зависимость от местных наставников. Слово reducing не означает полное устранение.",
+          "kk": "1-мәтін: нұсқаулықтар білім беруді кеңейтіп, жергілікті тәлімгерлерге тәуелділікті азайтты. Reducing толық жою деген емес.",
+          "en": "Text 1: manuals broadened knowledge transfer and reduced dependence on mentors. Reducing does not mean eliminating."
+        },
+        {
+          "ru": "Текст 2: новые материалы могут менять результат, поэтому некоторые мастера всё ещё обращались к наставникам.",
+          "kk": "2-мәтін: жаңа материалдар нәтижені өзгертуі мүмкін, сондықтан кей шеберлер әлі тәлімгерге жүгінген.",
+          "en": "Text 2: unfamiliar materials can change results, so some artisans still consulted mentors."
+        },
+        {
+          "ru": "Фраза does not dispute явно сохраняет общий тезис первого автора.",
+          "kk": "Does not dispute тіркесі бірінші автордың ортақ тезисін анық сақтайды.",
+          "en": "Does not dispute explicitly preserves the shared claim."
+        },
+        {
+          "ru": "Нужен ответ, совмещающий передачу знаний и необходимость практического суждения в некоторых обстоятельствах.",
+          "kk": "Білім беруді және кей жағдайда тәжірибелік пайым қажеттігін біріктіретін жауап керек.",
+          "en": "Choose the answer combining knowledge transmission with practical judgment under some conditions."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Второй текст прямо говорит о владельцах руководств.",
+            "kk": "Екінші мәтін нұсқаулық иелерін тікелей айтады.",
+            "en": "Text 2 explicitly describes manual owners."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно передаёт уточнение области применимости первого тезиса.",
+            "kk": "Бірінші тезистің қолданылу аясын нақтылауды дәл жеткізеді.",
+            "en": "Accurately captures the qualification of the first claim."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Always слишком категорично; адаптация возможна с помощью наставников.",
+            "kk": "Always тым қатаң; тәлімгер көмегімен бейімделуге болады.",
+            "en": "Always is too strong; adaptation with mentors is possible."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Completely unnecessary противоречит факту обращения к наставникам.",
+            "kk": "Completely unnecessary тәлімгерге жүгіну дерегіне қайшы.",
+            "en": "Completely unnecessary contradicts the continued use of mentors."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "artisan = ремесленник; apprenticeship = ученичество; judgment = суждение",
+        "kk": "artisan = қолөнерші; apprenticeship = шәкірттік; judgment = пайым",
+        "en": "artisan = skilled craft worker; apprenticeship = training under a mentor; judgment = informed decision"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным словам, не проверив структуру и контекст.",
+        "kk": "Құрылым мен контексті тексермей жеке сөздерге қарап таңдау.",
+        "en": "Choosing by isolated words without checking structure and context."
+      },
+      "correction": {
+        "ru": "Уточнение аргумента может сохранять его исходный тезис, одновременно ограничивая область применимости.",
+        "kk": "Аргументті нақтылау бастапқы тезисті сақтап, оның қолданылу аясын шектей алады.",
+        "en": "A qualification may preserve the original claim while limiting its scope."
+      },
+      "self_explanation": {
+        "ru": "Назовите основание правильного ответа и объясните ошибку в каждом другом варианте.",
+        "kk": "Дұрыс жауап негізін атап, әр басқа нұсқаның қатесін түсіндіріңіз.",
+        "en": "State the basis for the correct answer and explain each other option's flaw."
+      },
+      "status": "draft",
+      "source_ref": "fbab7f8411781bc644ac2302487bf9b035e15734"
+    }
+  ]
+}
