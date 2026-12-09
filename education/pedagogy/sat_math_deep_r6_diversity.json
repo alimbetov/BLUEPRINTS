@@ -1,0 +1,1325 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R6-001",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите y, если 2x+y=13 и x=4.",
+        "kk": "2x+y=13 және x=4 болса, y-ті табыңыз.",
+        "en": "Find y if 2x+y=13 and x=4."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_two",
+      "prerequisite_school_skills": [
+        "coordinates",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Решением уравнения с двумя переменными является пара чисел, удовлетворяющая равенству.",
+        "kk": "Екі айнымалысы бар теңдеудің шешімі — теңдікті қанағаттандыратын сандар жұбы.",
+        "en": "A solution to a two-variable equation is a pair of numbers satisfying the equality."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Заменим x числом 4.",
+            "kk": "x орнына 4 қоямыз.",
+            "en": "Replace x with 4."
+          },
+          "why": {
+            "ru": "Значение x известно, поэтому остаётся только одна неизвестная величина.",
+            "kk": "x мәні белгілі, сондықтан бір ғана белгісіз шама қалады.",
+            "en": "Since x is known, only one unknown remains."
+          },
+          "result": {
+            "ru": "2×4+y=13",
+            "kk": "2×4+y=13",
+            "en": "2×4+y=13"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выполним умножение.",
+            "kk": "Көбейтуді орындаймыз.",
+            "en": "Multiply first."
+          },
+          "why": {
+            "ru": "По порядку действий умножение выполняется до сложения.",
+            "kk": "Амалдар реті бойынша көбейту қосудан бұрын орындалады.",
+            "en": "Multiplication precedes addition."
+          },
+          "result": {
+            "ru": "8+y=13",
+            "kk": "8+y=13",
+            "en": "8+y=13"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем 8 из обеих частей.",
+            "kk": "Екі жақтан 8-ді азайтамыз.",
+            "en": "Subtract 8 from both sides."
+          },
+          "why": {
+            "ru": "Одинаковое действие сохраняет равенство и оставляет y отдельно.",
+            "kk": "Бірдей амал теңдікті сақтап, y-ті жеке қалдырады.",
+            "en": "The same operation preserves equality and isolates y."
+          },
+          "result": {
+            "ru": "y=13−8=5",
+            "kk": "y=13−8=5",
+            "en": "y=13−8=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×4+5=13",
+        "kk": "Тексеру: 2×4+5=13",
+        "en": "Check: 2×4+5=13"
+      },
+      "common_error": {
+        "ru": "Не заменяйте y числом 4: задано значение x.",
+        "kk": "y орнына 4 қоймаңыз: x мәні берілген.",
+        "en": "Do not substitute 4 for y; x is specified."
+      },
+      "correction": {
+        "ru": "Решением уравнения с двумя переменными является пара чисел, удовлетворяющая равенству.",
+        "kk": "Екі айнымалысы бар теңдеудің шешімі — теңдікті қанағаттандыратын сандар жұбы.",
+        "en": "A solution to a two-variable equation is a pair of numbers satisfying the equality."
+      },
+      "hint": {
+        "ru": "Заменим x числом 4.",
+        "kk": "x орнына 4 қоямыз.",
+        "en": "Replace x with 4."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-002",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямая 3x+4y=24 пересекает ось x в точке (a,0), а ось y в точке (0,b). Найдите a+b.",
+        "kk": "3x+4y=24 түзуі x осін (a,0), y осін (0,b) нүктесінде қиып өтеді. a+b-ны табыңыз.",
+        "en": "The line 3x+4y=24 intersects the x-axis at (a,0) and the y-axis at (0,b). Find a+b."
+      },
+      "source_answer": "14",
+      "track": "sat_math",
+      "sat_skill_id": "linear_two",
+      "prerequisite_school_skills": [
+        "coordinates",
+        "linear_functions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "На оси x координата y равна нулю, на оси y координата x равна нулю.",
+        "kk": "x осінде y координатасы нөл, y осінде x координатасы нөл.",
+        "en": "On the x-axis y is zero; on the y-axis x is zero."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Подставим y=0 для первого пересечения.",
+            "kk": "Бірінші қиылысу үшін y=0 қоямыз.",
+            "en": "Set y=0 for the first intercept."
+          },
+          "why": {
+            "ru": "Точка на оси x не имеет вертикального смещения.",
+            "kk": "x осіндегі нүктенің тік ығысуы жоқ.",
+            "en": "A point on the x-axis has no vertical displacement."
+          },
+          "result": {
+            "ru": "3a+4×0=24; a=8",
+            "kk": "3a+4×0=24; a=8",
+            "en": "3a+4×0=24; a=8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим x=0 для второго пересечения.",
+            "kk": "Екінші қиылысу үшін x=0 қоямыз.",
+            "en": "Set x=0 for the second intercept."
+          },
+          "why": {
+            "ru": "Точка на оси y не имеет горизонтального смещения.",
+            "kk": "y осіндегі нүктенің көлденең ығысуы жоқ.",
+            "en": "A point on the y-axis has no horizontal displacement."
+          },
+          "result": {
+            "ru": "3×0+4b=24; b=6",
+            "kk": "3×0+4b=24; b=6",
+            "en": "3×0+4b=24; b=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим найденные координаты.",
+            "kk": "Табылған координаталарды қосамыз.",
+            "en": "Add the intercept coordinates."
+          },
+          "why": {
+            "ru": "Вопрос требует сумму двух значений, а не наклон прямой.",
+            "kk": "Сұрақ түзу көлбеулігін емес, екі мәннің қосындысын талап етеді.",
+            "en": "The question asks for their sum, not the slope."
+          },
+          "result": {
+            "ru": "8+6=14",
+            "kk": "8+6=14",
+            "en": "8+6=14"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 3×8=24; 4×6=24",
+        "kk": "Тексеру: 3×8=24; 4×6=24",
+        "en": "Check: 3×8=24; 4×6=24"
+      },
+      "common_error": {
+        "ru": "Не приравнивайте одновременно x и y к нулю: это другая точка.",
+        "kk": "x пен y-ті бір уақытта нөлге теңемеңіз: бұл басқа нүкте.",
+        "en": "Do not set both x and y to zero; that is a different point."
+      },
+      "correction": {
+        "ru": "На оси x координата y равна нулю, на оси y координата x равна нулю.",
+        "kk": "x осінде y координатасы нөл, y осінде x координатасы нөл.",
+        "en": "On the x-axis y is zero; on the y-axis x is zero."
+      },
+      "hint": {
+        "ru": "Подставим y=0 для первого пересечения.",
+        "kk": "Бірінші қиылысу үшін y=0 қоямыз.",
+        "en": "Set y=0 for the first intercept."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-003",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В кинотеатре взрослый билет стоит 12 долларов, детский 7 долларов. За один заказ заплачено 84 доллара. Если куплено 5 взрослых билетов, сколько детских билетов куплено? Если целое решение невозможно, введите −1.",
+        "kk": "Кинотеатрда ересек билет 12 доллар, бала билеті 7 доллар. Бір тапсырысқа 84 доллар төленді. 5 ересек билет алынса, неше бала билеті алынды? Бүтін шешім болмаса, −1 енгізіңіз.",
+        "en": "Adult tickets cost $12 and child tickets $7. One order costs $84. If it includes 5 adult tickets, how many child tickets were bought? Enter −1 if no integer solution exists."
+      },
+      "source_answer": "-1",
+      "track": "sat_math",
+      "sat_skill_id": "linear_two",
+      "prerequisite_school_skills": [
+        "linear_equations",
+        "word_problems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Число билетов должно быть неотрицательным целым. Алгебраическое решение не всегда допустимо в реальной задаче.",
+        "kk": "Билет саны теріс емес бүтін сан болуы керек. Алгебралық шешім нақты есепте әрқашан жарамды емес.",
+        "en": "Ticket counts must be nonnegative integers. An algebraic solution need not be valid in context."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим число детских билетов y.",
+            "kk": "Бала билеттерінің санын y деп белгілейміз.",
+            "en": "Let y be the child ticket count."
+          },
+          "why": {
+            "ru": "Стоимость равна сумме произведений количества на цену.",
+            "kk": "Құн сан мен баға көбейтінділерінің қосындысына тең.",
+            "en": "Cost is the sum of each quantity times its price."
+          },
+          "result": {
+            "ru": "12×5+7y=84",
+            "kk": "12×5+7y=84",
+            "en": "12×5+7y=84"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем стоимость взрослых билетов.",
+            "kk": "Ересек билеттерінің құнын азайтамыз.",
+            "en": "Subtract the adult ticket cost."
+          },
+          "why": {
+            "ru": "Остаток должен полностью состоять из стоимости детских билетов.",
+            "kk": "Қалдық толығымен бала билеттерінің құнынан тұруы керек.",
+            "en": "The remainder must consist entirely of child ticket costs."
+          },
+          "result": {
+            "ru": "7y=84−60=24",
+            "kk": "7y=84−60=24",
+            "en": "7y=84−60=24"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на 7 и проверим целочисленность.",
+            "kk": "7-ге бөліп, бүтіндігін тексереміз.",
+            "en": "Divide by 7 and test integrality."
+          },
+          "why": {
+            "ru": "Дробное число билетов недопустимо; округление меняет общую цену.",
+            "kk": "Бөлшек билет саны жарамсыз; дөңгелектеу жалпы бағаны өзгертеді.",
+            "en": "A fractional ticket count is invalid; rounding changes the total."
+          },
+          "result": {
+            "ru": "y=24/7; 7×3=21; 7×4=28",
+            "kk": "y=24/7; 7×3=21; 7×4=28",
+            "en": "y=24/7; 7×3=21; 7×4=28"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 60+21=81; 60+28=88",
+        "kk": "Тексеру: 60+21=81; 60+28=88",
+        "en": "Check: 60+21=81; 60+28=88"
+      },
+      "common_error": {
+        "ru": "Не округляйте 24/7 до 3: цена тогда не равна 84.",
+        "kk": "24/7-ні 3-ке дөңгелектемеңіз: баға 84-ке тең болмайды.",
+        "en": "Do not round 24/7 to 3; the total would no longer be 84."
+      },
+      "correction": {
+        "ru": "Число билетов должно быть неотрицательным целым. Алгебраическое решение не всегда допустимо в реальной задаче.",
+        "kk": "Билет саны теріс емес бүтін сан болуы керек. Алгебралық шешім нақты есепте әрқашан жарамды емес.",
+        "en": "Ticket counts must be nonnegative integers. An algebraic solution need not be valid in context."
+      },
+      "hint": {
+        "ru": "Обозначим число детских билетов y.",
+        "kk": "Бала билеттерінің санын y деп белгілейміз.",
+        "en": "Let y be the child ticket count."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-004",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Графики y=x² и y=9 пересекаются. Найдите положительную x-координату пересечения.",
+        "kk": "y=x² және y=9 графиктері қиылысады. Қиылысудың оң x координатасын табыңыз.",
+        "en": "The graphs y=x² and y=9 intersect. Find the positive x-coordinate of an intersection."
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "quadratic_functions",
+        "coordinates"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "В общей точке графиков их значения y равны.",
+        "kk": "Графиктердің ортақ нүктесінде y мәндері тең.",
+        "en": "At a shared point, the graphs have equal y-values."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Приравняем выражения для y.",
+            "kk": "y өрнектерін теңестіреміз.",
+            "en": "Set the expressions for y equal."
+          },
+          "why": {
+            "ru": "В точке пересечения одна пара координат удовлетворяет обоим уравнениям.",
+            "kk": "Қиылысуда бір координата жұбы екі теңдеуді де қанағаттандырады.",
+            "en": "At an intersection one coordinate pair satisfies both equations."
+          },
+          "result": {
+            "ru": "x²=9",
+            "kk": "x²=9",
+            "en": "x²=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём оба числа, квадрат которых равен 9.",
+            "kk": "Квадраты 9 болатын екі санды табамыз.",
+            "en": "Find both numbers whose square is 9."
+          },
+          "why": {
+            "ru": "Положительное и отрицательное числа противоположных знаков имеют одинаковый квадрат.",
+            "kk": "Таңбалары қарама-қарсы сандардың квадраттары бірдей.",
+            "en": "Opposite numbers have the same square."
+          },
+          "result": {
+            "ru": "x₁=−3; x₂=3",
+            "kk": "x₁=−3; x₂=3",
+            "en": "x₁=−3; x₂=3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем положительное значение.",
+            "kk": "Оң мәнді таңдаймыз.",
+            "en": "Choose the positive value."
+          },
+          "why": {
+            "ru": "Требуется не число точек, а их положительная абсцисса.",
+            "kk": "Нүктелер саны емес, оң абсцисса қажет.",
+            "en": "The requested quantity is the positive x-coordinate, not the number of points."
+          },
+          "result": {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 3²=9",
+        "kk": "Тексеру: 3²=9",
+        "en": "Check: 3²=9"
+      },
+      "common_error": {
+        "ru": "Не забывайте отрицательный корень при анализе системы, хотя в ответе требуется положительный.",
+        "kk": "Жүйені талдағанда теріс түбірді ұмытпаңыз, жауапта оң түбір қажет болса да.",
+        "en": "Do not forget the negative root when analyzing the system, even though only the positive one is requested."
+      },
+      "correction": {
+        "ru": "В общей точке графиков их значения y равны.",
+        "kk": "Графиктердің ортақ нүктесінде y мәндері тең.",
+        "en": "At a shared point, the graphs have equal y-values."
+      },
+      "hint": {
+        "ru": "Приравняем выражения для y.",
+        "kk": "y өрнектерін теңестіреміз.",
+        "en": "Set the expressions for y equal."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-005",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Для какого k прямая y=2x+k имеет ровно одну общую точку с параболой y=x²−4x+8?",
+        "kk": "Қандай k кезінде y=2x+k түзуінің y=x²−4x+8 параболасымен дәл бір ортақ нүктесі бар?",
+        "en": "For what value of k does y=2x+k intersect y=x²−4x+8 at exactly one point?"
+      },
+      "source_answer": "-1",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Одна общая точка означает один различный действительный корень уравнения, полученного приравниванием функций.",
+        "kk": "Бір ортақ нүкте функцияларды теңестіруден алынған теңдеудің бір ғана әртүрлі нақты түбірін білдіреді.",
+        "en": "One intersection means exactly one distinct real root of the equation obtained by equating the functions."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Приравняем значения y и соберём члены слева.",
+            "kk": "y мәндерін теңестіріп, мүшелерді сол жаққа жинаймыз.",
+            "en": "Equate y-values and collect terms."
+          },
+          "why": {
+            "ru": "В каждой общей точке обе функции возвращают одно и то же значение.",
+            "kk": "Әр ортақ нүктеде екі функция бірдей мән береді.",
+            "en": "At any intersection both functions return the same output."
+          },
+          "result": {
+            "ru": "x²−6x+8−k=0",
+            "kk": "x²−6x+8−k=0",
+            "en": "x²−6x+8−k=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выпишем коэффициенты и дискриминант.",
+            "kk": "Коэффициенттер мен дискриминантты жазамыз.",
+            "en": "Identify coefficients and discriminant."
+          },
+          "why": {
+            "ru": "Старший коэффициент равен 1, поэтому это квадратное уравнение при любом k.",
+            "kk": "Бас коэффициент 1, сондықтан кез келген k үшін квадрат теңдеу.",
+            "en": "The leading coefficient is 1 for every k, so it remains quadratic."
+          },
+          "result": {
+            "ru": "D=(−6)²−4(8−k)=4+4k",
+            "kk": "D=(−6)²−4(8−k)=4+4k",
+            "en": "D=(−6)²−4(8−k)=4+4k"
+          }
+        },
+        {
+          "action": {
+            "ru": "Потребуем D=0.",
+            "kk": "D=0 талабын қоямыз.",
+            "en": "Require D=0."
+          },
+          "why": {
+            "ru": "При D>0 две точки, при D<0 ни одной, при D=0 ровно одна.",
+            "kk": "D>0 болса екі нүкте, D<0 болса жоқ, D=0 болса бір нүкте.",
+            "en": "Positive D gives two intersections, negative D none, zero D exactly one."
+          },
+          "result": {
+            "ru": "4+4k=0; k=−1",
+            "kk": "4+4k=0; k=−1",
+            "en": "4+4k=0; k=−1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим уравнение после подстановки параметра.",
+            "kk": "Параметрді қойғаннан кейін теңдеуді тексереміз.",
+            "en": "Check the equation after inserting k."
+          },
+          "why": {
+            "ru": "Получаем квадрат, равный нулю лишь при одном x.",
+            "kk": "Тек бір x кезінде нөл болатын квадрат аламыз.",
+            "en": "The resulting square vanishes at only one x."
+          },
+          "result": {
+            "ru": "x²−6x+9=(x−3)²=0; x=3",
+            "kk": "x²−6x+9=(x−3)²=0; x=3",
+            "en": "x²−6x+9=(x−3)²=0; x=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×3−1=5; 3²−4×3+8=5",
+        "kk": "Тексеру: 2×3−1=5; 3²−4×3+8=5",
+        "en": "Check: 2×3−1=5; 3²−4×3+8=5"
+      },
+      "common_error": {
+        "ru": "Не приравнивайте сам параметр k к нулю: нулевым должен быть дискриминант.",
+        "kk": "k параметрін нөлге теңемеңіз: дискриминант нөл болуы керек.",
+        "en": "Do not set k itself to zero; the discriminant must be zero."
+      },
+      "correction": {
+        "ru": "Одна общая точка означает один различный действительный корень уравнения, полученного приравниванием функций.",
+        "kk": "Бір ортақ нүкте функцияларды теңестіруден алынған теңдеудің бір ғана әртүрлі нақты түбірін білдіреді.",
+        "en": "One intersection means exactly one distinct real root of the equation obtained by equating the functions."
+      },
+      "hint": {
+        "ru": "Приравняем значения y и соберём члены слева.",
+        "kk": "y мәндерін теңестіріп, мүшелерді сол жаққа жинаймыз.",
+        "en": "Equate y-values and collect terms."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-006",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Упростите 4(2x−3)−3(x+2). Найдите коэффициент при x.",
+        "kk": "4(2x−3)−3(x+2) өрнегін ықшамдаңыз. x коэффициентін табыңыз.",
+        "en": "Simplify 4(2x−3)−3(x+2). What is the coefficient of x?"
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "polynomials",
+        "expressions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Распределительное свойство умножения действует на каждый член скобок, включая отрицательные множители.",
+        "kk": "Көбейтудің үлестірімділік қасиеті жақшаның әр мүшесіне, теріс көбейткішке де қолданылады.",
+        "en": "The distributive property applies to every term, including negative multipliers."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Раскроем первые скобки.",
+            "kk": "Бірінші жақшаны ашамыз.",
+            "en": "Expand the first parentheses."
+          },
+          "why": {
+            "ru": "Четыре умножается и на 2x, и на −3.",
+            "kk": "Төрт 2x-ке де, −3-ке де көбейтіледі.",
+            "en": "Four multiplies both 2x and −3."
+          },
+          "result": {
+            "ru": "4(2x−3)=8x−12",
+            "kk": "4(2x−3)=8x−12",
+            "en": "4(2x−3)=8x−12"
+          }
+        },
+        {
+          "action": {
+            "ru": "Раскроем вторые скобки вместе со знаком минус.",
+            "kk": "Екінші жақшаны минус таңбасымен ашамыз.",
+            "en": "Expand the second parentheses including the negative sign."
+          },
+          "why": {
+            "ru": "Множитель −3 относится к обоим членам.",
+            "kk": "−3 көбейткіші екі мүшеге де қатысты.",
+            "en": "The factor −3 applies to both terms."
+          },
+          "result": {
+            "ru": "−3(x+2)=−3x−6",
+            "kk": "−3(x+2)=−3x−6",
+            "en": "−3(x+2)=−3x−6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Соберём подобные члены.",
+            "kk": "Ұқсас мүшелерді біріктіреміз.",
+            "en": "Combine like terms."
+          },
+          "why": {
+            "ru": "Коэффициент при x и свободный член — разные части выражения.",
+            "kk": "x коэффициенті мен бос мүше — өрнектің әртүрлі бөліктері.",
+            "en": "The x coefficient and constant are separate parts."
+          },
+          "result": {
+            "ru": "8x−12−3x−6=5x−18",
+            "kk": "8x−12−3x−6=5x−18",
+            "en": "8x−12−3x−6=5x−18"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 4(2×1−3)−3(1+2)=−13=5−18",
+        "kk": "Тексеру: 4(2×1−3)−3(1+2)=−13=5−18",
+        "en": "Check: 4(2×1−3)−3(1+2)=−13=5−18"
+      },
+      "common_error": {
+        "ru": "Не теряйте минус перед вторыми скобками.",
+        "kk": "Екінші жақша алдындағы минусты жоғалтпаңыз.",
+        "en": "Do not drop the negative before the second parentheses."
+      },
+      "correction": {
+        "ru": "Распределительное свойство умножения действует на каждый член скобок, включая отрицательные множители.",
+        "kk": "Көбейтудің үлестірімділік қасиеті жақшаның әр мүшесіне, теріс көбейткішке де қолданылады.",
+        "en": "The distributive property applies to every term, including negative multipliers."
+      },
+      "hint": {
+        "ru": "Раскроем первые скобки.",
+        "kk": "Бірінші жақшаны ашамыз.",
+        "en": "Expand the first parentheses."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-007",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При x≠0 и x≠2 выражение (x³−4x)/(x²−2x) равно x+c. Найдите c.",
+        "kk": "x≠0 және x≠2 кезінде (x³−4x)/(x²−2x) өрнегі x+c-ға тең. c-ны табыңыз.",
+        "en": "For x≠0 and x≠2, (x³−4x)/(x²−2x) equals x+c. Find c."
+      },
+      "source_answer": "2",
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "polynomials",
+        "fractions",
+        "powers_roots"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Сокращать разрешается только общие ненулевые множители; ограничения исходной дроби остаются в силе.",
+        "kk": "Тек ортақ нөлден өзге көбейткіштерді қысқартуға болады; бастапқы бөлшектің шектеулері сақталады.",
+        "en": "Only common nonzero factors may be canceled; original domain restrictions remain."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вынесем x из числителя.",
+            "kk": "Алымнан x-ті ортақ көбейткіш ретінде шығарамыз.",
+            "en": "Factor x from the numerator."
+          },
+          "why": {
+            "ru": "Оба слагаемых содержат x, а внутри скобок возникает разность квадратов.",
+            "kk": "Екі қосылғышта x бар, жақшада квадраттар айырмасы шығады.",
+            "en": "Both terms contain x, leaving a difference of squares."
+          },
+          "result": {
+            "ru": "x³−4x=x(x²−4)=x(x−2)(x+2)",
+            "kk": "x³−4x=x(x²−4)=x(x−2)(x+2)",
+            "en": "x³−4x=x(x²−4)=x(x−2)(x+2)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разложим знаменатель.",
+            "kk": "Бөлімді көбейткіштерге жіктейміз.",
+            "en": "Factor the denominator."
+          },
+          "why": {
+            "ru": "Знаменатель показывает, почему x=0 и x=2 запрещены.",
+            "kk": "Бөлім x=0 және x=2 неге жарамсыз екенін көрсетеді.",
+            "en": "The denominator explains why x=0 and x=2 are forbidden."
+          },
+          "result": {
+            "ru": "x²−2x=x(x−2)",
+            "kk": "x²−2x=x(x−2)",
+            "en": "x²−2x=x(x−2)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сократим общий множитель при допустимом x.",
+            "kk": "Жарамды x кезінде ортақ көбейткішті қысқартамыз.",
+            "en": "Cancel the common factor on the allowed domain."
+          },
+          "why": {
+            "ru": "Оба сокращаемых множителя ненулевые по условию.",
+            "kk": "Қысқартылатын екі көбейткіш те шарт бойынша нөл емес.",
+            "en": "Both canceled factors are nonzero by the given restrictions."
+          },
+          "result": {
+            "ru": "x(x−2)(x+2)/(x(x−2))=x+2",
+            "kk": "x(x−2)(x+2)/(x(x−2))=x+2",
+            "en": "x(x−2)(x+2)/(x(x−2))=x+2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним свободные члены и сохраним ограничения.",
+            "kk": "Бос мүшелерді салыстырып, шектеулерді сақтаймыз.",
+            "en": "Compare constants and retain the restrictions."
+          },
+          "why": {
+            "ru": "Равносильность доказана только на исходной области определения.",
+            "kk": "Мәндестік тек бастапқы анықталу облысында дәлелденді.",
+            "en": "Equivalence is established only on the original domain."
+          },
+          "result": {
+            "ru": "c=2; x≠0; x≠2",
+            "kk": "c=2; x≠0; x≠2",
+            "en": "c=2; x≠0; x≠2"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: x=3: (27−12)/(9−6)=5=3+2",
+        "kk": "Тексеру: x=3: (27−12)/(9−6)=5=3+2",
+        "en": "Check: x=3: (27−12)/(9−6)=5=3+2"
+      },
+      "common_error": {
+        "ru": "Не объявляйте исходную дробь определённой при x=0 или x=2 после сокращения.",
+        "kk": "Қысқартқаннан кейін бастапқы бөлшекті x=0 не x=2 кезінде анықталған деп айтпаңыз.",
+        "en": "Do not restore forbidden inputs after cancellation."
+      },
+      "correction": {
+        "ru": "Сокращать разрешается только общие ненулевые множители; ограничения исходной дроби остаются в силе.",
+        "kk": "Тек ортақ нөлден өзге көбейткіштерді қысқартуға болады; бастапқы бөлшектің шектеулері сақталады.",
+        "en": "Only common nonzero factors may be canceled; original domain restrictions remain."
+      },
+      "hint": {
+        "ru": "Вынесем x из числителя.",
+        "kk": "Алымнан x-ті ортақ көбейткіш ретінде шығарамыз.",
+        "en": "Factor x from the numerator."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-008",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Автомобиль проезжает 180 миль за 3 часа с постоянной скоростью. Сколько миль он проедет за 1 час?",
+        "kk": "Автомобиль тұрақты жылдамдықпен 3 сағатта 180 миль жүреді. 1 сағатта неше миль жүреді?",
+        "en": "A car travels 180 miles in 3 hours at a constant speed. How many miles does it travel in 1 hour?"
+      },
+      "source_answer": "60",
+      "track": "sat_math",
+      "sat_skill_id": "ratios_rates_units",
+      "prerequisite_school_skills": [
+        "rates",
+        "measurement"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "При постоянной скорости за одинаковое время проходят одинаковое расстояние.",
+        "kk": "Тұрақты жылдамдықта бірдей уақытта бірдей қашықтық жүріледі.",
+        "en": "At constant speed, equal time intervals cover equal distances."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Разобьём три часа на три равных часовых интервала.",
+            "kk": "Үш сағатты үш бірдей сағаттық аралыққа бөлеміз.",
+            "en": "Split three hours into three equal one-hour intervals."
+          },
+          "why": {
+            "ru": "Каждый интервал имеет одинаковую длину по времени.",
+            "kk": "Әр аралықтың уақыт ұзақтығы бірдей.",
+            "en": "Each interval has the same duration."
+          },
+          "result": {
+            "ru": "3=1+1+1",
+            "kk": "3=1+1+1",
+            "en": "3=1+1+1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим весь путь на три равные части.",
+            "kk": "Бүкіл жолды үш тең бөлікке бөлеміз.",
+            "en": "Divide total distance into three equal parts."
+          },
+          "why": {
+            "ru": "Постоянная скорость означает одинаковый путь за каждый час.",
+            "kk": "Тұрақты жылдамдық әр сағатта бірдей жолды білдіреді.",
+            "en": "Constant speed means equal distance per hour."
+          },
+          "result": {
+            "ru": "180÷3=60",
+            "kk": "180÷3=60",
+            "en": "180÷3=60"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 60×3=180",
+        "kk": "Тексеру: 60×3=180",
+        "en": "Check: 60×3=180"
+      },
+      "common_error": {
+        "ru": "Не умножайте 180 на 3: нужно найти часть пути.",
+        "kk": "180-ді 3-ке көбейтпеңіз: жолдың бөлігін табу керек.",
+        "en": "Do not multiply 180 by 3; a portion of the distance is requested."
+      },
+      "correction": {
+        "ru": "При постоянной скорости за одинаковое время проходят одинаковое расстояние.",
+        "kk": "Тұрақты жылдамдықта бірдей уақытта бірдей қашықтық жүріледі.",
+        "en": "At constant speed, equal time intervals cover equal distances."
+      },
+      "hint": {
+        "ru": "Разобьём три часа на три равных часовых интервала.",
+        "kk": "Үш сағатты үш бірдей сағаттық аралыққа бөлеміз.",
+        "en": "Split three hours into three equal one-hour intervals."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-009",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Один кран наполняет бак за 6 часов, другой за 3 часа. За сколько часов они наполнят пустой бак вместе при постоянных расходах?",
+        "kk": "Бір кран бакты 6 сағатта, екіншісі 3 сағатта толтырады. Тұрақты шығынмен бірге бос бакты неше сағатта толтырады?",
+        "en": "One tap fills a tank in 6 hours and another in 3 hours. How many hours will they take together at constant rates?"
+      },
+      "source_answer": "2",
+      "track": "sat_math",
+      "sat_skill_id": "ratios_rates_units",
+      "prerequisite_school_skills": [
+        "rates",
+        "fractions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Складывать нужно производительности, а не времена выполнения работы.",
+        "kk": "Жұмыс уақыттарын емес, өнімділіктерді қосу керек.",
+        "en": "Add work rates, not completion times."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Примем весь объём бака за 1.",
+            "kk": "Бактың толық көлемін 1 деп аламыз.",
+            "en": "Treat the full tank as 1 unit."
+          },
+          "why": {
+            "ru": "Тогда доля, заполняемая за час, равна единице, делённой на время заполнения.",
+            "kk": "Сонда бір сағатта толатын үлес бірдің толтыру уақытына қатынасына тең.",
+            "en": "The fraction filled per hour is one divided by completion time."
+          },
+          "result": {
+            "ru": "r₁=1/6; r₂=1/3",
+            "kk": "r₁=1/6; r₂=1/3",
+            "en": "r₁=1/6; r₂=1/3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим часовые доли.",
+            "kk": "Сағаттық үлестерді қосамыз.",
+            "en": "Add hourly fractions."
+          },
+          "why": {
+            "ru": "Краны работают одновременно и независимо, поэтому объёмы складываются.",
+            "kk": "Крандар бір уақытта және тәуелсіз жұмыс істейді, сондықтан көлемдер қосылады.",
+            "en": "The taps operate simultaneously and their volumes add."
+          },
+          "result": {
+            "ru": "1/6+1/3=1/6+2/6=1/2",
+            "kk": "1/6+1/3=1/6+2/6=1/2",
+            "en": "1/6+1/3=1/6+2/6=1/2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём время заполнения целого бака.",
+            "kk": "Бүкіл бактың толу уақытын табамыз.",
+            "en": "Find time for the full tank."
+          },
+          "why": {
+            "ru": "За час заполняется половина, поэтому целое требует двух часов.",
+            "kk": "Бір сағатта жартысы толады, сондықтан бүтінге екі сағат қажет.",
+            "en": "Half fills each hour, so the whole takes two hours."
+          },
+          "result": {
+            "ru": "1÷(1/2)=2",
+            "kk": "1÷(1/2)=2",
+            "en": "1÷(1/2)=2"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×1/6+2×1/3=1",
+        "kk": "Тексеру: 2×1/6+2×1/3=1",
+        "en": "Check: 2×1/6+2×1/3=1"
+      },
+      "common_error": {
+        "ru": "Не складывайте 6 и 3 и не берите среднее: совместная работа быстрее каждого крана.",
+        "kk": "6 мен 3-ті қоспаңыз және орташаламаңыз: бірге жұмыс әр краннан жылдам.",
+        "en": "Do not add or average the times; together they work faster than either tap."
+      },
+      "correction": {
+        "ru": "Складывать нужно производительности, а не времена выполнения работы.",
+        "kk": "Жұмыс уақыттарын емес, өнімділіктерді қосу керек.",
+        "en": "Add work rates, not completion times."
+      },
+      "hint": {
+        "ru": "Примем весь объём бака за 1.",
+        "kk": "Бактың толық көлемін 1 деп аламыз.",
+        "en": "Treat the full tank as 1 unit."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-010",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В случайной выборке из 200 жителей 56 предпочитают автобус. Если в городе 5000 жителей, сколько приблизительно предпочитают автобус согласно выборке?",
+        "kk": "200 тұрғынның кездейсоқ іріктемесінде 56 адам автобусты қалайды. Қалада 5000 тұрғын болса, іріктеме бойынша шамамен нешеуі автобусты қалайды?",
+        "en": "In a random sample of 200 residents, 56 prefer the bus. Estimate how many of 5,000 residents prefer the bus."
+      },
+      "source_answer": "1400",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "percentages",
+        "proportion"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Выборочная доля служит оценкой доли в совокупности, а не точным подсчётом.",
+        "kk": "Іріктеме үлесі бас жиынтық үлесін бағалайды, нақты санақ емес.",
+        "en": "A sample proportion estimates a population proportion, not an exact count."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём долю в выборке.",
+            "kk": "Іріктеме үлесін табамыз.",
+            "en": "Find the sample proportion."
+          },
+          "why": {
+            "ru": "Число подходящих наблюдений делим на число всех наблюдений выборки.",
+            "kk": "Қолайлы бақылаулар санын барлық іріктеме бақылауына бөлеміз.",
+            "en": "Divide favourable observations by all sampled observations."
+          },
+          "result": {
+            "ru": "56/200=0.28",
+            "kk": "56/200=0.28",
+            "en": "56/200=0.28"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перенесём оценённую долю на совокупность.",
+            "kk": "Бағаланған үлесті бас жиынтыққа қолданамыз.",
+            "en": "Apply the estimated proportion to the population."
+          },
+          "why": {
+            "ru": "Случайная выборка позволяет делать приближённое обобщение.",
+            "kk": "Кездейсоқ іріктеме жуық жалпылауға мүмкіндік береді.",
+            "en": "Random sampling supports approximate generalization."
+          },
+          "result": {
+            "ru": "5000×0.28=1400",
+            "kk": "5000×0.28=1400",
+            "en": "5000×0.28=1400"
+          }
+        },
+        {
+          "action": {
+            "ru": "Интерпретируем результат как оценку.",
+            "kk": "Нәтижені бағалау ретінде түсіндіреміз.",
+            "en": "Interpret the result as an estimate."
+          },
+          "why": {
+            "ru": "Реальная доля может отличаться из-за случайной ошибки выборки.",
+            "kk": "Нақты үлес іріктеменің кездейсоқ қатесінен өзгеше болуы мүмкін.",
+            "en": "The actual proportion may differ due to sampling variability."
+          },
+          "result": {
+            "ru": "1400≈N",
+            "kk": "1400≈N",
+            "en": "1400≈N"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 1400/5000=56/200",
+        "kk": "Тексеру: 1400/5000=56/200",
+        "en": "Check: 1400/5000=56/200"
+      },
+      "common_error": {
+        "ru": "Не утверждайте, что ровно 1400 жителей обязательно предпочитают автобус.",
+        "kk": "Дәл 1400 тұрғын міндетті түрде автобусты қалайды деп айтпаңыз.",
+        "en": "Do not claim exactly 1,400 residents must prefer the bus."
+      },
+      "correction": {
+        "ru": "Выборочная доля служит оценкой доли в совокупности, а не точным подсчётом.",
+        "kk": "Іріктеме үлесі бас жиынтық үлесін бағалайды, нақты санақ емес.",
+        "en": "A sample proportion estimates a population proportion, not an exact count."
+      },
+      "hint": {
+        "ru": "Найдём долю в выборке.",
+        "kk": "Іріктеме үлесін табамыз.",
+        "en": "Find the sample proportion."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-011",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Два смежных угла относятся как 4:5. Найдите меньший угол в градусах.",
+        "kk": "Екі сыбайлас бұрыштың қатынасы 4:5. Кіші бұрышты градуспен табыңыз.",
+        "en": "Two angles form a linear pair and have ratio 4:5. Find the smaller angle in degrees."
+      },
+      "source_answer": "80",
+      "track": "sat_math",
+      "sat_skill_id": "lines_angles_triangles",
+      "prerequisite_school_skills": [
+        "angles",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "Смежные углы образуют развёрнутый угол, поэтому их сумма 180°.",
+        "kk": "Сыбайлас бұрыштар жазыңқы бұрыш құрайды, сондықтан қосындысы 180°.",
+        "en": "A linear pair forms a straight angle, so its measures sum to 180°."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим одну долю x.",
+            "kk": "Бір үлесті x деп белгілейміз.",
+            "en": "Let one ratio part be x."
+          },
+          "why": {
+            "ru": "Четыре и пять долей описывают два угла одного целого.",
+            "kk": "Төрт және бес үлес бір бүтіннің екі бұрышын сипаттайды.",
+            "en": "Four and five parts describe the two angles of the whole."
+          },
+          "result": {
+            "ru": "4x+5x=180",
+            "kk": "4x+5x=180",
+            "en": "4x+5x=180"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём величину одной доли.",
+            "kk": "Бір үлестің шамасын табамыз.",
+            "en": "Find one part."
+          },
+          "why": {
+            "ru": "Всего девять равных долей составляют 180°.",
+            "kk": "Барлығы тоғыз тең үлес 180° құрайды.",
+            "en": "Nine equal parts make 180°."
+          },
+          "result": {
+            "ru": "9x=180; x=20",
+            "kk": "9x=180; x=20",
+            "en": "9x=180; x=20"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим на 4 для меньшего угла.",
+            "kk": "Кіші бұрыш үшін 4-ке көбейтеміз.",
+            "en": "Multiply by 4 for the smaller angle."
+          },
+          "why": {
+            "ru": "Четыре доли меньше пяти.",
+            "kk": "Төрт үлес бестен кіші.",
+            "en": "Four parts are fewer than five."
+          },
+          "result": {
+            "ru": "4×20=80°",
+            "kk": "4×20=80°",
+            "en": "4×20=80°"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 80+100=180",
+        "kk": "Тексеру: 80+100=180",
+        "en": "Check: 80+100=180"
+      },
+      "common_error": {
+        "ru": "Не используйте 360°: углы образуют прямую, а не полный оборот.",
+        "kk": "360° қолданбаңыз: бұрыштар толық айналым емес, түзу құрайды.",
+        "en": "Do not use 360°; the angles form a straight line, not a full turn."
+      },
+      "correction": {
+        "ru": "Смежные углы образуют развёрнутый угол, поэтому их сумма 180°.",
+        "kk": "Сыбайлас бұрыштар жазыңқы бұрыш құрайды, сондықтан қосындысы 180°.",
+        "en": "A linear pair forms a straight angle, so its measures sum to 180°."
+      },
+      "hint": {
+        "ru": "Обозначим одну долю x.",
+        "kk": "Бір үлесті x деп белгілейміз.",
+        "en": "Let one ratio part be x."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    },
+    {
+      "question_id": "BP-SAT-M-R6-012",
+      "source_path": "education/bank/sat_math_r6_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Два подобных треугольника имеют площади 36 и 81. Сторона меньшего треугольника равна 10. Найдите соответствующую сторону большего.",
+        "kk": "Екі ұқсас үшбұрыштың аудандары 36 және 81. Кіші үшбұрыш қабырғасы 10. Үлкенінің сәйкес қабырғасын табыңыз.",
+        "en": "Two similar triangles have areas 36 and 81. A side of the smaller triangle is 10. Find the corresponding side of the larger."
+      },
+      "source_answer": "15",
+      "track": "sat_math",
+      "sat_skill_id": "lines_angles_triangles",
+      "prerequisite_school_skills": [
+        "similarity",
+        "area",
+        "proportion"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Объясните причину каждого шага.",
+        "kk": "Өзіңіз шешіңіз. Әр қадамның себебін түсіндіріңіз.",
+        "en": "Solve independently. Explain the reason for every step."
+      },
+      "concept": {
+        "ru": "При подобии длины увеличиваются в k раз, площади — в k² раз, поскольку площадь зависит от двух линейных измерений.",
+        "kk": "Ұқсастықта ұзындықтар k есе, аудандар k² есе артады, себебі аудан екі сызықтық өлшемге тәуелді.",
+        "en": "Under similarity, lengths scale by k and areas by k² because area involves two linear dimensions."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём отношение большей площади к меньшей.",
+            "kk": "Үлкен ауданның кіші ауданға қатынасын табамыз.",
+            "en": "Find the larger-to-smaller area ratio."
+          },
+          "why": {
+            "ru": "Направление отношения важно: ищем увеличение от меньшей фигуры к большей.",
+            "kk": "Қатынас бағыты маңызды: кіші фигурадан үлкенге үлкейтуді іздейміз.",
+            "en": "Direction matters: we are scaling from smaller to larger."
+          },
+          "result": {
+            "ru": "81/36=9/4",
+            "kk": "81/36=9/4",
+            "en": "81/36=9/4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Извлечём положительный корень для коэффициента длин.",
+            "kk": "Ұзындық коэффициенті үшін оң түбір аламыз.",
+            "en": "Take the positive square root for the length scale."
+          },
+          "why": {
+            "ru": "Отношение площадей равно квадрату коэффициента подобия, а длины положительны.",
+            "kk": "Аудандар қатынасы ұқсастық коэффициентінің квадратына тең, ұзындықтар оң.",
+            "en": "Area ratio equals the square of the similarity factor; lengths are positive."
+          },
+          "result": {
+            "ru": "k=√(9/4)=3/2",
+            "kk": "k=√(9/4)=3/2",
+            "en": "k=√(9/4)=3/2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим известную сторону на коэффициент.",
+            "kk": "Белгілі қабырғаны коэффициентке көбейтеміз.",
+            "en": "Multiply the known side by the scale factor."
+          },
+          "why": {
+            "ru": "Все соответствующие стороны подобных фигур масштабируются одинаково.",
+            "kk": "Ұқсас фигуралардың барлық сәйкес қабырғалары бірдей масштабталады.",
+            "en": "All corresponding sides scale by the same factor."
+          },
+          "result": {
+            "ru": "10×3/2=15",
+            "kk": "10×3/2=15",
+            "en": "10×3/2=15"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим обратное отношение площадей.",
+            "kk": "Аудандардың кері тексерісін орындаймыз.",
+            "en": "Verify the area relationship."
+          },
+          "why": {
+            "ru": "Квадрат отношения найденных длин должен совпасть с отношением площадей.",
+            "kk": "Табылған ұзындықтар қатынасының квадраты аудандар қатынасына тең болуы тиіс.",
+            "en": "The squared length ratio must equal the area ratio."
+          },
+          "result": {
+            "ru": "(15/10)²=9/4=81/36",
+            "kk": "(15/10)²=9/4=81/36",
+            "en": "(15/10)²=9/4=81/36"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (15/10)²=81/36",
+        "kk": "Тексеру: (15/10)²=81/36",
+        "en": "Check: (15/10)²=81/36"
+      },
+      "common_error": {
+        "ru": "Не умножайте 10 на 81/36: это коэффициент площадей, а не длин.",
+        "kk": "10-ды 81/36-ға көбейтпеңіз: бұл ұзындық емес, аудан коэффициенті.",
+        "en": "Do not multiply 10 by 81/36; that is the area scale, not length."
+      },
+      "correction": {
+        "ru": "При подобии длины увеличиваются в k раз, площади — в k² раз, поскольку площадь зависит от двух линейных измерений.",
+        "kk": "Ұқсастықта ұзындықтар k есе, аудандар k² есе артады, себебі аудан екі сызықтық өлшемге тәуелді.",
+        "en": "Under similarity, lengths scale by k and areas by k² because area involves two linear dimensions."
+      },
+      "hint": {
+        "ru": "Найдём отношение большей площади к меньшей.",
+        "kk": "Үлкен ауданның кіші ауданға қатынасын табамыз.",
+        "en": "Find the larger-to-smaller area ratio."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему метод подходит, и проверьте исходные условия.",
+        "kk": "Әдіс неге сәйкес екенін түсіндіріп, бастапқы шарттарды тексеріңіз.",
+        "en": "Explain why the method applies and check the original conditions."
+      },
+      "status": "draft",
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+    }
+  ]
+}
