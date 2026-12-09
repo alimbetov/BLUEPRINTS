@@ -1,0 +1,925 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R8-001",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Две прямые пересекаются. Один угол равен 63°. Найдите вертикальный ему угол в градусах.",
+        "kk": "Екі түзу қиылысады. Бір бұрыш 63°. Оған вертикаль бұрышты градуспен табыңыз.",
+        "en": "Two lines intersect. One angle measures 63°. Find the measure of its vertical angle, in degrees."
+      },
+      "source_answer": "63",
+      "track": "sat_math",
+      "sat_skill_id": "lines_angles_triangles",
+      "prerequisite_school_skills": [
+        "angles"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Вертикальные углы — противоположные углы при пересечении двух прямых. Они равны.",
+        "kk": "Вертикаль бұрыштар — екі түзу қиылысындағы қарама-қарсы бұрыштар. Олар тең.",
+        "en": "Vertical angles are opposite angles formed by intersecting lines. They have equal measures."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём соседний угол.",
+            "kk": "Көршілес бұрышты табамыз.",
+            "en": "Find an adjacent angle."
+          },
+          "why": {
+            "ru": "Смежные углы в сумме дают 180°.",
+            "kk": "Сыбайлас бұрыштардың қосындысы 180°.",
+            "en": "A linear pair sums to 180°."
+          },
+          "result": {
+            "ru": "180−63=117°",
+            "kk": "180−63=117°",
+            "en": "180−63=117°"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём угол, противоположный исходному.",
+            "kk": "Бастапқы бұрышқа қарама-қарсы бұрышты табамыз.",
+            "en": "Find the angle opposite the original."
+          },
+          "why": {
+            "ru": "Он также смежен с углом 117°; поэтому его величина равна исходной.",
+            "kk": "Ол да 117° бұрышпен сыбайлас; сондықтан бастапқы бұрышқа тең.",
+            "en": "It also forms a linear pair with 117°, so it equals the original angle."
+          },
+          "result": {
+            "ru": "180−117=63°",
+            "kk": "180−117=63°",
+            "en": "180−117=63°"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 63+117=180",
+        "kk": "Тексеру: 63+117=180",
+        "en": "Check: 63+117=180"
+      },
+      "common_error": {
+        "ru": "Не выбирайте 117°: это смежный угол, а не вертикальный.",
+        "kk": "117° таңдамаңыз: ол вертикаль емес, сыбайлас бұрыш.",
+        "en": "Do not select 117°; it is adjacent, not vertical."
+      },
+      "correction": {
+        "ru": "Вертикальные углы — противоположные углы при пересечении двух прямых. Они равны.",
+        "kk": "Вертикаль бұрыштар — екі түзу қиылысындағы қарама-қарсы бұрыштар. Олар тең.",
+        "en": "Vertical angles are opposite angles formed by intersecting lines. They have equal measures."
+      },
+      "hint": {
+        "ru": "Найдём соседний угол.",
+        "kk": "Көршілес бұрышты табамыз.",
+        "en": "Find an adjacent angle."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "diagram": {
+        "kind": "schematic",
+        "caption": {
+          "ru": "Две пересекающиеся прямые; противоположные углы отмечены одинаково.",
+          "kk": "Екі қиылысатын түзу; қарама-қарсы бұрыштар бірдей белгіленген.",
+          "en": "Two intersecting lines; opposite angles are marked alike."
+        },
+        "alt": {
+          "ru": "Две пересекающиеся прямые; противоположные углы отмечены одинаково.",
+          "kk": "Екі қиылысатын түзу; қарама-қарсы бұрыштар бірдей белгіленген.",
+          "en": "Two intersecting lines; opposite angles are marked alike."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M25 100H295M110 15L210 185\"/><path d=\"M128 100A32 32 0 0 1 144 72M192 100A32 32 0 0 1 176 128\" stroke=\"#2563eb\"/><text x=\"113\" y=\"80\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">63°</text><text x=\"208\" y=\"126\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">?</text></svg>"
+      },
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-002",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Внешний угол треугольника равен 126°. Два несмежных с ним внутренних угла равны x и 2x. Найдите x.",
+        "kk": "Үшбұрыштың сыртқы бұрышы 126°. Онымен сыбайлас емес екі ішкі бұрыш x және 2x. x-ті табыңыз.",
+        "en": "An exterior angle of a triangle measures 126°. The two remote interior angles measure x and 2x. Find x."
+      },
+      "source_answer": "42",
+      "track": "sat_math",
+      "sat_skill_id": "lines_angles_triangles",
+      "prerequisite_school_skills": [
+        "angles",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним. Это следует из суммы внутренних углов 180°.",
+        "kk": "Үшбұрыштың сыртқы бұрышы онымен сыбайлас емес екі ішкі бұрыштың қосындысына тең. Бұл ішкі бұрыштар қосындысының 180° болуынан шығады.",
+        "en": "A triangle's exterior angle equals the sum of its two remote interior angles, following from the 180° interior sum."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём внутренний угол рядом с внешним.",
+            "kk": "Сыртқы бұрышқа сыбайлас ішкі бұрышты табамыз.",
+            "en": "Find the interior angle adjacent to the exterior."
+          },
+          "why": {
+            "ru": "Они образуют линейную пару.",
+            "kk": "Олар сыбайлас бұрыштар құрайды.",
+            "en": "They form a linear pair."
+          },
+          "result": {
+            "ru": "180−126=54°",
+            "kk": "180−126=54°",
+            "en": "180−126=54°"
+          }
+        },
+        {
+          "action": {
+            "ru": "Запишем сумму внутренних углов.",
+            "kk": "Ішкі бұрыштар қосындысын жазамыз.",
+            "en": "Write the interior angle sum."
+          },
+          "why": {
+            "ru": "Три внутренних угла любого плоского треугольника дают 180°.",
+            "kk": "Кез келген жазық үшбұрыштың үш ішкі бұрышы 180° береді.",
+            "en": "The three interior angles of a plane triangle sum to 180°."
+          },
+          "result": {
+            "ru": "x+2x+54=180",
+            "kk": "x+2x+54=180",
+            "en": "x+2x+54=180"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем 54, затем разделим на 3.",
+            "kk": "54-ті азайтып, кейін 3-ке бөлеміз.",
+            "en": "Subtract 54, then divide by 3."
+          },
+          "why": {
+            "ru": "Равные преобразования выделяют неизвестную величину.",
+            "kk": "Тең түрлендірулер белгісіз шаманы жеке қалдырады.",
+            "en": "Equivalent transformations isolate the unknown."
+          },
+          "result": {
+            "ru": "3x=126; x=42",
+            "kk": "3x=126; x=42",
+            "en": "3x=126; x=42"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 42+84+54=180; 54+126=180",
+        "kk": "Тексеру: 42+84+54=180; 54+126=180",
+        "en": "Check: 42+84+54=180; 54+126=180"
+      },
+      "common_error": {
+        "ru": "Не складывайте внешний угол с двумя удалёнными внутренними до 180°: это не три внутренних угла.",
+        "kk": "Сыртқы бұрыш пен екі алыс ішкі бұрышты 180°-қа тең қоспаңыз: олар үш ішкі бұрыш емес.",
+        "en": "Do not sum the exterior angle and the two remote interiors to 180°."
+      },
+      "correction": {
+        "ru": "Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним. Это следует из суммы внутренних углов 180°.",
+        "kk": "Үшбұрыштың сыртқы бұрышы онымен сыбайлас емес екі ішкі бұрыштың қосындысына тең. Бұл ішкі бұрыштар қосындысының 180° болуынан шығады.",
+        "en": "A triangle's exterior angle equals the sum of its two remote interior angles, following from the 180° interior sum."
+      },
+      "hint": {
+        "ru": "Найдём внутренний угол рядом с внешним.",
+        "kk": "Сыртқы бұрышқа сыбайлас ішкі бұрышты табамыз.",
+        "en": "Find the interior angle adjacent to the exterior."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "diagram": {
+        "kind": "schematic",
+        "caption": {
+          "ru": "Основание продлено вправо; внешний угол у правой вершины. Схема не в масштабе.",
+          "kk": "Табан оңға ұзартылған; оң төбедегі сыртқы бұрыш. Сызба масштабсыз.",
+          "en": "The base extends rightward; exterior angle at the right vertex. Not to scale."
+        },
+        "alt": {
+          "ru": "Основание продлено вправо; внешний угол у правой вершины. Схема не в масштабе.",
+          "kk": "Табан оңға ұзартылған; оң төбедегі сыртқы бұрыш. Сызба масштабсыз.",
+          "en": "The base extends rightward; exterior angle at the right vertex. Not to scale."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M35 155L95 25L215 155Z M215 155H300\" fill=\"#dbeafe\"/><path d=\"M240 155A25 25 0 0 0 198 136\" stroke=\"#2563eb\"/><text x=\"55\" y=\"143\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">x</text><text x=\"103\" y=\"56\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">2x</text><text x=\"256\" y=\"128\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">126°</text></svg>"
+      },
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-003",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Окружность имеет центр (−3,4) и проходит через точку (1,7). Найдите её радиус.",
+        "kk": "Шеңбердің центрі (−3,4), ол (1,7) нүктесі арқылы өтеді. Радиусын табыңыз.",
+        "en": "A circle has center (−3,4) and passes through (1,7). Find its radius."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles",
+        "coordinates"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Радиус — расстояние от центра до любой точки окружности. Разности координат образуют катеты прямоугольного треугольника.",
+        "kk": "Радиус — центрден шеңбердің кез келген нүктесіне дейінгі қашықтық. Координаталар айырмасы тікбұрышты үшбұрыштың катеттерін құрайды.",
+        "en": "A radius is the distance from the center to any point on the circle. Coordinate differences form perpendicular legs."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём горизонтальное смещение.",
+            "kk": "Көлденең ығысуды табамыз.",
+            "en": "Find the horizontal displacement."
+          },
+          "why": {
+            "ru": "Вычитаем x центра из x точки, учитывая отрицательный знак.",
+            "kk": "Нүктенің x мәнінен центрдің x мәнін теріс таңбасын ескеріп азайтамыз.",
+            "en": "Subtract the center's x-coordinate, retaining its negative sign."
+          },
+          "result": {
+            "ru": "Δx=1−(−3)=4",
+            "kk": "Δx=1−(−3)=4",
+            "en": "Δx=1−(−3)=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём вертикальное смещение.",
+            "kk": "Тік ығысуды табамыз.",
+            "en": "Find the vertical displacement."
+          },
+          "why": {
+            "ru": "Вычитаем соответствующие y-координаты.",
+            "kk": "Сәйкес y координаталарын азайтамыз.",
+            "en": "Subtract corresponding y-coordinates."
+          },
+          "result": {
+            "ru": "Δy=7−4=3",
+            "kk": "Δy=7−4=3",
+            "en": "Δy=7−4=3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим теорему Пифагора.",
+            "kk": "Пифагор теоремасын қолданамыз.",
+            "en": "Apply the Pythagorean theorem."
+          },
+          "why": {
+            "ru": "Горизонтальное и вертикальное смещения перпендикулярны.",
+            "kk": "Көлденең және тік ығысулар перпендикуляр.",
+            "en": "Horizontal and vertical displacements are perpendicular."
+          },
+          "result": {
+            "ru": "r=√(4²+3²)=5",
+            "kk": "r=√(4²+3²)=5",
+            "en": "r=√(4²+3²)=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (1+3)²+(7−4)²=25=5²",
+        "kk": "Тексеру: (1+3)²+(7−4)²=25=5²",
+        "en": "Check: (1+3)²+(7−4)²=25=5²"
+      },
+      "common_error": {
+        "ru": "Не складывайте смещения 4+3: радиус является прямым отрезком.",
+        "kk": "4+3 ығысуларын қоспаңыз: радиус түзу кесінді.",
+        "en": "Do not add displacements 4+3; the radius is a straight segment."
+      },
+      "correction": {
+        "ru": "Радиус — расстояние от центра до любой точки окружности. Разности координат образуют катеты прямоугольного треугольника.",
+        "kk": "Радиус — центрден шеңбердің кез келген нүктесіне дейінгі қашықтық. Координаталар айырмасы тікбұрышты үшбұрыштың катеттерін құрайды.",
+        "en": "A radius is the distance from the center to any point on the circle. Coordinate differences form perpendicular legs."
+      },
+      "hint": {
+        "ru": "Найдём горизонтальное смещение.",
+        "kk": "Көлденең ығысуды табамыз.",
+        "en": "Find the horizontal displacement."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "diagram": {
+        "kind": "schematic",
+        "caption": {
+          "ru": "Центр C и точка P на окружности, катеты 4 и 3.",
+          "kk": "C центрі және шеңбердегі P нүктесі, катеттер 4 және 3.",
+          "en": "Center C and point P on the circle, with legs 4 and 3."
+        },
+        "alt": {
+          "ru": "Центр C и точка P на окружности, катеты 4 и 3.",
+          "kk": "C центрі және шеңбердегі P нүктесі, катеттер 4 және 3.",
+          "en": "Center C and point P on the circle, with legs 4 and 3."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><circle cx=\"130\" cy=\"110\" r=\"75\" fill=\"#dbeafe\" fill-opacity=\".3\"/><path d=\"M130 110H190V65Z M180 110V100H190\" stroke=\"#0d9488\"/><circle cx=\"130\" cy=\"110\" r=\"3\" fill=\"#334155\"/><circle cx=\"190\" cy=\"65\" r=\"3\" fill=\"#334155\"/><text x=\"107\" y=\"130\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">C(−3,4)</text><text x=\"215\" y=\"58\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">P(1,7)</text><text x=\"160\" y=\"126\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">4</text><text x=\"205\" y=\"90\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">3</text><text x=\"150\" y=\"82\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">r</text></svg>"
+      },
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-004",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Два подобных тела имеют объёмы 64 и 216. Площадь поверхности меньшего равна 40. Найдите площадь поверхности большего.",
+        "kk": "Екі ұқсас дененің көлемдері 64 және 216. Кіші дененің бет ауданы 40. Үлкен дененің бет ауданын табыңыз.",
+        "en": "Two similar solids have volumes 64 and 216. The smaller has surface area 40. Find the surface area of the larger."
+      },
+      "source_answer": "90",
+      "track": "sat_math",
+      "sat_skill_id": "area_volume",
+      "prerequisite_school_skills": [
+        "volume",
+        "similarity",
+        "powers_roots"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "При подобии пространственных тел длина масштабируется в k раз, площадь в k², а объём в k³.",
+        "kk": "Ұқсас кеңістіктік денелерде ұзындық k есе, аудан k² есе, көлем k³ есе масштабталады.",
+        "en": "For similar solids, length scales by k, area by k², and volume by k³."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём отношение объёмов.",
+            "kk": "Көлемдер қатынасын табамыз.",
+            "en": "Find the volume ratio."
+          },
+          "why": {
+            "ru": "Сравниваем большее тело с меньшим.",
+            "kk": "Үлкен денені кіші денемен салыстырамыз.",
+            "en": "Compare the larger solid with the smaller."
+          },
+          "result": {
+            "ru": "216/64=27/8",
+            "kk": "216/64=27/8",
+            "en": "216/64=27/8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Извлечём кубический корень.",
+            "kk": "Куб түбірін аламыз.",
+            "en": "Take the cube root."
+          },
+          "why": {
+            "ru": "Отношение объёмов равно кубу линейного масштаба.",
+            "kk": "Көлемдер қатынасы сызықтық масштабтың кубына тең.",
+            "en": "The volume ratio is the cube of the length scale."
+          },
+          "result": {
+            "ru": "k=∛(27/8)=3/2",
+            "kk": "k=∛(27/8)=3/2",
+            "en": "k=∛(27/8)=3/2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Возведём масштаб длин в квадрат.",
+            "kk": "Ұзындық масштабын квадраттаймыз.",
+            "en": "Square the length scale."
+          },
+          "why": {
+            "ru": "Площадь зависит от двух линейных размеров.",
+            "kk": "Аудан екі сызықтық өлшемге тәуелді.",
+            "en": "Area depends on two linear dimensions."
+          },
+          "result": {
+            "ru": "k²=9/4",
+            "kk": "k²=9/4",
+            "en": "k²=9/4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим исходную площадь на найденный масштаб площадей.",
+            "kk": "Бастапқы ауданды табылған аудан масштабына көбейтеміз.",
+            "en": "Multiply the original area by the area scale."
+          },
+          "why": {
+            "ru": "Требуется площадь, а не объём и не длина.",
+            "kk": "Көлем не ұзындық емес, аудан қажет.",
+            "en": "The question asks for area, not volume or length."
+          },
+          "result": {
+            "ru": "40×9/4=90",
+            "kk": "40×9/4=90",
+            "en": "40×9/4=90"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 90/40=9/4; (3/2)³=27/8",
+        "kk": "Тексеру: 90/40=9/4; (3/2)³=27/8",
+        "en": "Check: 90/40=9/4; (3/2)³=27/8"
+      },
+      "common_error": {
+        "ru": "Не используйте отношение объёмов как множитель площади.",
+        "kk": "Көлемдер қатынасын аудан көбейткіші ретінде қолданбаңыз.",
+        "en": "Do not use the volume ratio as the area multiplier."
+      },
+      "correction": {
+        "ru": "При подобии пространственных тел длина масштабируется в k раз, площадь в k², а объём в k³.",
+        "kk": "Ұқсас кеңістіктік денелерде ұзындық k есе, аудан k² есе, көлем k³ есе масштабталады.",
+        "en": "For similar solids, length scales by k, area by k², and volume by k³."
+      },
+      "hint": {
+        "ru": "Найдём отношение объёмов.",
+        "kk": "Көлемдер қатынасын табамыз.",
+        "en": "Find the volume ratio."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-005",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Машина движется со скоростью 72 км/ч. Сколько метров она проезжает за 15 секунд при постоянной скорости?",
+        "kk": "Көлік 72 км/сағ жылдамдықпен жүреді. Тұрақты жылдамдықпен 15 секундта неше метр жүреді?",
+        "en": "A vehicle travels at 72 km/h. How many meters does it travel in 15 seconds at constant speed?"
+      },
+      "source_answer": "300",
+      "track": "sat_math",
+      "sat_skill_id": "ratios_rates_units",
+      "prerequisite_school_skills": [
+        "rates",
+        "measurement"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Перед умножением скорости на время единицы должны согласоваться. 1 км=1000 м, 1 час=3600 секунд.",
+        "kk": "Жылдамдықты уақытқа көбейтпес бұрын өлшемдер сәйкес болуы керек. 1 км=1000 м, 1 сағат=3600 секунд.",
+        "en": "Before multiplying speed by time, use consistent units. 1 km=1000 m and 1 hour=3600 seconds."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Переведём километры в метры.",
+            "kk": "Километрді метрге айналдырамыз.",
+            "en": "Convert kilometers to meters."
+          },
+          "why": {
+            "ru": "Один километр содержит тысячу метров.",
+            "kk": "Бір километрде мың метр бар.",
+            "en": "One kilometer contains one thousand meters."
+          },
+          "result": {
+            "ru": "72×1000=72000",
+            "kk": "72×1000=72000",
+            "en": "72×1000=72000"
+          }
+        },
+        {
+          "action": {
+            "ru": "Переведём час в секунды и найдём скорость за секунду.",
+            "kk": "Сағатты секундқа айналдырып, секундтық жылдамдықты табамыз.",
+            "en": "Convert the hour to seconds and find speed per second."
+          },
+          "why": {
+            "ru": "72 000 метров распределяются по 3600 секундам.",
+            "kk": "72 000 метр 3600 секундқа бөлінеді.",
+            "en": "72,000 meters are covered over 3,600 seconds."
+          },
+          "result": {
+            "ru": "72000/3600=20",
+            "kk": "72000/3600=20",
+            "en": "72000/3600=20"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим скорость на 15 секунд.",
+            "kk": "Жылдамдықты 15 секундқа көбейтеміз.",
+            "en": "Multiply speed by 15 seconds."
+          },
+          "why": {
+            "ru": "Секунды сокращаются, остаётся расстояние в метрах.",
+            "kk": "Секундтар қысқарады, метрмен қашықтық қалады.",
+            "en": "Seconds cancel, leaving distance in meters."
+          },
+          "result": {
+            "ru": "20×15=300",
+            "kk": "20×15=300",
+            "en": "20×15=300"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 300/15=20; 20×3600/1000=72",
+        "kk": "Тексеру: 300/15=20; 20×3600/1000=72",
+        "en": "Check: 300/15=20; 20×3600/1000=72"
+      },
+      "common_error": {
+        "ru": "Не умножайте 72 на 15 без перевода часов в секунды.",
+        "kk": "Сағатты секундқа айналдырмай 72-ні 15-ке көбейтпеңіз.",
+        "en": "Do not multiply 72 by 15 without converting hours to seconds."
+      },
+      "correction": {
+        "ru": "Перед умножением скорости на время единицы должны согласоваться. 1 км=1000 м, 1 час=3600 секунд.",
+        "kk": "Жылдамдықты уақытқа көбейтпес бұрын өлшемдер сәйкес болуы керек. 1 км=1000 м, 1 сағат=3600 секунд.",
+        "en": "Before multiplying speed by time, use consistent units. 1 km=1000 m and 1 hour=3600 seconds."
+      },
+      "hint": {
+        "ru": "Переведём километры в метры.",
+        "kk": "Километрді метрге айналдырамыз.",
+        "en": "Convert kilometers to meters."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-006",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В мешке 4 белых и 6 чёрных шаров. Два шара выбирают случайно без возвращения. Найдите вероятность, что оба белые.",
+        "kk": "Қапта 4 ақ және 6 қара шар бар. Екі шар қайтарусыз кездейсоқ алынады. Екеуінің де ақ болу ықтималдығын табыңыз.",
+        "en": "A bag contains 4 white and 6 black balls. Two balls are randomly drawn without replacement. Find the probability both are white."
+      },
+      "source_answer": "2/15",
+      "track": "sat_math",
+      "sat_skill_id": "probability",
+      "prerequisite_school_skills": [
+        "probability",
+        "fractions"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "При последовательных событиях вероятность пересечения равна вероятности первого события, умноженной на условную вероятность второго после первого.",
+        "kk": "Кезекті оқиғалар қиылысуының ықтималдығы бірінші оқиға ықтималдығы мен одан кейінгі екінші оқиғаның шартты ықтималдығының көбейтіндісіне тең.",
+        "en": "For sequential events, multiply the first probability by the second probability conditioned on the first."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём вероятность первого белого шара.",
+            "kk": "Бірінші ақ шар ықтималдығын табамыз.",
+            "en": "Find the probability of a white first draw."
+          },
+          "why": {
+            "ru": "До выбора есть 4 подходящих шара из 10.",
+            "kk": "Таңдауға дейін 10 шардың 4-еуі қолайлы.",
+            "en": "Before drawing, 4 of 10 balls qualify."
+          },
+          "result": {
+            "ru": "P(W₁)=4/10",
+            "kk": "P(W₁)=4/10",
+            "en": "P(W₁)=4/10"
+          }
+        },
+        {
+          "action": {
+            "ru": "Обновим состав мешка при условии первого белого шара.",
+            "kk": "Бірінші ақ шар шартымен қап құрамын жаңартамыз.",
+            "en": "Update the bag given a white first draw."
+          },
+          "why": {
+            "ru": "Белых осталось 3, всего шаров 9; возврата не было.",
+            "kk": "Ақ шар үшеу, барлығы тоғыз қалды; шар қайтарылмады.",
+            "en": "Three white and nine total remain; there was no replacement."
+          },
+          "result": {
+            "ru": "P(W₂∣W₁)=3/9",
+            "kk": "P(W₂∣W₁)=3/9",
+            "en": "P(W₂∣W₁)=3/9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перемножим вероятности и сократим дробь.",
+            "kk": "Ықтималдықтарды көбейтіп, бөлшекті қысқартамыз.",
+            "en": "Multiply probabilities and reduce."
+          },
+          "why": {
+            "ru": "Оба события должны произойти последовательно.",
+            "kk": "Екі оқиға да кезекпен орындалуы керек.",
+            "en": "Both events must occur in sequence."
+          },
+          "result": {
+            "ru": "4/10×3/9=12/90=2/15",
+            "kk": "4/10×3/9=12/90=2/15",
+            "en": "4/10×3/9=12/90=2/15"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: C(4,2)/C(10,2)=6/45=2/15",
+        "kk": "Тексеру: C(4,2)/C(10,2)=6/45=2/15",
+        "en": "Check: C(4,2)/C(10,2)=6/45=2/15"
+      },
+      "common_error": {
+        "ru": "Не используйте 4/10 для второго выбора: состав мешка изменился.",
+        "kk": "Екінші таңдауда 4/10 қолданбаңыз: қап құрамы өзгерді.",
+        "en": "Do not use 4/10 for the second draw; the bag has changed."
+      },
+      "correction": {
+        "ru": "При последовательных событиях вероятность пересечения равна вероятности первого события, умноженной на условную вероятность второго после первого.",
+        "kk": "Кезекті оқиғалар қиылысуының ықтималдығы бірінші оқиға ықтималдығы мен одан кейінгі екінші оқиғаның шартты ықтималдығының көбейтіндісіне тең.",
+        "en": "For sequential events, multiply the first probability by the second probability conditioned on the first."
+      },
+      "hint": {
+        "ru": "Найдём вероятность первого белого шара.",
+        "kk": "Бірінші ақ шар ықтималдығын табамыз.",
+        "en": "Find the probability of a white first draw."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-007",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите медиану набора 8, 2, 11, 4, 5.",
+        "kk": "8, 2, 11, 4, 5 жиынының медианасын табыңыз.",
+        "en": "Find the median of 8, 2, 11, 4, 5."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "one_variable_data",
+      "prerequisite_school_skills": [
+        "descriptive_statistics"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Медиана — центральное значение упорядоченного набора с нечётным числом элементов.",
+        "kk": "Медиана — элемент саны тақ реттелген жиынның ортаңғы мәні.",
+        "en": "The median of an odd-sized ordered data set is its middle value."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Расположим числа по возрастанию.",
+            "kk": "Сандарды өсу ретімен орналастырамыз.",
+            "en": "Sort the values in ascending order."
+          },
+          "why": {
+            "ru": "Медиана определяется порядком, а не порядком записи в условии.",
+            "kk": "Медиана шарттағы жазылу ретімен емес, сұрыпталған ретпен анықталады.",
+            "en": "The median depends on sorted order, not the original listing."
+          },
+          "result": {
+            "ru": "2, 4, 5, 8, 11",
+            "kk": "2, 4, 5, 8, 11",
+            "en": "2, 4, 5, 8, 11"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём номер среднего элемента.",
+            "kk": "Ортаңғы элементтің ретін табамыз.",
+            "en": "Find the middle position."
+          },
+          "why": {
+            "ru": "В наборе из пяти чисел два находятся слева и два справа от третьего.",
+            "kk": "Бес сандық жиында үшіншінің сол жағында екі, оң жағында екі сан бар.",
+            "en": "In a five-value set, two lie on each side of the third."
+          },
+          "result": {
+            "ru": "(5+1)/2=3",
+            "kk": "(5+1)/2=3",
+            "en": "(5+1)/2=3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем третье число.",
+            "kk": "Үшінші санды оқимыз.",
+            "en": "Read the third value."
+          },
+          "why": {
+            "ru": "Это середина упорядоченного набора.",
+            "kk": "Бұл реттелген жиынның ортасы.",
+            "en": "This is the middle of the ordered set."
+          },
+          "result": {
+            "ru": "5",
+            "kk": "5",
+            "en": "5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2<4<5<8<11",
+        "kk": "Тексеру: 2<4<5<8<11",
+        "en": "Check: 2<4<5<8<11"
+      },
+      "common_error": {
+        "ru": "Не берите третье число исходного неупорядоченного списка.",
+        "kk": "Бастапқы реттелмеген тізімнің үшінші санын алмаңыз.",
+        "en": "Do not take the third number from the unsorted list."
+      },
+      "correction": {
+        "ru": "Медиана — центральное значение упорядоченного набора с нечётным числом элементов.",
+        "kk": "Медиана — элемент саны тақ реттелген жиынның ортаңғы мәні.",
+        "en": "The median of an odd-sized ordered data set is its middle value."
+      },
+      "hint": {
+        "ru": "Расположим числа по возрастанию.",
+        "kk": "Сандарды өсу ретімен орналастырамыз.",
+        "en": "Sort the values in ascending order."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    },
+    {
+      "question_id": "BP-SAT-M-R8-008",
+      "source_path": "education/bank/sat_math_r8_geometry_data.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Два случайных опроса оценивают долю поддержки в 48%±3 и 54%±4 процентных пункта. Найдите наибольшее число процентов, принадлежащее обоим интервалам.",
+        "kk": "Екі кездейсоқ сауалнама қолдау үлесін 48%±3 және 54%±4 пайыздық тармақ деп бағалайды. Екі интервалға да кіретін ең үлкен пайыздық санды табыңыз.",
+        "en": "Two random surveys estimate support at 48%±3 and 54%±4 percentage points. Find the greatest percentage value contained in both intervals."
+      },
+      "source_answer": "51",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "descriptive_statistics",
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите, затем объясните каждое действие.",
+        "kk": "Шешіп, кейін әр амалды түсіндіріңіз.",
+        "en": "Solve, then explain each operation."
+      },
+      "concept": {
+        "ru": "Пересечение интервалов содержит только значения, принадлежащие обоим. Это арифметическая операция над интервалами, а не формальный статистический тест.",
+        "kk": "Интервалдар қиылысуы екеуіне де кіретін мәндерді ғана қамтиды. Бұл интервалдармен арифметикалық амал, ресми статистикалық тест емес.",
+        "en": "An interval intersection contains values common to both. This is interval arithmetic, not a formal statistical test."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим границы первого интервала.",
+            "kk": "Бірінші интервал шектерін есептейміз.",
+            "en": "Find endpoints of the first interval."
+          },
+          "why": {
+            "ru": "От оценки вычитаем и прибавляем её погрешность.",
+            "kk": "Бағадан оның қателік шегін азайтып және қосамыз.",
+            "en": "Subtract and add its margin to the estimate."
+          },
+          "result": {
+            "ru": "[45,51]",
+            "kk": "[45,51]",
+            "en": "[45,51]"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим границы второго интервала.",
+            "kk": "Екінші интервал шектерін есептейміз.",
+            "en": "Find endpoints of the second interval."
+          },
+          "why": {
+            "ru": "Используем его собственную погрешность, равную 4.",
+            "kk": "Оның өз қателік шегін, 4-ті қолданамыз.",
+            "en": "Use its own margin of 4."
+          },
+          "result": {
+            "ru": "[50,58]",
+            "kk": "[50,58]",
+            "en": "[50,58]"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём общую часть.",
+            "kk": "Ортақ бөлікті табамыз.",
+            "en": "Find the overlap."
+          },
+          "why": {
+            "ru": "Общая нижняя граница — больший минимум, общая верхняя — меньший максимум.",
+            "kk": "Ортақ төменгі шек — үлкен минимум, жоғарғы шек — кіші максимум.",
+            "en": "The common lower endpoint is the larger minimum; upper is the smaller maximum."
+          },
+          "result": {
+            "ru": "[50,51]",
+            "kk": "[50,51]",
+            "en": "[50,51]"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем наибольшую общую величину.",
+            "kk": "Ең үлкен ортақ шаманы таңдаймыз.",
+            "en": "Choose the greatest common value."
+          },
+          "why": {
+            "ru": "51 принадлежит обоим интервалам; любое число выше 51 выходит за первый.",
+            "kk": "51 екі интервалға да кіреді; 51-ден жоғары сан бірінші интервалдан шығады.",
+            "en": "51 belongs to both; anything larger leaves the first interval."
+          },
+          "result": {
+            "ru": "51",
+            "kk": "51",
+            "en": "51"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 45≤51≤51; 50≤51≤58",
+        "kk": "Тексеру: 45≤51≤51; 50≤51≤58",
+        "en": "Check: 45≤51≤51; 50≤51≤58"
+      },
+      "common_error": {
+        "ru": "Не делайте из пересечения интервалов вывод о доказанном равенстве долей.",
+        "kk": "Интервалдар қиылысуынан үлестер теңдігі дәлелденді деп қорытынды жасамаңыз.",
+        "en": "Do not treat interval overlap as proof that population proportions are equal."
+      },
+      "correction": {
+        "ru": "Пересечение интервалов содержит только значения, принадлежащие обоим. Это арифметическая операция над интервалами, а не формальный статистический тест.",
+        "kk": "Интервалдар қиылысуы екеуіне де кіретін мәндерді ғана қамтиды. Бұл интервалдармен арифметикалық амал, ресми статистикалық тест емес.",
+        "en": "An interval intersection contains values common to both. This is interval arithmetic, not a formal statistical test."
+      },
+      "hint": {
+        "ru": "Вычислим границы первого интервала.",
+        "kk": "Бірінші интервал шектерін есептейміз.",
+        "en": "Find endpoints of the first interval."
+      },
+      "self_explanation": {
+        "ru": "Назовите правило и проверьте смысл полученного результата.",
+        "kk": "Ережені атап, алынған нәтиженің мағынасын тексеріңіз.",
+        "en": "Name the rule and check the meaning of the result."
+      },
+      "status": "draft",
+      "source_ref": "fa65798a1218d68d33b00f0afb260e478a6593db"
+    }
+  ]
+}
