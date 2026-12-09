@@ -280,9 +280,9 @@
       },
       "answer": "3",
       "explanation": {
-        "ru": "f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
-        "kk": "f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
-        "en": "f(f(x))=a²x+(a+1)b. Thus a=2 and 3b=9, so b=3."
+        "ru": "Подставим f(x)=ax+b в эту же функцию и раскроем скобки. Сравним коэффициенты при x и свободные члены. Выберем положительное a по условию. f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
+        "kk": "f(x)=ax+b өрнегін сол функцияға қойып, жақшаларды ашамыз. x коэффициенттері мен бос мүшелерді салыстырамыз. Шарт бойынша оң a мәнін таңдаймыз. f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
+        "en": "Substitute f(x)=ax+b into itself and expand. Match the coefficients of x and the constant terms. Choose positive a as required. f(f(x))=a²x+(a+1)b. Thus a=2 and 3b=9, so b=3."
       },
       "family_id": "R25-transfer-13",
       "status": "draft",
