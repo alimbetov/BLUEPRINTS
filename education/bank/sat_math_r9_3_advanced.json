@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R93-B-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_functions",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R93-B-1",
+      "prompt": {
+        "ru": "Если f(x)=x²+1, найдите f(3).",
+        "kk": "f(x)=x²+1 болса, f(3)-ті табыңыз.",
+        "en": "If f(x)=x²+1, find f(3)."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Функция присваивает каждому аргументу значение по правилу. Квадрат означает умножение числа на себя. Подставим 3 вместо x. Запись f(3) задаёт аргумент 3. f(3)=3²+1 Вычислим квадрат. Возведение в степень предшествует сложению. 3²=3×3=9 Прибавим 1. Это последний член правила функции. 9+1=10 Проверка: 10−1=9=3²",
+        "kk": "Функция әр аргументке ереже бойынша мән береді. Квадрат санды өзіне көбейту дегенді білдіреді. x орнына 3 қоямыз. f(3) жазуы 3 аргументін береді. f(3)=3²+1 Квадратты есептейміз. Дәрежеге шығару қосудан бұрын орындалады. 3²=3×3=9 1 қосамыз. Бұл функция ережесінің соңғы мүшесі. 9+1=10 Тексеру: 10−1=9=3²",
+        "en": "A function assigns an output by a rule. Squaring means multiplying a number by itself. Substitute 3 for x. f(3) specifies input 3. f(3)=3²+1 Evaluate the square. Exponentiation precedes addition. 3²=3×3=9 Add 1. This is the final term of the function rule. 9+1=10 Check: 10−1=9=3²"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-B-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R93-B-2",
+      "prompt": {
+        "ru": "Найдите положительное решение x²=49.",
+        "kk": "x²=49 теңдеуінің оң шешімін табыңыз.",
+        "en": "Find the positive solution of x²=49."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Квадрат числа равен произведению числа на себя. Положительный квадратный корень — неотрицательное число с заданным квадратом. Запишем 49 как квадрат. Таблица умножения даёт 7×7=49. 49=7² Учтём оба знака. Противоположные числа имеют одинаковый квадрат. x=7 or x=−7 Выберем положительный корень. Условие исключает отрицательный ответ. x=7 Проверка: 7×7=49",
+        "kk": "Сан квадраты санның өзіне көбейтіндісіне тең. Оң квадрат түбір — квадраты берілген теріс емес сан. 49-ды квадрат түрінде жазамыз. Көбейту кестесі 7×7=49 береді. 49=7² Екі таңбаны ескереміз. Қарама-қарсы сандардың квадраттары бірдей. x=7 or x=−7 Оң түбірді таңдаймыз. Шарт теріс жауапты алып тастайды. x=7 Тексеру: 7×7=49",
+        "en": "A square is a number multiplied by itself. A positive square root is the nonnegative number with the given square. Express 49 as a square. The multiplication fact is 7×7=49. 49=7² Consider both signs. Opposite numbers have equal squares. x=7 or x=−7 Choose the positive root. The prompt excludes the negative answer. x=7 Check: 7×7=49"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-B-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-B-3",
+      "prompt": {
+        "ru": "Найдите меньший корень (x−2)(x−9)=0.",
+        "kk": "(x−2)(x−9)=0 теңдеуінің кіші түбірін табыңыз.",
+        "en": "Find the smaller root of (x−2)(x−9)=0."
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Произведение действительных чисел равно нулю тогда и только тогда, когда хотя бы один множитель равен нулю. Приравняем первый множитель к нулю. Нулевой первый множитель делает всё произведение нулём. x−2=0; x=2 Приравняем второй множитель к нулю. Второй множитель тоже может быть нулём независимо от первого. x−9=0; x=9 Сравним корни. Оба допустимы, но требуется меньший. 2<9 Проверка: (2−2)(2−9)=0",
+        "kk": "Нақты сандардың көбейтіндісі кемінде бір көбейткіш нөл болғанда ғана нөлге тең. Бірінші көбейткішті нөлге теңейміз. Бірінші көбейткіш нөл болса бүкіл көбейтінді нөл болады. x−2=0; x=2 Екінші көбейткішті нөлге теңейміз. Екінші көбейткіш те біріншісінен тәуелсіз нөл болуы мүмкін. x−9=0; x=9 Түбірлерді салыстырамыз. Екеуі де жарамды, бірақ кішісі қажет. 2<9 Тексеру: (2−2)(2−9)=0",
+        "en": "A product of real numbers is zero exactly when at least one factor is zero. Set the first factor to zero. A zero first factor makes the product zero. x−2=0; x=2 Set the second factor to zero. The second factor can also vanish independently. x−9=0; x=9 Compare roots. Both are valid, but the smaller is requested. 2<9 Check: (2−2)(2−9)=0"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-B-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R93-B-4",
+      "prompt": {
+        "ru": "В системе y=x² и x=5 найдите y.",
+        "kk": "y=x² және x=5 жүйесінде y-ті табыңыз.",
+        "en": "In the system y=x² and x=5, find y."
+      },
+      "answer": "25",
+      "explanation": {
+        "ru": "Решение системы удовлетворяет всем уравнениям, даже если одно из них нелинейное. Возьмём заданное значение x. Второе уравнение уже фиксирует вход. x=5 Подставим его в первое уравнение. В общей точке y должно равняться квадрату x. y=5² Вычислим квадрат и запишем пару. Пара должна удовлетворять обоим условиям. (x,y)=(5,25) Проверка: 25=5×5; x=5",
+        "kk": "Жүйе шешімі бір теңдеуі сызықтық емес болса да барлық теңдеуді қанағаттандырады. Берілген x мәнін аламыз. Екінші теңдеу кірісті анықтайды. x=5 Оны бірінші теңдеуге қоямыз. Ортақ нүктеде y x квадратына тең болуы тиіс. y=5² Квадратты есептеп, жұпты жазамыз. Жұп екі шартты да қанағаттандыруы тиіс. (x,y)=(5,25) Тексеру: 25=5×5; x=5",
+        "en": "A system solution satisfies every equation, even if one is nonlinear. Use the given x-value. The second equation fixes the input. x=5 Substitute into the first equation. At the shared point y must equal x squared. y=5² Evaluate and write the pair. The pair must satisfy both conditions. (x,y)=(5,25) Check: 25=5×5; x=5"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-B-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-R93-B-5",
+      "prompt": {
+        "ru": "Графики y=x² и y=x+6 пересекаются. Найдите меньшую x-координату пересечения.",
+        "kk": "y=x² және y=x+6 графиктері қиылысады. Қиылысудың кіші x координатасын табыңыз.",
+        "en": "The graphs y=x² and y=x+6 intersect. Find the smaller x-coordinate of intersection."
+      },
+      "answer": "-2",
+      "explanation": {
+        "ru": "При пересечении две функции имеют одинаковое значение y; приравнивание даёт уравнение по x. Приравняем функции. Обе формулы описывают одну ординату в точке пересечения. x²=x+6 Перенесём члены и разложим на множители. Числа −3 и 2 имеют сумму −1 и произведение −6. x²−x−6=(x−3)(x+2)=0 Найдём оба корня и выберем меньший. Нулевое произведение даёт x=3 или x=−2; отрицательное число меньше положительного. x=−2 Проверка: (-2)²=4=−2+6; 3²=9=3+6",
+        "kk": "Қиылысуда екі функцияның y мәні бірдей; теңестіру x бойынша теңдеу береді. Функцияларды теңестіреміз. Екі формула қиылысуда бір ординатаны сипаттайды. x²=x+6 Мүшелерді өткізіп, көбейткіштерге жіктейміз. −3 пен 2 қосындысы −1, көбейтіндісі −6. x²−x−6=(x−3)(x+2)=0 Екі түбірді тауып, кішісін таңдаймыз. Нөлдік көбейтінді x=3 не x=−2 береді; теріс сан оң саннан кіші. x=−2 Тексеру: (-2)²=4=−2+6; 3²=9=3+6",
+        "en": "At an intersection the outputs agree; equating them gives an equation in x. Equate the functions. Both formulas describe the same y-coordinate at intersection. x²=x+6 Rearrange and factor. Negative three and two sum to −1 and multiply to −6. x²−x−6=(x−3)(x+2)=0 Find both roots and choose the smaller. The zero product gives 3 or −2; the negative value is smaller. x=−2 Check: (-2)²=4=−2+6; 3²=9=3+6"
+      },
+      "status": "draft"
+    }
+  ]
+}
