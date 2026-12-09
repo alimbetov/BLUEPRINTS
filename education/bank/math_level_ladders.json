@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "notes": "Two complete editorial level ladders; each level has a distinct task family. Independent review pending.",
+  "items": [
+    {
+      "id": "BP-M-G06-PROPORTION-L1-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сократите отношение 18:24. Запишите отношение в виде a/b.",
+        "kk": "18:24 қатынасын қысқартыңыз. a/b түрінде жазыңыз.",
+        "en": "Simplify the ratio 18:24. Write it as a/b."
+      },
+      "answer": "3/4",
+      "explanation": {
+        "ru": "Делим обе части на 6: 18/24 = 3/4.",
+        "kk": "Екі мүшесін де 6-ға бөлеміз: 18/24 = 3/4.",
+        "en": "Divide both terms by 6: 18/24 = 3/4."
+      },
+      "family_id": "G6-proportion-ladder-1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-L2-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "На 4 порции нужно 300 г риса. Сколько граммов нужно на 10 порций?",
+        "kk": "4 порцияға 300 г күріш қажет. 10 порцияға неше грамм қажет?",
+        "en": "Four servings require 300 g of rice. How many grams are needed for ten servings?"
+      },
+      "answer": "750",
+      "explanation": {
+        "ru": "На одну порцию требуется 300/4 = 75 г; 75 × 10 = 750 г.",
+        "kk": "Бір порцияға 300/4 = 75 г қажет; 75 × 10 = 750 г.",
+        "en": "One serving requires 300/4 = 75 g; 75 × 10 = 750 g."
+      },
+      "family_id": "G6-proportion-ladder-2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-L3-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "На карте 1 см соответствует 3 км. Два отрезка маршрута имеют длины 2,5 см и 4 см. Какова общая длина маршрута в км?",
+        "kk": "Картада 1 см 3 км-ге сәйкес келеді. Маршруттың екі бөлігінің ұзындығы 2,5 см және 4 см. Маршруттың жалпы ұзындығы неше км?",
+        "en": "On a map, 1 cm represents 3 km. Two route segments measure 2.5 cm and 4 cm. Find the total distance in km."
+      },
+      "answer": "19.5",
+      "explanation": {
+        "ru": "Сложим длины на карте: 2,5 + 4 = 6,5 см. Умножим на 3: 19,5 км.",
+        "kk": "Картадағы ұзындықтарды қосамыз: 2,5 + 4 = 6,5 см. 3-ке көбейтеміз: 19,5 км.",
+        "en": "Add the map lengths: 2.5 + 4 = 6.5 cm. Multiply by 3: 19.5 km."
+      },
+      "family_id": "G6-proportion-ladder-3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-L4-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В коробке красные и синие карандаши в отношении 2:3. После добавления 10 красных отношение стало 4:3. Сколько карандашей было первоначально?",
+        "kk": "Қораптағы қызыл және көк қарындаштардың қатынасы 2:3. 10 қызыл қарындаш қосылғаннан кейін қатынас 4:3 болды. Бастапқыда неше қарындаш болды?",
+        "en": "Red and blue pencils in a box are in the ratio 2:3. After adding 10 red pencils, the ratio becomes 4:3. How many pencils were there originally?"
+      },
+      "answer": "25",
+      "explanation": {
+        "ru": "Число синих не меняется. Разница между 4 и 2 долями красных — 10; одна доля равна 5. Изначально 5 долей: 25.",
+        "kk": "Көк қарындаштар саны өзгермейді. Қызыл қарындаштардың 4 және 2 үлесінің айырмасы 10; бір үлес 5-ке тең. Бастапқы 5 үлес — 25.",
+        "en": "The blue count is unchanged. Two red parts equal 10, so one part is 5. Originally there were five parts, or 25 pencils."
+      },
+      "family_id": "G6-proportion-ladder-4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-L5-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В двух коробках отношение красных шаров к синим равно 2:3 и 3:2 соответственно. Всего 50 шаров, из них 26 красных. Сколько шаров в первой коробке?",
+        "kk": "Екі қораптағы қызыл шарлардың көк шарларға қатынасы тиісінше 2:3 және 3:2. Барлығы 50 шар, оның 26-сы қызыл. Бірінші қорапта неше шар бар?",
+        "en": "Two boxes have red-to-blue ball ratios of 2:3 and 3:2 respectively. There are 50 balls in total, 26 red. How many balls are in the first box?"
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "В каждой коробке число шаров кратно 5. Всего 10 групп по 5. Если бы все группы были из второй коробки, красных было бы 30. Каждая группа из первой уменьшает число красных на 1. Нужно 4 такие группы, то есть 20 шаров.",
+        "kk": "Әр қораптағы шар саны 5-ке еселі. Барлығы 5 шардан 10 топ бар. Барлық топ екінші қораптан болса, 30 қызыл шар болар еді. Бірінші қораптың әр тобы қызыл шар санын 1-ге азайтады. 4 топ керек, яғни 20 шар.",
+        "en": "Each box consists of groups of five. There are ten groups total. If all groups were from the second box, there would be 30 red balls. Each first-box group reduces that by one. Four first-box groups give 20 balls."
+      },
+      "family_id": "G6-proportion-ladder-5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-L1-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите разность арифметической прогрессии 8, 13, 18, 23, ...",
+        "kk": "8, 13, 18, 23, ... арифметикалық прогрессиясының айырмасын табыңыз.",
+        "en": "Find the common difference of 8, 13, 18, 23, ..."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Вычитаем соседние члены: 13 − 8 = 5.",
+        "kk": "Көршілес мүшелерді азайтамыз: 13 − 8 = 5.",
+        "en": "Subtract consecutive terms: 13 − 8 = 5."
+      },
+      "family_id": "G9-sequences-ladder-1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-L2-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Первый член арифметической прогрессии равен 6, разность равна 4. Найдите сумму первых 10 членов.",
+        "kk": "Арифметикалық прогрессияның бірінші мүшесі 6, айырмасы 4. Алғашқы 10 мүшесінің қосындысын табыңыз.",
+        "en": "An arithmetic sequence has first term 6 and common difference 4. Find the sum of the first 10 terms."
+      },
+      "answer": "240",
+      "explanation": {
+        "ru": "Десятый член: 6 + 9 × 4 = 42. Сумма: 10(6 + 42)/2 = 240.",
+        "kk": "Оныншы мүше: 6 + 9 × 4 = 42. Қосынды: 10(6 + 42)/2 = 240.",
+        "en": "The tenth term is 42. The sum is 10(6 + 42)/2 = 240."
+      },
+      "family_id": "G9-sequences-ladder-2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-L3-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₃ = 11, a₈ = 31. Найдите a₁.",
+        "kk": "Арифметикалық прогрессияда a₃ = 11, a₈ = 31. a₁ мәнін табыңыз.",
+        "en": "In an arithmetic sequence, a₃ = 11 and a₈ = 31. Find a₁."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Между третьим и восьмым членами 5 шагов. d = (31 − 11)/5 = 4. a₁ = 11 − 2 × 4 = 3.",
+        "kk": "Үшінші және сегізінші мүшелер арасында 5 қадам бар. d = (31 − 11)/5 = 4. a₁ = 11 − 2 × 4 = 3.",
+        "en": "There are five steps from term 3 to term 8. d = (31 − 11)/5 = 4. a₁ = 11 − 2 × 4 = 3."
+      },
+      "family_id": "G9-sequences-ladder-3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-L4-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сумма первых n членов прогрессии 5, 8, 11, ... равна 185. Найдите n.",
+        "kk": "5, 8, 11, ... прогрессиясының алғашқы n мүшесінің қосындысы 185. n мәнін табыңыз.",
+        "en": "The sum of the first n terms of 5, 8, 11, ... is 185. Find n."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Sₙ = n(3n + 7)/2 = 185. Получаем 3n² + 7n − 370 = 0; (n − 10)(3n + 37) = 0. Допустимый натуральный корень 10.",
+        "kk": "Sₙ = n(3n + 7)/2 = 185. 3n² + 7n − 370 = 0; (n − 10)(3n + 37) = 0. Натурал түбірі 10.",
+        "en": "Sₙ = n(3n + 7)/2 = 185, so (n − 10)(3n + 37) = 0. The positive integer solution is 10."
+      },
+      "family_id": "G9-sequences-ladder-4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-L5-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Три положительных целых числа образуют возрастающую арифметическую прогрессию. Их сумма 30. Если к последнему прибавить 5, получится геометрическая прогрессия. Найдите первое число.",
+        "kk": "Үш оң бүтін сан өспелі арифметикалық прогрессия құрайды. Қосындысы 30. Соңғысына 5 қоссақ, геометриялық прогрессия шығады. Бірінші санды табыңыз.",
+        "en": "Three positive integers form an increasing arithmetic sequence with sum 30. Adding 5 to the last term creates a geometric sequence. Find the first term."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Средний член 10. Пусть числа 10−d, 10, 10+d. Для геометрической прогрессии 100 = (10−d)(15+d). Получаем (d−5)(d+10)=0. Так как d>0, d=5; первый член 5. Проверка: 5,10,20.",
+        "kk": "Ортаңғы мүше 10. Сандар 10−d, 10, 10+d болсын. Геометриялық прогрессия шарты: 100 = (10−d)(15+d). (d−5)(d+10)=0. d>0 болғандықтан d=5; бірінші мүше 5. Тексеру: 5,10,20.",
+        "en": "The middle term is 10. Write the terms as 10−d, 10, 10+d. The geometric condition is 100 = (10−d)(15+d), giving (d−5)(d+10)=0. Since d>0, d=5 and the first term is 5. Check: 5,10,20."
+      },
+      "family_id": "G9-sequences-ladder-5",
+      "status": "draft"
+    }
+  ]
+}
