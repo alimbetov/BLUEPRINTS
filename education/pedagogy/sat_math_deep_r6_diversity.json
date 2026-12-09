@@ -218,13 +218,13 @@
     {
       "question_id": "BP-SAT-M-R6-003",
       "source_path": "education/bank/sat_math_r6_diversity.json",
-      "source_revision": 1,
+      "source_revision": 2,
       "source_prompt": {
-        "ru": "В кинотеатре взрослый билет стоит 12 долларов, детский 7 долларов. За один заказ заплачено 84 доллара. Если куплено 5 взрослых билетов, сколько детских билетов куплено? Если целое решение невозможно, введите −1.",
-        "kk": "Кинотеатрда ересек билет 12 доллар, бала билеті 7 доллар. Бір тапсырысқа 84 доллар төленді. 5 ересек билет алынса, неше бала билеті алынды? Бүтін шешім болмаса, −1 енгізіңіз.",
-        "en": "Adult tickets cost $12 and child tickets $7. One order costs $84. If it includes 5 adult tickets, how many child tickets were bought? Enter −1 if no integer solution exists."
+        "ru": "В кинотеатре взрослый билет стоит 12 долларов, детский 7 долларов. Возможно ли заплатить ровно 84 доллара за заказ, включающий 5 взрослых билетов? Сколько детских билетов тогда куплено?",
+        "kk": "Кинотеатрда ересек билет 12 доллар, бала билеті 7 доллар. 5 ересек билеті бар тапсырысқа дәл 84 доллар төлеу мүмкін бе? Онда неше бала билеті алынды?",
+        "en": "Adult tickets cost $12 and child tickets $7. Is it possible for an order containing 5 adult tickets to cost exactly $84? If so, how many child tickets does it contain?"
       },
-      "source_answer": "-1",
+      "source_answer": "No such order is possible.",
       "track": "sat_math",
       "sat_skill_id": "linear_two",
       "prerequisite_school_skills": [
@@ -292,6 +292,23 @@
             "kk": "y=24/7; 7×3=21; 7×4=28",
             "en": "y=24/7; 7×3=21; 7×4=28"
           }
+        },
+        {
+          "action": {
+            "ru": "Сделаем вывод о возможности заказа.",
+            "kk": "Тапсырыстың мүмкіндігі туралы қорытынды жасаймыз.",
+            "en": "Conclude whether the order is possible."
+          },
+          "why": {
+            "ru": "Ни одно целое число детских билетов не даёт остаток 24 доллара.",
+            "kk": "Бала билеттерінің ешбір бүтін саны 24 доллар қалдық бермейді.",
+            "en": "No integer number of child tickets produces the $24 remainder."
+          },
+          "result": {
+            "ru": "Такого заказа нет.",
+            "kk": "Мұндай тапсырыс жоқ.",
+            "en": "No such order is possible."
+          }
         }
       ],
       "verification": {
@@ -320,7 +337,52 @@
         "en": "Explain why the method applies and check the original conditions."
       },
       "status": "draft",
-      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+      "source_ref": "0ba0054f844bacb4b57c627cf94fbc562eb354c4",
+      "source_options": [
+        "3",
+        "4",
+        "24/7",
+        "No such order is possible."
+      ],
+      "source_answer_index": 3,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Три детских билета стоят 21 доллар; общая цена 81, не 84.",
+            "kk": "Үш бала билеті 21 доллар; жалпы баға 81, 84 емес.",
+            "en": "Three child tickets cost $21; the total is $81, not $84."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Четыре детских билета стоят 28 долларов; общая цена 88.",
+            "kk": "Төрт бала билеті 28 доллар; жалпы баға 88.",
+            "en": "Four child tickets cost $28; the total is $88."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Дробь 24/7 является алгебраическим решением, но не допустимым количеством билетов.",
+            "kk": "24/7 бөлшегі алгебралық шешім, бірақ билет саны ретінде жарамсыз.",
+            "en": "24/7 is the algebraic solution but not a valid ticket count."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "24 не делится на 7 без остатка, поэтому допустимого целого количества нет.",
+            "kk": "24 саны 7-ге қалдықсыз бөлінбейді, сондықтан жарамды бүтін сан жоқ.",
+            "en": "24 is not divisible by 7, so no valid integer count exists."
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R6-004",
@@ -551,7 +613,74 @@
         "en": "Explain why the method applies and check the original conditions."
       },
       "status": "draft",
-      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Выделение полного квадрата",
+            "kk": "Толық квадратты бөліп алу",
+            "en": "Completing the square"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Перенесём линейную функцию в левую часть.",
+                "kk": "Сызықтық функцияны сол жаққа өткіземіз.",
+                "en": "Move the linear function to the left."
+              },
+              "why": {
+                "ru": "Пересечения соответствуют нулям разности функций.",
+                "kk": "Қиылысулар функциялар айырмасының нөлдеріне сәйкес.",
+                "en": "Intersections are zeros of the difference."
+              },
+              "result": {
+                "ru": "x²−6x+8−k=0",
+                "kk": "x²−6x+8−k=0",
+                "en": "x²−6x+8−k=0"
+              }
+            },
+            {
+              "action": {
+                "ru": "Выделим полный квадрат.",
+                "kk": "Толық квадратты бөліп аламыз.",
+                "en": "Complete the square."
+              },
+              "why": {
+                "ru": "Добавление и вычитание 9 не меняет выражение.",
+                "kk": "9-ды қосып азайту өрнекті өзгертпейді.",
+                "en": "Adding and subtracting 9 preserves the expression."
+              },
+              "result": {
+                "ru": "(x−3)²−1−k=0",
+                "kk": "(x−3)²−1−k=0",
+                "en": "(x−3)²−1−k=0"
+              }
+            },
+            {
+              "action": {
+                "ru": "Определим условие единственного решения.",
+                "kk": "Жалғыз шешім шартын анықтаймыз.",
+                "en": "Find the condition for a unique solution."
+              },
+              "why": {
+                "ru": "Квадрат равен положительному числу в двух точках, отрицательному ни в одной, нулю в одной.",
+                "kk": "Квадрат оң санға екі нүктеде, теріс санға ешбірінде, нөлге біреуінде тең.",
+                "en": "A square equals a positive number at two inputs, a negative number at none, and zero at one."
+              },
+              "result": {
+                "ru": "(x−3)²=k+1; k+1=0; k=−1",
+                "kk": "(x−3)²=k+1; k+1=0; k=−1",
+                "en": "(x−3)²=k+1; k+1=0; k=−1"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2×3−1=5; 3²−4×3+8=5",
+            "kk": "Тексеру: 2×3−1=5; 3²−4×3+8=5",
+            "en": "Check: 2×3−1=5; 3²−4×3+8=5"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R6-006",
@@ -980,7 +1109,74 @@
         "en": "Explain why the method applies and check the original conditions."
       },
       "status": "draft",
-      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Модель общего объёма",
+            "kk": "Жалпы көлем моделі",
+            "en": "Common-volume model"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Выберем условный объём бака 6 единиц.",
+                "kk": "Бактың шартты көлемін 6 бірлік деп аламыз.",
+                "en": "Choose a tank volume of 6 units."
+              },
+              "why": {
+                "ru": "Масштаб объёма не меняет время заполнения.",
+                "kk": "Көлем масштабы толу уақытын өзгертпейді.",
+                "en": "Changing the volume unit does not change filling time."
+              },
+              "result": {
+                "ru": "V=6",
+                "kk": "V=6",
+                "en": "V=6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём производительность каждого крана.",
+                "kk": "Әр кранның өнімділігін табамыз.",
+                "en": "Compute each tap's rate."
+              },
+              "why": {
+                "ru": "Один заполняет 6 единиц за 6 часов, другой за 3.",
+                "kk": "Бірі 6 бірлікті 6 сағатта, екіншісі 3 сағатта толтырады.",
+                "en": "One fills 6 units in 6 hours; the other in 3."
+              },
+              "result": {
+                "ru": "6/6=1; 6/3=2",
+                "kk": "6/6=1; 6/3=2",
+                "en": "6/6=1; 6/3=2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим объём на суммарный расход.",
+                "kk": "Көлемді жалпы шығынға бөлеміз.",
+                "en": "Divide volume by total flow."
+              },
+              "why": {
+                "ru": "За час вместе заполняются три единицы.",
+                "kk": "Бір сағатта бірге үш бірлік толады.",
+                "en": "Together they fill three units per hour."
+              },
+              "result": {
+                "ru": "6/(1+2)=2",
+                "kk": "6/(1+2)=2",
+                "en": "6/(1+2)=2"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2×1/6+2×1/3=1",
+            "kk": "Тексеру: 2×1/6+2×1/3=1",
+            "en": "Check: 2×1/6+2×1/3=1"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R6-010",
@@ -1319,7 +1515,57 @@
         "en": "Explain why the method applies and check the original conditions."
       },
       "status": "draft",
-      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f"
+      "source_ref": "f46d528ffac3fe5c9b10a7a66ea28b2d8998c03f",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Пропорция квадратов",
+            "kk": "Квадраттар пропорциясы",
+            "en": "Squared proportion"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обозначим большую сторону x.",
+                "kk": "Үлкен қабырғаны x деп белгілейміз.",
+                "en": "Let x be the larger side."
+              },
+              "why": {
+                "ru": "Квадраты соответствующих сторон относятся как площади подобных фигур.",
+                "kk": "Сәйкес қабырғалардың квадраттары ұқсас фигуралар аудандары сияқты қатынасады.",
+                "en": "Corresponding squared sides have the same ratio as similar-figure areas."
+              },
+              "result": {
+                "ru": "x²/10²=81/36",
+                "kk": "x²/10²=81/36",
+                "en": "x²/10²=81/36"
+              }
+            },
+            {
+              "action": {
+                "ru": "Выразим x² и извлечём положительный корень.",
+                "kk": "x²-ті өрнектеп, оң түбір аламыз.",
+                "en": "Isolate x² and take its positive root."
+              },
+              "why": {
+                "ru": "Длина положительна, поэтому отрицательный корень не подходит.",
+                "kk": "Ұзындық оң, сондықтан теріс түбір жарамсыз.",
+                "en": "A length is positive, excluding the negative root."
+              },
+              "result": {
+                "ru": "x²=100×81/36=225; x=15",
+                "kk": "x²=100×81/36=225; x=15",
+                "en": "x²=100×81/36=225; x=15"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: (15/10)²=81/36",
+            "kk": "Тексеру: (15/10)²=81/36",
+            "en": "Check: (15/10)²=81/36"
+          }
+        }
+      ]
     }
   ]
 }
