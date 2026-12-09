@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R11-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_inequalities",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R11-1",
+      "prompt": {
+        "ru": "Магазин A продаёт тетради по 5 долларов со скидкой 20% на каждую и платой за доставку 12 долларов. Магазин B продаёт их по 5 долларов без доставки. Какое наименьшее целое число тетрадей делает заказ A строго дешевле B?",
+        "kk": "A дүкені дәптерлерді 5 доллардан, әрқайсысына 20% жеңілдікпен және 12 доллар жеткізу ақысымен сатады. B дүкенінде дәптер 5 доллар, жеткізу ақысы жоқ. A тапсырысы B-дан қатаң арзан болуы үшін ең аз бүтін дәптер саны қанша?",
+        "en": "Store A charges $5 per notebook with a 20% discount on each notebook and a $12 delivery fee. Store B charges $5 per notebook with no delivery fee. What is the least integer number of notebooks for which A costs strictly less than B?"
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "Сначала учтём процентную скидку, затем составим неравенство двух линейных моделей. Строгое неравенство исключает точку равенства. Найдём цену одной тетради в A после скидки. Скидка уменьшает первоначальную цену до 80% от неё. 5×(1−0.2)=4 Обозначим число тетрадей n и запишем обе стоимости. Доставка — фиксированная плата, её не умножаем на количество. A=4n+12; B=5n Потребуем, чтобы A был строго дешевле. Вычитание 4n из обеих частей сохраняет направление неравенства. 4n+12<5n; 12<n Выберем минимальное допустимое целое число. При 12 стоимости равны; следующее целое число 13 удовлетворяет строгому условию. n=13 Проверка: A(12)=B(12)=60; A(13)=64<65=B(13)",
+        "kk": "Алдымен пайыздық жеңілдікті ескеріп, екі сызықтық модельдің теңсіздігін құрамыз. Қатаң теңсіздік теңдік нүктесін қамтымайды. A дүкеніндегі бір дәптердің жеңілдіктен кейінгі бағасын табамыз. Жеңілдік бастапқы бағаның 80%-ын қалдырады. 5×(1−0.2)=4 Дәптер санын n деп белгілеп, екі құнды жазамыз. Жеткізу — тұрақты төлем, оны санға көбейтпейміз. A=4n+12; B=5n A қатаң арзан болсын деген шарт қоямыз. Екі жақтан 4n-ді азайту теңсіздік бағытын сақтайды. 4n+12<5n; 12<n Ең кіші жарамды бүтін санды таңдаймыз. 12 кезінде құндар тең; келесі 13 бүтін саны қатаң шартты қанағаттандырады. n=13 Тексеру: A(12)=B(12)=60; A(13)=64<65=B(13)",
+        "en": "Apply the percent discount first, then compare two linear cost models. A strict inequality excludes the break-even point. Find A's discounted unit price. The discount leaves 80% of the original price. 5×(1−0.2)=4 Let n be the number of notebooks and write both costs. Delivery is a fixed fee, not a per-item fee. A=4n+12; B=5n Require A to be strictly cheaper. Subtracting 4n from both sides preserves the inequality direction. 4n+12<5n; 12<n Select the least admissible integer. At 12 the costs are equal; the next integer, 13, satisfies the strict condition. n=13 Check: A(12)=B(12)=60; A(13)=64<65=B(13)"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R11-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R11-2",
+      "prompt": {
+        "ru": "Прямоугольник имеет периметр 34 и площадь 60. Найдите его большую сторону.",
+        "kk": "Тіктөртбұрыштың периметрі 34, ауданы 60. Үлкен қабырғасын табыңыз.",
+        "en": "A rectangle has perimeter 34 and area 60. Find its longer side."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Периметр даёт сумму сторон, площадь — их произведение. Это позволяет выразить одну сторону через другую и получить квадратное уравнение. Обозначим стороны x и y. Периметр включает по две стороны каждого размера. 2x+2y=34; x+y=17 Выразим y через x и подставим в формулу площади. Так вместо двух неизвестных останется одна. y=17−x; x(17−x)=60 Приведём уравнение к стандартному виду. Раскроем скобки и перенесём все члены в одну сторону. x²−17x+60=0 Разложим на множители. Числа 5 и 12 имеют сумму 17 и произведение 60. (x−5)(x−12)=0 Выберем большую сторону и проверим размеры. Оба корня положительны и описывают одну и ту же пару сторон прямоугольника. x=5; x=12; max=12 Проверка: 2(5+12)=34; 5×12=60",
+        "kk": "Периметр қабырғалар қосындысын, аудан олардың көбейтіндісін береді. Бір қабырғаны екіншісі арқылы өрнектеп, квадрат теңдеу аламыз. Қабырғаларды x және y деп белгілейміз. Периметр әр өлшемнің екі қабырғасын қамтиды. 2x+2y=34; x+y=17 y-ті x арқылы өрнектеп, аудан формуласына қоямыз. Осылай екі белгісіздің орнына біреуі қалады. y=17−x; x(17−x)=60 Теңдеуді стандарт түрге келтіреміз. Жақшаны ашып, барлық мүшені бір жаққа өткіземіз. x²−17x+60=0 Көбейткіштерге жіктейміз. 5 пен 12 сандарының қосындысы 17, көбейтіндісі 60. (x−5)(x−12)=0 Үлкен қабырғаны таңдап, өлшемдерді тексереміз. Екі түбір де оң және тіктөртбұрыш қабырғаларының бір жұбын сипаттайды. x=5; x=12; max=12 Тексеру: 2(5+12)=34; 5×12=60",
+        "en": "Perimeter determines the sum of the sides, and area their product. Express one side through the other to obtain a quadratic. Let the sides be x and y. The perimeter contains two of each side. 2x+2y=34; x+y=17 Express y in terms of x and substitute into the area formula. This leaves one unknown instead of two. y=17−x; x(17−x)=60 Rearrange to standard form. Expand and collect all terms on one side. x²−17x+60=0 Factor the quadratic. The numbers 5 and 12 sum to 17 and multiply to 60. (x−5)(x−12)=0 Choose the longer side and check the dimensions. Both roots are positive and describe the same pair of rectangle sides. x=5; x=12; max=12 Check: 2(5+12)=34; 5×12=60"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R11-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "right_triangle_trig",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R11-3",
+      "prompt": {
+        "ru": "Лестница длиной 15 опирается на вертикальную стену, её основание находится в 9 единицах от стены. Вторая лестница образует с землёй тот же острый угол, а её основание находится в 15 единицах от стены. На какой высоте находится верх второй лестницы?",
+        "kk": "Ұзындығы 15 баспалдақ тік қабырғаға сүйенеді, табаны қабырғадан 9 бірлік қашық. Екінші баспалдақ жермен сондай сүйір бұрыш жасайды, табаны қабырғадан 15 бірлік қашық. Екінші баспалдақтың жоғарғы ұшы қандай биіктікте?",
+        "en": "A ladder of length 15 rests against a vertical wall with its foot 9 units from the wall. A second ladder makes the same acute angle with the ground, with its foot 15 units from the wall. How high is the top of the second ladder?"
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Первый прямоугольный треугольник решаем по теореме Пифагора. Второй подобен первому по двум углам, поэтому соответствующие катеты пропорциональны. Найдём высоту первой лестницы h. Лестница — гипотенуза, стена и земля образуют прямой угол. h²+9²=15²; h²=144; h=12 Обоснуем подобие треугольников. У обоих есть прямой угол и одинаковый острый угол с землёй. AA Найдём коэффициент изменения основания. Соответствующая горизонтальная длина увеличилась с 9 до 15. k=15/9=5/3 Умножим исходную высоту на масштаб. Все соответствующие линейные размеры подобных фигур изменяются одинаково. H=12×5/3=20 Проверка: 12/9=20/15=4/3; 15²+20²=25²",
+        "kk": "Бірінші тікбұрышты үшбұрышты Пифагор теоремасымен шешеміз. Екіншісі екі бұрыш бойынша ұқсас, сондықтан сәйкес катеттер пропорционал. Бірінші баспалдақтың h биіктігін табамыз. Баспалдақ — гипотенуза, қабырға мен жер тік бұрыш құрайды. h²+9²=15²; h²=144; h=12 Үшбұрыштардың ұқсастығын негіздейміз. Екеуінде тік бұрыш және жермен бірдей сүйір бұрыш бар. AA Табанның өзгеру коэффициентін табамыз. Сәйкес көлденең ұзындық 9-дан 15-ке артты. k=15/9=5/3 Бастапқы биіктікті масштабқа көбейтеміз. Ұқсас фигуралардың барлық сәйкес сызықтық өлшемдері бірдей өзгереді. H=12×5/3=20 Тексеру: 12/9=20/15=4/3; 15²+20²=25²",
+        "en": "Use Pythagoras on the first triangle. The second is similar by two angles, so corresponding legs are proportional. Find the first height h. The ladder is the hypotenuse; the wall and ground are perpendicular. h²+9²=15²; h²=144; h=12 Justify triangle similarity. Both have a right angle and the same acute ground angle. AA Find the horizontal scale factor. The corresponding horizontal length increased from 9 to 15. k=15/9=5/3 Multiply the first height by the scale. All corresponding linear dimensions of similar figures scale equally. H=12×5/3=20 Check: 12/9=20/15=4/3; 15²+20²=25²"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R11-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "probability",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R11-4",
+      "prompt": {
+        "ru": "В группе из 100 учеников 60 изучают биологию, 45 химию и 25 оба предмета. Случайно выбран ученик, изучающий хотя бы один из этих предметов. Какова вероятность того, что он изучает ровно один предмет?",
+        "kk": "100 оқушының 60-ы биологияны, 45-і химияны, 25-і екі пәнді де оқиды. Осы пәндердің кемінде бірін оқитын оқушы кездейсоқ таңдалды. Оның дәл бір пәнді оқу ықтималдығы қандай?",
+        "en": "Of 100 students, 60 study biology, 45 chemistry, and 25 both. A student who studies at least one of these subjects is selected at random. What is the probability that the student studies exactly one?"
+      },
+      "answer": "11/16",
+      "explanation": {
+        "ru": "При объединении множеств общие элементы считаются один раз. Условная вероятность использует размер ограниченной группы в знаменателе. Найдём количество изучающих только биологию. Из всех изучающих биологию исключим тех, кто изучает оба предмета. 60−25=35 Найдём количество изучающих только химию. По той же причине исключим общую группу. 45−25=20 Определим число изучающих хотя бы один предмет. Сложим три непересекающиеся группы: только биология, только химия и оба предмета. 35+20+25=80 Найдём число благоприятных исходов и вероятность. Ровно один предмет изучают 55 человек, а выбор делается только среди 80. (35+20)/80=55/80=11/16 Проверка: 55+25=80; 80+20=100; 11/16+5/16=1",
+        "kk": "Жиындарды біріктіргенде ортақ элементтер бір рет саналады. Шартты ықтималдықта бөлім — шектелген топтың көлемі. Тек биология оқитындар санын табамыз. Биология оқитындардың ішінен екі пәнді де оқитындарды алып тастаймыз. 60−25=35 Тек химия оқитындар санын табамыз. Сол себеппен ортақ топты алып тастаймыз. 45−25=20 Кемінде бір пәнді оқитындар санын анықтаймыз. Қиылыспайтын үш топты қосамыз: тек биология, тек химия және екі пән де. 35+20+25=80 Қолайлы нәтижелер санын және ықтималдықты табамыз. Дәл бір пәнді 55 адам оқиды, таңдау тек 80 адамның арасынан жасалады. (35+20)/80=55/80=11/16 Тексеру: 55+25=80; 80+20=100; 11/16+5/16=1",
+        "en": "A union counts shared members only once. Conditional probability uses the restricted group as its denominator. Count biology-only students. Subtract the overlap from all biology students. 60−25=35 Count chemistry-only students. Exclude the overlap for the same reason. 45−25=20 Count students studying at least one subject. Add three disjoint groups: biology only, chemistry only, and both. 35+20+25=80 Find the favourable count and probability. Exactly one subject is studied by 55 students, and selection is restricted to 80. (35+20)/80=55/80=11/16 Check: 55+25=80; 80+20=100; 11/16+5/16=1"
+      },
+      "status": "draft"
+    }
+  ]
+}
