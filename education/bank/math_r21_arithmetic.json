@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "notes": "50 parameterized tasks in 10 practice families. Editorial levels; not independently reviewed. Family variants are not independent reserve.",
+  "items": [
+    {
+      "id": "BP-M-R21-G01-ADDITION-L1-DIRECT-1",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 3 + 5.",
+        "kk": "Есептеңіз: 3 + 5.",
+        "en": "Evaluate: 3 + 5."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Складываем числа. 3+5=8.",
+        "kk": "Сандарды қосамыз. 3+5=8.",
+        "en": "Add the numbers. 3+5=8."
+      },
+      "family_id": "R21-addition-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-SUBTRACTION-L1-DIRECT-1",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 12 − 4.",
+        "kk": "Есептеңіз: 12 − 4.",
+        "en": "Evaluate: 12 − 4."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычитаем второе число. 12−4=8.",
+        "kk": "Екінші санды азайтамыз. 12−4=8.",
+        "en": "Subtract the second number. 12−4=8."
+      },
+      "family_id": "R21-subtraction-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-MULTIPLICATION-L1-DIRECT-1",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 3 × 4.",
+        "kk": "Есептеңіз: 3 × 4.",
+        "en": "Evaluate: 3 × 4."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Умножение — повторное сложение. 3×4=12.",
+        "kk": "Көбейту — қайталап қосу. 3×4=12.",
+        "en": "Multiplication is repeated addition. 3×4=12."
+      },
+      "family_id": "R21-multiplication-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-DIVISION-L1-EXACT-1",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 12 ÷ 3.",
+        "kk": "Есептеңіз: 12 ÷ 3.",
+        "en": "Evaluate: 12 ÷ 3."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Находим число, которое при умножении на делитель даёт делимое. 3×4=12.",
+        "kk": "Бөлгішке көбейткенде бөлінгіш шығатын санды табамыз. 3×4=12.",
+        "en": "Find the number that gives the dividend when multiplied by the divisor. 3×4=12."
+      },
+      "family_id": "R21-division-exact",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G03-ORDER_OPERATIONS-L2-PRECEDENCE-1",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 7 + 2 × 3.",
+        "kk": "Есептеңіз: 7 + 2 × 3.",
+        "en": "Evaluate: 7 + 2 × 3."
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "Сначала умножение, затем сложение. 7+6=13.",
+        "kk": "Алдымен көбейтеміз, содан кейін қосамыз. 7+6=13.",
+        "en": "Multiply before adding. 7+6=13."
+      },
+      "family_id": "R21-order_operations-precedence",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G04-PLACE_VALUE-L2-HUNDREDS-1",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "place_value",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какая цифра стоит в разряде сотен числа 1020?",
+        "kk": "1020 санындағы жүздіктер разрядында қандай цифра тұр?",
+        "en": "What is the hundreds digit of 1020?"
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "Отсчитываем третий разряд справа: 0.",
+        "kk": "Оң жақтан үшінші разрядты қараймыз: 0.",
+        "en": "The third digit from the right is 0."
+      },
+      "family_id": "R21-place_value-hundreds",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L2-GCD-1",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 12 и 18.",
+        "kk": "12 және 18 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the greatest common divisor of 12 and 18."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разность чисел равна 6; оба числа делятся на 6. Поэтому НОД = 6.",
+        "kk": "Сандардың айырмасы 6; екеуі де 6-ға бөлінеді. Сондықтан ЕҮОБ = 6.",
+        "en": "Their difference is 6 and both are divisible by 6, so the GCD is 6."
+      },
+      "family_id": "R21-gcd_lcm-gcd",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L3-LCM-1",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОК чисел 4 и 6.",
+        "kk": "4 және 6 сандарының ЕКОЕ-ін табыңыз.",
+        "en": "Find the least common multiple of 4 and 6."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "НОД равен 2. НОК = 4 × 6 / 2 = 12.",
+        "kk": "ЕҮОБ 2-ге тең. ЕКОЕ = 4 × 6 / 2 = 12.",
+        "en": "The GCD is 2. LCM = 4 × 6 / 2 = 12."
+      },
+      "family_id": "R21-gcd_lcm-lcm",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-PRIMES-L1-FACTOR_COUNT-1",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сколько положительных делителей имеет число 11?",
+        "kk": "11 санының неше оң бөлгіші бар?",
+        "en": "How many positive divisors does 11 have?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "11 — простое число. Его делители: 1 и 11.",
+        "kk": "11 — жай сан. Бөлгіштері: 1 және 11.",
+        "en": "11 is prime. Its divisors are 1 and 11."
+      },
+      "family_id": "R21-primes-factor_count",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-DIVISIBILITY-L2-MULTIPLE-1",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, кратное 9 и большее 38.",
+        "kk": "9-ға еселік, 38 санынан үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive multiple of 9 greater than 38."
+      },
+      "answer": "45",
+      "explanation": {
+        "ru": "Соседние кратные: 36 и 45. Подходит второе.",
+        "kk": "Көршілес еселіктер: 36 және 45. Екіншісі сәйкес келеді.",
+        "en": "The adjacent multiples are 36 and 45. The second qualifies."
+      },
+      "family_id": "R21-divisibility-multiple",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-ADDITION-L1-DIRECT-2",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 4 + 6.",
+        "kk": "Есептеңіз: 4 + 6.",
+        "en": "Evaluate: 4 + 6."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Складываем числа. 4+6=10.",
+        "kk": "Сандарды қосамыз. 4+6=10.",
+        "en": "Add the numbers. 4+6=10."
+      },
+      "family_id": "R21-addition-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-SUBTRACTION-L1-DIRECT-2",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 13 − 5.",
+        "kk": "Есептеңіз: 13 − 5.",
+        "en": "Evaluate: 13 − 5."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычитаем второе число. 13−5=8.",
+        "kk": "Екінші санды азайтамыз. 13−5=8.",
+        "en": "Subtract the second number. 13−5=8."
+      },
+      "family_id": "R21-subtraction-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-MULTIPLICATION-L1-DIRECT-2",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 4 × 5.",
+        "kk": "Есептеңіз: 4 × 5.",
+        "en": "Evaluate: 4 × 5."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Умножение — повторное сложение. 4×5=20.",
+        "kk": "Көбейту — қайталап қосу. 4×5=20.",
+        "en": "Multiplication is repeated addition. 4×5=20."
+      },
+      "family_id": "R21-multiplication-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-DIVISION-L1-EXACT-2",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 20 ÷ 4.",
+        "kk": "Есептеңіз: 20 ÷ 4.",
+        "en": "Evaluate: 20 ÷ 4."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Находим число, которое при умножении на делитель даёт делимое. 4×5=20.",
+        "kk": "Бөлгішке көбейткенде бөлінгіш шығатын санды табамыз. 4×5=20.",
+        "en": "Find the number that gives the dividend when multiplied by the divisor. 4×5=20."
+      },
+      "family_id": "R21-division-exact",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G03-ORDER_OPERATIONS-L2-PRECEDENCE-2",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 8 + 3 × 4.",
+        "kk": "Есептеңіз: 8 + 3 × 4.",
+        "en": "Evaluate: 8 + 3 × 4."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Сначала умножение, затем сложение. 8+12=20.",
+        "kk": "Алдымен көбейтеміз, содан кейін қосамыз. 8+12=20.",
+        "en": "Multiply before adding. 8+12=20."
+      },
+      "family_id": "R21-order_operations-precedence",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G04-PLACE_VALUE-L2-HUNDREDS-2",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "place_value",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какая цифра стоит в разряде сотен числа 1121?",
+        "kk": "1121 санындағы жүздіктер разрядында қандай цифра тұр?",
+        "en": "What is the hundreds digit of 1121?"
+      },
+      "answer": "1",
+      "explanation": {
+        "ru": "Отсчитываем третий разряд справа: 1.",
+        "kk": "Оң жақтан үшінші разрядты қараймыз: 1.",
+        "en": "The third digit from the right is 1."
+      },
+      "family_id": "R21-place_value-hundreds",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L2-GCD-2",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 18 и 24.",
+        "kk": "18 және 24 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the greatest common divisor of 18 and 24."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разность чисел равна 6; оба числа делятся на 6. Поэтому НОД = 6.",
+        "kk": "Сандардың айырмасы 6; екеуі де 6-ға бөлінеді. Сондықтан ЕҮОБ = 6.",
+        "en": "Their difference is 6 and both are divisible by 6, so the GCD is 6."
+      },
+      "family_id": "R21-gcd_lcm-gcd",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L3-LCM-2",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОК чисел 5 и 7.",
+        "kk": "5 және 7 сандарының ЕКОЕ-ін табыңыз.",
+        "en": "Find the least common multiple of 5 and 7."
+      },
+      "answer": "35",
+      "explanation": {
+        "ru": "НОД равен 1. НОК = 5 × 7 / 1 = 35.",
+        "kk": "ЕҮОБ 1-ге тең. ЕКОЕ = 5 × 7 / 1 = 35.",
+        "en": "The GCD is 1. LCM = 5 × 7 / 1 = 35."
+      },
+      "family_id": "R21-gcd_lcm-lcm",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-PRIMES-L1-FACTOR_COUNT-2",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сколько положительных делителей имеет число 13?",
+        "kk": "13 санының неше оң бөлгіші бар?",
+        "en": "How many positive divisors does 13 have?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "13 — простое число. Его делители: 1 и 13.",
+        "kk": "13 — жай сан. Бөлгіштері: 1 және 13.",
+        "en": "13 is prime. Its divisors are 1 and 13."
+      },
+      "family_id": "R21-primes-factor_count",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-DIVISIBILITY-L2-MULTIPLE-2",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, кратное 9 и большее 47.",
+        "kk": "9-ға еселік, 47 санынан үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive multiple of 9 greater than 47."
+      },
+      "answer": "54",
+      "explanation": {
+        "ru": "Соседние кратные: 45 и 54. Подходит второе.",
+        "kk": "Көршілес еселіктер: 45 және 54. Екіншісі сәйкес келеді.",
+        "en": "The adjacent multiples are 45 and 54. The second qualifies."
+      },
+      "family_id": "R21-divisibility-multiple",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-ADDITION-L1-DIRECT-3",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 5 + 7.",
+        "kk": "Есептеңіз: 5 + 7.",
+        "en": "Evaluate: 5 + 7."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Складываем числа. 5+7=12.",
+        "kk": "Сандарды қосамыз. 5+7=12.",
+        "en": "Add the numbers. 5+7=12."
+      },
+      "family_id": "R21-addition-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-SUBTRACTION-L1-DIRECT-3",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 14 − 6.",
+        "kk": "Есептеңіз: 14 − 6.",
+        "en": "Evaluate: 14 − 6."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычитаем второе число. 14−6=8.",
+        "kk": "Екінші санды азайтамыз. 14−6=8.",
+        "en": "Subtract the second number. 14−6=8."
+      },
+      "family_id": "R21-subtraction-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-MULTIPLICATION-L1-DIRECT-3",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 5 × 6.",
+        "kk": "Есептеңіз: 5 × 6.",
+        "en": "Evaluate: 5 × 6."
+      },
+      "answer": "30",
+      "explanation": {
+        "ru": "Умножение — повторное сложение. 5×6=30.",
+        "kk": "Көбейту — қайталап қосу. 5×6=30.",
+        "en": "Multiplication is repeated addition. 5×6=30."
+      },
+      "family_id": "R21-multiplication-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-DIVISION-L1-EXACT-3",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 30 ÷ 5.",
+        "kk": "Есептеңіз: 30 ÷ 5.",
+        "en": "Evaluate: 30 ÷ 5."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Находим число, которое при умножении на делитель даёт делимое. 5×6=30.",
+        "kk": "Бөлгішке көбейткенде бөлінгіш шығатын санды табамыз. 5×6=30.",
+        "en": "Find the number that gives the dividend when multiplied by the divisor. 5×6=30."
+      },
+      "family_id": "R21-division-exact",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G03-ORDER_OPERATIONS-L2-PRECEDENCE-3",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 9 + 4 × 5.",
+        "kk": "Есептеңіз: 9 + 4 × 5.",
+        "en": "Evaluate: 9 + 4 × 5."
+      },
+      "answer": "29",
+      "explanation": {
+        "ru": "Сначала умножение, затем сложение. 9+20=29.",
+        "kk": "Алдымен көбейтеміз, содан кейін қосамыз. 9+20=29.",
+        "en": "Multiply before adding. 9+20=29."
+      },
+      "family_id": "R21-order_operations-precedence",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G04-PLACE_VALUE-L2-HUNDREDS-3",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "place_value",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какая цифра стоит в разряде сотен числа 1222?",
+        "kk": "1222 санындағы жүздіктер разрядында қандай цифра тұр?",
+        "en": "What is the hundreds digit of 1222?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Отсчитываем третий разряд справа: 2.",
+        "kk": "Оң жақтан үшінші разрядты қараймыз: 2.",
+        "en": "The third digit from the right is 2."
+      },
+      "family_id": "R21-place_value-hundreds",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L2-GCD-3",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 24 и 30.",
+        "kk": "24 және 30 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the greatest common divisor of 24 and 30."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разность чисел равна 6; оба числа делятся на 6. Поэтому НОД = 6.",
+        "kk": "Сандардың айырмасы 6; екеуі де 6-ға бөлінеді. Сондықтан ЕҮОБ = 6.",
+        "en": "Their difference is 6 and both are divisible by 6, so the GCD is 6."
+      },
+      "family_id": "R21-gcd_lcm-gcd",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L3-LCM-3",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОК чисел 6 и 8.",
+        "kk": "6 және 8 сандарының ЕКОЕ-ін табыңыз.",
+        "en": "Find the least common multiple of 6 and 8."
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "НОД равен 2. НОК = 6 × 8 / 2 = 24.",
+        "kk": "ЕҮОБ 2-ге тең. ЕКОЕ = 6 × 8 / 2 = 24.",
+        "en": "The GCD is 2. LCM = 6 × 8 / 2 = 24."
+      },
+      "family_id": "R21-gcd_lcm-lcm",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-PRIMES-L1-FACTOR_COUNT-3",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сколько положительных делителей имеет число 17?",
+        "kk": "17 санының неше оң бөлгіші бар?",
+        "en": "How many positive divisors does 17 have?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "17 — простое число. Его делители: 1 и 17.",
+        "kk": "17 — жай сан. Бөлгіштері: 1 және 17.",
+        "en": "17 is prime. Its divisors are 1 and 17."
+      },
+      "family_id": "R21-primes-factor_count",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-DIVISIBILITY-L2-MULTIPLE-3",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, кратное 9 и большее 56.",
+        "kk": "9-ға еселік, 56 санынан үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive multiple of 9 greater than 56."
+      },
+      "answer": "63",
+      "explanation": {
+        "ru": "Соседние кратные: 54 и 63. Подходит второе.",
+        "kk": "Көршілес еселіктер: 54 және 63. Екіншісі сәйкес келеді.",
+        "en": "The adjacent multiples are 54 and 63. The second qualifies."
+      },
+      "family_id": "R21-divisibility-multiple",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-ADDITION-L1-DIRECT-4",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 6 + 8.",
+        "kk": "Есептеңіз: 6 + 8.",
+        "en": "Evaluate: 6 + 8."
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "Складываем числа. 6+8=14.",
+        "kk": "Сандарды қосамыз. 6+8=14.",
+        "en": "Add the numbers. 6+8=14."
+      },
+      "family_id": "R21-addition-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-SUBTRACTION-L1-DIRECT-4",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 15 − 7.",
+        "kk": "Есептеңіз: 15 − 7.",
+        "en": "Evaluate: 15 − 7."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычитаем второе число. 15−7=8.",
+        "kk": "Екінші санды азайтамыз. 15−7=8.",
+        "en": "Subtract the second number. 15−7=8."
+      },
+      "family_id": "R21-subtraction-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-MULTIPLICATION-L1-DIRECT-4",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 6 × 7.",
+        "kk": "Есептеңіз: 6 × 7.",
+        "en": "Evaluate: 6 × 7."
+      },
+      "answer": "42",
+      "explanation": {
+        "ru": "Умножение — повторное сложение. 6×7=42.",
+        "kk": "Көбейту — қайталап қосу. 6×7=42.",
+        "en": "Multiplication is repeated addition. 6×7=42."
+      },
+      "family_id": "R21-multiplication-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-DIVISION-L1-EXACT-4",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 42 ÷ 6.",
+        "kk": "Есептеңіз: 42 ÷ 6.",
+        "en": "Evaluate: 42 ÷ 6."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Находим число, которое при умножении на делитель даёт делимое. 6×7=42.",
+        "kk": "Бөлгішке көбейткенде бөлінгіш шығатын санды табамыз. 6×7=42.",
+        "en": "Find the number that gives the dividend when multiplied by the divisor. 6×7=42."
+      },
+      "family_id": "R21-division-exact",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G03-ORDER_OPERATIONS-L2-PRECEDENCE-4",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 10 + 5 × 6.",
+        "kk": "Есептеңіз: 10 + 5 × 6.",
+        "en": "Evaluate: 10 + 5 × 6."
+      },
+      "answer": "40",
+      "explanation": {
+        "ru": "Сначала умножение, затем сложение. 10+30=40.",
+        "kk": "Алдымен көбейтеміз, содан кейін қосамыз. 10+30=40.",
+        "en": "Multiply before adding. 10+30=40."
+      },
+      "family_id": "R21-order_operations-precedence",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G04-PLACE_VALUE-L2-HUNDREDS-4",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "place_value",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какая цифра стоит в разряде сотен числа 1323?",
+        "kk": "1323 санындағы жүздіктер разрядында қандай цифра тұр?",
+        "en": "What is the hundreds digit of 1323?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Отсчитываем третий разряд справа: 3.",
+        "kk": "Оң жақтан үшінші разрядты қараймыз: 3.",
+        "en": "The third digit from the right is 3."
+      },
+      "family_id": "R21-place_value-hundreds",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L2-GCD-4",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 30 и 36.",
+        "kk": "30 және 36 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the greatest common divisor of 30 and 36."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разность чисел равна 6; оба числа делятся на 6. Поэтому НОД = 6.",
+        "kk": "Сандардың айырмасы 6; екеуі де 6-ға бөлінеді. Сондықтан ЕҮОБ = 6.",
+        "en": "Their difference is 6 and both are divisible by 6, so the GCD is 6."
+      },
+      "family_id": "R21-gcd_lcm-gcd",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L3-LCM-4",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОК чисел 7 и 9.",
+        "kk": "7 және 9 сандарының ЕКОЕ-ін табыңыз.",
+        "en": "Find the least common multiple of 7 and 9."
+      },
+      "answer": "63",
+      "explanation": {
+        "ru": "НОД равен 1. НОК = 7 × 9 / 1 = 63.",
+        "kk": "ЕҮОБ 1-ге тең. ЕКОЕ = 7 × 9 / 1 = 63.",
+        "en": "The GCD is 1. LCM = 7 × 9 / 1 = 63."
+      },
+      "family_id": "R21-gcd_lcm-lcm",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-PRIMES-L1-FACTOR_COUNT-4",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сколько положительных делителей имеет число 19?",
+        "kk": "19 санының неше оң бөлгіші бар?",
+        "en": "How many positive divisors does 19 have?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "19 — простое число. Его делители: 1 и 19.",
+        "kk": "19 — жай сан. Бөлгіштері: 1 және 19.",
+        "en": "19 is prime. Its divisors are 1 and 19."
+      },
+      "family_id": "R21-primes-factor_count",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-DIVISIBILITY-L2-MULTIPLE-4",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, кратное 9 и большее 65.",
+        "kk": "9-ға еселік, 65 санынан үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive multiple of 9 greater than 65."
+      },
+      "answer": "72",
+      "explanation": {
+        "ru": "Соседние кратные: 63 и 72. Подходит второе.",
+        "kk": "Көршілес еселіктер: 63 және 72. Екіншісі сәйкес келеді.",
+        "en": "The adjacent multiples are 63 and 72. The second qualifies."
+      },
+      "family_id": "R21-divisibility-multiple",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-ADDITION-L1-DIRECT-5",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 7 + 9.",
+        "kk": "Есептеңіз: 7 + 9.",
+        "en": "Evaluate: 7 + 9."
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "Складываем числа. 7+9=16.",
+        "kk": "Сандарды қосамыз. 7+9=16.",
+        "en": "Add the numbers. 7+9=16."
+      },
+      "family_id": "R21-addition-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G01-SUBTRACTION-L1-DIRECT-5",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 16 − 8.",
+        "kk": "Есептеңіз: 16 − 8.",
+        "en": "Evaluate: 16 − 8."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычитаем второе число. 16−8=8.",
+        "kk": "Екінші санды азайтамыз. 16−8=8.",
+        "en": "Subtract the second number. 16−8=8."
+      },
+      "family_id": "R21-subtraction-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-MULTIPLICATION-L1-DIRECT-5",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 7 × 8.",
+        "kk": "Есептеңіз: 7 × 8.",
+        "en": "Evaluate: 7 × 8."
+      },
+      "answer": "56",
+      "explanation": {
+        "ru": "Умножение — повторное сложение. 7×8=56.",
+        "kk": "Көбейту — қайталап қосу. 7×8=56.",
+        "en": "Multiplication is repeated addition. 7×8=56."
+      },
+      "family_id": "R21-multiplication-direct",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G02-DIVISION-L1-EXACT-5",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 56 ÷ 7.",
+        "kk": "Есептеңіз: 56 ÷ 7.",
+        "en": "Evaluate: 56 ÷ 7."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Находим число, которое при умножении на делитель даёт делимое. 7×8=56.",
+        "kk": "Бөлгішке көбейткенде бөлінгіш шығатын санды табамыз. 7×8=56.",
+        "en": "Find the number that gives the dividend when multiplied by the divisor. 7×8=56."
+      },
+      "family_id": "R21-division-exact",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G03-ORDER_OPERATIONS-L2-PRECEDENCE-5",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: 11 + 6 × 7.",
+        "kk": "Есептеңіз: 11 + 6 × 7.",
+        "en": "Evaluate: 11 + 6 × 7."
+      },
+      "answer": "53",
+      "explanation": {
+        "ru": "Сначала умножение, затем сложение. 11+42=53.",
+        "kk": "Алдымен көбейтеміз, содан кейін қосамыз. 11+42=53.",
+        "en": "Multiply before adding. 11+42=53."
+      },
+      "family_id": "R21-order_operations-precedence",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G04-PLACE_VALUE-L2-HUNDREDS-5",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "place_value",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какая цифра стоит в разряде сотен числа 1424?",
+        "kk": "1424 санындағы жүздіктер разрядында қандай цифра тұр?",
+        "en": "What is the hundreds digit of 1424?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Отсчитываем третий разряд справа: 4.",
+        "kk": "Оң жақтан үшінші разрядты қараймыз: 4.",
+        "en": "The third digit from the right is 4."
+      },
+      "family_id": "R21-place_value-hundreds",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L2-GCD-5",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОД чисел 36 и 42.",
+        "kk": "36 және 42 сандарының ЕҮОБ-ын табыңыз.",
+        "en": "Find the greatest common divisor of 36 and 42."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разность чисел равна 6; оба числа делятся на 6. Поэтому НОД = 6.",
+        "kk": "Сандардың айырмасы 6; екеуі де 6-ға бөлінеді. Сондықтан ЕҮОБ = 6.",
+        "en": "Their difference is 6 and both are divisible by 6, so the GCD is 6."
+      },
+      "family_id": "R21-gcd_lcm-gcd",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-GCD_LCM-L3-LCM-5",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "gcd_lcm",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите НОК чисел 8 и 10.",
+        "kk": "8 және 10 сандарының ЕКОЕ-ін табыңыз.",
+        "en": "Find the least common multiple of 8 and 10."
+      },
+      "answer": "40",
+      "explanation": {
+        "ru": "НОД равен 2. НОК = 8 × 10 / 2 = 40.",
+        "kk": "ЕҮОБ 2-ге тең. ЕКОЕ = 8 × 10 / 2 = 40.",
+        "en": "The GCD is 2. LCM = 8 × 10 / 2 = 40."
+      },
+      "family_id": "R21-gcd_lcm-lcm",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-PRIMES-L1-FACTOR_COUNT-5",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "primes",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сколько положительных делителей имеет число 23?",
+        "kk": "23 санының неше оң бөлгіші бар?",
+        "en": "How many positive divisors does 23 have?"
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "23 — простое число. Его делители: 1 и 23.",
+        "kk": "23 — жай сан. Бөлгіштері: 1 және 23.",
+        "en": "23 is prime. Its divisors are 1 and 23."
+      },
+      "family_id": "R21-primes-factor_count",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R21-G05-DIVISIBILITY-L2-MULTIPLE-5",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "divisibility",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите наименьшее положительное число, кратное 9 и большее 74.",
+        "kk": "9-ға еселік, 74 санынан үлкен ең кіші оң санды табыңыз.",
+        "en": "Find the smallest positive multiple of 9 greater than 74."
+      },
+      "answer": "81",
+      "explanation": {
+        "ru": "Соседние кратные: 72 и 81. Подходит второе.",
+        "kk": "Көршілес еселіктер: 72 және 81. Екіншісі сәйкес келеді.",
+        "en": "The adjacent multiples are 72 and 81. The second qualifies."
+      },
+      "family_id": "R21-divisibility-multiple",
+      "status": "draft"
+    }
+  ]
+}
