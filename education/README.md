@@ -120,3 +120,31 @@ Current priority-grade coverage: 207/207 existing canonical questions (103 grade
 Exact-content aggregate at `faac7d8f5746dcd2f0a54c9966adcd8e2a4a9229`: 237 unique canonical question references, grade 6/9/10/11 coverage 103/104/10/20; 289 worked methods, 959 steps, 372 hints, 240 mistake/correction pairs; 52 questions have multiple worked routes (42 of 207 priority-grade questions). 77 numeric-question diagrams plus ten additional nets; 15 staged geometry tasks (nine proofs, six constructions) with 15 diagrams and 47 proof/construction steps. Staged items are excluded from the unchanged 744 school math / 772 total canonical inventory. Remaining 507 school math questions lack deep sidecars; 165 priority-grade questions have a single worked route and need suitability review (not necessarily a second route). Remaining proof/construction count targets: 41/24.
 
 Targeted audit at the exact SHA above: all 100 nodes, 35 methods, 60 new/modified deep records and 15 staged geometry records passed structural, reference, localization-presence, source snapshot (deep records), G−1 metadata and basic SVG string checks. Zero errors. Aggregate count independently recomputed across all deep sidecars. An attempted full-bank audit exceeded the tool-call limit; targeted audit and aggregate check are not equivalent to a complete requalification of unchanged records. No rendered SVG inspection, independent mathematical proof review, native-language review, reading-level or learner validation. No proof/construction format admission, no simulator work. R2.2 count target met; R5.3, R5.4, GEO-R2–R4 remain partial.
+
+
+## EDU-BANK-COVERAGE-R1 — missing grade/topic coverage and trilingual G−1 explanations (partial)
+
+Baseline inventory at `8dd85bc99fef502b153ee405e2cc14a29bba4713`: 744 school math / 772 total, 237 deep explanations; grades 1–5 and 7–8 had no deep sidecars. The editorial taxonomy is not a verified national curriculum.
+
+- [Foundation gap exercises](bank/math_foundation_gap_r1.json): 15 new original numeric questions in grades 1–5, with [15 G−1 explanations](pedagogy/deep_foundation_gap_r1.json).
+- [Upper grade gap exercises](bank/math_upper_gap_r1.json): 12 new original questions in grades 7, 8, 10 and 11, with [12 G−1 explanations](pedagogy/deep_upper_gap_r1.json).
+- [Existing arithmetic drills](pedagogy/deep_grade1_grade5_arithmetic_r21.json): 50 existing question IDs enriched with specific worked steps.
+- [Existing geometry drills](pedagogy/deep_grade7_grade8_geometry_r25.json): 60 existing question IDs enriched, 30 per grade, covering trapezoids, triangle angles, Pythagoras, length scaling and annuli.
+- Method registry expanded from 35 to 47. The increment adds 137 deep records, 304 worked steps and 66 schematic SVGs, with KK/RU/EN explanations and localized diagram text alternatives. 110 records enrich existing questions; 27 are new canonical questions.
+
+| Grade | Canonical math items | Deep sidecars | Remaining |
+|---|---:|---:|---:|
+| 1 | 23 | 13 | 10 |
+| 2 | 33 | 13 | 20 |
+| 3 | 22 | 8 | 14 |
+| 4 | 42 | 8 | 34 |
+| 5 | 71 | 23 | 48 |
+| 6 | 103 | 103 | 0 |
+| 7 | 112 | 33 | 79 |
+| 8 | 122 | 33 | 89 |
+| 9 | 104 | 104 | 0 |
+| 10 | 67 | 13 | 54 |
+| 11 | 72 | 23 | 49 |
+| Total | 771 | 374 | 397 |
+
+Totals reconciled from the previously audited baseline and current increment: 799 canonical questions, 771 school math, 374 deep records, 426 worked methods, 1263 steps. The 15 staged proof/construction items remain separate. Targeted audit of 77 new/modified records at `46864dc2e14cdaec840bc166b40b855f5fc6bf29` and 60 geometry records at `0fc676862140291a2c5c7a30eeb89eaccb7d33c5`: zero structural errors (source question snapshots, taxonomy grade eligibility, method links, localization presence, G−1 metadata and basic SVG structure). Numeric final keys of the 110 enriched existing drills matched independently computed family calculations during authoring. New items authored with hand-derived keys; no external independent qualification. No full-bank regression, semantic deduplication, rendered SVG inspection, curriculum alignment, native-language or learner-readability qualification. All material remains draft. Some new lessons have only two worked steps, and will need further pedagogical refinement when warranted. Grade 1 uses G−1=0 as a preschool-level editorial target, not an official grade. Remaining 397 existing math questions require deep explanations; coverage gaps in the taxonomy still require new varied questions. Simulator remains deferred.
