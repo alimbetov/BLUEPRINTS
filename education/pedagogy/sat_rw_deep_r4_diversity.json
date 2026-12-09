@@ -4,9 +4,9 @@
     {
       "question_id": "BP-SAT-RW-R4-001",
       "source_path": "education/bank/sat_rw_r4_diversity.json",
-      "source_revision": 1,
+      "source_revision": 2,
       "source_prompt": {
-        "en": "Although the two instruments measured different physical properties, their readings converged after the researchers corrected a calibration error. As used in the text, converged most nearly means:"
+        "en": "Although the two instruments initially gave different readings of the same physical property, their readings converged after the researchers corrected a calibration error. As used in the text, converged most nearly means:"
       },
       "source_answer": "Became more similar",
       "source_options": [
@@ -30,9 +30,9 @@
       },
       "analysis_steps": [
         {
-          "ru": "Сначала выделите although: несмотря на различие измеряемых свойств, показания изменились после исправления ошибки.",
-          "kk": "Алдымен although сөзін белгілеңіз: өлшенетін қасиеттер әртүрлі болса да, қате түзетілген соң көрсеткіштер өзгерді.",
-          "en": "Identify although: despite different measured properties, readings changed after correction."
+          "ru": "Сначала выделите although: два прибора первоначально дали разные показания одной и той же величины, но после исправления ошибки ситуация изменилась.",
+          "kk": "Алдымен although сөзін белгілеңіз: екі аспап бастапқыда бір шаманың әртүрлі көрсеткішін берді, бірақ қате түзетілген соң жағдай өзгерді.",
+          "en": "Identify although: the two instruments initially gave different readings of the same quantity, but the situation changed after correction."
         },
         {
           "ru": "Исправление ошибки калибровки связывается со сближением показаний, а не с исчезновением данных.",
@@ -104,7 +104,7 @@
         "en": "Justify the correct answer and explain why every other option fails."
       },
       "status": "draft",
-      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+      "source_ref": "cbbbc26047af8012723ff26d6eacb7aec9fc2c21"
     },
     {
       "question_id": "BP-SAT-RW-R4-002",
@@ -319,9 +319,9 @@
     {
       "question_id": "BP-SAT-RW-R4-004",
       "source_path": "education/bank/sat_rw_r4_diversity.json",
-      "source_revision": 1,
+      "source_revision": 2,
       "source_prompt": {
-        "en": "A historical record lists the number of books sold in three towns but does not report their populations. A scholar wants to compare how common book purchasing was among residents. Which additional information would be most useful?"
+        "en": "A historical record lists the number of books sold in three towns but does not report their populations. A scholar wants to compare book purchasing intensity, measured as books sold per resident. Which additional information would be most useful?"
       },
       "source_answer": "The populations of the three towns during the recorded period",
       "source_options": [
@@ -357,7 +357,7 @@
         {
           "ru": "Отметьте ограничение: книги на жителя — показатель интенсивности покупок, не доля уникальных покупателей.",
           "kk": "Шектеуді белгілеңіз: бір тұрғынға кітап саны сатып алу қарқыны, бірегей сатып алушылар үлесі емес.",
-          "en": "Note that books per resident measures purchasing intensity, not the share of unique buyers."
+          "en": "Books per resident measures purchasing intensity, not the share of unique buyers."
         }
       ],
       "option_reviews": [
@@ -419,7 +419,7 @@
         "en": "Justify the correct answer and explain why every other option fails."
       },
       "status": "draft",
-      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+      "source_ref": "cbbbc26047af8012723ff26d6eacb7aec9fc2c21"
     },
     {
       "question_id": "BP-SAT-RW-R4-005",
