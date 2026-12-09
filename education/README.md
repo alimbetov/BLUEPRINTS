@@ -6,11 +6,11 @@ Independent web-oriented education project. No Unreal Engine dependency.
 
 | Track | Scope | Seed | Target (planning only) |
 |---|---|---:|---:|
-| school_math | Kazakhstan grades 1–11 | 178 | 6275 (provisional matrix) |
+| school_math | Kazakhstan grades 1–11 | 744 | 6275 (provisional matrix) |
 | sat_math | Four College Board math domains | 8 | 1100 |
 | sat_rw | Four College Board reading/writing domains | 8 | 1100 |
 | general_english | CEFR A1–C2 | 12 | 2700 |
-| Total | | 206 | 11175 (provisional) |
+| Total | | 772 | 11175 (provisional) |
 
 School math grade placement and CEFR tags are provisional pending independent curriculum and language review. Grade is separate from difficulty and CEFR; English and SAT tasks are not assigned a fixed grade. First expansion prioritizes grades 6 and 9 and prerequisite gaps.
 
@@ -62,3 +62,12 @@ Prior work: https://github.com/alimbetov/SAT/tree/feat/kz-school-bilingual-pilot
 - [Additional level ladders](bank/math_r22_ladders.json): 30 tasks in six grade-topic ladders.
 
 Current 206 canonical draft IDs, including 178 school math, 8 SAT Math, 8 SAT R&W and 12 English. Prior inventory above is a historical snapshot. Math levels L1/L2/L3/L4/L5: 50/79/19/15/15. Occupied matrix cells: 91/1255; fourteen grade-topic pairs contain every level (not five tasks per cell). One pre-existing identical Pythagoras prompt across grades was revised, with revision=2. No independent semantic/linguistic verification or psychometric calibration; parameter variants are not independent assessment evidence. Simulator deferred. Staged 50 imports excluded.
+
+## R2.3–R2.5 expansion (current inventory)
+
+- [Algebra](bank/math_r23_algebra.json): 200 tasks / 20 parameterized families.
+- [Functions](bank/math_r24_functions.json): 150 tasks / 15 parameterized families.
+- [Geometry](bank/math_r25_geometry.json): 200 tasks / 20 parameterized families.
+- [Transfer tasks](bank/math_r25_transfer.json): 16 individually authored L4–L5 tasks.
+
+Audit of bank content at `e8e1421532aa5ff071b82843b816cee07f2da732`: 772 unique IDs, 744 school math, 8 SAT Math, 8 SAT R&W, 12 English. 566/566 new numeric answer keys matched recomputed family formulas or separately calculated transfer keys. This is not an independent semantic or linguistic review, nor a test that parsed every condition in all three languages. No structural or exact normalized English school-math prompt duplicates found. Editorial L1–L5: 150/229/159/148/58; grades 1–11: 20/30/19/39/68/103/109/119/104/64/69. Matrix 151/1255 occupied, 14 grade-topic pairs have all five levels. No new qualification or simulator implementation. The prior inventory paragraphs are historical snapshots. The next step to exceed 1,000 school math tasks needs at least 257 more items; prioritize missing topic-level cells, younger grades and distinct higher-order families, not merely parameter variation.
