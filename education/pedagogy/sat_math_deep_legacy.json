@@ -117,7 +117,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "6",
+        "8",
+        "10",
+        "14"
+      ],
+      "source_answer_index": 1
     },
     {
       "question_id": "BP-SAT-M-2",
@@ -247,7 +254,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "1/3",
+        "2",
+        "3",
+        "9"
+      ],
+      "source_answer_index": 2
     },
     {
       "question_id": "BP-SAT-M-3",
@@ -377,7 +391,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "4",
+        "7",
+        "11",
+        "23"
+      ],
+      "source_answer_index": 1
     },
     {
       "question_id": "BP-SAT-M-4",
@@ -599,7 +620,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "12",
+        "13",
+        "15",
+        "20"
+      ],
+      "source_answer_index": 2
     },
     {
       "question_id": "BP-SAT-M-6",
@@ -821,7 +849,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "6",
+        "12",
+        "18",
+        "36"
+      ],
+      "source_answer_index": 3
     },
     {
       "question_id": "BP-SAT-M-8",
@@ -951,7 +986,14 @@
           }
         }
       ],
-      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11",
+      "source_options": [
+        "5/12",
+        "5/13",
+        "12/13",
+        "13/5"
+      ],
+      "source_answer_index": 1
     }
   ]
 }
