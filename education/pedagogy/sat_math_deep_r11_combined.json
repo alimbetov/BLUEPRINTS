@@ -1,0 +1,522 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R11-001",
+      "source_path": "education/bank/sat_math_r11_combined.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Магазин A продаёт тетради по 5 долларов со скидкой 20% на каждую и платой за доставку 12 долларов. Магазин B продаёт их по 5 долларов без доставки. Какое наименьшее целое число тетрадей делает заказ A строго дешевле B?",
+        "kk": "A дүкені дәптерлерді 5 доллардан, әрқайсысына 20% жеңілдікпен және 12 доллар жеткізу ақысымен сатады. B дүкенінде дәптер 5 доллар, жеткізу ақысы жоқ. A тапсырысы B-дан қатаң арзан болуы үшін ең аз бүтін дәптер саны қанша?",
+        "en": "Store A charges $5 per notebook with a 20% discount on each notebook and a $12 delivery fee. Store B charges $5 per notebook with no delivery fee. What is the least integer number of notebooks for which A costs strictly less than B?"
+      },
+      "source_answer": "13",
+      "track": "sat_math",
+      "sat_skill_id": "linear_inequalities",
+      "prerequisite_school_skills": [
+        "linear_inequalities",
+        "percentages",
+        "word_problems"
+      ],
+      "instruction": {
+        "ru": "Разделите задачу на части. Обоснуйте переход между методами.",
+        "kk": "Есепті бөліктерге бөліңіз. Әдістер арасындағы ауысуды негіздеңіз.",
+        "en": "Break the problem into parts and justify switching methods."
+      },
+      "concept": {
+        "ru": "Сначала учтём процентную скидку, затем составим неравенство двух линейных моделей. Строгое неравенство исключает точку равенства.",
+        "kk": "Алдымен пайыздық жеңілдікті ескеріп, екі сызықтық модельдің теңсіздігін құрамыз. Қатаң теңсіздік теңдік нүктесін қамтымайды.",
+        "en": "Apply the percent discount first, then compare two linear cost models. A strict inequality excludes the break-even point."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём цену одной тетради в A после скидки.",
+            "kk": "A дүкеніндегі бір дәптердің жеңілдіктен кейінгі бағасын табамыз.",
+            "en": "Find A's discounted unit price."
+          },
+          "why": {
+            "ru": "Скидка уменьшает первоначальную цену до 80% от неё.",
+            "kk": "Жеңілдік бастапқы бағаның 80%-ын қалдырады.",
+            "en": "The discount leaves 80% of the original price."
+          },
+          "result": {
+            "ru": "5×(1−0.2)=4",
+            "kk": "5×(1−0.2)=4",
+            "en": "5×(1−0.2)=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Обозначим число тетрадей n и запишем обе стоимости.",
+            "kk": "Дәптер санын n деп белгілеп, екі құнды жазамыз.",
+            "en": "Let n be the number of notebooks and write both costs."
+          },
+          "why": {
+            "ru": "Доставка — фиксированная плата, её не умножаем на количество.",
+            "kk": "Жеткізу — тұрақты төлем, оны санға көбейтпейміз.",
+            "en": "Delivery is a fixed fee, not a per-item fee."
+          },
+          "result": {
+            "ru": "A=4n+12; B=5n",
+            "kk": "A=4n+12; B=5n",
+            "en": "A=4n+12; B=5n"
+          }
+        },
+        {
+          "action": {
+            "ru": "Потребуем, чтобы A был строго дешевле.",
+            "kk": "A қатаң арзан болсын деген шарт қоямыз.",
+            "en": "Require A to be strictly cheaper."
+          },
+          "why": {
+            "ru": "Вычитание 4n из обеих частей сохраняет направление неравенства.",
+            "kk": "Екі жақтан 4n-ді азайту теңсіздік бағытын сақтайды.",
+            "en": "Subtracting 4n from both sides preserves the inequality direction."
+          },
+          "result": {
+            "ru": "4n+12<5n; 12<n",
+            "kk": "4n+12<5n; 12<n",
+            "en": "4n+12<5n; 12<n"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем минимальное допустимое целое число.",
+            "kk": "Ең кіші жарамды бүтін санды таңдаймыз.",
+            "en": "Select the least admissible integer."
+          },
+          "why": {
+            "ru": "При 12 стоимости равны; следующее целое число 13 удовлетворяет строгому условию.",
+            "kk": "12 кезінде құндар тең; келесі 13 бүтін саны қатаң шартты қанағаттандырады.",
+            "en": "At 12 the costs are equal; the next integer, 13, satisfies the strict condition."
+          },
+          "result": {
+            "ru": "n=13",
+            "kk": "n=13",
+            "en": "n=13"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: A(12)=B(12)=60; A(13)=64<65=B(13)",
+        "kk": "Тексеру: A(12)=B(12)=60; A(13)=64<65=B(13)",
+        "en": "Check: A(12)=B(12)=60; A(13)=64<65=B(13)"
+      },
+      "common_error": {
+        "ru": "Не включайте точку равенства и не применяйте скидку к доставке.",
+        "kk": "Теңдік нүктесін қоспаңыз және жеткізуге жеңілдік қолданбаңыз.",
+        "en": "Do not include break-even or apply the discount to delivery."
+      },
+      "correction": {
+        "ru": "Сначала учтём процентную скидку, затем составим неравенство двух линейных моделей. Строгое неравенство исключает точку равенства.",
+        "kk": "Алдымен пайыздық жеңілдікті ескеріп, екі сызықтық модельдің теңсіздігін құрамыз. Қатаң теңсіздік теңдік нүктесін қамтымайды.",
+        "en": "Apply the percent discount first, then compare two linear cost models. A strict inequality excludes the break-even point."
+      },
+      "hint": {
+        "ru": "Найдём цену одной тетради в A после скидки.",
+        "kk": "A дүкеніндегі бір дәптердің жеңілдіктен кейінгі бағасын табамыз.",
+        "en": "Find A's discounted unit price."
+      },
+      "self_explanation": {
+        "ru": "Назовите оба метода и объясните, зачем нужен каждый.",
+        "kk": "Екі әдісті атап, әрқайсысы не үшін қажет екенін түсіндіріңіз.",
+        "en": "Name the two methods and explain why each is needed."
+      },
+      "status": "draft",
+      "source_ref": "07052be9cab8c6b1ad6afda39c473f034c37c07f"
+    },
+    {
+      "question_id": "BP-SAT-M-R11-002",
+      "source_path": "education/bank/sat_math_r11_combined.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямоугольник имеет периметр 34 и площадь 60. Найдите его большую сторону.",
+        "kk": "Тіктөртбұрыштың периметрі 34, ауданы 60. Үлкен қабырғасын табыңыз.",
+        "en": "A rectangle has perimeter 34 and area 60. Find its longer side."
+      },
+      "source_answer": "12",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "area",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Разделите задачу на части. Обоснуйте переход между методами.",
+        "kk": "Есепті бөліктерге бөліңіз. Әдістер арасындағы ауысуды негіздеңіз.",
+        "en": "Break the problem into parts and justify switching methods."
+      },
+      "concept": {
+        "ru": "Периметр даёт сумму сторон, площадь — их произведение. Это позволяет выразить одну сторону через другую и получить квадратное уравнение.",
+        "kk": "Периметр қабырғалар қосындысын, аудан олардың көбейтіндісін береді. Бір қабырғаны екіншісі арқылы өрнектеп, квадрат теңдеу аламыз.",
+        "en": "Perimeter determines the sum of the sides, and area their product. Express one side through the other to obtain a quadratic."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим стороны x и y.",
+            "kk": "Қабырғаларды x және y деп белгілейміз.",
+            "en": "Let the sides be x and y."
+          },
+          "why": {
+            "ru": "Периметр включает по две стороны каждого размера.",
+            "kk": "Периметр әр өлшемнің екі қабырғасын қамтиды.",
+            "en": "The perimeter contains two of each side."
+          },
+          "result": {
+            "ru": "2x+2y=34; x+y=17",
+            "kk": "2x+2y=34; x+y=17",
+            "en": "2x+2y=34; x+y=17"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выразим y через x и подставим в формулу площади.",
+            "kk": "y-ті x арқылы өрнектеп, аудан формуласына қоямыз.",
+            "en": "Express y in terms of x and substitute into the area formula."
+          },
+          "why": {
+            "ru": "Так вместо двух неизвестных останется одна.",
+            "kk": "Осылай екі белгісіздің орнына біреуі қалады.",
+            "en": "This leaves one unknown instead of two."
+          },
+          "result": {
+            "ru": "y=17−x; x(17−x)=60",
+            "kk": "y=17−x; x(17−x)=60",
+            "en": "y=17−x; x(17−x)=60"
+          }
+        },
+        {
+          "action": {
+            "ru": "Приведём уравнение к стандартному виду.",
+            "kk": "Теңдеуді стандарт түрге келтіреміз.",
+            "en": "Rearrange to standard form."
+          },
+          "why": {
+            "ru": "Раскроем скобки и перенесём все члены в одну сторону.",
+            "kk": "Жақшаны ашып, барлық мүшені бір жаққа өткіземіз.",
+            "en": "Expand and collect all terms on one side."
+          },
+          "result": {
+            "ru": "x²−17x+60=0",
+            "kk": "x²−17x+60=0",
+            "en": "x²−17x+60=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разложим на множители.",
+            "kk": "Көбейткіштерге жіктейміз.",
+            "en": "Factor the quadratic."
+          },
+          "why": {
+            "ru": "Числа 5 и 12 имеют сумму 17 и произведение 60.",
+            "kk": "5 пен 12 сандарының қосындысы 17, көбейтіндісі 60.",
+            "en": "The numbers 5 and 12 sum to 17 and multiply to 60."
+          },
+          "result": {
+            "ru": "(x−5)(x−12)=0",
+            "kk": "(x−5)(x−12)=0",
+            "en": "(x−5)(x−12)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем большую сторону и проверим размеры.",
+            "kk": "Үлкен қабырғаны таңдап, өлшемдерді тексереміз.",
+            "en": "Choose the longer side and check the dimensions."
+          },
+          "why": {
+            "ru": "Оба корня положительны и описывают одну и ту же пару сторон прямоугольника.",
+            "kk": "Екі түбір де оң және тіктөртбұрыш қабырғаларының бір жұбын сипаттайды.",
+            "en": "Both roots are positive and describe the same pair of rectangle sides."
+          },
+          "result": {
+            "ru": "x=5; x=12; max=12",
+            "kk": "x=5; x=12; max=12",
+            "en": "x=5; x=12; max=12"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2(5+12)=34; 5×12=60",
+        "kk": "Тексеру: 2(5+12)=34; 5×12=60",
+        "en": "Check: 2(5+12)=34; 5×12=60"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 17: это сумма двух соседних сторон.",
+        "kk": "17 деп жауап бермеңіз: бұл екі көршілес қабырғаның қосындысы.",
+        "en": "Do not answer 17; it is the sum of adjacent sides."
+      },
+      "correction": {
+        "ru": "Периметр даёт сумму сторон, площадь — их произведение. Это позволяет выразить одну сторону через другую и получить квадратное уравнение.",
+        "kk": "Периметр қабырғалар қосындысын, аудан олардың көбейтіндісін береді. Бір қабырғаны екіншісі арқылы өрнектеп, квадрат теңдеу аламыз.",
+        "en": "Perimeter determines the sum of the sides, and area their product. Express one side through the other to obtain a quadratic."
+      },
+      "hint": {
+        "ru": "Обозначим стороны x и y.",
+        "kk": "Қабырғаларды x және y деп белгілейміз.",
+        "en": "Let the sides be x and y."
+      },
+      "self_explanation": {
+        "ru": "Назовите оба метода и объясните, зачем нужен каждый.",
+        "kk": "Екі әдісті атап, әрқайсысы не үшін қажет екенін түсіндіріңіз.",
+        "en": "Name the two methods and explain why each is needed."
+      },
+      "status": "draft",
+      "source_ref": "07052be9cab8c6b1ad6afda39c473f034c37c07f"
+    },
+    {
+      "question_id": "BP-SAT-M-R11-003",
+      "source_path": "education/bank/sat_math_r11_combined.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Лестница длиной 15 опирается на вертикальную стену, её основание находится в 9 единицах от стены. Вторая лестница образует с землёй тот же острый угол, а её основание находится в 15 единицах от стены. На какой высоте находится верх второй лестницы?",
+        "kk": "Ұзындығы 15 баспалдақ тік қабырғаға сүйенеді, табаны қабырғадан 9 бірлік қашық. Екінші баспалдақ жермен сондай сүйір бұрыш жасайды, табаны қабырғадан 15 бірлік қашық. Екінші баспалдақтың жоғарғы ұшы қандай биіктікте?",
+        "en": "A ladder of length 15 rests against a vertical wall with its foot 9 units from the wall. A second ladder makes the same acute angle with the ground, with its foot 15 units from the wall. How high is the top of the second ladder?"
+      },
+      "source_answer": "20",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "pythagoras",
+        "similarity",
+        "proportion"
+      ],
+      "instruction": {
+        "ru": "Разделите задачу на части. Обоснуйте переход между методами.",
+        "kk": "Есепті бөліктерге бөліңіз. Әдістер арасындағы ауысуды негіздеңіз.",
+        "en": "Break the problem into parts and justify switching methods."
+      },
+      "concept": {
+        "ru": "Первый прямоугольный треугольник решаем по теореме Пифагора. Второй подобен первому по двум углам, поэтому соответствующие катеты пропорциональны.",
+        "kk": "Бірінші тікбұрышты үшбұрышты Пифагор теоремасымен шешеміз. Екіншісі екі бұрыш бойынша ұқсас, сондықтан сәйкес катеттер пропорционал.",
+        "en": "Use Pythagoras on the first triangle. The second is similar by two angles, so corresponding legs are proportional."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём высоту первой лестницы h.",
+            "kk": "Бірінші баспалдақтың h биіктігін табамыз.",
+            "en": "Find the first height h."
+          },
+          "why": {
+            "ru": "Лестница — гипотенуза, стена и земля образуют прямой угол.",
+            "kk": "Баспалдақ — гипотенуза, қабырға мен жер тік бұрыш құрайды.",
+            "en": "The ladder is the hypotenuse; the wall and ground are perpendicular."
+          },
+          "result": {
+            "ru": "h²+9²=15²; h²=144; h=12",
+            "kk": "h²+9²=15²; h²=144; h=12",
+            "en": "h²+9²=15²; h²=144; h=12"
+          }
+        },
+        {
+          "action": {
+            "ru": "Обоснуем подобие треугольников.",
+            "kk": "Үшбұрыштардың ұқсастығын негіздейміз.",
+            "en": "Justify triangle similarity."
+          },
+          "why": {
+            "ru": "У обоих есть прямой угол и одинаковый острый угол с землёй.",
+            "kk": "Екеуінде тік бұрыш және жермен бірдей сүйір бұрыш бар.",
+            "en": "Both have a right angle and the same acute ground angle."
+          },
+          "result": {
+            "ru": "AA",
+            "kk": "AA",
+            "en": "AA"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём коэффициент изменения основания.",
+            "kk": "Табанның өзгеру коэффициентін табамыз.",
+            "en": "Find the horizontal scale factor."
+          },
+          "why": {
+            "ru": "Соответствующая горизонтальная длина увеличилась с 9 до 15.",
+            "kk": "Сәйкес көлденең ұзындық 9-дан 15-ке артты.",
+            "en": "The corresponding horizontal length increased from 9 to 15."
+          },
+          "result": {
+            "ru": "k=15/9=5/3",
+            "kk": "k=15/9=5/3",
+            "en": "k=15/9=5/3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим исходную высоту на масштаб.",
+            "kk": "Бастапқы биіктікті масштабқа көбейтеміз.",
+            "en": "Multiply the first height by the scale."
+          },
+          "why": {
+            "ru": "Все соответствующие линейные размеры подобных фигур изменяются одинаково.",
+            "kk": "Ұқсас фигуралардың барлық сәйкес сызықтық өлшемдері бірдей өзгереді.",
+            "en": "All corresponding linear dimensions of similar figures scale equally."
+          },
+          "result": {
+            "ru": "H=12×5/3=20",
+            "kk": "H=12×5/3=20",
+            "en": "H=12×5/3=20"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 12/9=20/15=4/3; 15²+20²=25²",
+        "kk": "Тексеру: 12/9=20/15=4/3; 15²+20²=25²",
+        "en": "Check: 12/9=20/15=4/3; 15²+20²=25²"
+      },
+      "common_error": {
+        "ru": "Не применяйте коэффициент масштаба к площади: спрашивают длину.",
+        "kk": "Масштаб коэффициентін ауданға қолданбаңыз: ұзындық сұралған.",
+        "en": "Do not use an area scale factor; the requested quantity is a length."
+      },
+      "correction": {
+        "ru": "Первый прямоугольный треугольник решаем по теореме Пифагора. Второй подобен первому по двум углам, поэтому соответствующие катеты пропорциональны.",
+        "kk": "Бірінші тікбұрышты үшбұрышты Пифагор теоремасымен шешеміз. Екіншісі екі бұрыш бойынша ұқсас, сондықтан сәйкес катеттер пропорционал.",
+        "en": "Use Pythagoras on the first triangle. The second is similar by two angles, so corresponding legs are proportional."
+      },
+      "hint": {
+        "ru": "Найдём высоту первой лестницы h.",
+        "kk": "Бірінші баспалдақтың h биіктігін табамыз.",
+        "en": "Find the first height h."
+      },
+      "self_explanation": {
+        "ru": "Назовите оба метода и объясните, зачем нужен каждый.",
+        "kk": "Екі әдісті атап, әрқайсысы не үшін қажет екенін түсіндіріңіз.",
+        "en": "Name the two methods and explain why each is needed."
+      },
+      "status": "draft",
+      "source_ref": "07052be9cab8c6b1ad6afda39c473f034c37c07f"
+    },
+    {
+      "question_id": "BP-SAT-M-R11-004",
+      "source_path": "education/bank/sat_math_r11_combined.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В группе из 100 учеников 60 изучают биологию, 45 химию и 25 оба предмета. Случайно выбран ученик, изучающий хотя бы один из этих предметов. Какова вероятность того, что он изучает ровно один предмет?",
+        "kk": "100 оқушының 60-ы биологияны, 45-і химияны, 25-і екі пәнді де оқиды. Осы пәндердің кемінде бірін оқитын оқушы кездейсоқ таңдалды. Оның дәл бір пәнді оқу ықтималдығы қандай?",
+        "en": "Of 100 students, 60 study biology, 45 chemistry, and 25 both. A student who studies at least one of these subjects is selected at random. What is the probability that the student studies exactly one?"
+      },
+      "source_answer": "11/16",
+      "track": "sat_math",
+      "sat_skill_id": "probability",
+      "prerequisite_school_skills": [
+        "probability",
+        "fractions",
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Разделите задачу на части. Обоснуйте переход между методами.",
+        "kk": "Есепті бөліктерге бөліңіз. Әдістер арасындағы ауысуды негіздеңіз.",
+        "en": "Break the problem into parts and justify switching methods."
+      },
+      "concept": {
+        "ru": "При объединении множеств общие элементы считаются один раз. Условная вероятность использует размер ограниченной группы в знаменателе.",
+        "kk": "Жиындарды біріктіргенде ортақ элементтер бір рет саналады. Шартты ықтималдықта бөлім — шектелген топтың көлемі.",
+        "en": "A union counts shared members only once. Conditional probability uses the restricted group as its denominator."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём количество изучающих только биологию.",
+            "kk": "Тек биология оқитындар санын табамыз.",
+            "en": "Count biology-only students."
+          },
+          "why": {
+            "ru": "Из всех изучающих биологию исключим тех, кто изучает оба предмета.",
+            "kk": "Биология оқитындардың ішінен екі пәнді де оқитындарды алып тастаймыз.",
+            "en": "Subtract the overlap from all biology students."
+          },
+          "result": {
+            "ru": "60−25=35",
+            "kk": "60−25=35",
+            "en": "60−25=35"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём количество изучающих только химию.",
+            "kk": "Тек химия оқитындар санын табамыз.",
+            "en": "Count chemistry-only students."
+          },
+          "why": {
+            "ru": "По той же причине исключим общую группу.",
+            "kk": "Сол себеппен ортақ топты алып тастаймыз.",
+            "en": "Exclude the overlap for the same reason."
+          },
+          "result": {
+            "ru": "45−25=20",
+            "kk": "45−25=20",
+            "en": "45−25=20"
+          }
+        },
+        {
+          "action": {
+            "ru": "Определим число изучающих хотя бы один предмет.",
+            "kk": "Кемінде бір пәнді оқитындар санын анықтаймыз.",
+            "en": "Count students studying at least one subject."
+          },
+          "why": {
+            "ru": "Сложим три непересекающиеся группы: только биология, только химия и оба предмета.",
+            "kk": "Қиылыспайтын үш топты қосамыз: тек биология, тек химия және екі пән де.",
+            "en": "Add three disjoint groups: biology only, chemistry only, and both."
+          },
+          "result": {
+            "ru": "35+20+25=80",
+            "kk": "35+20+25=80",
+            "en": "35+20+25=80"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём число благоприятных исходов и вероятность.",
+            "kk": "Қолайлы нәтижелер санын және ықтималдықты табамыз.",
+            "en": "Find the favourable count and probability."
+          },
+          "why": {
+            "ru": "Ровно один предмет изучают 55 человек, а выбор делается только среди 80.",
+            "kk": "Дәл бір пәнді 55 адам оқиды, таңдау тек 80 адамның арасынан жасалады.",
+            "en": "Exactly one subject is studied by 55 students, and selection is restricted to 80."
+          },
+          "result": {
+            "ru": "(35+20)/80=55/80=11/16",
+            "kk": "(35+20)/80=55/80=11/16",
+            "en": "(35+20)/80=55/80=11/16"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 55+25=80; 80+20=100; 11/16+5/16=1",
+        "kk": "Тексеру: 55+25=80; 80+20=100; 11/16+5/16=1",
+        "en": "Check: 55+25=80; 80+20=100; 11/16+5/16=1"
+      },
+      "common_error": {
+        "ru": "Не используйте 100 в знаменателе: условие уже ограничило группу до 80.",
+        "kk": "Бөлімде 100 қолданбаңыз: шарт топты 80-ге дейін шектеді.",
+        "en": "Do not use 100 as denominator; the condition restricts the group to 80."
+      },
+      "correction": {
+        "ru": "При объединении множеств общие элементы считаются один раз. Условная вероятность использует размер ограниченной группы в знаменателе.",
+        "kk": "Жиындарды біріктіргенде ортақ элементтер бір рет саналады. Шартты ықтималдықта бөлім — шектелген топтың көлемі.",
+        "en": "A union counts shared members only once. Conditional probability uses the restricted group as its denominator."
+      },
+      "hint": {
+        "ru": "Найдём количество изучающих только биологию.",
+        "kk": "Тек биология оқитындар санын табамыз.",
+        "en": "Count biology-only students."
+      },
+      "self_explanation": {
+        "ru": "Назовите оба метода и объясните, зачем нужен каждый.",
+        "kk": "Екі әдісті атап, әрқайсысы не үшін қажет екенін түсіндіріңіз.",
+        "en": "Name the two methods and explain why each is needed."
+      },
+      "status": "draft",
+      "source_ref": "07052be9cab8c6b1ad6afda39c473f034c37c07f"
+    }
+  ]
+}
