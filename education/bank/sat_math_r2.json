@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R2-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_systems",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_systems-R2-1",
+      "prompt": {
+        "ru": "При каком k система 3x+2y=12 и 6x+ky=30 не имеет решений?",
+        "kk": "Қандай k кезінде 3x+2y=12 және 6x+ky=30 жүйесінің шешімі жоқ?",
+        "en": "For what value of k does the system 3x+2y=12 and 6x+ky=30 have no solution?"
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Два линейных уравнения могут задавать пересекающиеся, совпадающие или параллельные прямые. Несовпадающие параллельные прямые не имеют общей точки. Умножим первое уравнение на 2. Это равносильное уравнение: обе части умножены на ненулевое число, множество решений сохраняется. 6x+4y=24 Вычтем новое первое уравнение из второго. Члены 6x сокращаются. Теперь видно, при каком параметре возникает противоречие. (k−4)y=6 Потребуем нулевой коэффициент при y. Если k≠4, можно найти y=6/(k−4), затем x. Если k=4, получается невозможное равенство 0=6. k−4=0; k=4 Проверим обе прямые при найденном k. После деления второго уравнения на 2 левые части совпадают, а правые различны. Это доказывает отсутствие общего решения. 3x+2y=12; 3x+2y=15",
+        "kk": "Екі сызықтық теңдеу қиылысатын, беттесетін не параллель түзулерді бере алады. Беттеспейтін параллель түзулердің ортақ нүктесі жоқ. Бірінші теңдеуді 2-ге көбейтеміз. Бұл мәндес теңдеу: екі жағы нөлден өзге санға көбейтілді, шешімдер жиыны сақталады. 6x+4y=24 Жаңа бірінші теңдеуді екіншісінен азайтамыз. 6x мүшелері қысқарады. Енді қай параметрде қайшылық шығатыны көрінеді. (k−4)y=6 y коэффициентін нөлге теңестіреміз. k≠4 болса, y=6/(k−4), кейін x табылады. k=4 болса, 0=6 мүмкін емес теңдігі шығады. k−4=0; k=4 Табылған k кезінде екі түзуді тексереміз. Екінші теңдеуді 2-ге бөлгенде сол жақтар бірдей, оң жақтар әртүрлі. Бұл ортақ шешімнің жоқтығын дәлелдейді. 3x+2y=12; 3x+2y=15",
+        "en": "Two linear equations may represent intersecting, identical, or parallel lines. Distinct parallel lines have no common point. Multiply the first equation by 2. This is equivalent because multiplying both sides by a nonzero number preserves solutions. 6x+4y=24 Subtract the scaled first equation from the second. The 6x terms cancel, revealing when a contradiction occurs. (k−4)y=6 Require the coefficient of y to be zero. If k≠4, y=6/(k−4) exists and x follows. If k=4, the equation becomes the contradiction 0=6. k−4=0; k=4 Check the two lines at the resulting k. Dividing the second equation by 2 gives identical left sides but different right sides, proving inconsistency. 3x+2y=12; 3x+2y=15"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R2-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_functions",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-nonlinear_functions-R2-2",
+      "prompt": {
+        "ru": "В начале наблюдения число бактерий равно 500. Оно удваивается каждые 3 часа. Через сколько часов число впервые достигнет 4000 согласно модели?",
+        "kk": "Бақылау басында бактерия саны 500. Ол әр 3 сағат сайын екі еселенеді. Модель бойынша саны алғаш 4000-ға неше сағатта жетеді?",
+        "en": "A bacterial population starts at 500 and doubles every 3 hours. According to the model, after how many hours does it first reach 4,000?"
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Экспоненциальный рост означает умножение на один и тот же множитель за одинаковые промежутки времени, а не прибавление одинакового числа. Найдём множитель общего роста. Делим конечное число на начальное, чтобы узнать, во сколько раз оно изменилось. 4000/500=8 Представим 8 как степень двойки. Каждое удвоение умножает число на 2, поэтому три удвоения дают множитель 8. 8=2³ Переведём число удвоений в часы. Одно удвоение длится три часа, значит три удвоения занимают девять часов. 3×3=9 Проверим модель N(t)=500·2^(t/3). При t=9 показатель равен 3. Модель строго возрастает, поэтому более раннее время не подходит. N(9)=500×8=4000",
+        "kk": "Экспоненциалдық өсу тең уақыт аралығында бірдей санды қосу емес, бірдей көбейткішке көбейтуді білдіреді. Жалпы өсу көбейткішін табамыз. Соңғы санды бастапқыға бөліп, неше есе өзгергенін табамыз. 4000/500=8 8-ді екінің дәрежесі түрінде жазамыз. Әр екі еселену санды 2-ге көбейтеді, сондықтан үш екі еселену 8 көбейткішін береді. 8=2³ Екі еселену санын сағатқа айналдырамыз. Бір екі еселену үш сағат, демек үшеуі тоғыз сағат алады. 3×3=9 N(t)=500·2^(t/3) моделін тексереміз. t=9 кезінде көрсеткіш 3. Модель қатаң өседі, сондықтан ертерек уақыт сәйкес келмейді. N(9)=500×8=4000",
+        "en": "Exponential growth multiplies by a constant factor over equal time intervals rather than adding a fixed amount. Find the overall growth factor. Divide final amount by initial amount to find the factor. 4000/500=8 Express 8 as a power of 2. Each doubling multiplies by 2, so three doublings give a factor of 8. 8=2³ Convert the doubling count to hours. Each doubling takes three hours, so three take nine. 3×3=9 Check the model N(t)=500·2^(t/3). At t=9 the exponent is 3. The model is strictly increasing, so no earlier time works. N(9)=500×8=4000"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R2-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-equivalent_expressions-R2-3",
+      "prompt": {
+        "ru": "При x≠3 выражение (x²−9)/(x−3) равно x+c. Найдите c.",
+        "kk": "x≠3 кезінде (x²−9)/(x−3) өрнегі x+c-ға тең. c-ны табыңыз.",
+        "en": "For x≠3, (x²−9)/(x−3) equals x+c. What is c?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Сокращать можно общий ненулевой множитель, но не отдельные слагаемые. Исходная область определения сохраняется. Разложим числитель по формуле разности квадратов. Поскольку 9=3², применяем a²−b²=(a−b)(a+b). x²−9=(x−3)(x+3) Сократим общий множитель x−3. Это допустимо только при x≠3, как указано в условии. (x−3)(x+3)/(x−3)=x+3 Сравним с требуемой формой x+c. Коэффициент при x уже равен 1, постоянное слагаемое равно 3. c=3 Проверим на допустимом значении x=5. Одна подстановка проверяет вычисление, но тождественность доказана разложением выше. (25−9)/(5−3)=8=5+3",
+        "kk": "Ортақ нөлден өзге көбейткішті қысқартуға болады, жеке қосылғыштарды емес. Бастапқы анықталу облысы сақталады. Алымды квадраттар айырмасы формуласы бойынша жіктейміз. 9=3² болғандықтан a²−b²=(a−b)(a+b) қолданамыз. x²−9=(x−3)(x+3) Ортақ x−3 көбейткішін қысқартамыз. Бұл шартта көрсетілген x≠3 кезінде ғана рұқсат. (x−3)(x+3)/(x−3)=x+3 x+c қажетті түрімен салыстырамыз. x коэффициенті 1, тұрақты қосылғыш 3. c=3 Жарамды x=5 мәнінде тексереміз. Бір қою есептеуді тексереді, ал тепе-теңдік жоғарыдағы жіктеумен дәлелденді. (25−9)/(5−3)=8=5+3",
+        "en": "Cancel a common nonzero factor, not individual terms. Preserve the original domain. Factor the numerator using difference of squares. Since 9=3², use a²−b²=(a−b)(a+b). x²−9=(x−3)(x+3) Cancel the common factor x−3. This is valid only for x≠3, as specified. (x−3)(x+3)/(x−3)=x+3 Compare with the requested form x+c. The x coefficient is already 1, and the constant term is 3. c=3 Check at permitted value x=5. One substitution checks arithmetic; the factorization establishes the identity. (25−9)/(5−3)=8=5+3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R2-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-M-nonlinear_one-R2-4",
+      "prompt": {
+        "ru": "Решите 1/(x−1)+1/(x+1)=3/4. Найдите положительный корень.",
+        "kk": "1/(x−1)+1/(x+1)=3/4 теңдеуін шешіңіз. Оң түбірді табыңыз.",
+        "en": "Solve 1/(x−1)+1/(x+1)=3/4. What is the positive solution?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "У рационального уравнения знаменатели не могут быть нулевыми. Умножение на общий знаменатель допустимо только в области определения. Запишем ограничения до любых преобразований. Знаменатели x−1 и x+1 должны быть ненулевыми. x≠1; x≠−1 Приведём дроби к общему знаменателю. Домножаем первый числитель на x+1, второй на x−1; сумма числителей равна 2x. 2x/(x²−1)=3/4 Умножим на 4(x²−1) и соберём все члены слева. Этот множитель ненулевой в допустимой области, поэтому равносильность сохраняется. 8x=3(x²−1); 3x²−8x−3=0 Разложим квадратный многочлен на множители. При раскрытии (3x+1)(x−3) получаем 3x²−9x+x−3, то есть исходный многочлен. (3x+1)(x−3)=0 Найдём корни, исключим недопустимые и выберем положительный. Оба корня допустимы, но только 3 положителен. Проверяем в исходном уравнении. x=3; x=−1/3; 1/2+1/4=3/4",
+        "kk": "Рационал теңдеудің бөлімдері нөл бола алмайды. Ортақ бөлімге көбейту анықталу облысында ғана рұқсат. Кез келген түрлендіруден бұрын шектеулерді жазамыз. x−1 және x+1 бөлімдері нөл болмауы тиіс. x≠1; x≠−1 Бөлшектерді ортақ бөлімге келтіреміз. Бірінші алымды x+1-ге, екіншісін x−1-ге көбейтеміз; алымдар қосындысы 2x. 2x/(x²−1)=3/4 4(x²−1)-ге көбейтіп, барлық мүшені сол жаққа жинаймыз. Бұл көбейткіш жарамды облыста нөл емес, сондықтан мәндестік сақталады. 8x=3(x²−1); 3x²−8x−3=0 Квадрат көпмүшені көбейткіштерге жіктейміз. (3x+1)(x−3) ашылса 3x²−9x+x−3, яғни бастапқы көпмүше шығады. (3x+1)(x−3)=0 Түбірлерді тауып, жарамсыздарын алып тастап, оңын таңдаймыз. Екі түбір де жарамды, бірақ тек 3 оң. Бастапқы теңдеуде тексереміз. x=3; x=−1/3; 1/2+1/4=3/4",
+        "en": "A rational equation cannot have zero denominators. Multiplying by a common denominator is valid only on its domain. Record restrictions before manipulating. Both denominators must be nonzero. x≠1; x≠−1 Combine fractions over a common denominator. Multiply the first numerator by x+1 and the second by x−1; their sum is 2x. 2x/(x²−1)=3/4 Multiply by 4(x²−1) and collect terms. The multiplier is nonzero on the domain, preserving equivalence. 8x=3(x²−1); 3x²−8x−3=0 Factor the quadratic. Expanding (3x+1)(x−3) gives 3x²−9x+x−3, the original polynomial. (3x+1)(x−3)=0 Find the roots, reject forbidden values, and select the positive one. Both roots are in the domain, but only 3 is positive. Verify in the original equation. x=3; x=−1/3; 1/2+1/4=3/4"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R2-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "one_variable_data",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-one_variable_data-R2-5",
+      "prompt": {
+        "ru": "Набор данных состоит из 4, 6, 8, 10, 12. К каждому числу прибавляют 7. На сколько увеличивается размах?",
+        "kk": "Деректер жиыны 4, 6, 8, 10, 12 сандарынан тұрады. Әр санға 7 қосады. Құлаш қаншаға артады?",
+        "en": "The data set is 4, 6, 8, 10, 12. Each value is increased by 7. By how much does the range increase?"
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "Размах — максимальное значение минус минимальное. Одинаковый сдвиг всех значений изменяет их положение, но не расстояния между ними. Найдём исходные минимум и максимум. Размах использует только крайние значения упорядоченного набора. 12−4=8 Прибавим 7 к каждому числу. Минимум и максимум тоже возрастают на 7; порядок чисел сохраняется. 11,13,15,17,19 Найдём новый размах и разность размахов. Вычитаем старый размах из нового, так как спрашивается изменение. 19−11=8; 8−8=0 Обобщим результат для любого постоянного сдвига c. Одинаковые добавки взаимно сокращаются при вычитании. (max+c)−(min+c)=max−min",
+        "kk": "Құлаш — ең үлкен мән минус ең кіші мән. Барлық мәнді бірдей жылжыту олардың орнын өзгертеді, бірақ арақашықтықтарын өзгертпейді. Бастапқы минимум мен максимумды табамыз. Құлаш реттелген жиынның тек шеткі мәндерін пайдаланады. 12−4=8 Әр санға 7 қосамыз. Минимум мен максимум да 7-ге артады; сандар реті сақталады. 11,13,15,17,19 Жаңа құлашты және құлаштар айырмасын табамыз. Өзгеріс сұралғандықтан жаңа құлаштан ескісін азайтамыз. 19−11=8; 8−8=0 Кез келген тұрақты c жылжуы үшін нәтижені жалпылаймыз. Бірдей қосындылар азайтқанда қысқарады. (max+c)−(min+c)=max−min",
+        "en": "Range is maximum minus minimum. Translating every value shifts its location without changing distances. Find the original minimum and maximum. Range uses the two extreme values. 12−4=8 Add 7 to every value. Both extremes increase by 7; the order stays the same. 11,13,15,17,19 Find the new range and change in range. Subtract old range from new range because the question asks for the change. 19−11=8; 8−8=0 Generalize to any constant shift c. Equal shifts cancel in the difference. (max+c)−(min+c)=max−min"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R2-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "circles",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-circles-R2-6",
+      "prompt": {
+        "ru": "Круг имеет радиус 12. Центральный угол сектора равен 75°. Площадь сектора равна kπ. Найдите k.",
+        "kk": "Дөңгелектің радиусы 12. Сектордың центрлік бұрышы 75°. Сектор ауданы kπ-ге тең. k-ны табыңыз.",
+        "en": "A circle has radius 12. A sector has central angle 75°. Its area is kπ. Find k."
+      },
+      "answer": "30",
+      "explanation": {
+        "ru": "Сектор — часть круга между двумя радиусами и дугой. Доля площади сектора равна доле центрального угла от полного оборота 360°. Вычислим площадь всего круга. Радиус возводится в квадрат, потому что площадь измеряется в квадратных единицах. A=π×12²=144π Найдём долю полного оборота. Полный круг соответствует 360°, сектор — 75°. Сократим дробь на 15. 75/360=5/24 Умножим площадь круга на долю сектора. Сначала 144/24=6, затем умножаем на 5. π оставляем точным. 144π×5/24=30π Выделим коэффициент k и проверим долю. Сектор меньше четверти круга: 75°<90°, значит его площадь меньше 36π. Полученные 30π согласуются с этим. k=30; 30/144=5/24",
+        "kk": "Сектор — екі радиус пен доға арасындағы дөңгелек бөлігі. Сектор ауданының үлесі центрлік бұрыштың 360° толық айналымдағы үлесіне тең. Бүкіл дөңгелек ауданын есептейміз. Аудан шаршы бірлікпен өлшенетіндіктен радиус квадратталады. A=π×12²=144π Толық айналым үлесін табамыз. Толық дөңгелек 360°, сектор 75°-қа сәйкес. Бөлшекті 15-ке қысқартамыз. 75/360=5/24 Дөңгелек ауданын сектор үлесіне көбейтеміз. Алдымен 144/24=6, кейін 5-ке көбейтеміз. π-ді дәл қалдырамыз. 144π×5/24=30π k коэффициентін бөліп, үлесті тексереміз. Сектор дөңгелектің ширегінен кіші: 75°<90°, сондықтан ауданы 36π-ден аз. 30π осыған сәйкес. k=30; 30/144=5/24",
+        "en": "A sector is the part of a disk between two radii and an arc. Its area fraction equals its central-angle fraction of 360°. Compute the entire disk area. Square the radius because area is measured in square units. A=π×12²=144π Find the fraction of a full turn. A full turn is 360°, sector is 75°. Reduce by 15. 75/360=5/24 Multiply the disk area by the sector fraction. First divide 144 by 24, then multiply by 5. Keep π exact. 144π×5/24=30π Read coefficient k and check the fraction. The sector is less than a quarter of the disk, so area must be below 36π; 30π is consistent. k=30; 30/144=5/24"
+      },
+      "status": "draft"
+    }
+  ]
+}
