@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-ENG-A1-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "A1",
+      "skill": "grammar",
+      "difficulty": 1,
+      "format": "mcq",
+      "prompt": {
+        "en": "My sister ___ ten years old."
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer_index": 2,
+      "answer": "is",
+      "explanation": {
+        "ru": "С подлежащим в третьем лице единственного числа используется is.",
+        "kk": "Үшінші жақ жекеше бастауышпен is қолданылады.",
+        "en": "A third-person singular subject takes is."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-A1-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "A1",
+      "skill": "vocabulary",
+      "difficulty": 1,
+      "format": "mcq",
+      "prompt": {
+        "en": "Which word is the opposite of cold?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "hot",
+        "small",
+        "slow",
+        "dark"
+      ],
+      "answer_index": 0,
+      "answer": "hot",
+      "explanation": {
+        "ru": "Hot — противоположность cold.",
+        "kk": "Hot — cold сөзіне қарама-қарсы.",
+        "en": "Hot is the antonym of cold."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-A2-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "A2",
+      "skill": "past_simple",
+      "difficulty": 1,
+      "format": "mcq",
+      "prompt": {
+        "en": "Yesterday we ___ to the museum."
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "answer_index": 3,
+      "answer": "went",
+      "explanation": {
+        "ru": "Yesterday указывает на прошлое; went — прошедшая форма go.",
+        "kk": "Yesterday өткен уақытты білдіреді; went — go етістігінің өткен шақ формасы.",
+        "en": "Yesterday signals the past; went is the past form of go."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-A2-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "A2",
+      "skill": "reading",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "The library closes at six. It is five thirty now. How much time remains?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "15 minutes",
+        "30 minutes",
+        "45 minutes",
+        "60 minutes"
+      ],
+      "answer_index": 1,
+      "answer": "30 minutes",
+      "explanation": {
+        "ru": "От 5:30 до 6:00 — 30 минут.",
+        "kk": "5:30-дан 6:00-ге дейін 30 минут.",
+        "en": "From 5:30 to 6:00 is 30 minutes."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-B1-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "B1",
+      "skill": "conditional",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "If it rains tomorrow, we ___ indoors."
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "stayed",
+        "would stay",
+        "will stay",
+        "had stayed"
+      ],
+      "answer_index": 2,
+      "answer": "will stay",
+      "explanation": {
+        "ru": "First conditional: if + present simple, will + глагол.",
+        "kk": "First conditional: if + present simple, will + етістік.",
+        "en": "Use present simple in the if-clause and will in the result clause."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-B1-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "B1",
+      "skill": "reading",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "Mira planned to cycle to school, but the road was icy. She took the bus instead. Why did she take the bus?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "The bicycle was new.",
+        "The road was icy.",
+        "The school was closed.",
+        "She missed the bus."
+      ],
+      "answer_index": 1,
+      "answer": "The road was icy.",
+      "explanation": {
+        "ru": "Дорога была покрыта льдом.",
+        "kk": "Жол көктайғақ болды.",
+        "en": "The icy road explains the change of plan."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-B2-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "B2",
+      "skill": "modals",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "The lights are off and nobody answers. They ___ have left, but we cannot be sure."
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "must not",
+        "should",
+        "might",
+        "need"
+      ],
+      "answer_index": 2,
+      "answer": "might",
+      "explanation": {
+        "ru": "Might have left выражает возможность в прошлом.",
+        "kk": "Might have left өткен шақтағы мүмкіндікті білдіреді.",
+        "en": "Might have left expresses an uncertain past possibility."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-B2-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "B2",
+      "skill": "cohesion",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "The proposal was costly. ___, it would save money over several years."
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "For instance",
+        "Similarly",
+        "Therefore",
+        "Nevertheless"
+      ],
+      "answer_index": 3,
+      "answer": "Nevertheless",
+      "explanation": {
+        "ru": "Nevertheless противопоставляет начальные затраты будущей экономии.",
+        "kk": "Nevertheless бастапқы шығын мен болашақ үнемнің қарама-қайшылығын білдіреді.",
+        "en": "Nevertheless introduces a contrast."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-C1-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "C1",
+      "skill": "register",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "Which sentence is most suitable for a formal research report?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "The results suggest a possible association.",
+        "The results are totally awesome.",
+        "Stuff just happened.",
+        "We nailed it, obviously."
+      ],
+      "answer_index": 0,
+      "answer": "The results suggest a possible association.",
+      "explanation": {
+        "ru": "Первый вариант нейтрален и не преувеличивает вывод.",
+        "kk": "Бірінші нұсқа бейтарап және қорытындыны асыра айтпайды.",
+        "en": "The first option is neutral and appropriately cautious."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-C1-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "C1",
+      "skill": "inference",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "The manager welcomed the proposal in principle but postponed the vote until independent cost estimates arrived. What can be inferred?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "The proposal was rejected forever.",
+        "Funding was already approved.",
+        "The manager wanted more evidence before a decision.",
+        "No estimates were needed."
+      ],
+      "answer_index": 2,
+      "answer": "The manager wanted more evidence before a decision.",
+      "explanation": {
+        "ru": "Голосование отложено до получения дополнительных данных.",
+        "kk": "Дауыс беру қосымша деректер алынғанша кейінге қалдырылды.",
+        "en": "Postponement implies a need for more evidence."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-C2-1",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "C2",
+      "skill": "pragmatics",
+      "difficulty": 4,
+      "format": "mcq",
+      "prompt": {
+        "en": "After three missed deadlines, a colleague says, 'Your timing is impeccable.' What is the likely intended meaning?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "Literal praise.",
+        "An ironic criticism of lateness.",
+        "A request for a clock.",
+        "A prediction about next week."
+      ],
+      "answer_index": 1,
+      "answer": "An ironic criticism of lateness.",
+      "explanation": {
+        "ru": "Контекст противоречит буквальной похвале, поэтому реплика иронична.",
+        "kk": "Мәнмәтін тура мағынадағы мақтауға қайшы, сондықтан сөз ирониялық сын білдіреді.",
+        "en": "The context makes the remark ironic."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-ENG-C2-2",
+      "track": "general_english",
+      "grade": null,
+      "cefr": "C2",
+      "skill": "semantic_precision",
+      "difficulty": 4,
+      "format": "mcq",
+      "prompt": {
+        "en": "The policy is not so much ineffective as unevenly enforced. What distinction does the sentence make?"
+      },
+      "instruction": {
+        "ru": "Выберите один ответ.",
+        "kk": "Бір жауапты таңдаңыз.",
+        "en": "Choose one answer."
+      },
+      "options": [
+        "The policy has no purpose.",
+        "Enforcement is the main weakness rather than effectiveness itself.",
+        "The policy is enforced uniformly.",
+        "The policy was never adopted."
+      ],
+      "answer_index": 1,
+      "answer": "Enforcement is the main weakness rather than effectiveness itself.",
+      "explanation": {
+        "ru": "Not so much X as Y смещает акцент с X на Y.",
+        "kk": "Not so much X as Y құрылымы екпінді X-тен Y-ге ауыстырады.",
+        "en": "The construction shifts emphasis from ineffectiveness to inconsistent enforcement."
+      },
+      "status": "draft"
+    }
+  ]
+}
