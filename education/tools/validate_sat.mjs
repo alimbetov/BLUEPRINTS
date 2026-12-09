@@ -16,7 +16,12 @@ function validate(banks, lessons, taxonomy, school, transfers=[]) {
  if(q.format==="mcq"){if(!equal(q.options,r.source_options)||q.answer_index!==r.source_answer_index)err(id,"MCQ source snapshot mismatch");const o=r.option_reviews||[];if(o.length!==4||new Set(o.map(x=>x.option_index)).size!==4||o.some(x=>!Number.isInteger(x.option_index)||x.option_index<0||x.option_index>3||x.correct!==(x.option_index===q.answer_index)))err(id,"MCQ option reviews mismatch");for(const x of o){metrics.optionReviews++;local(x.reason,id+".option_review")}}}}
  for(const id of items.keys())if(!by.has(id))err(id,"missing lesson");
  for(const {path,doc} of transfers){if(!Array.isArray(doc.records)){err(path,"records array required");continue;}for(const r of doc.records){metrics.transfers++;if(!r.id||transferIds.has(r.id)||items.has(r.id))err(path,"duplicate transfer ID "+r.id);transferIds.add(r.id);const parent=items.get(r.parent_question_id)?.q;if(!parent||parent.sat_skill_id!==r.sat_skill_id)err(r.id,"invalid transfer parent");if(r.admission!=="staged_learning_only")err(r.id,"transfer must remain staged");if(typeof r.answer!=="string"||!r.answer.trim())err(r.id,"missing transfer key");for(const k of ["prompt","transfer_reason","hint"])local(r[k],r.id+"."+k);for(const s of r.steps||[]){metrics.transferSteps++;step(s,r.id,2)}if(!r.steps?.length)err(r.id,"missing transfer steps");}}
- return {metrics:{...metrics,occupiedCells:cells.size,explicitFamilies:families.size},errors,warnings};
+ const missingCells=[];
+ for(const domain of taxonomy.domains)for(const skill of domain.skills)for(let level=1;level<=5;level++){
+   const key=domain.track+":"+skill.id+":"+level;
+   if(!cells.has(key))missingCells.push(key);
+ }
+ return {metrics:{...metrics,occupiedCells:cells.size,requiredCells:taxonomy.domains.reduce((n,d)=>n+d.skills.length*5,0),explicitFamilies:families.size},missingCells,errors,warnings};
 }
 
 import fs from "node:fs";
@@ -26,5 +31,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const list=(folder,re)=>fs.readdirSync(path.join(root,folder)).filter(n=>re.test(n)).sort().map(n=>({path:"education/"+folder+"/"+n,doc:read(folder+"/"+n)}));
 const result=validate(list("bank",/^sat_(math|rw).*\.json$/),list("pedagogy",/^sat_(math|rw)_deep.*\.json$/),read("taxonomy/sat_registry.json"),read("taxonomy/math_registry.json"),list("pedagogy",/^sat_math_transfer.*\.json$/));
+// The branch has reached all skill-level cells and full Math V2 migration.
+if(result.missingCells.length)result.errors.push("Skill-level coverage regression: "+result.missingCells.join(", "));
+if(result.metrics.v1Math)result.errors.push("Legacy Math V1 lesson regression: "+result.metrics.v1Math);
 console.log(JSON.stringify(result,null,2));
 process.exitCode=result.errors.length?1:0;
