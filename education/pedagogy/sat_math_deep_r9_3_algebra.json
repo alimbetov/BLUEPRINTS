@@ -105,7 +105,74 @@
         "en": "Why does the method apply, and how can you verify the result?"
       },
       "status": "draft",
-      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Раздельное преобразование дробей",
+            "kk": "Бөлшектерді бөлек түрлендіру",
+            "en": "Separate fractions"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Раскроем числители как сумму дробей.",
+                "kk": "Алымдарды бөлшектер қосындысы түрінде ашамыз.",
+                "en": "Separate the numerator terms."
+              },
+              "why": {
+                "ru": "Деление суммы на ненулевое число распределяется по слагаемым.",
+                "kk": "Қосындыны нөлден өзге санға бөлу қосылғыштарға таралады.",
+                "en": "Division by a nonzero constant distributes over a sum."
+              },
+              "result": {
+                "ru": "x/3−2/3+x/2+1/2=6",
+                "kk": "x/3−2/3+x/2+1/2=6",
+                "en": "x/3−2/3+x/2+1/2=6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Соберём коэффициенты x и свободные члены.",
+                "kk": "x коэффициенттері мен бос мүшелерді жинаймыз.",
+                "en": "Combine coefficients and constants."
+              },
+              "why": {
+                "ru": "Общий знаменатель 6 позволяет сложить дроби отдельно.",
+                "kk": "6 ортақ бөлімі бөлшектерді бөлек қосуға мүмкіндік береді.",
+                "en": "Common denominator 6 allows the fractions to be combined separately."
+              },
+              "result": {
+                "ru": "(5/6)x−1/6=6",
+                "kk": "(5/6)x−1/6=6",
+                "en": "(5/6)x−1/6=6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Прибавим 1/6 и разделим на 5/6.",
+                "kk": "1/6 қосып, 5/6-ға бөлеміз.",
+                "en": "Add 1/6 and divide by 5/6."
+              },
+              "why": {
+                "ru": "Деление на дробь равносильно умножению на обратную.",
+                "kk": "Бөлшекке бөлу кері бөлшекке көбейтуге тең.",
+                "en": "Dividing by a fraction is multiplying by its reciprocal."
+              },
+              "result": {
+                "ru": "x=(37/6)×(6/5)=37/5",
+                "kk": "x=(37/6)×(6/5)=37/5",
+                "en": "x=(37/6)×(6/5)=37/5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+            "kk": "Тексеру: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+            "en": "Check: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R93-A-002",
@@ -426,7 +493,74 @@
         "en": "Why does the method apply, and how can you verify the result?"
       },
       "status": "draft",
-      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Линейная интерполяция",
+            "kk": "Сызықтық интерполяция",
+            "en": "Linear interpolation"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём долю пути от −2 до 0 на интервале от −2 до 4.",
+                "kk": "−2-ден 4-ке дейінгі аралықта −2-ден 0-ге дейінгі үлесті табамыз.",
+                "en": "Find the fraction of the interval from −2 to 0."
+              },
+              "why": {
+                "ru": "Вход 0 расположен на трети пути между известными аргументами.",
+                "kk": "0 кірісі белгілі аргументтер арасындағы жолдың үштен бірінде орналасқан.",
+                "en": "Input zero is one third of the way between the known inputs."
+              },
+              "result": {
+                "ru": "(0−(−2))/(4−(−2))=1/3",
+                "kk": "(0−(−2))/(4−(−2))=1/3",
+                "en": "(0−(−2))/(4−(−2))=1/3"
+              }
+            },
+            {
+              "action": {
+                "ru": "Возьмём треть изменения функции.",
+                "kk": "Функция өзгерісінің үштен бірін аламыз.",
+                "en": "Take one third of the output change."
+              },
+              "why": {
+                "ru": "Линейность означает пропорциональное изменение значения.",
+                "kk": "Сызықтылық мәннің пропорционал өзгеруін білдіреді.",
+                "en": "Linearity gives proportional output changes."
+              },
+              "result": {
+                "ru": "(−7−11)/3=−6",
+                "kk": "(−7−11)/3=−6",
+                "en": "(−7−11)/3=−6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Прибавим изменение к f(−2).",
+                "kk": "Өзгерісті f(−2)-ге қосамыз.",
+                "en": "Add the change to f(−2)."
+              },
+              "why": {
+                "ru": "Перемещение от исходной точки даёт нужное значение.",
+                "kk": "Бастапқы нүктеден жылжу қажетті мәнді береді.",
+                "en": "The displacement from the starting point gives the required output."
+              },
+              "result": {
+                "ru": "f(0)=11−6=5",
+                "kk": "f(0)=11−6=5",
+                "en": "f(0)=11−6=5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: f(−2)=6+5=11; f(4)=−12+5=−7",
+            "kk": "Тексеру: f(−2)=6+5=11; f(4)=−12+5=−7",
+            "en": "Check: f(−2)=6+5=11; f(4)=−12+5=−7"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R93-A-005",
@@ -747,7 +881,74 @@
         "en": "Why does the method apply, and how can you verify the result?"
       },
       "status": "draft",
-      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Сложение уравнений",
+            "kk": "Теңдеулерді қосу",
+            "en": "Addition"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Сложим два уравнения.",
+                "kk": "Екі теңдеуді қосамыз.",
+                "en": "Add the two equations."
+              },
+              "why": {
+                "ru": "Члены +y и −y взаимно уничтожаются.",
+                "kk": "+y және −y мүшелері жойылады.",
+                "en": "The +y and −y terms cancel."
+              },
+              "result": {
+                "ru": "2x=14",
+                "kk": "2x=14",
+                "en": "2x=14"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим на 2, чтобы найти x.",
+                "kk": "x-ті табу үшін 2-ге бөлеміз.",
+                "en": "Divide by 2 to find x."
+              },
+              "why": {
+                "ru": "Осталась единственная неизвестная с ненулевым коэффициентом.",
+                "kk": "Нөлден өзге коэффициенті бар жалғыз белгісіз қалды.",
+                "en": "One unknown with a nonzero coefficient remains."
+              },
+              "result": {
+                "ru": "x=7",
+                "kk": "x=7",
+                "en": "x=7"
+              }
+            },
+            {
+              "action": {
+                "ru": "Подставим x в первое уравнение.",
+                "kk": "x-ті бірінші теңдеуге қоямыз.",
+                "en": "Substitute x into the first equation."
+              },
+              "why": {
+                "ru": "Пара должна удовлетворять исходному равенству.",
+                "kk": "Жұп бастапқы теңдікті қанағаттандыруы тиіс.",
+                "en": "The pair must satisfy the original equality."
+              },
+              "result": {
+                "ru": "7+y=11; y=4",
+                "kk": "7+y=11; y=4",
+                "en": "7+y=11; y=4"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 7+4=11; 7−4=3",
+            "kk": "Тексеру: 7+4=11; 7−4=3",
+            "en": "Check: 7+4=11; 7−4=3"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R93-A-008",
@@ -1067,7 +1268,74 @@
         "en": "Why does the method apply, and how can you verify the result?"
       },
       "status": "draft",
-      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Проверка конечного диапазона",
+            "kk": "Шекті аралықты тексеру",
+            "en": "Finite range enumeration"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Определим нижнюю границу из второго условия.",
+                "kk": "Екінші шарттан төменгі шекті анықтаймыз.",
+                "en": "Find the lower bound from the second condition."
+              },
+              "why": {
+                "ru": "Положительный коэффициент 3 сохраняет направление неравенства.",
+                "kk": "Оң 3 коэффициенті теңсіздік бағытын сақтайды.",
+                "en": "Positive coefficient 3 preserves inequality direction."
+              },
+              "result": {
+                "ru": "x≥−2",
+                "kk": "x≥−2",
+                "en": "x≥−2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Определим верхнюю границу из первого условия.",
+                "kk": "Бірінші шарттан жоғарғы шекті анықтаймыз.",
+                "en": "Find the upper bound from the first condition."
+              },
+              "why": {
+                "ru": "Левая часть уменьшается с ростом x; при x=3 возникает равенство, которое запрещено.",
+                "kk": "x өскенде сол жақ кемиді; x=3 кезінде тыйым салынған теңдік пайда болады.",
+                "en": "The left side decreases with x; x=3 gives excluded equality."
+              },
+              "result": {
+                "ru": "x<3",
+                "kk": "x<3",
+                "en": "x<3"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычислим число целых по включённым концам.",
+                "kk": "Кіретін шеттер бойынша бүтін сандар санын есептейміз.",
+                "en": "Count integers using inclusive endpoints."
+              },
+              "why": {
+                "ru": "Последнее допустимое целое равно 2; при счёте обоих концов прибавляем единицу.",
+                "kk": "Соңғы жарамды бүтін 2; екі шетті санағанда бір қосамыз.",
+                "en": "The last allowed integer is 2; count both endpoints by adding one."
+              },
+              "result": {
+                "ru": "2−(−2)+1=5",
+                "kk": "2−(−2)+1=5",
+                "en": "2−(−2)+1=5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+            "kk": "Тексеру: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+            "en": "Check: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first"
+          }
+        }
+      ]
     }
   ]
 }

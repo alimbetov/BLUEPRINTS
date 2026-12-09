@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "source_ref": "baee456dffe9b410fb42a92e6e72d5efa7a6fae5",
+  "records": [
+    {
+      "id": "BP-SAT-M-R123-TRANSFER-A-004",
+      "parent_question_id": "BP-SAT-M-R93-A-004",
+      "sat_skill_id": "linear_functions",
+      "prompt": {
+        "ru": "Линейная f удовлетворяет f(−1)=8, f(5)=−4. Найдите f(0).",
+        "kk": "Сызықтық f функциясы f(−1)=8, f(5)=−4 шарттарын қанағаттандырады. f(0)-ді табыңыз.",
+        "en": "A linear f satisfies f(−1)=8 and f(5)=−4. Find f(0)."
+      },
+      "answer": "6",
+      "transfer_reason": {
+        "ru": "Новые аргументы требуют пересчитать наклон, а не повторить прежнюю разность.",
+        "kk": "Жаңа аргументтер бұрынғы айырманы қайталауды емес, көлбеулікті қайта есептеуді талап етеді.",
+        "en": "New inputs require recalculating the slope, not copying the prior difference."
+      },
+      "hint": {
+        "ru": "Разделите изменение выходов на изменение входов.",
+        "kk": "Шығыс өзгерісін кіріс өзгерісіне бөліңіз.",
+        "en": "Divide output change by input change."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём наклон.",
+            "kk": "Көлбеулікті табамыз.",
+            "en": "Find the slope."
+          },
+          "why": {
+            "ru": "Разности берём в одном порядке.",
+            "kk": "Айырмаларды бір ретпен аламыз.",
+            "en": "Use the same subtraction order."
+          },
+          "result": {
+            "ru": "m=(−4−8)/(5+1)=−2",
+            "kk": "m=(−4−8)/(5+1)=−2",
+            "en": "m=(−4−8)/(5+1)=−2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём изменение от x=−1 до x=0.",
+            "kk": "x=−1-ден x=0-ге дейінгі өзгерісті табамыз.",
+            "en": "Find the change from x=−1 to x=0."
+          },
+          "why": {
+            "ru": "Аргумент увеличивается на 1, поэтому функция уменьшается на 2.",
+            "kk": "Аргумент 1-ге артады, сондықтан функция 2-ге кемиді.",
+            "en": "The input increases by 1, so the output decreases by 2."
+          },
+          "result": {
+            "ru": "Δf=−2×1=−2",
+            "kk": "Δf=−2×1=−2",
+            "en": "Δf=−2×1=−2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим f(0) и проверим вторую точку.",
+            "kk": "f(0)-ді есептеп, екінші нүктені тексереміз.",
+            "en": "Evaluate f(0) and check the second point."
+          },
+          "why": {
+            "ru": "Прибавляем изменение к известному значению; восстановленная формула должна совпадать с обеими точками.",
+            "kk": "Өзгерісті белгілі мәнге қосамыз; қалпына келтірілген формула екі нүктеге де сәйкес болуы тиіс.",
+            "en": "Add the change to the known value; the reconstructed formula must fit both points."
+          },
+          "result": {
+            "ru": "f(0)=8−2=6; f(5)=6−10=−4",
+            "kk": "f(0)=8−2=6; f(5)=6−10=−4",
+            "en": "f(0)=8−2=6; f(5)=6−10=−4"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R123-TRANSFER-A-008",
+      "parent_question_id": "BP-SAT-M-R93-A-008",
+      "sat_skill_id": "linear_systems",
+      "prompt": {
+        "ru": "При каком b система 2x+3y=7 и 4x+by=14 имеет бесконечно много решений?",
+        "kk": "Қандай b кезінде 2x+3y=7 және 4x+by=14 жүйесінің шешімдері шексіз көп?",
+        "en": "For what b does 2x+3y=7 and 4x+by=14 have infinitely many solutions?"
+      },
+      "answer": "6",
+      "transfer_reason": {
+        "ru": "Теперь правые части пропорциональны, поэтому требуются совпадающие, а не различные параллельные прямые.",
+        "kk": "Енді оң жақтар пропорционал, сондықтан әртүрлі параллель емес, беттесетін түзулер қажет.",
+        "en": "The constants are now proportional, so the lines must coincide rather than be distinct parallels."
+      },
+      "hint": {
+        "ru": "Умножьте первое равенство на 2.",
+        "kk": "Бірінші теңдікті 2-ге көбейтіңіз.",
+        "en": "Multiply the first equation by 2."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Умножим все члены первого уравнения на 2.",
+            "kk": "Бірінші теңдеудің барлық мүшесін 2-ге көбейтеміз.",
+            "en": "Multiply every term of the first equation by 2."
+          },
+          "why": {
+            "ru": "Коэффициент x станет равен коэффициенту второго уравнения.",
+            "kk": "x коэффициенті екінші теңдеу коэффициентіне тең болады.",
+            "en": "The x coefficient will match the second equation."
+          },
+          "result": {
+            "ru": "4x+6y=14",
+            "kk": "4x+6y=14",
+            "en": "4x+6y=14"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним коэффициенты при y.",
+            "kk": "y коэффициенттерін салыстырамыз.",
+            "en": "Compare the y coefficients."
+          },
+          "why": {
+            "ru": "Для совпадения двух прямых после масштабирования должны совпасть все члены.",
+            "kk": "Масштабтаудан кейін түзулер беттесу үшін барлық мүше сәйкес болуы керек.",
+            "en": "For identical lines after scaling, all terms must match."
+          },
+          "result": {
+            "ru": "b=6",
+            "kk": "b=6",
+            "en": "b=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим совпадение условий.",
+            "kk": "Шарттардың беттесуін тексереміз.",
+            "en": "Check that the conditions coincide."
+          },
+          "why": {
+            "ru": "Любая точка первого уравнения автоматически удовлетворяет удвоенному уравнению.",
+            "kk": "Бірінші теңдеудің кез келген нүктесі екі еселенген теңдеуді автоматты қанағаттандырады.",
+            "en": "Every solution of the first equation satisfies its doubled form."
+          },
+          "result": {
+            "ru": "4x+6y=2(2x+3y)=14",
+            "kk": "4x+6y=2(2x+3y)=14",
+            "en": "4x+6y=2(2x+3y)=14"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R123-TRANSFER-C-002",
+      "parent_question_id": "BP-SAT-M-R93-C-002",
+      "sat_skill_id": "percentages",
+      "prompt": {
+        "ru": "Цена сначала снижена на 20%, а затем повышена на p%. Итоговая цена равна первоначальной. Найдите p.",
+        "kk": "Баға алдымен 20%-ға төмендеп, кейін p%-ға артты. Соңғы баға бастапқыға тең. p-ны табыңыз.",
+        "en": "A price decreases by 20%, then increases by p%. The final price equals the original. Find p."
+      },
+      "answer": "25",
+      "transfer_reason": {
+        "ru": "Теперь нужно восстановить цену после скидки; направление изменения изменено.",
+        "kk": "Енді жеңілдіктен кейін бағаны қалпына келтіру керек; өзгеріс бағыты ауысты.",
+        "en": "Now restore the original price after a discount; the direction has changed."
+      },
+      "hint": {
+        "ru": "Примите начальную цену за 100.",
+        "kk": "Бастапқы бағаны 100 деп алыңыз.",
+        "en": "Use 100 as the original price."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим цену после снижения.",
+            "kk": "Төмендеуден кейінгі бағаны есептейміз.",
+            "en": "Find the discounted price."
+          },
+          "why": {
+            "ru": "20% от 100 равно 20, оставшаяся цена равна 80.",
+            "kk": "100-дің 20%-ы 20, қалған баға 80.",
+            "en": "Twenty percent of 100 is 20, leaving 80."
+          },
+          "result": {
+            "ru": "100−20=80",
+            "kk": "100−20=80",
+            "en": "100−20=80"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём необходимое повышение.",
+            "kk": "Қажетті өсімді табамыз.",
+            "en": "Find the necessary increase."
+          },
+          "why": {
+            "ru": "До исходной цены не хватает 20 денежных единиц.",
+            "kk": "Бастапқы бағаға 20 ақша бірлігі жетпейді.",
+            "en": "The price needs an increase of 20 units."
+          },
+          "result": {
+            "ru": "100−80=20",
+            "kk": "100−80=20",
+            "en": "100−80=20"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим повышение на новую базу.",
+            "kk": "Өсімді жаңа негізге бөлеміз.",
+            "en": "Divide the increase by the new base."
+          },
+          "why": {
+            "ru": "Процент повышения вычисляем от 80, а не от 100.",
+            "kk": "Өсім пайызын 100-ден емес, 80-нен есептейміз.",
+            "en": "The increase is relative to 80, not 100."
+          },
+          "result": {
+            "ru": "p=20/80×100=25; 80×1.25=100",
+            "kk": "p=20/80×100=25; 80×1.25=100",
+            "en": "p=20/80×100=25; 80×1.25=100"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R123-TRANSFER-C-013",
+      "parent_question_id": "BP-SAT-M-R93-C-013",
+      "sat_skill_id": "circles",
+      "prompt": {
+        "ru": "Окружность x²+y²+10x−4y=0. Найдите квадрат радиуса.",
+        "kk": "x²+y²+10x−4y=0 шеңберінің радиус квадратын табыңыз.",
+        "en": "For the circle x²+y²+10x−4y=0, find its squared radius."
+      },
+      "answer": "29",
+      "transfer_reason": {
+        "ru": "Изменились знаки линейных коэффициентов и искомая величина.",
+        "kk": "Сызықтық коэффициенттер таңбалары мен ізделетін шама өзгерді.",
+        "en": "The linear coefficient signs and target quantity have changed."
+      },
+      "hint": {
+        "ru": "Выделите полные квадраты для x и y отдельно.",
+        "kk": "x және y үшін толық квадраттарды бөлек бөліңіз.",
+        "en": "Complete a square for x and y separately."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Сгруппируем члены по переменным.",
+            "kk": "Мүшелерді айнымалылар бойынша топтаймыз.",
+            "en": "Group terms by variable."
+          },
+          "why": {
+            "ru": "Для каждой переменной используем половину её линейного коэффициента.",
+            "kk": "Әр айнымалы үшін оның сызықтық коэффициентінің жартысын қолданамыз.",
+            "en": "Use half of each variable's linear coefficient."
+          },
+          "result": {
+            "ru": "(x²+10x)+(y²−4y)=0",
+            "kk": "(x²+10x)+(y²−4y)=0",
+            "en": "(x²+10x)+(y²−4y)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Добавим квадраты половин коэффициентов.",
+            "kk": "Коэффициенттер жартыларының квадраттарын қосамыз.",
+            "en": "Add squares of half the coefficients."
+          },
+          "why": {
+            "ru": "Одинаковые добавки с обеих сторон сохраняют равенство.",
+            "kk": "Екі жаққа бірдей қосу теңдікті сақтайды.",
+            "en": "Adding the same quantities preserves equality."
+          },
+          "result": {
+            "ru": "(x+5)²+(y−2)²=25+4=29",
+            "kk": "(x+5)²+(y−2)²=25+4=29",
+            "en": "(x+5)²+(y−2)²=25+4=29"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем квадрат радиуса и проверим раскрытием.",
+            "kk": "Радиус квадратын оқып, жақшаны ашып тексереміз.",
+            "en": "Read radius squared and verify by expansion."
+          },
+          "why": {
+            "ru": "В стандартном уравнении окружности справа стоит r².",
+            "kk": "Шеңбердің стандарт теңдеуінің оң жағында r² тұр.",
+            "en": "The right side of standard circle form is r²."
+          },
+          "result": {
+            "ru": "r²=29; (x+5)²+(y−2)²−29=x²+y²+10x−4y",
+            "kk": "r²=29; (x+5)²+(y−2)²−29=x²+y²+10x−4y",
+            "en": "r²=29; (x+5)²+(y−2)²−29=x²+y²+10x−4y"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    }
+  ]
+}
