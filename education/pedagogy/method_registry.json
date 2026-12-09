@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "methods": [
+    {
+      "id": "bar_model",
+      "skills": [
+        "proportion",
+        "fractions",
+        "percentages"
+      ],
+      "prerequisites": [
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "title": {
+        "ru": "Модель равных долей",
+        "kk": "Тең үлестер моделі",
+        "en": "Equal-parts model"
+      },
+      "when": {
+        "ru": "Когда величины удобно представить одинаковыми блоками.",
+        "kk": "Шамаларды бірдей блоктармен көрсету ыңғайлы болғанда.",
+        "en": "When quantities can be represented by equal-sized blocks."
+      },
+      "caution": {
+        "ru": "Не считать каждый блок одним предметом; размер доли устанавливается условием.",
+        "kk": "Әр блокты бір зат деп санамау; үлес мөлшерін шарт анықтайды.",
+        "en": "Do not treat each block as one object; infer part size from the conditions."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "equation",
+      "skills": [
+        "linear_equations",
+        "proportion",
+        "percentages",
+        "word_problems"
+      ],
+      "prerequisites": [
+        "P12",
+        "P13"
+      ],
+      "title": {
+        "ru": "Уравнение",
+        "kk": "Теңдеу",
+        "en": "Equation"
+      },
+      "when": {
+        "ru": "Когда неизвестную величину можно обозначить и связать равенством.",
+        "kk": "Белгісіз шаманы белгілеп, теңдікпен байланыстыруға болғанда.",
+        "en": "When an unknown quantity can be represented in an equality."
+      },
+      "caution": {
+        "ru": "Следить за допустимыми значениями и проверять решение в исходном условии.",
+        "kk": "Мүмкін мәндерді ескеріп, шешімді бастапқы шартта тексеру.",
+        "en": "Respect the domain and check the original condition."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "unit_rate",
+      "skills": [
+        "proportion",
+        "rates",
+        "percentages"
+      ],
+      "prerequisites": [
+        "P03",
+        "P04"
+      ],
+      "title": {
+        "ru": "Приведение к единице",
+        "kk": "Бірлікке келтіру",
+        "en": "Unit-rate method"
+      },
+      "when": {
+        "ru": "При постоянной цене, скорости или другой постоянной норме.",
+        "kk": "Баға, жылдамдық немесе басқа норма тұрақты болғанда.",
+        "en": "When price, speed or another rate is constant."
+      },
+      "caution": {
+        "ru": "Не применять линейную пропорцию при изменяющейся норме.",
+        "kk": "Норма өзгерсе, сызықтық пропорцияны қолданбау.",
+        "en": "Do not assume proportionality when the rate changes."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "reverse_operations",
+      "skills": [
+        "linear_equations",
+        "percentages",
+        "addition",
+        "subtraction"
+      ],
+      "prerequisites": [
+        "P02",
+        "P04",
+        "P12"
+      ],
+      "title": {
+        "ru": "Обратные действия",
+        "kk": "Кері амалдар",
+        "en": "Reverse operations"
+      },
+      "when": {
+        "ru": "Когда известен результат цепочки обратимых действий.",
+        "kk": "Қайтымды амалдар тізбегінің нәтижесі белгілі болғанда.",
+        "en": "When the result of a chain of reversible operations is known."
+      },
+      "caution": {
+        "ru": "Обращать действия в обратном порядке; деление на ноль недопустимо.",
+        "kk": "Амалдарды кері ретте орындау; нөлге бөлуге болмайды.",
+        "en": "Reverse the order; division by zero is invalid."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "factor_pairs",
+      "skills": [
+        "quadratics",
+        "divisibility",
+        "gcd_lcm"
+      ],
+      "prerequisites": [
+        "P03",
+        "P14",
+        "P16"
+      ],
+      "title": {
+        "ru": "Перебор пар множителей",
+        "kk": "Көбейткіш жұптарын қарастыру",
+        "en": "Factor pairs"
+      },
+      "when": {
+        "ru": "Когда целочисленность и небольшое произведение ограничивают поиск.",
+        "kk": "Бүтіндік пен шағын көбейтінді іздеуді шектегенде.",
+        "en": "When integrality and a small product constrain the search."
+      },
+      "caution": {
+        "ru": "Перебор положительных целых не доказывает отсутствие дробных или отрицательных решений без соответствующего условия.",
+        "kk": "Тиісті шарт болмаса, оң бүтіндерді қарастыру бөлшек не теріс шешім жоқ екенін дәлелдемейді.",
+        "en": "Positive integer enumeration does not rule out fractions or negatives unless the problem excludes them."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "vieta",
+      "skills": [
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "title": {
+        "ru": "Теорема Виета",
+        "kk": "Виет теоремасы",
+        "en": "Vieta's formulas"
+      },
+      "when": {
+        "ru": "Когда известны сумма, произведение или соотношение корней.",
+        "kk": "Түбірлердің қосындысы, көбейтіндісі немесе қатынасы белгілі болғанда.",
+        "en": "When the sum, product or relation of roots is known."
+      },
+      "caution": {
+        "ru": "Для ax²+bx+c=0 при a≠0 сумма −b/a, произведение c/a; не забывать знаки.",
+        "kk": "ax²+bx+c=0, a≠0 болса, қосынды −b/a, көбейтінді c/a; таңбаларды ескеру.",
+        "en": "For ax²+bx+c=0 with a≠0, sum is −b/a and product c/a; mind signs."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "number_line",
+      "skills": [
+        "rational_numbers",
+        "linear_inequalities"
+      ],
+      "prerequisites": [
+        "P02",
+        "P11"
+      ],
+      "title": {
+        "ru": "Числовая прямая",
+        "kk": "Сан түзуі",
+        "en": "Number line"
+      },
+      "when": {
+        "ru": "Для сравнения, знаков, прибавления и интервалов.",
+        "kk": "Салыстыру, таңба, қосу және аралықтар үшін.",
+        "en": "For comparison, signed addition and intervals."
+      },
+      "caution": {
+        "ru": "Отрицательное направление не означает отрицательную длину.",
+        "kk": "Теріс бағыт теріс ұзындықты білдірмейді.",
+        "en": "A negative direction does not mean a negative length."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "common_denominator",
+      "skills": [
+        "fractions",
+        "fraction_operations"
+      ],
+      "prerequisites": [
+        "P06",
+        "P07"
+      ],
+      "title": {
+        "ru": "Общий знаменатель",
+        "kk": "Ортақ бөлім",
+        "en": "Common denominator"
+      },
+      "when": {
+        "ru": "Для сложения, вычитания и сравнения дробей.",
+        "kk": "Бөлшектерді қосу, азайту және салыстыру үшін.",
+        "en": "For adding, subtracting and comparing fractions."
+      },
+      "caution": {
+        "ru": "При изменении знаменателя менять числитель тем же множителем.",
+        "kk": "Бөлім өзгергенде алымды да сол көбейткішпен өзгерту.",
+        "en": "Scale the numerator by the same factor as the denominator."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "factorization",
+      "skills": [
+        "polynomials",
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P14",
+        "P16"
+      ],
+      "title": {
+        "ru": "Разложение на множители",
+        "kk": "Көбейткіштерге жіктеу",
+        "en": "Factorization"
+      },
+      "when": {
+        "ru": "Когда выражение можно записать произведением.",
+        "kk": "Өрнекті көбейтінді түрінде жазуға болғанда.",
+        "en": "When an expression can be written as a product."
+      },
+      "caution": {
+        "ru": "Правило нулевого произведения применимо только если произведение равно нулю.",
+        "kk": "Нөлдік көбейтінді ережесі көбейтінді нөлге тең болғанда ғана қолданылады.",
+        "en": "The zero-product rule applies only when the product equals zero."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "discriminant",
+      "skills": [
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "title": {
+        "ru": "Дискриминант",
+        "kk": "Дискриминант",
+        "en": "Discriminant"
+      },
+      "when": {
+        "ru": "Для общего квадратного уравнения с ненулевым старшим коэффициентом.",
+        "kk": "Бас коэффициенті нөлден өзге жалпы квадрат теңдеу үшін.",
+        "en": "For a general quadratic with a nonzero leading coefficient."
+      },
+      "caution": {
+        "ru": "D<0 означает отсутствие действительных корней, а не корней вообще.",
+        "kk": "D<0 нақты түбір жоқ дегенді білдіреді, барлық түбір жоқ деген емес.",
+        "en": "D<0 means no real roots, not no roots of any kind."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "sequence_steps",
+      "skills": [
+        "sequences"
+      ],
+      "prerequisites": [
+        "P03",
+        "P13",
+        "P17"
+      ],
+      "title": {
+        "ru": "Счёт промежутков прогрессии",
+        "kk": "Прогрессия аралықтарын санау",
+        "en": "Count sequence gaps"
+      },
+      "when": {
+        "ru": "Когда известны номер члена и постоянная разность.",
+        "kk": "Мүше нөмірі мен тұрақты айырма белгілі болғанда.",
+        "en": "When a term index and constant difference are known."
+      },
+      "caution": {
+        "ru": "От первого до n-го члена n−1 промежутков.",
+        "kk": "Бірінші мүшеден n-ші мүшеге дейін n−1 аралық бар.",
+        "en": "There are n−1 gaps from the first to the nth term."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "pythagoras",
+      "skills": [
+        "pythagoras",
+        "area",
+        "spatial_geometry"
+      ],
+      "prerequisites": [
+        "P15",
+        "P19"
+      ],
+      "title": {
+        "ru": "Теорема Пифагора",
+        "kk": "Пифагор теоремасы",
+        "en": "Pythagorean theorem"
+      },
+      "when": {
+        "ru": "В прямоугольном треугольнике; можно построить такой треугольник внутри фигуры.",
+        "kk": "Тікбұрышты үшбұрышта; фигура ішінде сондай үшбұрыш құруға болады.",
+        "en": "In a right triangle; one may construct such a triangle within a figure."
+      },
+      "caution": {
+        "ru": "Гипотенуза лежит напротив прямого угла. Не применять к произвольному треугольнику.",
+        "kk": "Гипотенуза тік бұрышқа қарсы жатады. Кез келген үшбұрышқа қолданбау.",
+        "en": "The hypotenuse is opposite the right angle. Do not apply to arbitrary triangles."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "probability_tree",
+      "skills": [
+        "probability",
+        "conditional_probability"
+      ],
+      "prerequisites": [
+        "P06",
+        "P07",
+        "P20"
+      ],
+      "title": {
+        "ru": "Дерево вероятностей",
+        "kk": "Ықтималдықтар ағашы",
+        "en": "Probability tree"
+      },
+      "when": {
+        "ru": "Для последовательных случайных действий.",
+        "kk": "Бірінен кейін бірі орындалатын кездейсоқ әрекеттер үшін.",
+        "en": "For successive random actions."
+      },
+      "caution": {
+        "ru": "Без возвращения вероятности следующего шага изменяются.",
+        "kk": "Қайтарусыз келесі қадам ықтималдықтары өзгереді.",
+        "en": "Without replacement, subsequent probabilities change."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "enumeration",
+      "skills": [
+        "counting",
+        "reasoning",
+        "probability",
+        "nonroutine"
+      ],
+      "prerequisites": [
+        "P01",
+        "P03"
+      ],
+      "title": {
+        "ru": "Систематический перебор",
+        "kk": "Жүйелі іріктеу",
+        "en": "Systematic enumeration"
+      },
+      "when": {
+        "ru": "Когда число вариантов достаточно мало.",
+        "kk": "Нұсқалар саны жеткілікті аз болғанда.",
+        "en": "When the number of possibilities is small enough."
+      },
+      "caution": {
+        "ru": "Не пропускать варианты и не считать один исход дважды.",
+        "kk": "Нұсқаны қалдырмау және бір нәтижені екі рет санамау.",
+        "en": "Do not omit cases or count an outcome twice."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "area_decomposition",
+      "skills": [
+        "area",
+        "perimeter",
+        "pythagoras"
+      ],
+      "prerequisites": [
+        "P02",
+        "P18"
+      ],
+      "title": {
+        "ru": "Разбиение фигуры",
+        "kk": "Фигураны бөліктерге бөлу",
+        "en": "Area decomposition"
+      },
+      "when": {
+        "ru": "Когда сложную фигуру можно разделить на знакомые части.",
+        "kk": "Күрделі фигураны таныс бөліктерге бөлуге болғанда.",
+        "en": "When a complex shape can be divided into familiar parts."
+      },
+      "caution": {
+        "ru": "При сложении площадей части не должны перекрываться.",
+        "kk": "Аудандарды қосқанда бөліктер қабаттаспауы тиіс.",
+        "en": "Parts must not overlap when their areas are added."
+      },
+      "status": "draft"
+    }
+  ]
+}
