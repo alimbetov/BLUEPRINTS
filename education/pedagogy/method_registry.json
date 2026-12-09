@@ -37,7 +37,8 @@
         "proportion",
         "percentages",
         "word_problems",
-        "sequences"
+        "sequences",
+        "quadratics"
       ],
       "prerequisites": [
         "P12",
@@ -698,7 +699,8 @@
         "pythagoras"
       ],
       "prerequisites": [
-        "P37"
+        "P49",
+        "P50"
       ],
       "title": {
         "ru": "Доказательство равенства треугольников",
@@ -725,7 +727,7 @@
       ],
       "prerequisites": [
         "P23",
-        "P21"
+        "P51"
       ],
       "title": {
         "ru": "Построение циркулем и линейкой",
@@ -752,7 +754,7 @@
       ],
       "prerequisites": [
         "P19",
-        "P15"
+        "P52"
       ],
       "title": {
         "ru": "Обратная теорема Пифагора",
@@ -810,8 +812,7 @@
         "similarity"
       ],
       "prerequisites": [
-        "P01",
-        "P18"
+        "P60"
       ],
       "title": {
         "ru": "Контрпример",
