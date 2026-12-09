@@ -1,0 +1,1272 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R7-001",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Система y=x²−2x и y=4−x имеет два решения. Найдите произведение их x-координат.",
+        "kk": "y=x²−2x және y=4−x жүйесінің екі шешімі бар. Олардың x координаталарының көбейтіндісін табыңыз.",
+        "en": "The system y=x²−2x and y=4−x has two solutions. Find the product of their x-coordinates."
+      },
+      "source_answer": "-4",
+      "source_options": [
+        "-4",
+        "1",
+        "4",
+        "17"
+      ],
+      "source_answer_index": 0,
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "При пересечении графиков значения y совпадают. Для квадратного уравнения ax²+bx+c=0 произведение корней равно c/a, если корни существуют.",
+        "kk": "Графиктер қиылысқанда y мәндері тең. ax²+bx+c=0 квадрат теңдеуінің түбірлері бар болса, көбейтіндісі c/a-ға тең.",
+        "en": "At intersections the y-values agree. For ax²+bx+c=0 the product of the roots is c/a when the roots exist."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Приравняем функции.",
+            "kk": "Функцияларды теңестіреміз.",
+            "en": "Equate the functions."
+          },
+          "why": {
+            "ru": "Общее значение y позволяет исключить переменную y.",
+            "kk": "Ортақ y мәні y айнымалысын жоюға мүмкіндік береді.",
+            "en": "The shared y-value allows us to eliminate y."
+          },
+          "result": {
+            "ru": "x²−2x=4−x",
+            "kk": "x²−2x=4−x",
+            "en": "x²−2x=4−x"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перенесём все члены влево.",
+            "kk": "Барлық мүшені сол жаққа өткіземіз.",
+            "en": "Collect all terms on the left."
+          },
+          "why": {
+            "ru": "Для применения теоремы Виета нужна стандартная форма квадратного уравнения.",
+            "kk": "Виет теоремасын қолдану үшін квадрат теңдеудің стандарт түрі керек.",
+            "en": "Vieta's formula uses the standard quadratic form."
+          },
+          "result": {
+            "ru": "x²−x−4=0",
+            "kk": "x²−x−4=0",
+            "en": "x²−x−4=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим число действительных корней.",
+            "kk": "Нақты түбірлер санын тексереміз.",
+            "en": "Check the number of real roots."
+          },
+          "why": {
+            "ru": "Положительный дискриминант подтверждает два различных корня.",
+            "kk": "Оң дискриминант екі түрлі түбірді растайды.",
+            "en": "A positive discriminant confirms two distinct roots."
+          },
+          "result": {
+            "ru": "D=1+16=17>0",
+            "kk": "D=1+16=17>0",
+            "en": "D=1+16=17>0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Используем произведение корней по Виету.",
+            "kk": "Виет бойынша түбірлер көбейтіндісін қолданамыз.",
+            "en": "Use Vieta's product formula."
+          },
+          "why": {
+            "ru": "Коэффициент a=1, свободный член c=−4; вычислять каждый корень необязательно.",
+            "kk": "a=1, бос мүше c=−4; әр түбірді бөлек есептеу міндетті емес.",
+            "en": "a=1 and c=−4; calculating individual roots is unnecessary."
+          },
+          "result": {
+            "ru": "x₁x₂=−4/1=−4",
+            "kk": "x₁x₂=−4/1=−4",
+            "en": "x₁x₂=−4/1=−4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4",
+        "kk": "Тексеру: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4",
+        "en": "Check: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 1: это сумма корней, а требуется произведение.",
+        "kk": "1 деп жауап бермеңіз: бұл түбірлер қосындысы, көбейтінді қажет.",
+        "en": "Do not answer 1; that is the sum, not the product."
+      },
+      "correction": {
+        "ru": "При пересечении графиков значения y совпадают. Для квадратного уравнения ax²+bx+c=0 произведение корней равно c/a, если корни существуют.",
+        "kk": "Графиктер қиылысқанда y мәндері тең. ax²+bx+c=0 квадрат теңдеуінің түбірлері бар болса, көбейтіндісі c/a-ға тең.",
+        "en": "At intersections the y-values agree. For ax²+bx+c=0 the product of the roots is c/a when the roots exist."
+      },
+      "hint": {
+        "ru": "Приравняем функции.",
+        "kk": "Функцияларды теңестіреміз.",
+        "en": "Equate the functions."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Это сумма корней.",
+            "kk": "Бұл түбірлер қосындысы.",
+            "en": "This is the root sum."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Потерян знак свободного члена.",
+            "kk": "Бос мүшенің таңбасы жоғалған.",
+            "en": "The constant's sign was lost."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Это дискриминант.",
+            "kk": "Бұл дискриминант.",
+            "en": "This is the discriminant."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-002",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Парабола f(x) имеет нули −2 и 6, а f(0)=−24. Найдите минимальное значение f.",
+        "kk": "f(x) параболасының нөлдері −2 және 6, f(0)=−24. f-тің ең кіші мәнін табыңыз.",
+        "en": "A quadratic function f has zeros −2 and 6 and f(0)=−24. Find its minimum value."
+      },
+      "source_answer": "-32",
+      "source_options": [
+        "-16",
+        "-32",
+        "2",
+        "-24"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "quadratic_functions",
+        "quadratics"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Корни определяют множители квадратной функции с неизвестным масштабом a. Ось симметрии проходит посередине между корнями.",
+        "kk": "Түбірлер квадрат функцияның белгісіз a масштабы бар көбейткіштерін анықтайды. Симметрия осі түбірлердің ортасынан өтеді.",
+        "en": "Zeros determine a quadratic's factors up to a scale a. Its symmetry axis lies midway between the roots."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем функцию в факторизованной форме.",
+            "kk": "Функцияны көбейткіштер түрінде жазамыз.",
+            "en": "Write the function in factored form."
+          },
+          "why": {
+            "ru": "При x=−2 или x=6 один множитель обращается в ноль.",
+            "kk": "x=−2 не x=6 кезінде бір көбейткіш нөл болады.",
+            "en": "At either zero, one factor vanishes."
+          },
+          "result": {
+            "ru": "f(x)=a(x+2)(x−6)",
+            "kk": "f(x)=a(x+2)(x−6)",
+            "en": "f(x)=a(x+2)(x−6)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём a из известного значения f(0).",
+            "kk": "Белгілі f(0) мәнінен a-ны табамыз.",
+            "en": "Find a from f(0)."
+          },
+          "why": {
+            "ru": "Подстановка нуля устраняет неизвестный аргумент и даёт уравнение для масштаба.",
+            "kk": "Нөлді қою аргументті жойып, масштаб теңдеуін береді.",
+            "en": "Substitution of zero gives an equation for the scale."
+          },
+          "result": {
+            "ru": "−24=a×2×(−6); a=2",
+            "kk": "−24=a×2×(−6); a=2",
+            "en": "−24=a×2×(−6); a=2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём абсциссу вершины.",
+            "kk": "Төбенің абсциссасын табамыз.",
+            "en": "Find the vertex input."
+          },
+          "why": {
+            "ru": "Корни равноудалены от оси симметрии; среднее их координат даёт её положение.",
+            "kk": "Түбірлер симметрия осінен тең қашықтықта; координаталар ортасы ось орнын береді.",
+            "en": "The roots are equidistant from the symmetry axis; their mean locates it."
+          },
+          "result": {
+            "ru": "x_v=(−2+6)/2=2",
+            "kk": "x_v=(−2+6)/2=2",
+            "en": "x_v=(−2+6)/2=2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим x=2 и определим тип экстремума.",
+            "kk": "x=2 қойып, экстремум түрін анықтаймыз.",
+            "en": "Evaluate at x=2 and identify the extremum."
+          },
+          "why": {
+            "ru": "a=2 положительно, поэтому ветви направлены вверх и вершина является минимумом.",
+            "kk": "a=2 оң, сондықтан тармақтар жоғары бағытталып, төбе минимум болады.",
+            "en": "a=2 is positive, so the parabola opens upward and its vertex is a minimum."
+          },
+          "result": {
+            "ru": "f(2)=2×4×(−4)=−32",
+            "kk": "f(2)=2×4×(−4)=−32",
+            "en": "f(2)=2×4×(−4)=−32"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: f(x)=2(x−2)²−32; 2(x−2)²≥0",
+        "kk": "Тексеру: f(x)=2(x−2)²−32; 2(x−2)²≥0",
+        "en": "Check: f(x)=2(x−2)²−32; 2(x−2)²≥0"
+      },
+      "common_error": {
+        "ru": "Не отвечайте −24: это пересечение с осью y, а не минимум.",
+        "kk": "−24 деп жауап бермеңіз: бұл y осімен қиылысу, минимум емес.",
+        "en": "Do not answer −24; it is the y-intercept, not the minimum."
+      },
+      "correction": {
+        "ru": "Корни определяют множители квадратной функции с неизвестным масштабом a. Ось симметрии проходит посередине между корнями.",
+        "kk": "Түбірлер квадрат функцияның белгісіз a масштабы бар көбейткіштерін анықтайды. Симметрия осі түбірлердің ортасынан өтеді.",
+        "en": "Zeros determine a quadratic's factors up to a scale a. Its symmetry axis lies midway between the roots."
+      },
+      "hint": {
+        "ru": "Запишем функцию в факторизованной форме.",
+        "kk": "Функцияны көбейткіштер түрінде жазамыз.",
+        "en": "Write the function in factored form."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Получается при пропуске множителя a=2.",
+            "kk": "a=2 көбейткішін өткізіп алғанда шығады.",
+            "en": "This omits the scale a=2."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Это абсцисса вершины.",
+            "kk": "Бұл төбе абсциссасы.",
+            "en": "This is the vertex input."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Это f(0), а не минимум.",
+            "kk": "Бұл f(0), минимум емес.",
+            "en": "This is f(0), not the minimum."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-003",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите 4^(x+1)=8^(x−1). Найдите x.",
+        "kk": "4^(x+1)=8^(x−1) теңдеуін шешіңіз. x-ті табыңыз.",
+        "en": "Solve 4^(x+1)=8^(x−1). Find x."
+      },
+      "source_answer": "5",
+      "source_options": [
+        "-5",
+        "2",
+        "5",
+        "1"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "powers_roots",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Если обе степени имеют одинаковое положительное основание, отличное от 1, равенство степеней означает равенство показателей.",
+        "kk": "Екі дәреженің бірдей оң, 1-ден өзге негізі болса, дәрежелер теңдігі көрсеткіштердің теңдігін білдіреді.",
+        "en": "For powers with the same positive base other than 1, equal powers imply equal exponents."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Представим 4 и 8 как степени двойки.",
+            "kk": "4 пен 8-ді екі дәрежесі түрінде жазамыз.",
+            "en": "Write 4 and 8 as powers of 2."
+          },
+          "why": {
+            "ru": "Общее основание позволяет сравнивать показатели.",
+            "kk": "Ортақ негіз көрсеткіштерді салыстыруға мүмкіндік береді.",
+            "en": "A common base allows comparison of exponents."
+          },
+          "result": {
+            "ru": "4=2²; 8=2³",
+            "kk": "4=2²; 8=2³",
+            "en": "4=2²; 8=2³"
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим правило степени степени.",
+            "kk": "Дәреженің дәрежесі ережесін қолданамыз.",
+            "en": "Apply the power-of-a-power rule."
+          },
+          "why": {
+            "ru": "В выражении (a^m)^n показатели перемножаются.",
+            "kk": "(a^m)^n өрнегінде көрсеткіштер көбейтіледі.",
+            "en": "In (a^m)^n, multiply the exponents."
+          },
+          "result": {
+            "ru": "2^(2x+2)=2^(3x−3)",
+            "kk": "2^(2x+2)=2^(3x−3)",
+            "en": "2^(2x+2)=2^(3x−3)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Приравняем показатели и решим линейное уравнение.",
+            "kk": "Көрсеткіштерді теңеп, сызықтық теңдеуді шешеміз.",
+            "en": "Equate exponents and solve the linear equation."
+          },
+          "why": {
+            "ru": "Функция 2^t строго возрастает, поэтому разные показатели не дают одинаковых значений.",
+            "kk": "2^t функциясы қатаң өседі, сондықтан әртүрлі көрсеткіштер бірдей мән бермейді.",
+            "en": "2^t is strictly increasing, so distinct exponents cannot give equal values."
+          },
+          "result": {
+            "ru": "2x+2=3x−3; x=5",
+            "kk": "2x+2=3x−3; x=5",
+            "en": "2x+2=3x−3; x=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 4^6=4096=8^4",
+        "kk": "Тексеру: 4^6=4096=8^4",
+        "en": "Check: 4^6=4096=8^4"
+      },
+      "common_error": {
+        "ru": "Не приравнивайте x+1 и x−1: исходные основания различны.",
+        "kk": "x+1 мен x−1-ді теңемеңіз: бастапқы негіздер әртүрлі.",
+        "en": "Do not equate x+1 and x−1; the original bases differ."
+      },
+      "correction": {
+        "ru": "Если обе степени имеют одинаковое положительное основание, отличное от 1, равенство степеней означает равенство показателей.",
+        "kk": "Екі дәреженің бірдей оң, 1-ден өзге негізі болса, дәрежелер теңдігі көрсеткіштердің теңдігін білдіреді.",
+        "en": "For powers with the same positive base other than 1, equal powers imply equal exponents."
+      },
+      "hint": {
+        "ru": "Представим 4 и 8 как степени двойки.",
+        "kk": "4 пен 8-ді екі дәрежесі түрінде жазамыз.",
+        "en": "Write 4 and 8 as powers of 2."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Это ошибка знака при переносе.",
+            "kk": "Бұл мүшелерді өткізудегі таңба қатесі.",
+            "en": "This reverses the sign during rearrangement."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "При x=2 показатели общего основания равны 6 и 3.",
+            "kk": "x=2 болса ортақ негіз көрсеткіштері 6 және 3.",
+            "en": "At x=2 the common-base exponents are 6 and 3."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "При x=1 правая степень равна 1, левая 16.",
+            "kk": "x=1 болса оң дәреже 1, сол жақ 16.",
+            "en": "At x=1 the right side is 1 and the left is 16."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-004",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При a>0 выражение √(a³)·√a равно a^k. Найдите k.",
+        "kk": "a>0 кезінде √(a³)·√a өрнегі a^k-ға тең. k-ны табыңыз.",
+        "en": "For a>0, the expression √(a³)·√a equals a^k. Find k."
+      },
+      "source_answer": "2",
+      "source_options": [
+        "3/4",
+        "3/2",
+        "4",
+        "2"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "powers_roots",
+        "fractions"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "При положительном основании квадратный корень равен степени с показателем 1/2. При умножении степеней одного основания показатели складываются.",
+        "kk": "Оң негізде квадрат түбір 1/2 көрсеткішті дәрежеге тең. Бір негізді дәрежелерді көбейткенде көрсеткіштер қосылады.",
+        "en": "For a positive base, a square root is a power of 1/2. When multiplying powers of the same base, add the exponents."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем оба корня в степенной форме.",
+            "kk": "Екі түбірді дәрежелік түрде жазамыз.",
+            "en": "Rewrite both radicals as powers."
+          },
+          "why": {
+            "ru": "Условие a>0 разрешает стандартные преобразования действительных степеней.",
+            "kk": "a>0 шарты нақты дәрежелердің стандарт түрлендірулеріне мүмкіндік береді.",
+            "en": "a>0 permits standard real-power transformations."
+          },
+          "result": {
+            "ru": "(a³)^(1/2)·a^(1/2)",
+            "kk": "(a³)^(1/2)·a^(1/2)",
+            "en": "(a³)^(1/2)·a^(1/2)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перемножим показатели во вложенной степени.",
+            "kk": "Ішкі дәрежедегі көрсеткіштерді көбейтеміз.",
+            "en": "Multiply the nested exponents."
+          },
+          "why": {
+            "ru": "Степень степени умножает показатели.",
+            "kk": "Дәреженің дәрежесінде көрсеткіштер көбейтіледі.",
+            "en": "A power of a power multiplies exponents."
+          },
+          "result": {
+            "ru": "a^(3/2)·a^(1/2)",
+            "kk": "a^(3/2)·a^(1/2)",
+            "en": "a^(3/2)·a^(1/2)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим показатели одинаковых оснований.",
+            "kk": "Бірдей негіздердің көрсеткіштерін қосамыз.",
+            "en": "Add exponents with the same base."
+          },
+          "why": {
+            "ru": "Объединяем множители, а не складываем сами основания.",
+            "kk": "Көбейткіштерді біріктіреміз, негіздерді қоспаймыз.",
+            "en": "Combine factors; do not add bases."
+          },
+          "result": {
+            "ru": "a^(3/2+1/2)=a²; k=2",
+            "kk": "a^(3/2+1/2)=a²; k=2",
+            "en": "a^(3/2+1/2)=a²; k=2"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: a=4: √64×√4=8×2=16=4²",
+        "kk": "Тексеру: a=4: √64×√4=8×2=16=4²",
+        "en": "Check: a=4: √64×√4=8×2=16=4²"
+      },
+      "common_error": {
+        "ru": "Не перемножайте 3/2 и 1/2: при произведении степеней показатели складываются.",
+        "kk": "3/2 мен 1/2-ні көбейтпеңіз: дәрежелер көбейтіндісінде көрсеткіштер қосылады.",
+        "en": "Do not multiply 3/2 and 1/2; a product of powers adds exponents."
+      },
+      "correction": {
+        "ru": "При положительном основании квадратный корень равен степени с показателем 1/2. При умножении степеней одного основания показатели складываются.",
+        "kk": "Оң негізде квадрат түбір 1/2 көрсеткішті дәрежеге тең. Бір негізді дәрежелерді көбейткенде көрсеткіштер қосылады.",
+        "en": "For a positive base, a square root is a power of 1/2. When multiplying powers of the same base, add the exponents."
+      },
+      "hint": {
+        "ru": "Запишем оба корня в степенной форме.",
+        "kk": "Екі түбірді дәрежелік түрде жазамыз.",
+        "en": "Rewrite both radicals as powers."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Получается при ошибочном умножении показателей.",
+            "kk": "Көрсеткіштерді қате көбейткенде шығады.",
+            "en": "This wrongly multiplies exponents."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Не учтён второй корень.",
+            "kk": "Екінші түбір ескерілмеген.",
+            "en": "This omits the second radical."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Это показатель под общим корнем до его извлечения.",
+            "kk": "Бұл ортақ түбір астындағы көрсеткіш.",
+            "en": "This is the exponent under the combined square root."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-005",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Выражение x²+10x+31 записано как (x+h)²+k. Найдите k.",
+        "kk": "x²+10x+31 өрнегі (x+h)²+k түрінде жазылған. k-ны табыңыз.",
+        "en": "The expression x²+10x+31 is written as (x+h)²+k. Find k."
+      },
+      "source_answer": "6",
+      "source_options": [
+        "6",
+        "5",
+        "25",
+        "31"
+      ],
+      "source_answer_index": 0,
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "polynomials"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Выделение полного квадрата основано на тождестве (x+h)²=x²+2hx+h².",
+        "kk": "Толық квадратты бөліп алу (x+h)²=x²+2hx+h² тепе-теңдігіне негізделген.",
+        "en": "Completing the square uses the identity (x+h)²=x²+2hx+h²."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Сравним линейные коэффициенты.",
+            "kk": "Сызықтық коэффициенттерді салыстырамыз.",
+            "en": "Compare linear coefficients."
+          },
+          "why": {
+            "ru": "При раскрытии квадрата коэффициент при x равен удвоенному h.",
+            "kk": "Квадратты ашқанда x коэффициенті екі еселенген h-қа тең.",
+            "en": "Expanding the square gives twice h as the x coefficient."
+          },
+          "result": {
+            "ru": "2h=10; h=5",
+            "kk": "2h=10; h=5",
+            "en": "2h=10; h=5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим добавку, необходимую для полного квадрата.",
+            "kk": "Толық квадратқа қажетті қосындыны есептейміз.",
+            "en": "Compute the term needed for a perfect square."
+          },
+          "why": {
+            "ru": "Квадрат половины линейного коэффициента равен 25.",
+            "kk": "Сызықтық коэффициент жартысының квадраты 25.",
+            "en": "The square of half the linear coefficient is 25."
+          },
+          "result": {
+            "ru": "x²+10x+25=(x+5)²",
+            "kk": "x²+10x+25=(x+5)²",
+            "en": "x²+10x+25=(x+5)²"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим исходное число 31 на 25 и остаток.",
+            "kk": "Бастапқы 31 санын 25 пен қалдыққа жіктейміз.",
+            "en": "Split 31 into 25 and its remainder."
+          },
+          "why": {
+            "ru": "Мы не изменяем значение выражения: 25 входит в квадрат, а остаток остаётся снаружи.",
+            "kk": "Өрнек мәнін өзгертпейміз: 25 квадратқа кіреді, қалдық сыртында қалады.",
+            "en": "The expression is unchanged: 25 enters the square and the remainder stays outside."
+          },
+          "result": {
+            "ru": "31=25+6; (x+5)²+6",
+            "kk": "31=25+6; (x+5)²+6",
+            "en": "31=25+6; (x+5)²+6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем k и раскроем скобки для проверки.",
+            "kk": "k-ны оқып, тексеру үшін жақшаны ашамыз.",
+            "en": "Read k and expand to verify."
+          },
+          "why": {
+            "ru": "Совпадение всех коэффициентов доказывает тождество для любого x.",
+            "kk": "Барлық коэффициенттің сәйкестігі кез келген x үшін тепе-теңдікті дәлелдейді.",
+            "en": "Matching all coefficients proves the identity for every x."
+          },
+          "result": {
+            "ru": "k=6; x²+10x+25+6=x²+10x+31",
+            "kk": "k=6; x²+10x+25+6=x²+10x+31",
+            "en": "k=6; x²+10x+25+6=x²+10x+31"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (x+5)²+6=x²+10x+31",
+        "kk": "Тексеру: (x+5)²+6=x²+10x+31",
+        "en": "Check: (x+5)²+6=x²+10x+31"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 25: это часть полного квадрата, не остаток k.",
+        "kk": "25 деп жауап бермеңіз: бұл толық квадраттың бөлігі, k қалдығы емес.",
+        "en": "Do not answer 25; that is inside the square, not the remainder k."
+      },
+      "correction": {
+        "ru": "Выделение полного квадрата основано на тождестве (x+h)²=x²+2hx+h².",
+        "kk": "Толық квадратты бөліп алу (x+h)²=x²+2hx+h² тепе-теңдігіне негізделген.",
+        "en": "Completing the square uses the identity (x+h)²=x²+2hx+h²."
+      },
+      "hint": {
+        "ru": "Сравним линейные коэффициенты.",
+        "kk": "Сызықтық коэффициенттерді салыстырамыз.",
+        "en": "Compare linear coefficients."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Это h.",
+            "kk": "Бұл h.",
+            "en": "This is h."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Это h², которое уже внутри квадрата.",
+            "kk": "Бұл квадрат ішіндегі h².",
+            "en": "This is h², already inside the square."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Это исходный свободный член до выделения квадрата.",
+            "kk": "Бұл квадратты бөлгенге дейінгі бос мүше.",
+            "en": "This is the original constant before completing the square."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-006",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Функция P(t)=240(0,8)^t моделирует количество вещества через t часов. На сколько процентов уменьшается количество за два часа?",
+        "kk": "P(t)=240(0,8)^t функциясы t сағаттан кейінгі зат мөлшерін модельдейді. Екі сағатта мөлшер неше пайызға кемиді?",
+        "en": "P(t)=240(0.8)^t models an amount after t hours. By what percent does the amount decrease over two hours?"
+      },
+      "source_answer": "36",
+      "source_options": [
+        "64",
+        "36",
+        "20",
+        "40"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "percentages",
+        "powers_roots"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Экспоненциальный множитель 0,8 означает сохранение 80% текущего количества каждый час.",
+        "kk": "0,8 экспоненциалдық көбейткіші әр сағатта ағымдағы мөлшердің 80%-ы сақталатынын білдіреді.",
+        "en": "The factor 0.8 means 80% of the current amount remains each hour."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим начальное количество.",
+            "kk": "Бастапқы мөлшерді анықтаймыз.",
+            "en": "Find the initial amount."
+          },
+          "why": {
+            "ru": "В момент t=0 степень равна единице.",
+            "kk": "t=0 кезінде дәреже бірге тең.",
+            "en": "At t=0 the power equals one."
+          },
+          "result": {
+            "ru": "P(0)=240",
+            "kk": "P(0)=240",
+            "en": "P(0)=240"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём долю, оставшуюся через два часа.",
+            "kk": "Екі сағаттан кейін қалған үлесті табамыз.",
+            "en": "Find the fraction remaining after two hours."
+          },
+          "why": {
+            "ru": "Повторное изменение применяется к текущему количеству, поэтому множители перемножаются.",
+            "kk": "Қайталанатын өзгеріс ағымдағы мөлшерге қолданылады, сондықтан көбейткіштер көбейтіледі.",
+            "en": "Repeated change applies to the current amount, so multiply the factors."
+          },
+          "result": {
+            "ru": "0.8²=0.64",
+            "kk": "0.8²=0.64",
+            "en": "0.8²=0.64"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем оставшуюся долю из единицы и переведём в проценты.",
+            "kk": "Қалған үлесті бірден азайтып, пайызға айналдырамыз.",
+            "en": "Subtract the retained fraction from one and convert to percent."
+          },
+          "why": {
+            "ru": "64% осталось, следовательно, 36% потеряно.",
+            "kk": "64% қалды, демек 36% жоғалды.",
+            "en": "64% remains, so 36% was lost."
+          },
+          "result": {
+            "ru": "(1−0.64)×100=36%",
+            "kk": "(1−0.64)×100=36%",
+            "en": "(1−0.64)×100=36%"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 240−240×0.64=86.4; 86.4/240=0.36",
+        "kk": "Тексеру: 240−240×0.64=86.4; 86.4/240=0.36",
+        "en": "Check: 240−240×0.64=86.4; 86.4/240=0.36"
+      },
+      "common_error": {
+        "ru": "Не складывайте два снижения по 20%: база второго изменения меньше.",
+        "kk": "20%-дық екі кемуді қоспаңыз: екінші өзгерістің негізі аз.",
+        "en": "Do not add two 20% losses; the second base is smaller."
+      },
+      "correction": {
+        "ru": "Экспоненциальный множитель 0,8 означает сохранение 80% текущего количества каждый час.",
+        "kk": "0,8 экспоненциалдық көбейткіші әр сағатта ағымдағы мөлшердің 80%-ы сақталатынын білдіреді.",
+        "en": "The factor 0.8 means 80% of the current amount remains each hour."
+      },
+      "hint": {
+        "ru": "Определим начальное количество.",
+        "kk": "Бастапқы мөлшерді анықтаймыз.",
+        "en": "Find the initial amount."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Это оставшийся процент, не уменьшение.",
+            "kk": "Бұл қалған пайыз, кему емес.",
+            "en": "This is the retained percentage, not the decrease."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Это снижение за один час.",
+            "kk": "Бұл бір сағаттық кему.",
+            "en": "This is the one-hour decrease."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Это ошибочное сложение двух процентов от разных баз.",
+            "kk": "Бұл әртүрлі негіздегі екі пайызды қате қосу.",
+            "en": "This incorrectly adds changes on different bases."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-007",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Оценка доли жителей, поддерживающих проект, равна 54% с погрешностью 6 процентных пунктов. Какое утверждение наиболее обосновано?",
+        "kk": "Жобаны қолдайтын тұрғындар үлесінің бағасы 54%, қателік шегі 6 пайыздық тармақ. Қай тұжырым ең негізді?",
+        "en": "Estimated support for a project is 54% with a margin of error of 6 percentage points. Which statement is best supported?"
+      },
+      "source_answer": "The interval includes values below and above 50%.",
+      "source_options": [
+        "The interval is 50% to 58%.",
+        "Exactly 54% of all residents support it.",
+        "The interval includes values below and above 50%.",
+        "Support is guaranteed to exceed 50%."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "percentages",
+        "descriptive_statistics"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Интервал оценки строится прибавлением и вычитанием погрешности. Если интервал включает 50%, результат не даёт уверенного вывода о большинстве на основе этого интервала.",
+        "kk": "Бағалау интервалы қателік шегін қосу және азайту арқылы құрылады. Интервал 50%-ды қамтыса, осы интервалға сүйеніп көпшілік туралы сенімді қорытынды жасауға болмайды.",
+        "en": "An estimate interval adds and subtracts the margin. If it includes 50%, the interval does not establish a majority."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём нижнюю границу.",
+            "kk": "Төменгі шекті табамыз.",
+            "en": "Find the lower endpoint."
+          },
+          "why": {
+            "ru": "Погрешность дана в процентных пунктах, поэтому вычитаем 6 напрямую.",
+            "kk": "Қателік пайыздық тармақпен берілген, сондықтан 6-ны тікелей азайтамыз.",
+            "en": "The margin is in percentage points, so subtract 6 directly."
+          },
+          "result": {
+            "ru": "54−6=48",
+            "kk": "54−6=48",
+            "en": "54−6=48"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём верхнюю границу.",
+            "kk": "Жоғарғы шекті табамыз.",
+            "en": "Find the upper endpoint."
+          },
+          "why": {
+            "ru": "Погрешность применяется симметрично относительно оценки.",
+            "kk": "Қателік шегі бағаға қатысты симметриялы қолданылады.",
+            "en": "The margin is applied symmetrically around the estimate."
+          },
+          "result": {
+            "ru": "54+6=60",
+            "kk": "54+6=60",
+            "en": "54+6=60"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним границы с 50%.",
+            "kk": "Шектерді 50%-бен салыстырамыз.",
+            "en": "Compare the endpoints with 50%."
+          },
+          "why": {
+            "ru": "В интервале есть доли как меньше, так и больше половины.",
+            "kk": "Интервалда жартыдан кіші де, үлкен де үлестер бар.",
+            "en": "The interval contains proportions both below and above half."
+          },
+          "result": {
+            "ru": "48<50<60",
+            "kk": "48<50<60",
+            "en": "48<50<60"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: [48%,60%]",
+        "kk": "Тексеру: [48%,60%]",
+        "en": "Check: [48%,60%]"
+      },
+      "common_error": {
+        "ru": "Не утверждайте гарантированное большинство только потому, что точечная оценка 54%.",
+        "kk": "Нүктелік баға 54% болғаны үшін көпшілікке кепілдік бермеңіз.",
+        "en": "Do not claim a guaranteed majority solely from the 54% estimate."
+      },
+      "correction": {
+        "ru": "Интервал оценки строится прибавлением и вычитанием погрешности. Если интервал включает 50%, результат не даёт уверенного вывода о большинстве на основе этого интервала.",
+        "kk": "Бағалау интервалы қателік шегін қосу және азайту арқылы құрылады. Интервал 50%-ды қамтыса, осы интервалға сүйеніп көпшілік туралы сенімді қорытынды жасауға болмайды.",
+        "en": "An estimate interval adds and subtracts the margin. If it includes 50%, the interval does not establish a majority."
+      },
+      "hint": {
+        "ru": "Найдём нижнюю границу.",
+        "kk": "Төменгі шекті табамыз.",
+        "en": "Find the lower endpoint."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Такой интервал использует погрешность 4 вместо 6.",
+            "kk": "Бұл интервал 6 орнына 4 қателік шегін қолданады.",
+            "en": "This uses a margin of 4 rather than 6."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Точечная оценка не является точным подсчётом населения.",
+            "kk": "Нүктелік баға халықтың нақты санағы емес.",
+            "en": "A point estimate is not an exact population count."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Нижняя граница 48% меньше 50%.",
+            "kk": "48% төменгі шек 50%-дан кіші.",
+            "en": "The lower endpoint is below 50%."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    },
+    {
+      "question_id": "BP-SAT-M-R7-008",
+      "source_path": "education/bank/sat_math_r7_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Школа опросила учеников, которые добровольно пришли на математический кружок, об интересе к математике. 90% ответили положительно. Какой вывод наиболее оправдан?",
+        "kk": "Мектеп математика үйірмесіне өз еркімен келген оқушылардан математикаға қызығушылығы туралы сұрады. 90%-ы оң жауап берді. Қай қорытынды ең негізді?",
+        "en": "A school surveyed students who voluntarily attended a math club. 90% of respondents reported enjoying math. Which conclusion is most justified?"
+      },
+      "source_answer": "The result describes the respondents, but may not represent all students.",
+      "source_options": [
+        "Exactly 90% of all students enjoy math.",
+        "Attending the club causes students to enjoy math.",
+        "No student outside the club enjoys math.",
+        "The result describes the respondents, but may not represent all students."
+      ],
+      "source_answer_index": 3,
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "descriptive_statistics",
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Выберите один ответ и обоснуйте исключение остальных.",
+        "kk": "Бір жауап таңдап, қалғандарын алып тастауды негіздеңіз.",
+        "en": "Choose one answer and justify eliminating the others."
+      },
+      "concept": {
+        "ru": "Выборка добровольцев может систематически отличаться от всей совокупности. Большой процент сам по себе не устраняет смещение отбора.",
+        "kk": "Еріктілер іріктемесі бүкіл бас жиынтықтан жүйелі ерекшеленуі мүмкін. Үлкен пайыз іріктеу ығысуын өзі жоймайды.",
+        "en": "A volunteer sample may differ systematically from the population. A high percentage does not remove selection bias."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим изученную группу.",
+            "kk": "Зерттелген топты анықтаймыз.",
+            "en": "Identify the surveyed group."
+          },
+          "why": {
+            "ru": "Опрос включал участников математического кружка, а не случайную выборку школы.",
+            "kk": "Сауалнама мектептің кездейсоқ іріктемесін емес, математика үйірмесі қатысушыларын қамтыды.",
+            "en": "The survey included club participants, not a random school sample."
+          },
+          "result": {
+            "ru": "90% опрошенных",
+            "kk": "Сауалнамаға қатысқандардың 90%-ы",
+            "en": "90% of respondents"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним группу с целевой совокупностью.",
+            "kk": "Топты мақсатты бас жиынтықпен салыстырамыз.",
+            "en": "Compare the group with the target population."
+          },
+          "why": {
+            "ru": "Участники кружка могут чаще интересоваться математикой, чем остальные ученики.",
+            "kk": "Үйірме қатысушылары басқа оқушыларға қарағанда математикаға көбірек қызығуы мүмкін.",
+            "en": "Club participants may enjoy math more often than other students."
+          },
+          "result": {
+            "ru": "Участники кружка не равны всем ученикам",
+            "kk": "Үйірме қатысушылары барлық оқушыларға тең емес",
+            "en": "Club respondents are not all students"
+          }
+        },
+        {
+          "action": {
+            "ru": "Ограничим вывод фактическими данными.",
+            "kk": "Қорытындыны нақты деректермен шектейміз.",
+            "en": "Restrict the conclusion to the data."
+          },
+          "why": {
+            "ru": "Можно описать ответы опрошенных, но перенос на всю школу требует репрезентативной выборки.",
+            "kk": "Сауалнама жауаптарын сипаттауға болады, бірақ бүкіл мектепке жалпылау репрезентативті іріктемені қажет етеді.",
+            "en": "The responses describe respondents; schoolwide generalization requires representative sampling."
+          },
+          "result": {
+            "ru": "Вывод ограничен опрошенной группой",
+            "kk": "Қорытынды сауалнама тобымен шектелген",
+            "en": "Conclusion is limited to respondents"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "90% — доля выборки, а не установленная доля всей школы.",
+        "kk": "90% — іріктеме үлесі, бүкіл мектептің анықталған үлесі емес.",
+        "en": "90% is a sample statistic, not an established population proportion."
+      },
+      "common_error": {
+        "ru": "Не заменяйте слово «опрошенные» словом «все ученики».",
+        "kk": "«Сауалнамаға қатысқандар» сөзін «барлық оқушылар» деп алмастырмаңыз.",
+        "en": "Do not replace 'respondents' with 'all students'."
+      },
+      "correction": {
+        "ru": "Выборка добровольцев может систематически отличаться от всей совокупности. Большой процент сам по себе не устраняет смещение отбора.",
+        "kk": "Еріктілер іріктемесі бүкіл бас жиынтықтан жүйелі ерекшеленуі мүмкін. Үлкен пайыз іріктеу ығысуын өзі жоймайды.",
+        "en": "A volunteer sample may differ systematically from the population. A high percentage does not remove selection bias."
+      },
+      "hint": {
+        "ru": "Определим изученную группу.",
+        "kk": "Зерттелген топты анықтаймыз.",
+        "en": "Identify the surveyed group."
+      },
+      "self_explanation": {
+        "ru": "Объясните не только вычисление, но и условия применимости правила.",
+        "kk": "Есептеуді ғана емес, ереженің қолданылу шарттарын түсіндіріңіз.",
+        "en": "Explain both the calculation and the rule's conditions."
+      },
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Доля всей школы не установлена.",
+            "kk": "Бүкіл мектеп үлесі анықталмаған.",
+            "en": "The schoolwide proportion is not established."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Нет случайного распределения или сравнения причинного эффекта.",
+            "kk": "Кездейсоқ бөлу не себептік әсерді салыстыру жоқ.",
+            "en": "There is no randomized assignment or causal comparison."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Об остальных учениках данных нет.",
+            "kk": "Басқа оқушылар туралы дерек жоқ.",
+            "en": "No data describe nonmembers."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант согласуется с выведенным результатом и исходными условиями.",
+            "kk": "Бұл нұсқа шығарылған нәтиже мен бастапқы шарттарға сәйкес.",
+            "en": "This choice matches the derivation and original conditions."
+          }
+        }
+      ],
+      "status": "draft",
+      "source_ref": "dda6f50358fcbadefb27bc512f86868b09edca11"
+    }
+  ]
+}
