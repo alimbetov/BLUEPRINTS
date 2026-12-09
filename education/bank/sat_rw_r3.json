@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R3-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "central_ideas",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-central_ideas",
+      "prompt": {
+        "en": "A coastal town replaced some concrete drainage channels with planted swales. The swales slowed rainwater and allowed more of it to soak into the ground. After monitoring several storms, engineers recommended expanding the project to nearby streets. Which choice best states the main idea?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "Planted drainage channels showed promising results, encouraging engineers to recommend expanding their use.",
+        "Engineers recommended removing every plant in the town.",
+        "The town experienced fewer storms after the project began.",
+        "Concrete drainage channels absorb more water than planted swales."
+      ],
+      "answer_index": 0,
+      "answer": "Planted drainage channels showed promising results, encouraging engineers to recommend expanding their use.",
+      "explanation": {
+        "ru": "Главная мысль объединяет изменение, результат и вывод. Выделите действие: concrete channels replaced with planted swales. Найдите результат: slower runoff and more infiltration. Последнее предложение показывает следствие наблюдений — рекомендацию расширить проект. Ищите обобщение всех этих частей, не утверждение о погоде. Верно: результат и рекомендация отражены вместе.",
+        "kk": "Негізгі ой өзгерісті, нәтижені және қорытындыны біріктіреді. Әрекетті белгілеңіз: бетон арналар өсімдікті ойыстармен алмастырылды. Нәтижені табыңыз: су баяулап, жерге көбірек сіңді. Соңғы сөйлем бақылау салдарын — жобаны кеңейту ұсынысын көрсетеді. Ауа райы туралы тұжырымды емес, осы бөліктердің жинағын іздеңіз. Дұрыс: нәтиже мен ұсыныс бірге берілген.",
+        "en": "A main idea combines the intervention, outcome, and conclusion. Identify the change: planted swales replaced some concrete channels. Find the outcome: slower runoff and more infiltration. The final sentence gives the consequence of the observations: a recommendation to expand. Look for a synthesis of these parts, not a claim about weather. Correct: it combines the outcome and recommendation."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "inferences",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-inferences",
+      "prompt": {
+        "en": "A museum tested two labels for the same exhibit. One label listed the object's date and material; the other also described how the object had been used. Visitors randomly assigned to see the second label spent longer at the exhibit on average. Which conclusion is most strongly supported?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "Every visitor prefers long labels.",
+        "The historical date was inaccurate.",
+        "In this test, adding information about use increased average viewing time.",
+        "The museum should remove all short labels."
+      ],
+      "answer_index": 2,
+      "answer": "In this test, adding information about use increased average viewing time.",
+      "explanation": {
+        "ru": "Вывод должен сохранять масштаб и измеряемый результат опыта. Сравните два варианта: предмет один, меняется информация на этикетке. Распределение случайное. Измеряется среднее время, а не предпочтение каждого посетителя. Выберите осторожное утверждение, ограниченное этим опытом. Совпадает с изменением и измеренным средним результатом.",
+        "kk": "Қорытынды тәжірибе ауқымы мен өлшенген нәтижені сақтауы керек. Екі нұсқаны салыстырыңыз: зат бір, жапсырма ақпараты өзгереді. Бөлу кездейсоқ. Әр келушінің қалауы емес, орташа уақыт өлшенеді. Осы тәжірибемен шектелген сақ тұжырымды таңдаңыз. Өзгеріс пен өлшенген орташа нәтижеге сәйкес.",
+        "en": "An inference must preserve the scope and measured outcome of the experiment. Compare the labels: the object is unchanged, and assignment is random. The measured outcome is average time, not every visitor's preference. Select a restrained claim limited to this test. Matches the intervention and measured average outcome."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-command_evidence",
+      "prompt": {
+        "en": "A student argues that placing a sensor in shade reduces its temperature reading during sunny weather. The same sensor was tested at noon on three clear days. Readings in sunlight and shade, respectively, were Day 1: 36°C and 29°C; Day 2: 34°C and 28°C; Day 3: 37°C and 30°C. Which statement best supports the student's claim?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "The sunlight readings were all above 30°C.",
+        "The shaded reading was lower than the sunlight reading on every tested day.",
+        "The third day had the highest sunlight reading.",
+        "The average shaded reading was 29°C."
+      ],
+      "answer_index": 1,
+      "answer": "The shaded reading was lower than the sunlight reading on every tested day.",
+      "explanation": {
+        "ru": "Для подтверждения сравнительного утверждения нужны сопоставимые значения обеих групп. Сравните показания по каждому дню, а не разные дни между собой. Разности sunlight minus shade равны 7, 6 и 7 градусов. Все положительны. Нужен вариант, отражающий направление во всех трёх парах. Правильно описывает все парные сравнения.",
+        "kk": "Салыстырмалы тұжырымды растау үшін екі топтың салыстырмалы мәндері керек. Әр күннің көрсеткіштерін салыстырыңыз, әртүрлі күндерді өзара емес. Күн мен көлеңке айырмалары 7, 6 және 7 градус. Бәрі оң. Үш жұптың бәріндегі бағытты көрсететін нұсқа керек. Барлық жұптық салыстыруды дұрыс сипаттайды.",
+        "en": "A comparative claim requires matched evidence from both groups. Compare the paired readings within each day. Sunlight minus shade is 7, 6, and 7 degrees, all positive. Choose the statement reflecting the direction in all three pairs. Accurately reports every paired comparison."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "words_context",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-words_context",
+      "prompt": {
+        "en": "Because the early observations were inconsistent, the researcher offered a tentative explanation and emphasized that additional measurements might lead her to revise it. As used in the text, tentative most nearly means:"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "Hostile",
+        "Permanent",
+        "Elaborate",
+        "Provisional"
+      ],
+      "answer_index": 3,
+      "answer": "Provisional",
+      "explanation": {
+        "ru": "Контекст может показать степень уверенности автора. Ключевые слова inconsistent и might revise показывают недостаток уверенности. Подставьте provisional: предварительное объяснение может измениться после новых измерений. Отделите временную неопределённость от сложности или эмоциональной оценки. Provisional означает предварительный, допускающий пересмотр.",
+        "kk": "Контекст автор сенімділігінің дәрежесін көрсете алады. Inconsistent және might revise тіркестері сенімнің жеткіліксіздігін көрсетеді. Provisional сөзін қойыңыз: алдын ала түсіндірме жаңа өлшеуден кейін өзгеруі мүмкін. Уақытша белгісіздікті күрделілік не эмоциялық бағадан ажыратыңыз. Provisional — қайта қарауға болатын алдын ала.",
+        "en": "Context may reveal the author's degree of certainty. Inconsistent and might revise signal limited certainty. Substitute provisional: a preliminary explanation may change after further measurement. Distinguish uncertainty from complexity or emotion. Provisional means subject to revision."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-text_purpose",
+      "prompt": {
+        "en": "Early clocks in the city displayed the same time only when their mechanisms were regularly adjusted. To reduce discrepancies, officials later installed a central signaling device that transmitted a timing reference to public clocks. What is the primary function of the second sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "To provide an example of an unrelated invention.",
+        "To describe a response to the problem introduced in the first sentence.",
+        "To argue that clock maintenance had never been necessary.",
+        "To identify the person who invented the first clock."
+      ],
+      "answer_index": 1,
+      "answer": "To describe a response to the problem introduced in the first sentence.",
+      "explanation": {
+        "ru": "Функция предложения определяется его вкладом в общую логику текста. Первое предложение вводит проблему: часы расходятся без корректировки. Фраза to reduce discrepancies обозначает цель нового устройства. Следовательно, второе предложение описывает решение проблемы. Точно указывает связь проблемы и решения.",
+        "kk": "Сөйлем қызметі мәтіннің жалпы логикасына қосқан үлесімен анықталады. Бірінші сөйлем мәселені енгізеді: түзетусіз сағаттар сәйкес келмейді. To reduce discrepancies тіркесі жаңа құрылғы мақсатын білдіреді. Демек екінші сөйлем мәселенің шешімін сипаттайды. Мәселе мен шешім байланысын дәл көрсетеді.",
+        "en": "Sentence function depends on its contribution to the passage's logic. The first sentence introduces a problem: clocks diverge without adjustment. To reduce discrepancies states the device's purpose. The second sentence therefore describes a response to the problem. Precisely identifies the problem-response relation."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-cross_text",
+      "prompt": {
+        "en": "Text 1: A researcher argues that digital archives increase access to historical documents by removing travel requirements. Text 2: A librarian notes that many digitized collections remain difficult to navigate because search tools cannot reliably interpret handwritten text. How would the librarian most likely respond to Text 1?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "Digital archives can increase access, but finding relevant documents may still be difficult.",
+        "Travel is always necessary to consult any historical document.",
+        "Handwritten documents are never included in digital archives.",
+        "Search tools make all archival research effortless."
+      ],
+      "answer_index": 0,
+      "answer": "Digital archives can increase access, but finding relevant documents may still be difficult.",
+      "explanation": {
+        "ru": "В сопоставлении текстов отделяйте доступ к материалу от возможности его эффективно найти. Текст 1 говорит об устранении необходимости поездки. Текст 2 описывает проблему поиска. Это не прямое опровержение: документы доступны, но навигация может быть сложной. Выберите ответ, сохраняющий преимущество и ограничение. Содержит обе совместимые идеи.",
+        "kk": "Мәтіндерді салыстырғанда материалға қолжетімділікті оны тиімді табудан ажыратыңыз. 1-мәтін сапар қажеттілігін жоюды айтады. 2-мәтін іздеу мәселесін сипаттайды. Бұл тікелей теріске шығару емес: құжаттар қолжетімді, бірақ іздеу қиын болуы мүмкін. Артықшылық пен шектеуді сақтайтын жауапты таңдаңыз. Екі үйлесімді ойды қамтиды.",
+        "en": "In paired texts, distinguish access to material from effective discovery. Text 1 removes travel requirements; Text 2 describes a search difficulty. This is not a contradiction: documents can be accessible yet hard to find. Choose the answer preserving both benefit and limitation. Contains both compatible ideas."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-007",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-rhetorical_synthesis",
+      "prompt": {
+        "en": "Notes: A school tested two watering schedules on equal-sized garden plots. Schedule A used 60 liters per week and produced 18 kg of vegetables. Schedule B used 45 liters per week and produced 18 kg. The student wants to emphasize water savings without a change in yield. Which choice best uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "Both plots were the same size.",
+        "Schedule A used 60 liters of water per week.",
+        "Schedule B produced the same 18 kg as Schedule A while using 15 fewer liters of water per week.",
+        "The school tested two watering schedules."
+      ],
+      "answer_index": 2,
+      "answer": "Schedule B produced the same 18 kg as Schedule A while using 15 fewer liters of water per week.",
+      "explanation": {
+        "ru": "Риторическая цель определяет, какие факты нужно включить и связать. Цель включает два условия: экономию воды и неизменный урожай. Вычислите экономию 60−45=15 литров. Урожай в обеих группах равен 18 кг. Выберите вариант, одновременно сообщающий оба результата. Точно отражает неизменный урожай и экономию 15 литров.",
+        "kk": "Риторикалық мақсат қай деректерді қосып байланыстыру керегін анықтайды. Мақсат екі шартты қамтиды: су үнемдеу және өзгермеген өнім. 60−45=15 литр үнемді есептеңіз. Екі топ өнімі 18 кг. Екі нәтижені бірдей жеткізетін нұсқаны таңдаңыз. Өзгермеген өнім мен 15 литр үнемді дәл береді.",
+        "en": "The rhetorical goal determines which facts to include and connect. The goal has two parts: water savings and unchanged yield. Compute savings of 15 liters; both yields equal 18 kg. Select the option communicating both outcomes. Accurately reports equal yield and 15 liters saved."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-008",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "transitions",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-transitions",
+      "prompt": {
+        "en": "The researchers expected the new coating to reduce scratches. In laboratory tests, it did reduce surface damage. ___, the coating also made the material harder to recycle, a drawback the team had not anticipated. Which transition best completes the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "For instance",
+        "Likewise",
+        "Therefore",
+        "However"
+      ],
+      "answer_index": 3,
+      "answer": "However",
+      "explanation": {
+        "ru": "Контраст может противопоставлять преимущество новому недостатку. Первый результат положителен: повреждений меньше. Второй — отрицателен: переработка сложнее. Найдите переход, который вводит неожиданное ограничение. Подставьте however и проверьте логическую связь всего абзаца. However вводит контраст с положительным результатом.",
+        "kk": "Қарама-қарсылық артықшылық пен жаңа кемшілікті салыстыра алады. Бірінші нәтиже оң: зақым аз. Екінші теріс: қайта өңдеу қиын. Күтпеген шектеуді енгізетін байланыстырушы сөзді табыңыз. However сөзін қойып, бүкіл абзацтың логикалық байланысын тексеріңіз. However оң нәтижеге қарама-қарсылық енгізеді.",
+        "en": "Contrast can oppose a benefit with a new drawback. The first result is positive: less damage. The second is negative: harder recycling. Find a transition introducing an unexpected limitation. Insert however and check the paragraph's logic. However introduces the contrast."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-009",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-boundaries",
+      "prompt": {
+        "en": "The architect revised the original design___ the revised plan required fewer materials. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        ",",
+        ";",
+        "",
+        ", and,"
+      ],
+      "answer_index": 1,
+      "answer": ";",
+      "explanation": {
+        "ru": "Два независимых предложения можно соединить точкой с запятой или запятой с подходящим сочинительным союзом. Найдите подлежащее и глагол слева: architect revised. Это законченная мысль. Справа plan required тоже образует самостоятельную часть. Точка с запятой разделяет эти части без лишнего союза или запятой. Корректно соединяет независимые части.",
+        "kk": "Екі дербес сөйлемді нүктелі үтірмен немесе үтір мен тиісті салаластырушы жалғаулықпен қосуға болады. Сол жақтағы бастауыш пен етістікті табыңыз: architect revised. Бұл аяқталған ой. Оң жақтағы plan required де дербес бөлік құрайды. Нүктелі үтір артық жалғаулық не үтірсіз бөліктерді ажыратады. Дербес бөліктерді дұрыс қосады.",
+        "en": "Two independent clauses can be joined by a semicolon or a comma plus an appropriate coordinating conjunction. Find the subject and verb on the left: architect revised. This is complete. On the right, plan required also forms an independent clause. A semicolon separates the clauses without an unnecessary conjunction or comma. Correctly joins independent clauses."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R3-010",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "form_structure_sense",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-R3-form_structure_sense",
+      "prompt": {
+        "en": "Neither the collection of letters nor the two handwritten notebooks ___ included in the digital archive when it was first launched. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "options": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "answer_index": 2,
+      "answer": "were",
+      "explanation": {
+        "ru": "В конструкции neither...nor согласование обычно определяется ближайшим к глаголу подлежащим. Время определяется контекстом. Выделите две части: collection of letters и two handwritten notebooks. Ближайшая к пропуску часть notebooks — множественная. When it was first launched устанавливает прошедшее время. Нужна множественная форма прошедшего времени be. Подставьте were included и прочитайте всю конструкцию. Were — множественная форма прошедшего времени.",
+        "kk": "Neither...nor құрылымында қиысу әдетте етістікке жақын бастауышпен анықталады. Шақ контекстпен анықталады. Екі бөлікті белгілеңіз: collection of letters және two handwritten notebooks. Бос орынға жақын notebooks — көпше. When it was first launched өткен шақты көрсетеді. Be етістігінің өткен шақтағы көпше түрі керек. Were included қойып, бүкіл құрылымды оқыңыз. Were — өткен шақтың көпше түрі.",
+        "en": "With neither...nor, agreement generally follows the nearer subject. Tense depends on context. Identify both subjects; the nearer subject notebooks is plural. When it was first launched establishes a past context. Use the plural past form of be. Insert were included and read the full construction. Were is plural past."
+      },
+      "status": "draft"
+    }
+  ]
+}
