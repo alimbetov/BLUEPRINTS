@@ -830,6 +830,115 @@
         "en": "Confirming examples do not prove a universal claim."
       },
       "status": "draft"
+    },
+    {
+      "id": "surface_net",
+      "skills": [
+        "solid_surface"
+      ],
+      "prerequisites": [
+        "P87",
+        "P89"
+      ],
+      "title": {
+        "ru": "Развёртка поверхности",
+        "kk": "Бет жаймасы",
+        "en": "Surface net"
+      },
+      "when": {
+        "ru": "Когда поверхность состоит из плоских граней.",
+        "kk": "Бет жазық жақтардан тұрғанда.",
+        "en": "When the surface comprises flat faces."
+      },
+      "caution": {
+        "ru": "Учитывать все грани ровно по одному разу.",
+        "kk": "Барлық жақты дәл бір рет есептеу.",
+        "en": "Count every face exactly once."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "base_height_volume",
+      "skills": [
+        "volume"
+      ],
+      "prerequisites": [
+        "P68",
+        "P90",
+        "P91"
+      ],
+      "title": {
+        "ru": "Объём через основание и высоту",
+        "kk": "Табан мен биіктік арқылы көлем",
+        "en": "Base and height volume"
+      },
+      "when": {
+        "ru": "Для призм, цилиндров, пирамид и конусов с соответствующим коэффициентом.",
+        "kk": "Тиісті коэффициенті бар призма, цилиндр, пирамида және конус үшін.",
+        "en": "For prisms, cylinders, pyramids and cones with the correct factor."
+      },
+      "caution": {
+        "ru": "Высота перпендикулярна основанию; у конуса коэффициент 1/3.",
+        "kk": "Биіктік табанға перпендикуляр; конус коэффициенті 1/3.",
+        "en": "Height is perpendicular to the base; cone factor is 1/3."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "similarity_proof",
+      "skills": [
+        "similarity",
+        "angles"
+      ],
+      "prerequisites": [
+        "P74",
+        "P75"
+      ],
+      "title": {
+        "ru": "Доказательство подобия",
+        "kk": "Ұқсастықты дәлелдеу",
+        "en": "Similarity proof"
+      },
+      "when": {
+        "ru": "Когда известны достаточные признаки подобия.",
+        "kk": "Ұқсастықтың жеткілікті белгілері белгілі болса.",
+        "en": "When sufficient similarity conditions are established."
+      },
+      "caution": {
+        "ru": "Сохранять порядок соответствующих вершин.",
+        "kk": "Сәйкес төбелердің ретін сақтау.",
+        "en": "Preserve corresponding vertex order."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "angle_chase",
+      "skills": [
+        "angles",
+        "circles"
+      ],
+      "prerequisites": [
+        "P69",
+        "P70",
+        "P71",
+        "P72"
+      ],
+      "title": {
+        "ru": "Последовательное нахождение углов",
+        "kk": "Бұрыштарды кезекпен табу",
+        "en": "Angle chasing"
+      },
+      "when": {
+        "ru": "Когда углы связаны параллельностью, смежностью или треугольником.",
+        "kk": "Бұрыштар параллельдік, сыбайластық не үшбұрыш арқылы байланысса.",
+        "en": "When angles are linked by parallelism, linear pairs or triangles."
+      },
+      "caution": {
+        "ru": "Каждое равенство должно опираться на доказанное свойство.",
+        "kk": "Әр теңдік дәлелденген қасиетке сүйенуі тиіс.",
+        "en": "Every equality needs a justified property."
+      },
+      "status": "draft"
     }
   ]
 }
