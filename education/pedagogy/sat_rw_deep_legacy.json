@@ -1,0 +1,805 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-1",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A community garden added shade cloth to half of its beds. During a heat wave, plants under the cloth retained more moisture than plants in uncovered beds. Which choice best states the main idea?"
+      },
+      "source_answer": "Shade cloth helped plants retain moisture during heat.",
+      "source_options": [
+        "All plants need less water in winter.",
+        "Shade cloth helped plants retain moisture during heat.",
+        "Gardeners stopped growing plants.",
+        "The cloth increased soil temperature."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Главная мысль объединяет действие и его важнейший результат.",
+        "kk": "Негізгі ой әрекет пен оның басты нәтижесін біріктіреді.",
+        "en": "The main idea combines an action with its central outcome."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите действие: садоводы накрыли половину грядок затеняющей тканью. Сравните результаты во время жары.",
+          "kk": "Әрекетті табыңыз: бағбандар жүйектердің жартысын көлеңкелейтін матамен жапты. Ыстық кезіндегі нәтижелерді салыстырыңыз.",
+          "en": "Identify the intervention: shade cloth on half the beds. Compare outcomes during the heat wave."
+        },
+        {
+          "ru": "Сформулируйте мысль: затенение помогло сохранить влагу. Не добавляйте причин, которых нет в тексте.",
+          "kk": "Ойды тұжырымдаңыз: көлеңкелеу ылғалды сақтауға көмектесті. Мәтінде жоқ себептерді қоспаңыз.",
+          "en": "Summarize: shading helped retain moisture. Do not add causes absent from the text."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Зима не обсуждается; текст описывает жару.",
+            "kk": "Қыс талқыланбайды; мәтінде ыстық сипатталған.",
+            "en": "Winter is not discussed; the text concerns heat."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно переданы действие и наблюдаемый результат.",
+            "kk": "Әрекет пен байқалған нәтиже дәл берілген.",
+            "en": "Accurately captures the intervention and observation."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Прекращение выращивания не упоминается.",
+            "kk": "Өсіруді тоқтату айтылмаған.",
+            "en": "Stopping cultivation is not mentioned."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Температура почвы не измерялась в описанном сравнении.",
+            "kk": "Сипатталған салыстыруда топырақ температурасы өлшенбеген.",
+            "en": "Soil temperature is not reported."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "retain = сохранять; moisture = влага",
+        "kk": "retain = сақтау; moisture = ылғал",
+        "en": "retain = keep; moisture = water content"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Главная мысль объединяет действие и его важнейший результат.",
+        "kk": "Негізгі ой әрекет пен оның басты нәтижесін біріктіреді.",
+        "en": "The main idea combines an action with its central outcome."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-2",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A researcher surveyed volunteers at a cycling club and found that most cycled daily. The researcher concluded that most residents of the entire city cycle daily. What is the strongest criticism?"
+      },
+      "source_answer": "The sample may not represent city residents.",
+      "source_options": [
+        "The city has too many roads.",
+        "Daily cycling cannot be measured.",
+        "The sample may not represent city residents.",
+        "The volunteers never cycle."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Вывод о населении требует выборки, представляющей это население. Участники велоклуба могут отличаться от других жителей.",
+        "kk": "Халық туралы қорытынды сол халықты сипаттайтын іріктемені қажет етеді. Велоклуб мүшелері басқа тұрғындардан ерекшеленуі мүмкін.",
+        "en": "A population-wide conclusion requires a representative sample. Cycling club members may differ from other residents."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Определите выборку: добровольцы велоклуба. Определите совокупность: все жители города. Это разные группы.",
+          "kk": "Іріктемені анықтаңыз: велоклуб еріктілері. Бас жиынтықты анықтаңыз: барлық қала тұрғындары. Бұлар әртүрлі топтар.",
+          "en": "Identify the sample: cycling club volunteers. Identify the population: all city residents. These differ."
+        },
+        {
+          "ru": "Велосипедисты с большей вероятностью вступают в велоклуб; поэтому перенос доли на весь город не обоснован.",
+          "kk": "Велосипедшілер велоклубқа жиірек қосылуы мүмкін; сондықтан үлесті бүкіл қалаға тарату негізсіз.",
+          "en": "Frequent cyclists may be more likely to join the club, making citywide extrapolation questionable."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Количество дорог не объясняет ошибку выборки.",
+            "kk": "Жол саны іріктеме қатесін түсіндірмейді.",
+            "en": "Road count does not identify the sampling flaw."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Частоту поездок можно измерять опросом или наблюдением.",
+            "kk": "Жүру жиілігін сауалнама не бақылау арқылы өлшеуге болады.",
+            "en": "Cycling frequency can be measured."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Вариант точно указывает на возможную нерепрезентативность.",
+            "kk": "Нұсқа ықтимал репрезентативті еместікті дәл көрсетеді.",
+            "en": "This identifies possible nonrepresentativeness."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит условию: большинство добровольцев ездили ежедневно.",
+            "kk": "Шартқа қайшы: еріктілердің көбі күнде велосипед тепкен.",
+            "en": "Contradicts the reported daily cycling."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "survey = опрашивать; sample = выборка",
+        "kk": "survey = сауалнама жүргізу; sample = іріктеме",
+        "en": "survey = ask systematically; sample = selected group"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Вывод о населении требует выборки, представляющей это население. Участники велоклуба могут отличаться от других жителей.",
+        "kk": "Халық туралы қорытынды сол халықты сипаттайтын іріктемені қажет етеді. Велоклуб мүшелері басқа тұрғындардан ерекшеленуі мүмкін.",
+        "en": "A population-wide conclusion requires a representative sample. Cycling club members may differ from other residents."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-3",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The engineer sought a 'robust' design that would continue functioning even when several components failed. As used in the text, robust most nearly means:"
+      },
+      "source_answer": "resilient",
+      "source_options": [
+        "colorful",
+        "temporary",
+        "expensive",
+        "resilient"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Контекст уточняет значение слова через описание его свойства.",
+        "kk": "Контекст сөздің мағынасын қасиетін сипаттау арқылы нақтылайды.",
+        "en": "Context clarifies a word through the property it describes."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите пояснение: continue functioning even when components failed. Речь о сохранении работоспособности при отказах.",
+          "kk": "Түсіндірмені табыңыз: continue functioning even when components failed. Сөз ақау кезінде жұмысын сақтау туралы.",
+          "en": "Find the clue: continue functioning even when components failed. The property is continued operation despite failures."
+        },
+        {
+          "ru": "Подставьте каждый вариант вместо robust и проверьте смысл.",
+          "kk": "Әр нұсқаны robust орнына қойып, мағынасын тексеріңіз.",
+          "en": "Substitute each choice for robust and test the meaning."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Colorful — цветной, не характеризует устойчивость.",
+            "kk": "Colorful — түрлі түсті, төзімділікті білдірмейді.",
+            "en": "Colorful concerns appearance, not resilience."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Temporary — временный; длительность не является главным свойством.",
+            "kk": "Temporary — уақытша; ұзақтық басты қасиет емес.",
+            "en": "Temporary concerns duration."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Expensive — дорогой; цена не указана.",
+            "kk": "Expensive — қымбат; баға көрсетілмеген.",
+            "en": "Expensive concerns cost, not stated."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "Resilient — способный сохранять или восстанавливать работоспособность после нарушений.",
+            "kk": "Resilient — бұзылудан кейін жұмысын сақтай не қалпына келтіре алатын.",
+            "en": "Resilient matches the ability to withstand disruption."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "robust = устойчивый; component = компонент",
+        "kk": "robust = төзімді; component = құрамдас бөлік",
+        "en": "robust = able to withstand difficulties; component = part"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Контекст уточняет значение слова через описание его свойства.",
+        "kk": "Контекст сөздің мағынасын қасиетін сипаттау арқылы нақтылайды.",
+        "en": "Context clarifies a word through the property it describes."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-4",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Some historians focus on the invention itself. Others examine how existing roads, markets, and institutions helped the invention spread. What is the main purpose of the second sentence?"
+      },
+      "source_answer": "To introduce an alternative analytical focus.",
+      "source_options": [
+        "To introduce an alternative analytical focus.",
+        "To prove inventions are unnecessary.",
+        "To provide a chronological list.",
+        "To criticize all historical research."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Функция предложения определяется его отношением к предыдущей мысли.",
+        "kk": "Сөйлем қызметі алдыңғы ойға қатынасымен анықталады.",
+        "en": "Sentence function depends on its relationship to the preceding idea."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение описывает один подход: изучение изобретения. Второе начинается с others и вводит другой объект анализа.",
+          "kk": "Бірінші сөйлем бір тәсілді — өнертабысты зерттеуді сипаттайды. Екінші others сөзімен басқа талдау нысанын енгізеді.",
+          "en": "The first sentence gives one focus: invention itself. Others introduces another focus."
+        },
+        {
+          "ru": "Сравните предметы исследования: создание изобретения и условия его распространения. Это альтернативные аналитические направления.",
+          "kk": "Зерттеу нысандарын салыстырыңыз: өнертабыс және таралу шарттары. Бұл балама талдау бағыттары.",
+          "en": "Compare the invention itself with conditions of its spread: alternative analytical focuses."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Верно: второе предложение описывает другой аналитический подход.",
+            "kk": "Дұрыс: екінші сөйлем басқа талдау тәсілін сипаттайды.",
+            "en": "Correct: it introduces another analytical focus."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Ненужность изобретений не утверждается.",
+            "kk": "Өнертабыстар қажетсіз делінбейді.",
+            "en": "It does not claim inventions are unnecessary."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Последовательность дат или событий отсутствует.",
+            "kk": "Күндер не оқиғалар реті жоқ.",
+            "en": "No chronological sequence is presented."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Критика всех историков не содержится в тексте.",
+            "kk": "Мәтінде барлық тарихшыларды сынау жоқ.",
+            "en": "There is no criticism of all historians."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "focus on = сосредоточиться на; spread = распространение",
+        "kk": "focus on = назар аудару; spread = таралу",
+        "en": "focus on = concentrate on; spread = diffusion"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Функция предложения определяется его отношением к предыдущей мысли.",
+        "kk": "Сөйлем қызметі алдыңғы ойға қатынасымен анықталады.",
+        "en": "Sentence function depends on its relationship to the preceding idea."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-5",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The new insulation reduced energy use. ___, heating bills fell during the winter. Which transition best completes the text?"
+      },
+      "source_answer": "Consequently",
+      "source_options": [
+        "Nevertheless",
+        "Consequently",
+        "In contrast",
+        "Meanwhile"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Логический переход выбирается по связи между предложениями, а не по отдельным словам.",
+        "kk": "Логикалық байланыстырғыш жеке сөздерге емес, сөйлемдер байланысына қарай таңдалады.",
+        "en": "Choose a transition by the relationship between sentences, not isolated words."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первая мысль: теплоизоляция снизила энергопотребление. Вторая: счета за отопление снизились.",
+          "kk": "Бірінші ой: жылу оқшаулау энергия тұтынуды азайтты. Екінші: жылыту шоттары төмендеді.",
+          "en": "First idea: insulation reduced energy use. Second: heating bills fell."
+        },
+        {
+          "ru": "Снижение расходов представлено как результат снижения потребления. Нужен переход со значением следствия.",
+          "kk": "Шығынның төмендеуі тұтынудың азаю нәтижесі ретінде берілген. Салдар білдіретін сөз қажет.",
+          "en": "Lower bills are presented as a consequence of reduced use. Choose a result transition."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Nevertheless показывает контраст, которого здесь нет.",
+            "kk": "Nevertheless мұнда жоқ қарама-қарсылықты білдіреді.",
+            "en": "Nevertheless signals a contrast not present here."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Consequently показывает следствие: поэтому счета снизились.",
+            "kk": "Consequently салдарды білдіреді: сондықтан шоттар төмендеді.",
+            "en": "Consequently expresses the result."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "In contrast противопоставляет идеи, но здесь они согласуются.",
+            "kk": "In contrast ойларды қарсы қояды, бірақ мұнда олар үйлеседі.",
+            "en": "In contrast opposes ideas that are consistent here."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Meanwhile указывает на одновременность, но не выражает причинную связь так точно.",
+            "kk": "Meanwhile бір мезгілді білдіреді, бірақ себептік байланысты дәл жеткізбейді.",
+            "en": "Meanwhile signals simultaneity, not the causal relation as precisely."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "insulation = теплоизоляция; consequently = вследствие этого",
+        "kk": "insulation = жылу оқшаулау; consequently = соның салдарынан",
+        "en": "insulation = material reducing heat transfer; consequently = as a result"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Логический переход выбирается по связи между предложениями, а не по отдельным словам.",
+        "kk": "Логикалық байланыстырғыш жеке сөздерге емес, сөйлемдер байланысына қарай таңдалады.",
+        "en": "Choose a transition by the relationship between sentences, not isolated words."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-6",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: a trial tested two filters; filter A removed 82% of particles; filter B removed 95%; both operated for 10 hours. The student wants to emphasize the difference in removal performance. Which choice best uses the notes?"
+      },
+      "source_answer": "Filter B removed 95% of particles, compared with 82% for filter A.",
+      "source_options": [
+        "Both filters were tested for 10 hours.",
+        "The trial involved filters A and B.",
+        "Filter B removed 95% of particles, compared with 82% for filter A.",
+        "The filters operated during the trial."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "В задаче на синтез сначала прочитайте цель, затем выберите только относящиеся к ней факты.",
+        "kk": "Жинақтау тапсырмасында алдымен мақсатты оқып, кейін соған қатысты деректерді таңдаңыз.",
+        "en": "In synthesis questions, read the goal first and select facts relevant to it."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Цель — сравнить эффективность удаления частиц. Из заметок извлеките A=82%, B=95%.",
+          "kk": "Мақсат — бөлшектерді жою тиімділігін салыстыру. Жазбадан A=82%, B=95% мәндерін алыңыз.",
+          "en": "The goal is comparing removal performance. Extract A=82%, B=95%."
+        },
+        {
+          "ru": "В правильном варианте обе величины связаны сравнением. Разница составляет 13 процентных пунктов, хотя её вычислять не обязательно.",
+          "kk": "Дұрыс нұсқада екі шама салыстырылған. Айырма 13 пайыздық тармақ, оны есептеу міндетті емес.",
+          "en": "The correct option compares both values. The difference is 13 percentage points, though calculation is unnecessary."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Указано время испытания, не эффективность.",
+            "kk": "Сынақ уақыты берілген, тиімділік емес.",
+            "en": "Reports duration, not performance."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Названы фильтры, но нет результатов.",
+            "kk": "Сүзгілер аталған, бірақ нәтижелер жоқ.",
+            "en": "Names the filters without their results."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Содержит обе доли удаления и явное сравнение.",
+            "kk": "Жоюдың екі үлесін және анық салыстыруды қамтиды.",
+            "en": "Contains both removal rates and explicit comparison."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Общий факт работы фильтров не выполняет цель.",
+            "kk": "Сүзгілердің жұмыс істегені мақсатты орындамайды.",
+            "en": "The general fact of operation does not meet the goal."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "removal = удаление; performance = эффективность",
+        "kk": "removal = жою; performance = тиімділік",
+        "en": "removal = taking away; performance = how well something works"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "В задаче на синтез сначала прочитайте цель, затем выберите только относящиеся к ней факты.",
+        "kk": "Жинақтау тапсырмасында алдымен мақсатты оқып, кейін соған қатысты деректерді таңдаңыз.",
+        "en": "In synthesis questions, read the goal first and select facts relevant to it."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-7",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The collection of old maps ___ stored in a climate-controlled room. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": "is",
+      "source_options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Глагол согласуется с главным словом подлежащего, даже если между ними стоит группа с of.",
+        "kk": "Арасында of тобы тұрса да, етістік бастауыштың негізгі сөзімен қиысады.",
+        "en": "The verb agrees with the head noun even when an of-phrase intervenes."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Уберите of old maps. Остаётся The collection ___ stored. Главным словом является collection, а не maps.",
+          "kk": "of old maps тобын алып тастаңыз. The collection ___ stored қалады. Негізгі сөз maps емес, collection.",
+          "en": "Remove of old maps. The core is The collection ___ stored. The head is collection, not maps."
+        },
+        {
+          "ru": "Collection — единственное число; для пассивной конструкции stored требуется is.",
+          "kk": "Collection жекеше түрде; stored ырықсыз құрылымына is қажет.",
+          "en": "Collection is singular; the passive construction needs is."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Are требует множественного подлежащего.",
+            "kk": "Are көпше бастауышты қажет етеді.",
+            "en": "Are requires a plural subject."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Were здесь форма множественного числа прошедшего времени; с collection нужна was.",
+            "kk": "Were мұнда өткен шақтың көпше түрі; collection үшін was қажет.",
+            "en": "Were is plural past here; collection would require was."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Have been требует множественного подлежащего; единственное использует has been.",
+            "kk": "Have been көпше бастауышпен қолданылады; жекеше has been қолданады.",
+            "en": "Have been requires a plural subject; singular takes has been."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "Is согласуется с collection и образует пассив is stored.",
+            "kk": "Is collection сөзімен қиысып, is stored ырықсыз құрылымын жасайды.",
+            "en": "Is agrees with collection and forms the passive is stored."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "collection = коллекция; stored = хранится",
+        "kk": "collection = топтама; stored = сақталады",
+        "en": "collection = assembled group; stored = kept"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Глагол согласуется с главным словом подлежащего, даже если между ними стоит группа с of.",
+        "kk": "Арасында of тобы тұрса да, етістік бастауыштың негізгі сөзімен қиысады.",
+        "en": "The verb agrees with the head noun even when an of-phrase intervenes."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    },
+    {
+      "question_id": "BP-SAT-RW-8",
+      "source_path": "education/bank/sat_rw.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The team collected samples in June___ it analyzed them in July. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ", and",
+      "source_options": [
+        ", and",
+        ",",
+        " and,",
+        ""
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "concept": {
+        "ru": "Две независимые части можно соединить запятой и сочинительным союзом and.",
+        "kk": "Екі дербес бөлікті үтір және and салаластырушы жалғаулығымен қосуға болады.",
+        "en": "Two independent clauses can be joined with a comma and coordinating conjunction and."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите подлежащие и сказуемые: The team collected и it analyzed. Каждая часть может быть отдельным предложением.",
+          "kk": "Бастауыштар мен баяндауыштарды табыңыз: The team collected және it analyzed. Әр бөлік жеке сөйлем бола алады.",
+          "en": "Identify subject and verb pairs: The team collected and it analyzed. Each clause can stand alone."
+        },
+        {
+          "ru": "Перед and, соединяющим эти самостоятельные части, ставим запятую. После and дополнительная запятая не нужна.",
+          "kk": "Осы дербес бөліктерді қосатын and алдында үтір қоямыз. And кейін қосымша үтір қажет емес.",
+          "en": "Place a comma before coordinating and between these clauses, not after it."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Запятая и and правильно соединяют две самостоятельные части.",
+            "kk": "Үтір және and екі дербес бөлікті дұрыс қосады.",
+            "en": "Comma plus and correctly joins the clauses."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Одна запятая создаёт comma splice.",
+            "kk": "Бір үтір comma splice қатесін жасайды.",
+            "en": "A comma alone creates a comma splice."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Запятая после and не отделяет первую часть корректно и не нужна перед it.",
+            "kk": "And кейінгі үтір бірінші бөлікті дұрыс бөлмейді және it алдында қажет емес.",
+            "en": "A comma after and is misplaced and unnecessary before it."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака и союза получается fused sentence.",
+            "kk": "Белгі және жалғаулық болмаса fused sentence қатесі шығады.",
+            "en": "Without punctuation or conjunction, the clauses are fused."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "clause = часть предложения; sample = образец",
+        "kk": "clause = сөйлем бөлігі; sample = үлгі",
+        "en": "clause = subject-predicate unit; sample = specimen"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомому слову, не проверив логику.",
+        "kk": "Логиканы тексермей таныс сөз бойынша таңдау.",
+        "en": "Choosing a familiar word without checking the logic."
+      },
+      "correction": {
+        "ru": "Две независимые части можно соединить запятой и сочинительным союзом and.",
+        "kk": "Екі дербес бөлікті үтір және and салаластырушы жалғаулығымен қосуға болады.",
+        "en": "Two independent clauses can be joined with a comma and coordinating conjunction and."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный выбор и исключите остальные три варианта.",
+        "kk": "Дұрыс таңдауды негіздеп, қалған үш нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the correct choice and eliminate the other three."
+      },
+      "status": "draft",
+      "source_ref": "146a1b4695a5f24b6ea39f93ea4df2bebb646751"
+    }
+  ]
+}
