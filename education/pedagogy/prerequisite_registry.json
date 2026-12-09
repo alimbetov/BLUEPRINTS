@@ -1426,6 +1426,948 @@
         "format": "numeric"
       },
       "status": "draft"
+    },
+    {
+      "id": "P61",
+      "skill": "place_value",
+      "intro_grade_editorial": 2,
+      "requires": [
+        "P01"
+      ],
+      "recap": {
+        "ru": "В числе 352 цифра 5 обозначает пять десятков, то есть 50.",
+        "kk": "352 санындағы 5 цифры бес ондықты, яғни 50-ді білдіреді.",
+        "en": "In 352, digit 5 represents five tens, or 50."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько десятков обозначает цифра 7 в 472?",
+          "kk": "472-дегі 7 цифры неше ондықты білдіреді?",
+          "en": "How many tens does digit 7 represent in 472?"
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P62",
+      "skill": "large_numbers",
+      "intro_grade_editorial": 3,
+      "requires": [
+        "P61"
+      ],
+      "recap": {
+        "ru": "Тысяча равна десяти сотням: 1000=10×100.",
+        "kk": "Мың он жүздікке тең: 1000=10×100.",
+        "en": "One thousand equals ten hundreds: 1000=10×100."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько сотен в 3000?",
+          "kk": "3000-да неше жүздік бар?",
+          "en": "How many hundreds are in 3000?"
+        },
+        "answer": "30",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P63",
+      "skill": "measurement",
+      "intro_grade_editorial": 2,
+      "requires": [
+        "P03"
+      ],
+      "recap": {
+        "ru": "Один метр содержит 100 сантиметров. Для перевода метров в сантиметры умножаем на 100.",
+        "kk": "Бір метрде 100 сантиметр бар. Метрді сантиметрге айналдыру үшін 100-ге көбейтеміз.",
+        "en": "One metre is 100 centimetres. Multiply metres by 100 to convert."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "3 м — сколько см?",
+          "kk": "3 м неше см?",
+          "en": "3 m equals how many cm?"
+        },
+        "answer": "300",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P64",
+      "skill": "shapes",
+      "intro_grade_editorial": 1,
+      "requires": [],
+      "recap": {
+        "ru": "Треугольник — многоугольник с тремя сторонами и тремя вершинами.",
+        "kk": "Үшбұрыш — үш қабырғасы және үш төбесі бар көпбұрыш.",
+        "en": "A triangle is a polygon with three sides and three vertices."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько вершин у треугольника?",
+          "kk": "Үшбұрыштың неше төбесі бар?",
+          "en": "How many vertices has a triangle?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P65",
+      "skill": "shapes",
+      "intro_grade_editorial": 2,
+      "requires": [
+        "P64"
+      ],
+      "recap": {
+        "ru": "Квадрат имеет четыре равные стороны и четыре прямых угла.",
+        "kk": "Шаршының төрт тең қабырғасы және төрт тік бұрышы бар.",
+        "en": "A square has four equal sides and four right angles."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько сторон у квадрата?",
+          "kk": "Шаршының неше қабырғасы бар?",
+          "en": "How many sides has a square?"
+        },
+        "answer": "4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P66",
+      "skill": "perimeter",
+      "intro_grade_editorial": 3,
+      "requires": [
+        "P03",
+        "P65"
+      ],
+      "recap": {
+        "ru": "Периметр квадрата — четыре длины его стороны: P=4a.",
+        "kk": "Шаршы периметрі қабырға ұзындығының төрт есесіне тең: P=4a.",
+        "en": "A square's perimeter is four times its side: P=4a."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сторона 6 см. Периметр в см?",
+          "kk": "Қабырғасы 6 см. Периметрі см-мен?",
+          "en": "Side 6 cm. Perimeter in cm?"
+        },
+        "answer": "24",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P67",
+      "skill": "area",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P18",
+        "P63"
+      ],
+      "recap": {
+        "ru": "Квадратный сантиметр — площадь квадрата со стороной 1 см. Площадь квадрата со стороной a равна a×a.",
+        "kk": "Шаршы сантиметр — қабырғасы 1 см шаршының ауданы. Қабырғасы a шаршының ауданы a×a.",
+        "en": "A square centimetre is the area of a unit square. A square of side a has area a×a."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сторона 7 см. Площадь в см²?",
+          "kk": "Қабырғасы 7 см. Ауданы см²-мен?",
+          "en": "Side 7 cm. Area in cm²?"
+        },
+        "answer": "49",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P68",
+      "skill": "volume",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P18",
+        "P03"
+      ],
+      "recap": {
+        "ru": "Объём прямоугольного параллелепипеда равен площади основания, умноженной на высоту: V=abc.",
+        "kk": "Тікбұрышты параллелепипед көлемі табан ауданы мен биіктігінің көбейтіндісі: V=abc.",
+        "en": "Rectangular prism volume is base area times height: V=abc."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Рёбра 2,3,4 см. Объём в см³?",
+          "kk": "Қырлары 2,3,4 см. Көлемі см³-пен?",
+          "en": "Edges 2,3,4 cm. Volume in cm³?"
+        },
+        "answer": "24",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P69",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P49",
+        "P64"
+      ],
+      "recap": {
+        "ru": "Сумма внутренних углов плоского треугольника равна 180°.",
+        "kk": "Жазық үшбұрыштың ішкі бұрыштарының қосындысы 180°.",
+        "en": "The interior angles of a plane triangle sum to 180°."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Два угла 40° и 70°. Третий?",
+          "kk": "Екі бұрыш 40° және 70°. Үшіншісі?",
+          "en": "Two angles 40° and 70°. Third?"
+        },
+        "answer": "70",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P70",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P69"
+      ],
+      "recap": {
+        "ru": "Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним.",
+        "kk": "Үшбұрыштың сыртқы бұрышы онымен сыбайлас емес екі ішкі бұрыштың қосындысына тең.",
+        "en": "An exterior triangle angle equals the sum of its two non-adjacent interior angles."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Удалённые углы 35° и 55°. Внешний угол?",
+          "kk": "Сыбайлас емес бұрыштар 35° және 55°. Сыртқы бұрыш?",
+          "en": "Remote angles 35° and 55°. Exterior angle?"
+        },
+        "answer": "90",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P71",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P49"
+      ],
+      "recap": {
+        "ru": "Вертикальные углы при пересечении двух прямых равны.",
+        "kk": "Екі түзу қиылысқанда вертикаль бұрыштар тең.",
+        "en": "Vertically opposite angles formed by intersecting lines are equal."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Один вертикальный угол 48°. Другой?",
+          "kk": "Бір вертикаль бұрыш 48°. Екіншісі?",
+          "en": "One vertical angle 48°. Opposite angle?"
+        },
+        "answer": "48",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P72",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P49"
+      ],
+      "recap": {
+        "ru": "При пересечении двух параллельных прямых секущей соответственные углы равны.",
+        "kk": "Екі параллель түзуді қиюшы қиғанда сәйкес бұрыштар тең.",
+        "en": "A transversal of parallel lines forms equal corresponding angles."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Соответственный угол к 115°?",
+          "kk": "115°-қа сәйкес бұрыш?",
+          "en": "Corresponding angle to 115°?"
+        },
+        "answer": "115",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P73",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P50",
+        "P69"
+      ],
+      "recap": {
+        "ru": "Две стороны и угол между ними определяют треугольник с точностью до равенства (SAS).",
+        "kk": "Екі қабырға және олардың арасындағы бұрыш үшбұрышты теңдікке дейін анықтайды (SAS).",
+        "en": "Two sides and the included angle determine a triangle up to congruence (SAS)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько угловых равенств нужно в признаке SAS?",
+          "kk": "SAS белгісінде неше бұрыш теңдігі керек?",
+          "en": "How many angle equalities does SAS require?"
+        },
+        "answer": "1",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P74",
+      "skill": "similarity",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P69",
+        "P10"
+      ],
+      "recap": {
+        "ru": "Если два угла одного треугольника равны двум углам другого, треугольники подобны (AA).",
+        "kk": "Бір үшбұрыштың екі бұрышы екіншісінің екі бұрышына тең болса, үшбұрыштар ұқсас (AA).",
+        "en": "Two matching angle pairs establish triangle similarity (AA)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько пар углов достаточно для AA?",
+          "kk": "AA үшін неше бұрыш жұбы жеткілікті?",
+          "en": "How many angle pairs suffice for AA?"
+        },
+        "answer": "2",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P75",
+      "skill": "similarity",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P74",
+        "P10"
+      ],
+      "recap": {
+        "ru": "Соответственные стороны подобных треугольников пропорциональны; при масштабе k длины умножаются на k.",
+        "kk": "Ұқсас үшбұрыштардың сәйкес қабырғалары пропорционал; k масштабында ұзындықтар k-ға көбейтіледі.",
+        "en": "Corresponding sides of similar triangles are proportional; scale k multiplies lengths by k."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сторона 5, масштаб 3. Новая длина?",
+          "kk": "Қабырға 5, масштаб 3. Жаңа ұзындық?",
+          "en": "Side 5, scale 3. New length?"
+        },
+        "answer": "15",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P76",
+      "skill": "circles",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P23"
+      ],
+      "recap": {
+        "ru": "Длина окружности C=2πr. Это длина границы, а не площадь круга.",
+        "kk": "Шеңбер ұзындығы C=2πr. Бұл шекара ұзындығы, дөңгелек ауданы емес.",
+        "en": "Circumference C=2πr is boundary length, not disk area."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "r=4, C=kπ. Найдите k.",
+          "kk": "r=4, C=kπ. k-ны табыңыз.",
+          "en": "r=4, C=kπ. Find k."
+        },
+        "answer": "8",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P77",
+      "skill": "circles",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P23",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Площадь круга S=πr²; радиус сначала возводим в квадрат.",
+        "kk": "Дөңгелек ауданы S=πr²; алдымен радиусты квадраттаймыз.",
+        "en": "Disk area S=πr²; square the radius first."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "r=5, S=kπ. Найдите k.",
+          "kk": "r=5, S=kπ. k-ны табыңыз.",
+          "en": "r=5, S=kπ. Find k."
+        },
+        "answer": "25",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P78",
+      "skill": "circles",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P49",
+        "P23"
+      ],
+      "recap": {
+        "ru": "Центральный угол имеет вершину в центре окружности; полный оборот равен 360°.",
+        "kk": "Центрлік бұрыштың төбесі шеңбер центрінде; толық айналым 360°.",
+        "en": "A central angle has its vertex at the centre; a full turn is 360°."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Половина полного оборота — сколько градусов?",
+          "kk": "Толық айналымның жартысы неше градус?",
+          "en": "Half a full turn in degrees?"
+        },
+        "answer": "180",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P79",
+      "skill": "trigonometry",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P19",
+        "P07"
+      ],
+      "recap": {
+        "ru": "В прямоугольном треугольнике sin α — противолежащий катет, делённый на гипотенузу.",
+        "kk": "Тікбұрышты үшбұрышта sin α — қарсы катеттің гипотенузаға қатынасы.",
+        "en": "In a right triangle sin α is opposite leg divided by hypotenuse."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Противолежащий катет 3, гипотенуза 5. sin α?",
+          "kk": "Қарсы катет 3, гипотенуза 5. sin α?",
+          "en": "Opposite leg 3, hypotenuse 5. sin α?"
+        },
+        "answer": "3/5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P80",
+      "skill": "trigonometry",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P79"
+      ],
+      "recap": {
+        "ru": "cos α — прилежащий катет, делённый на гипотенузу.",
+        "kk": "cos α — іргелес катеттің гипотенузаға қатынасы.",
+        "en": "cos α is adjacent leg divided by hypotenuse."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Прилежащий катет 4, гипотенуза 5. cos α?",
+          "kk": "Іргелес катет 4, гипотенуза 5. cos α?",
+          "en": "Adjacent leg 4, hypotenuse 5. cos α?"
+        },
+        "answer": "4/5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P81",
+      "skill": "trigonometry",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P79",
+        "P80"
+      ],
+      "recap": {
+        "ru": "tan α — противолежащий катет, делённый на прилежащий ненулевой катет.",
+        "kk": "tan α — қарсы катеттің нөлден өзге іргелес катетке қатынасы.",
+        "en": "tan α is opposite leg divided by the nonzero adjacent leg."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Противолежащий 3, прилежащий 4. tan α?",
+          "kk": "Қарсы 3, іргелес 4. tan α?",
+          "en": "Opposite 3, adjacent 4. tan α?"
+        },
+        "answer": "3/4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P82",
+      "skill": "coordinates",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P22",
+        "P19"
+      ],
+      "recap": {
+        "ru": "Расстояние между точками на плоскости — гипотенуза с катетами |Δx| и |Δy|.",
+        "kk": "Жазықтықтағы нүктелер арақашықтығы — катеттері |Δx| және |Δy| болатын гипотенуза.",
+        "en": "Plane point distance is the hypotenuse with legs |Δx| and |Δy|."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Расстояние от (0;0) до (3;4)?",
+          "kk": "(0;0)-ден (3;4)-ке дейінгі қашықтық?",
+          "en": "Distance from (0,0) to (3,4)?"
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P83",
+      "skill": "linear_functions",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P21",
+        "P13"
+      ],
+      "recap": {
+        "ru": "В y=kx+b число b равно ординате пересечения графика с осью y, так как x=0.",
+        "kk": "y=kx+b теңдеуінде b — y осімен қиылысу ординатасы, себебі x=0.",
+        "en": "In y=kx+b, b is the y-intercept because x=0."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "y=3x+7. Ордината при x=0?",
+          "kk": "y=3x+7. x=0 кезіндегі ордината?",
+          "en": "y=3x+7. Output at x=0?"
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P84",
+      "skill": "linear_functions",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P83",
+        "P22"
+      ],
+      "recap": {
+        "ru": "Угловой коэффициент прямой равен Δy/Δx при Δx≠0.",
+        "kk": "Түзудің бұрыштық коэффициенті Δx≠0 кезінде Δy/Δx-ке тең.",
+        "en": "Line slope is Δy/Δx for Δx≠0."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Δy=6, Δx=2. Коэффициент?",
+          "kk": "Δy=6, Δx=2. Коэффициент?",
+          "en": "Δy=6, Δx=2. Slope?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P85",
+      "skill": "linear_inequalities",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P11",
+        "P25"
+      ],
+      "recap": {
+        "ru": "При делении обеих частей неравенства на отрицательное число знак меняется на противоположный.",
+        "kk": "Теңсіздіктің екі жағын теріс санға бөлгенде белгі қарама-қарсыға ауысады.",
+        "en": "Dividing an inequality by a negative reverses its direction."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Наибольшее целое x при −2x>−6?",
+          "kk": "−2x>−6 кезіндегі ең үлкен бүтін x?",
+          "en": "Greatest integer x satisfying −2x>−6?"
+        },
+        "answer": "2",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P86",
+      "skill": "systems",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P12",
+        "P13"
+      ],
+      "recap": {
+        "ru": "Сложение двух равенств сохраняет равенство; противоположные слагаемые уничтожаются.",
+        "kk": "Екі теңдікті қосу теңдікті сақтайды; қарама-қарсы қосылғыштар жойылады.",
+        "en": "Adding equations preserves equality; opposite terms cancel."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "x+y=9, x−y=3. x?",
+          "kk": "x+y=9, x−y=3. x?",
+          "en": "x+y=9, x−y=3. x?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P87",
+      "skill": "solid_surface",
+      "intro_grade_editorial": 10,
+      "requires": [
+        "P18",
+        "P68"
+      ],
+      "recap": {
+        "ru": "У прямоугольного параллелепипеда три пары равных граней площадей ab, ac, bc. Полная поверхность 2(ab+ac+bc).",
+        "kk": "Тікбұрышты параллелепипедте аудандары ab, ac, bc болатын үш жұп тең жақ бар. Толық бет 2(ab+ac+bc).",
+        "en": "A rectangular prism has three equal face pairs of areas ab, ac, bc. Total surface 2(ab+ac+bc)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Рёбра 2,3,4. Полная поверхность?",
+          "kk": "Қырлары 2,3,4. Толық бет ауданы?",
+          "en": "Edges 2,3,4. Total surface area?"
+        },
+        "answer": "52",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P88",
+      "skill": "spatial_geometry",
+      "intro_grade_editorial": 10,
+      "requires": [
+        "P19",
+        "P68"
+      ],
+      "recap": {
+        "ru": "Диагональ прямоугольного параллелепипеда удовлетворяет d²=a²+b²+c²: применяем Пифагора дважды.",
+        "kk": "Тікбұрышты параллелепипед диагоналі d²=a²+b²+c² теңдігін қанағаттандырады: Пифагорды екі рет қолданамыз.",
+        "en": "A rectangular prism diagonal satisfies d²=a²+b²+c² by applying Pythagoras twice."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Рёбра 1,2,2. Диагональ?",
+          "kk": "Қырлары 1,2,2. Диагональ?",
+          "en": "Edges 1,2,2. Diagonal?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P89",
+      "skill": "solid_surface",
+      "intro_grade_editorial": 10,
+      "requires": [
+        "P65",
+        "P67"
+      ],
+      "recap": {
+        "ru": "Развёртка куба состоит из шести равных квадратов; полная площадь 6a².",
+        "kk": "Текше жаймасы алты тең шаршыдан тұрады; толық аудан 6a².",
+        "en": "A cube net contains six equal squares; total area 6a²."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Ребро 3 см. Площадь в см²?",
+          "kk": "Қыры 3 см. Аудан см²-мен?",
+          "en": "Edge 3 cm. Area in cm²?"
+        },
+        "answer": "54",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P90",
+      "skill": "volume",
+      "intro_grade_editorial": 11,
+      "requires": [
+        "P77",
+        "P68"
+      ],
+      "recap": {
+        "ru": "Объём цилиндра равен площади круглого основания, умноженной на высоту: V=πr²h.",
+        "kk": "Цилиндр көлемі дөңгелек табан ауданы мен биіктік көбейтіндісіне тең: V=πr²h.",
+        "en": "Cylinder volume is circular base area times height: V=πr²h."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "r=2, h=5, V=kπ. k?",
+          "kk": "r=2, h=5, V=kπ. k?",
+          "en": "r=2, h=5, V=kπ. k?"
+        },
+        "answer": "20",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P91",
+      "skill": "volume",
+      "intro_grade_editorial": 11,
+      "requires": [
+        "P90"
+      ],
+      "recap": {
+        "ru": "Конус с теми же основанием и высотой имеет треть объёма цилиндра: V=πr²h/3.",
+        "kk": "Табаны мен биіктігі бірдей конус көлемі цилиндр көлемінің үштен біріне тең: V=πr²h/3.",
+        "en": "A cone has one third the volume of a cylinder with the same base and height: V=πr²h/3."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "r=3, h=4, V=kπ. k?",
+          "kk": "r=3, h=4, V=kπ. k?",
+          "en": "r=3, h=4, V=kπ. k?"
+        },
+        "answer": "12",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P92",
+      "skill": "counting",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P03"
+      ],
+      "recap": {
+        "ru": "Если к каждому из m вариантов первого выбора подходят n вариантов второго, всего mn пар.",
+        "kk": "Бірінші таңдаудың әр m нұсқасына екінші таңдаудың n нұсқасы сәйкес болса, барлығы mn жұп.",
+        "en": "If every one of m first choices has n second choices, there are mn pairs."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "3 рубашки и 4 пары брюк. Сколько комплектов?",
+          "kk": "3 жейде және 4 шалбар. Неше жиынтық?",
+          "en": "3 shirts and 4 trousers. How many outfits?"
+        },
+        "answer": "12",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P93",
+      "skill": "permutations_combinations",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P92",
+        "P04"
+      ],
+      "recap": {
+        "ru": "При выборе двух разных объектов из n без учёта порядка число пар равно n(n−1)/2.",
+        "kk": "n нысаннан екі түрлі нысанды ретсіз таңдағанда жұп саны n(n−1)/2.",
+        "en": "Choosing two distinct objects from n without order gives n(n−1)/2 pairs."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько пар из 6 человек?",
+          "kk": "6 адамнан неше жұп?",
+          "en": "How many pairs from 6 people?"
+        },
+        "answer": "15",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P94",
+      "skill": "data_tables",
+      "intro_grade_editorial": 3,
+      "requires": [
+        "P01"
+      ],
+      "recap": {
+        "ru": "В таблице частот число наблюдений равно сумме всех частот.",
+        "kk": "Жиілік кестесінде бақылау саны барлық жиілік қосындысына тең.",
+        "en": "In a frequency table, the number of observations is the sum of frequencies."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Частоты 3,5,2. Всего?",
+          "kk": "Жиіліктер 3,5,2. Барлығы?",
+          "en": "Frequencies 3,5,2. Total?"
+        },
+        "answer": "10",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P95",
+      "skill": "descriptive_statistics",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P94",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Среднее арифметическое — сумма чисел, делённая на их количество.",
+        "kk": "Арифметикалық орта — сандар қосындысының санына қатынасы.",
+        "en": "Arithmetic mean is the sum divided by the number of values."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Среднее 4,6,8?",
+          "kk": "4,6,8 орташа мәні?",
+          "en": "Mean of 4,6,8?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P96",
+      "skill": "descriptive_statistics",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P95"
+      ],
+      "recap": {
+        "ru": "Медиана нечётного числа упорядоченных наблюдений — среднее по позиции число.",
+        "kk": "Реттелген тақ санды бақылаулардың медианасы — ортаңғы орындағы сан.",
+        "en": "The median of an odd number of sorted observations is the middle value."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Медиана 1,9,4?",
+          "kk": "1,9,4 медианасы?",
+          "en": "Median of 1,9,4?"
+        },
+        "answer": "4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P97",
+      "skill": "powers_roots",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P15",
+        "P03"
+      ],
+      "recap": {
+        "ru": "Для одинакового основания степени при умножении показатели складываются: a^m·a^n=a^(m+n) для положительных целых показателей.",
+        "kk": "Негіздері бірдей дәрежелерді көбейткенде оң бүтін көрсеткіштер қосылады: a^m·a^n=a^(m+n).",
+        "en": "For positive integer exponents, multiply equal bases by adding exponents: a^m·a^n=a^(m+n)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "2³×2²=2^k. k?",
+          "kk": "2³×2²=2^k. k?",
+          "en": "2³×2²=2^k. k?"
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P98",
+      "skill": "logarithms",
+      "intro_grade_editorial": 10,
+      "requires": [
+        "P97"
+      ],
+      "recap": {
+        "ru": "log_b a — показатель степени, в которую нужно возвести b, чтобы получить a; b>0, b≠1, a>0.",
+        "kk": "log_b a — a алу үшін b негізін көтеретін дәреже көрсеткіші; b>0, b≠1, a>0.",
+        "en": "log_b a is the exponent to which b must be raised to obtain a; b>0, b≠1, a>0."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "log₂ 8?",
+          "kk": "log₂ 8?",
+          "en": "log₂ 8?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P99",
+      "skill": "derivatives",
+      "intro_grade_editorial": 10,
+      "requires": [
+        "P97",
+        "P13"
+      ],
+      "recap": {
+        "ru": "Производная степенной функции x^n при положительном целом n равна n·x^(n−1). Она описывает мгновенную скорость изменения функции.",
+        "kk": "Оң бүтін n үшін x^n дәрежелік функциясының туындысы n·x^(n−1). Ол функцияның лездік өзгеру жылдамдығын сипаттайды.",
+        "en": "For positive integer n, the derivative of x^n is n·x^(n−1), describing instantaneous rate of change."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Производная x³ при x=2?",
+          "kk": "x³ туындысының x=2 кезіндегі мәні?",
+          "en": "Derivative of x³ at x=2?"
+        },
+        "answer": "12",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P100",
+      "skill": "integrals",
+      "intro_grade_editorial": 11,
+      "requires": [
+        "P99"
+      ],
+      "recap": {
+        "ru": "Если F′=f, определённый интеграл непрерывной f от a до b равен F(b)−F(a).",
+        "kk": "F′=f болса, үздіксіз f функциясының a-дан b-ға дейінгі анықталған интегралы F(b)−F(a)-ға тең.",
+        "en": "If F′=f, the definite integral of continuous f from a to b equals F(b)−F(a)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "∫₀² 2x dx?",
+          "kk": "∫₀² 2x dx?",
+          "en": "∫₀² 2x dx?"
+        },
+        "answer": "4",
+        "format": "numeric"
+      },
+      "status": "draft"
     }
   ]
 }
