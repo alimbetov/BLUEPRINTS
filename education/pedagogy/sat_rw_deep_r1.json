@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R1-001",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A library introduced a shelf of tools that residents could borrow instead of buying. Within six months, many visitors reported completing small household repairs they had previously postponed. The library therefore began offering workshops on safe tool use. Which choice best states the main idea of the text?"
+      },
+      "source_answer": "A tool-lending program helped residents undertake repairs and prompted related workshops.",
+      "source_options": [
+        "The library stopped lending books.",
+        "A tool-lending program helped residents undertake repairs and prompted related workshops.",
+        "Most residents purchased their own tools.",
+        "Workshops were introduced before the lending program."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Главная мысль объединяет центральное событие и его результат, а не отдельную деталь.",
+        "kk": "Негізгі ой басты оқиға мен оның нәтижесін біріктіреді, жеке детальды ғана емес.",
+        "en": "A main idea combines the central event with its outcome, not merely a detail."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделите действующее лицо и действие: library introduced a shelf of tools. Затем найдите результат: residents completed repairs, library offered workshops.",
+          "kk": "Іс иесі мен әрекетті табыңыз: library introduced a shelf of tools. Кейін нәтижені табыңыз: residents completed repairs, library offered workshops.",
+          "en": "Identify the actor and action: the library introduced tool lending. Then identify its outcome: residents completed repairs and the library offered workshops."
+        },
+        {
+          "ru": "Проверьте, включает ли вариант обе части без новых утверждений.",
+          "kk": "Нұсқа екі бөлікті де жаңа тұжырым қоспай қамти ма, тексеріңіз.",
+          "en": "Check whether the option includes both parts without introducing new claims."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Текст не говорит о прекращении выдачи книг.",
+            "kk": "Мәтінде кітап беруді тоқтату айтылмаған.",
+            "en": "The passage does not say book lending stopped."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Вариант связывает выдачу инструментов, выполненные ремонты и последующие занятия.",
+            "kk": "Нұсқа құралдарды беру, жөндеулер және кейінгі сабақтарды байланыстырады.",
+            "en": "This connects tool lending, completed repairs, and later workshops."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Жители брали инструменты взаймы; покупка большинства не установлена.",
+            "kk": "Тұрғындар құралдарды қарызға алды; көпшіліктің сатып алғаны дәлелденбеген.",
+            "en": "Residents borrowed tools; purchases by most residents are not established."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Слово therefore показывает, что занятия последовали за результатом программы.",
+            "kk": "Therefore сөзі сабақтардың бағдарлама нәтижесінен кейін болғанын көрсетеді.",
+            "en": "Therefore shows the workshops followed the program's outcome."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "borrow = брать взаймы; postpone = откладывать",
+        "kk": "borrow = қарызға алу; postpone = кейінге қалдыру",
+        "en": "borrow = take temporarily; postpone = delay"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Главная мысль объединяет центральное событие и его результат, а не отдельную деталь.",
+        "kk": "Негізгі ой басты оқиға мен оның нәтижесін біріктіреді, жеке детальды ғана емес.",
+        "en": "A main idea combines the central event with its outcome, not merely a detail."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-002",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student tested two materials for keeping water warm. Both cups started at the same temperature and were placed in the same room. After thirty minutes, the cup wrapped in wool was warmer than the cup wrapped in paper. Which conclusion is most strongly supported by the text?"
+      },
+      "source_answer": "Under the tested conditions, wool reduced heat loss more effectively than paper.",
+      "source_options": [
+        "Wool always prevents all heat loss.",
+        "Paper generates cold.",
+        "Under the tested conditions, wool reduced heat loss more effectively than paper.",
+        "The experiment proved that wool is the best possible insulation."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Вывод должен логически следовать из данных и не выходить за пределы опыта.",
+        "kk": "Қорытынды деректерден логикалық шығып, тәжірибе шегінен аспауы керек.",
+        "en": "An inference must follow from the evidence without exceeding the experiment's scope."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите контролируемые условия: одинаковая начальная температура, комната и время. Затем сравните конечную температуру.",
+          "kk": "Бақыланатын шарттарды табыңыз: бірдей бастапқы температура, бөлме және уақыт. Кейін соңғы температураны салыстырыңыз.",
+          "en": "Identify controls: equal starting temperature, room and time. Then compare final temperatures."
+        },
+        {
+          "ru": "Ограничьте вывод двумя материалами и испытанными условиями; не используйте абсолютные утверждения.",
+          "kk": "Қорытындыны екі материалмен және сыналған шарттармен шектеңіз; абсолют тұжырым қолданбаңыз.",
+          "en": "Limit the conclusion to the two materials and tested conditions; avoid absolutes."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Always и all — чрезмерные утверждения, отсутствие потерь не показано.",
+            "kk": "Always және all тым кең тұжырымдар, жылу жоғалмауы дәлелденбеген.",
+            "en": "Always and all overstate the result; zero heat loss was not shown."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Более низкая температура не означает, что бумага создаёт холод.",
+            "kk": "Төмен температура қағаз суық өндіреді дегенді білдірмейді.",
+            "en": "Lower temperature does not establish that paper generates cold."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Более тёплая вода при одинаковом начале означает меньшую потерю тепла в данном опыте.",
+            "kk": "Бірдей басталғанда жылырақ су осы тәжірибеде жылу жоғалту аз болғанын білдіреді.",
+            "en": "Warmer water from equal starting conditions indicates less heat loss in this test."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Другие материалы не исследовались; глобальный максимум эффективности неизвестен.",
+            "kk": "Басқа материалдар зерттелмеген; жалпы ең жоғары тиімділік белгісіз.",
+            "en": "Other materials were not tested; global superiority is unknown."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "under the tested conditions = в испытанных условиях",
+        "kk": "under the tested conditions = сыналған шарттарда",
+        "en": "under the tested conditions = within the experiment's scope"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Вывод должен логически следовать из данных и не выходить за пределы опыта.",
+        "kk": "Қорытынды деректерден логикалық шығып, тәжірибе шегінен аспауы керек.",
+        "en": "An inference must follow from the evidence without exceeding the experiment's scope."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-003",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student claims that adding a reflective cover reduced the temperature inside a model greenhouse. In a trial, each model received the same light exposure. The following table reports temperatures after 20 minutes. No cover: 34°C; reflective cover: 27°C; clear cover: 33°C. Which choice best supports the student's claim?"
+      },
+      "source_answer": "The model with no cover reached 34°C, while the reflective-cover model reached 27°C.",
+      "source_options": [
+        "The model with no cover reached 34°C, while the reflective-cover model reached 27°C.",
+        "The clear-cover model reached 33°C.",
+        "All models received the same exposure to light.",
+        "The reflective-cover model was warmer than the uncovered model."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Доказательство должно непосредственно подтверждать конкретное сравнение из утверждения.",
+        "kk": "Дәлел тұжырымдағы нақты салыстыруды тікелей растауы керек.",
+        "en": "Evidence should directly support the specific comparison in the claim."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Определите сравниваемые группы: reflective cover и no cover. Считайте обе температуры из таблицы.",
+          "kk": "Салыстырылатын топтарды анықтаңыз: reflective cover және no cover. Кестеден екі температураны оқыңыз.",
+          "en": "Identify the compared groups: reflective cover and no cover. Read both temperatures."
+        },
+        {
+          "ru": "Вычислите разность 34−27=7°C и найдите вариант, явно показывающий снижение.",
+          "kk": "34−27=7°C айырмасын есептеп, төмендеуді анық көрсететін нұсқаны табыңыз.",
+          "en": "Compute the difference, 34−27=7°C, and find the option explicitly showing a decrease."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Оба необходимых значения приведены и показывают снижение на 7°C.",
+            "kk": "Екі қажетті мән берілген және 7°C төмендеуді көрсетеді.",
+            "en": "Both relevant values are given and show a 7°C reduction."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Значение прозрачного покрытия не сравнивает отражающее покрытие с отсутствием покрытия.",
+            "kk": "Мөлдір жабын мәні шағылыстырғыш жабынды жабынсыз үлгімен салыстырмайды.",
+            "en": "The clear-cover value does not compare reflective versus no cover."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Одинаковое освещение важно для честности сравнения, но само по себе не показывает результат.",
+            "kk": "Бірдей жарық салыстырудың дұрыстығына маңызды, бірақ нәтижені өзі көрсетпейді.",
+            "en": "Equal exposure supports a fair comparison but does not report the outcome."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Направление сравнения перевёрнуто: 27 меньше 34.",
+            "kk": "Салыстыру бағыты кері: 27 саны 34-тен кіші.",
+            "en": "The comparison is reversed: 27 is less than 34."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "reflective = отражающий; exposure = воздействие",
+        "kk": "reflective = шағылыстырғыш; exposure = әсер ету",
+        "en": "reflective = reflecting light; exposure = being subjected to something"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Доказательство должно непосредственно подтверждать конкретное сравнение из утверждения.",
+        "kk": "Дәлел тұжырымдағы нақты салыстыруды тікелей растауы керек.",
+        "en": "Evidence should directly support the specific comparison in the claim."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-004",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The researchers initially proposed a complex model, but later adopted a more parsimonious explanation that accounted for the same observations with fewer assumptions. In this context, parsimonious most nearly means which of the following?"
+      },
+      "source_answer": "Economical",
+      "source_options": [
+        "Wasteful",
+        "Economical",
+        "Unreliable",
+        "Temporary"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Значение слова определяется контекстом, особенно пояснениями и противопоставлениями.",
+        "kk": "Сөз мағынасы контекстен, әсіресе түсіндірме мен қарама-қарсылықтан анықталады.",
+        "en": "Word meaning is determined by context, especially explanations and contrasts."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите ключевые слова fewer assumptions: меньше допущений при тех же наблюдениях.",
+          "kk": "fewer assumptions тіркесін табыңыз: сол бақылауларға азырақ жорамал.",
+          "en": "Find the clue fewer assumptions: the same observations with fewer assumptions."
+        },
+        {
+          "ru": "Замените неизвестное слово каждым вариантом и проверьте, сохраняется ли смысл экономности объяснения.",
+          "kk": "Белгісіз сөзді әр нұсқамен алмастырып, түсіндірменің үнемділік мағынасы сақтала ма, тексеріңіз.",
+          "en": "Substitute each option and test whether it preserves the idea of explanatory economy."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Wasteful означает расточительный, противоположно меньшему числу допущений.",
+            "kk": "Wasteful ысырапшыл дегенді білдіреді, аз жорамалға қарама-қарсы.",
+            "en": "Wasteful contradicts using fewer assumptions."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Economical передаёт использование меньшего числа допущений без потери объяснительной силы.",
+            "kk": "Economical түсіндіру күшін жоғалтпай аз жорамал қолдануды білдіреді.",
+            "en": "Economical captures using fewer assumptions while explaining the same observations."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Unreliable означает ненадёжный; текст не говорит, что объяснение хуже.",
+            "kk": "Unreliable сенімсіз деген сөз; мәтінде түсіндірме нашар делінбеген.",
+            "en": "Unreliable concerns trustworthiness, not simplicity."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Temporary относится ко времени действия; длительность не обсуждается.",
+            "kk": "Temporary уақытша дегенді білдіреді; ұзақтық талқыланбайды.",
+            "en": "Temporary concerns duration, which is not discussed."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "assumption = допущение; account for = объяснять",
+        "kk": "assumption = жорамал; account for = түсіндіру",
+        "en": "assumption = something taken as given; account for = explain"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Значение слова определяется контекстом, особенно пояснениями и противопоставлениями.",
+        "kk": "Сөз мағынасы контекстен, әсіресе түсіндірме мен қарама-қарсылықтан анықталады.",
+        "en": "Word meaning is determined by context, especially explanations and contrasts."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-005",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Engineers designed a small bridge using a new lightweight material. Initial tests showed that it supported the expected load. However, the team also subjected the material to repeated freezing and thawing before approving it for use. What is the main purpose of the final sentence?"
+      },
+      "source_answer": "To describe an additional test addressing durability.",
+      "source_options": [
+        "To describe an additional test addressing durability.",
+        "To show that the initial test failed.",
+        "To explain how the bridge was decorated.",
+        "To argue that lightweight materials are never useful."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Цель предложения определяется его функцией в развитии мысли: уточнение, пример, противопоставление или дополнительное доказательство.",
+        "kk": "Сөйлем мақсаты ойдың дамуындағы қызметіне қарай анықталады: нақтылау, мысал, қарама-қарсылық не қосымша дәлел.",
+        "en": "A sentence's purpose depends on its role: clarification, example, contrast, or additional evidence."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Начало сообщает об успешной проверке нагрузки. Последнее предложение с however вводит другую проверку — устойчивость к циклам замерзания.",
+          "kk": "Басы жүктеме сынағының сәттілігін айтады. Соңғы however сөйлемі басқа сынақты — мұздау циклдеріне төзімділікті енгізеді.",
+          "en": "The opening reports a successful load test. The final sentence uses however to introduce a different test: freeze-thaw durability."
+        },
+        {
+          "ru": "Сформулируйте роль последнего предложения, не делая вывода об окончательном результате испытаний.",
+          "kk": "Соңғы сөйлемнің қызметін сынақтың соңғы нәтижесі туралы жорамалсыз тұжырымдаңыз.",
+          "en": "State the role of the final sentence without inventing the final test result."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Описана дополнительная проверка долговечности перед одобрением.",
+            "kk": "Мақұлдау алдында төзімділіктің қосымша сынағы сипатталған.",
+            "en": "It describes an additional durability test before approval."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Первоначальная проверка выдержанной нагрузки была успешной.",
+            "kk": "Бастапқы жүктеме сынағы сәтті болды.",
+            "en": "The initial load test succeeded."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Декорирование не упоминается.",
+            "kk": "Безендіру айтылмаған.",
+            "en": "Decoration is not mentioned."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Never — абсолютное утверждение, не поддержанное текстом.",
+            "kk": "Never — мәтін қолдамайтын абсолют тұжырым.",
+            "en": "Never is an unsupported absolute."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "subject to = подвергать; durability = долговечность",
+        "kk": "subject to = әсерге ұшырату; durability = төзімділік",
+        "en": "subject to = expose to; durability = ability to withstand wear"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Цель предложения определяется его функцией в развитии мысли: уточнение, пример, противопоставление или дополнительное доказательство.",
+        "kk": "Сөйлем мақсаты ойдың дамуындағы қызметіне қарай анықталады: нақтылау, мысал, қарама-қарсылық не қосымша дәлел.",
+        "en": "A sentence's purpose depends on its role: clarification, example, contrast, or additional evidence."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-006",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A researcher argues that remote work can reduce travel time and thereby give employees more time for personal activities. Text 2: Another researcher agrees that commuting may decrease but notes that employees sometimes spend the saved time responding to work messages. How would the author of Text 2 most likely respond to Text 1?"
+      },
+      "source_answer": "By suggesting that saved travel time does not necessarily become personal time.",
+      "source_options": [
+        "By denying that remote work can reduce travel time.",
+        "By suggesting that saved travel time does not necessarily become personal time.",
+        "By claiming that all employees prefer commuting.",
+        "By asserting that work messages are always unrelated to remote work."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "При сопоставлении текстов сначала определите тезис каждого, затем согласие и различие.",
+        "kk": "Мәтіндерді салыстырғанда алдымен әрқайсының тезисін, кейін келісім мен айырманы анықтаңыз.",
+        "en": "For paired texts, identify each claim, then the agreement and difference."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Текст 1 связывает сокращение поездок с личным временем. Текст 2 принимает сокращение поездок, но уточняет использование этого времени.",
+          "kk": "1-мәтін жол уақытын қысқартуды жеке уақытпен байланыстырады. 2-мәтін жол азаюымен келіседі, бірақ сол уақыттың жұмсалуын нақтылайды.",
+          "en": "Text 1 links reduced commuting to personal time. Text 2 accepts reduced commuting but qualifies how the saved time is used."
+        },
+        {
+          "ru": "Ищите частичное согласие с оговоркой, а не полное опровержение.",
+          "kk": "Толық теріске шығаруды емес, ескертпемен ішінара келісімді іздеңіз.",
+          "en": "Look for partial agreement with a qualification, not outright rejection."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Текст 2 прямо соглашается с возможным уменьшением поездок.",
+            "kk": "2-мәтін жол уақытының азаю мүмкіндігімен тікелей келіседі.",
+            "en": "Text 2 explicitly accepts that commuting may decrease."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно передаёт оговорку: время может быть потрачено на рабочие сообщения.",
+            "kk": "Ескертпені дәл жеткізеді: уақыт жұмыс хабарларына жұмсалуы мүмкін.",
+            "en": "Accurately captures the qualification: saved time may be used for work messages."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Предпочтения всех работников не обсуждаются.",
+            "kk": "Барлық қызметкердің қалауы талқыланбайды.",
+            "en": "Universal employee preferences are not discussed."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Связь сообщений с работой не отрицается; вариант придумывает новое утверждение.",
+            "kk": "Хабарлардың жұмысқа қатысы жоққа шығарылмайды; нұсқа жаңа тұжырым қосады.",
+            "en": "The relationship is not denied; this invents a new claim."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "commute = ездить на работу; qualify a claim = уточнить с оговоркой",
+        "kk": "commute = жұмысқа қатынау; qualify a claim = тұжырымды ескертпемен нақтылау",
+        "en": "commute = travel to work; qualify = limit or refine a claim"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "При сопоставлении текстов сначала определите тезис каждого, затем согласие и различие.",
+        "kk": "Мәтіндерді салыстырғанда алдымен әрқайсының тезисін, кейін келісім мен айырманы анықтаңыз.",
+        "en": "For paired texts, identify each claim, then the agreement and difference."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-007",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student took these notes: A town installed solar panels on its school roof in 2022. The panels generated 40,000 kWh in their first year. A second installation on the library roof generated 25,000 kWh in its first year. Both projects used the same type of panel. The student wants to compare first-year electricity production. Which choice most effectively uses the notes?"
+      },
+      "source_answer": "The school installation generated 40,000 kWh in its first year, whereas the library installation generated 25,000 kWh.",
+      "source_options": [
+        "The town installed solar panels on a school in 2022.",
+        "Both projects used the same type of solar panel.",
+        "The school installation generated 40,000 kWh in its first year, whereas the library installation generated 25,000 kWh.",
+        "The library had solar panels on its roof."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "При синтезе заметок выбирайте сведения, прямо отвечающие заданной риторической цели.",
+        "kk": "Жазбаларды жинақтағанда берілген риторикалық мақсатқа тікелей сай мәліметтерді таңдаңыз.",
+        "en": "In note synthesis, select facts that directly meet the stated rhetorical goal."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Подчеркните цель compare first-year electricity production. Найдите в заметках две величины производства, а не даты или тип панели.",
+          "kk": "compare first-year electricity production мақсатын белгілеңіз. Жазбадан күн не панель түрін емес, екі өндіру шамасын табыңыз.",
+          "en": "Underline the goal: compare first-year electricity production. Locate the two output figures, not dates or panel type."
+        },
+        {
+          "ru": "Проверьте, названы ли обе установки, оба значения и одинаковый период сравнения.",
+          "kk": "Екі қондырғы, екі мән және бірдей салыстыру кезеңі аталғанын тексеріңіз.",
+          "en": "Check that both installations, both figures and the same period are stated."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Дата установки не сравнивает выработку.",
+            "kk": "Орнату күні өндіруді салыстырмайды.",
+            "en": "The installation date does not compare output."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Тип панели — верная деталь, но не цель сравнения.",
+            "kk": "Панель түрі дұрыс деталь, бірақ салыстыру мақсаты емес.",
+            "en": "Panel type is accurate but not the comparison goal."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Названы обе установки и их выработка за одинаковый период; whereas явно сопоставляет.",
+            "kk": "Екі қондырғы және бірдей кезеңдегі өндіруі аталған; whereas анық салыстырады.",
+            "en": "Both installations and their same-period output are stated; whereas makes the comparison explicit."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Упомянута только одна установка, без данных выработки.",
+            "kk": "Тек бір қондырғы, өндіру дерегінсіз аталған.",
+            "en": "Only one installation is mentioned, without output data."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "whereas = тогда как; generate = вырабатывать",
+        "kk": "whereas = ал; generate = өндіру",
+        "en": "whereas = contrasting two facts; generate = produce"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "При синтезе заметок выбирайте сведения, прямо отвечающие заданной риторической цели.",
+        "kk": "Жазбаларды жинақтағанда берілген риторикалық мақсатқа тікелей сай мәліметтерді таңдаңыз.",
+        "en": "In note synthesis, select facts that directly meet the stated rhetorical goal."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-008",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The team expected the new sensor to work well outdoors because it performed accurately in the laboratory. ___, field tests revealed that changes in humidity reduced its accuracy. The engineers then revised the sensor's protective housing. Which transition best completes the text?"
+      },
+      "source_answer": "However",
+      "source_options": [
+        "For example",
+        "Therefore",
+        "Similarly",
+        "However"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Связующее слово показывает логическое отношение между мыслями: причина, результат, пример или контраст.",
+        "kk": "Байланыстырушы сөз ойлар арасындағы логикалық қатынасты көрсетеді: себеп, нәтиже, мысал не қарама-қарсылық.",
+        "en": "A transition signals a logical relation: cause, result, example or contrast."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение выражает положительное ожидание. Следующее сообщает отрицательное наблюдение в реальных условиях.",
+          "kk": "Бірінші сөйлем оң күтімді білдіреді. Келесі нақты шарттағы теріс бақылауды айтады.",
+          "en": "The first sentence expresses a positive expectation. The next reports a negative field observation."
+        },
+        {
+          "ru": "Определите связь как контраст между ожиданием и результатом; подберите союзный переход.",
+          "kk": "Күтім мен нәтиже арасындағы байланысты қарама-қарсылық деп анықтап, байланыстырушы сөзді таңдаңыз.",
+          "en": "Identify the relation as contrast between expectation and result; choose the transition."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "For example вводит пример предыдущего тезиса, но наблюдение ему противоречит.",
+            "kk": "For example алдыңғы тезиске мысал келтіреді, бірақ бақылау оған қайшы.",
+            "en": "For example illustrates a prior claim, but this observation contradicts it."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Therefore вводит следствие, однако снижение точности не следует из лабораторной точности.",
+            "kk": "Therefore салдарды енгізеді, бірақ дәлдіктің төмендеуі зертханалық дәлдіктен шықпайды.",
+            "en": "Therefore signals a consequence, but reduced accuracy does not follow from lab accuracy."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Similarly выражает сходство, а результаты различны.",
+            "kk": "Similarly ұқсастықты білдіреді, ал нәтижелер әртүрлі.",
+            "en": "Similarly signals similarity, while the results differ."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "However обозначает контраст между ожидаемой и реальной точностью.",
+            "kk": "However күтілген және нақты дәлдік арасындағы қарама-қарсылықты білдіреді.",
+            "en": "However signals the contrast between expected and observed accuracy."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "however = однако; reveal = выявлять",
+        "kk": "however = алайда; reveal = анықтау",
+        "en": "however = nevertheless; reveal = make known"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Связующее слово показывает логическое отношение между мыслями: причина, результат, пример или контраст.",
+        "kk": "Байланыстырушы сөз ойлар арасындағы логикалық қатынасты көрсетеді: себеп, нәтиже, мысал не қарама-қарсылық.",
+        "en": "A transition signals a logical relation: cause, result, example or contrast."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-009",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The first prototype was inexpensive to manufacture___ its battery lasted only two hours, so the team redesigned the power system. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "source_answer": ";",
+      "source_options": [
+        ",",
+        ";",
+        "",
+        ": and"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Две самостоятельные части нельзя соединять одной запятой без союза; точка с запятой может соединять связанные независимые части.",
+        "kk": "Екі дербес бөлікті жалғаулықсыз бір үтірмен қосуға болмайды; нүктелі үтір байланысты дербес бөліктерді қоса алады.",
+        "en": "Two independent clauses cannot be joined by a comma alone; a semicolon can join related independent clauses."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите подлежащее и сказуемое слева: prototype was. Справа: battery lasted; далее so the team redesigned. Обе стороны способны быть отдельными предложениями.",
+          "kk": "Сол жақтағы бастауыш пен баяндауышты табыңыз: prototype was. Оң жақта: battery lasted; кейін so the team redesigned. Екі жақ та жеке сөйлем бола алады.",
+          "en": "Find subject and finite verb on the left: prototype was. On the right: battery lasted, followed by so the team redesigned. Both sides can stand as sentences."
+        },
+        {
+          "ru": "Выберите знак, который разделяет независимые предложения без добавления неверного союза.",
+          "kk": "Қате жалғаулық қоспай дербес сөйлемдерді ажырататын белгіні таңдаңыз.",
+          "en": "Choose punctuation that separates independent clauses without adding an incorrect conjunction."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одна запятая создаёт comma splice — ошибочное соединение независимых частей.",
+            "kk": "Бір үтір comma splice — дербес бөліктерді қате біріктіруді туғызады.",
+            "en": "A comma alone creates a comma splice."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точка с запятой корректно разделяет две связанные независимые части.",
+            "kk": "Нүктелі үтір байланысты екі дербес бөлікті дұрыс ажыратады.",
+            "en": "A semicolon correctly separates two related independent clauses."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака получается fused sentence — слитное предложение.",
+            "kk": "Белгісіз fused sentence — шекарасыз біріктірілген сөйлем шығады.",
+            "en": "No punctuation creates a fused sentence."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Двоеточие с and здесь не образует правильной границы; вторая часть не поясняет, почему изготовление было дешёвым.",
+            "kk": "Қос нүкте мен and мұнда дұрыс шекара құрмайды; екінші бөлік өндірістің неге арзан екенін түсіндірмейді.",
+            "en": "A colon followed by and is not appropriate here; the second clause does not explain the low manufacturing cost."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "independent clause = самостоятельная часть предложения",
+        "kk": "independent clause = дербес сөйлем бөлігі",
+        "en": "independent clause = clause that can stand alone"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Две самостоятельные части нельзя соединять одной запятой без союза; точка с запятой может соединять связанные независимые части.",
+        "kk": "Екі дербес бөлікті жалғаулықсыз бір үтірмен қосуға болмайды; нүктелі үтір байланысты дербес бөліктерді қоса алады.",
+        "en": "Two independent clauses cannot be joined by a comma alone; a semicolon can join related independent clauses."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    },
+    {
+      "question_id": "BP-SAT-RW-R1-010",
+      "source_path": "education/bank/sat_rw_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The results of the survey, which included responses from more than two hundred residents, ___ that the neighborhood would benefit from additional bicycle parking. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "source_answer": "suggest",
+      "source_options": [
+        "suggests",
+        "suggest",
+        "suggesting",
+        "has suggested"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "concept": {
+        "ru": "Сказуемое согласуется с главным словом подлежащего, а не с ближайшим существительным; основное предложение требует личной формы глагола.",
+        "kk": "Баяндауыш жақын зат есіммен емес, бастауыштың негізгі сөзімен қиысады; негізгі сөйлемге жіктелген етістік қажет.",
+        "en": "A verb agrees with the head of its subject, not the nearest noun; the main clause needs a finite verb."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Временно уберите вставку which included responses... и предложную группу of the survey. Остаётся The results ___ that....",
+          "kk": "which included responses... кірістірмесін және of the survey тобын уақытша алып тастаңыз. The results ___ that... қалады.",
+          "en": "Temporarily remove which included responses... and of the survey. The core is The results ___ that...."
+        },
+        {
+          "ru": "Results — множественное число; для настоящего времени нужен suggest без -s.",
+          "kk": "Results көпше түрде; осы шақта -s жалғауынсыз suggest керек.",
+          "en": "Results is plural; the present-tense verb is suggest without -s."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Suggests — форма единственного числа третьего лица, не согласуется с results.",
+            "kk": "Suggests үшінші жақ жекеше түрі, results-пен қиыспайды.",
+            "en": "Suggests is third-person singular and disagrees with results."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Suggest — личная форма настоящего времени для множественного подлежащего results.",
+            "kk": "Suggest — results көпше бастауышына сай осы шақтың жіктелген түрі.",
+            "en": "Suggest is the finite present form for the plural subject results."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Suggesting — причастная форма; без вспомогательного глагола не образует сказуемое основного предложения.",
+            "kk": "Suggesting есімшелік түр; көмекші етістіксіз негізгі сөйлем баяндауышын құрмайды.",
+            "en": "Suggesting is nonfinite and cannot be the main predicate without an auxiliary."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Has — вспомогательный глагол единственного числа; для results потребовалось бы have.",
+            "kk": "Has жекеше көмекші етістік; results үшін have қажет болар еді.",
+            "en": "Has is singular; the plural subject would require have."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "survey = опрос; subject = подлежащее",
+        "kk": "survey = сауалнама; subject = бастауыш",
+        "en": "survey = collection of responses; subject = grammatical subject"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомым словам, не проверяя его соответствие задаче.",
+        "kk": "Нұсқаны тапсырмаға сәйкестігін тексермей, таныс сөздер бойынша таңдау.",
+        "en": "Choosing by familiar words without checking the task."
+      },
+      "correction": {
+        "ru": "Сказуемое согласуется с главным словом подлежащего, а не с ближайшим существительным; основное предложение требует личной формы глагола.",
+        "kk": "Баяндауыш жақын зат есіммен емес, бастауыштың негізгі сөзімен қиысады; негізгі сөйлемге жіктелген етістік қажет.",
+        "en": "A verb agrees with the head of its subject, not the nearest noun; the main clause needs a finite verb."
+      },
+      "self_explanation": {
+        "ru": "Объясните своими словами, почему правильный вариант выполняет задачу, а остальные нет.",
+        "kk": "Дұрыс нұсқа тапсырманы неге орындайтынын, қалғандары неге орындамайтынын өз сөзіңізбен түсіндіріңіз.",
+        "en": "Explain in your own words why the correct option meets the task and the others do not."
+      },
+      "status": "draft",
+      "source_ref": "bb02be3d60944c83a97beb365f28e13aaf486571"
+    }
+  ]
+}
