@@ -1,0 +1,1073 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R93-A-001",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите (x−2)/3+(x+1)/2=6.",
+        "kk": "(x−2)/3+(x+1)/2=6 теңдеуін шешіңіз.",
+        "en": "Solve (x−2)/3+(x+1)/2=6."
+      },
+      "source_answer": "37/5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_one",
+      "prerequisite_school_skills": [
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Общий знаменатель позволяет избавиться от дробей без изменения решения.",
+        "kk": "Ортақ бөлім шешімді өзгертпей бөлшектерден құтылуға мүмкіндік береді.",
+        "en": "A common denominator clears fractions without changing solutions."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Умножим обе части на 6.",
+            "kk": "Екі жақты 6-ға көбейтеміз.",
+            "en": "Multiply both sides by 6."
+          },
+          "why": {
+            "ru": "6 делится на 2 и 3; умножаем каждый член, включая правую часть.",
+            "kk": "6 саны 2 мен 3-ке бөлінеді; оң жақты қоса әр мүшені көбейтеміз.",
+            "en": "6 is divisible by 2 and 3; multiply every term, including the right side."
+          },
+          "result": {
+            "ru": "2(x−2)+3(x+1)=36",
+            "kk": "2(x−2)+3(x+1)=36",
+            "en": "2(x−2)+3(x+1)=36"
+          }
+        },
+        {
+          "action": {
+            "ru": "Раскроем скобки и соберём подобные.",
+            "kk": "Жақшаларды ашып, ұқсас мүшелерді жинаймыз.",
+            "en": "Expand and combine like terms."
+          },
+          "why": {
+            "ru": "Распределительное свойство сохраняет значение выражения.",
+            "kk": "Үлестірімділік қасиеті өрнек мәнін сақтайды.",
+            "en": "Distribution preserves the expression's value."
+          },
+          "result": {
+            "ru": "2x−4+3x+3=36; 5x−1=36",
+            "kk": "2x−4+3x+3=36; 5x−1=36",
+            "en": "2x−4+3x+3=36; 5x−1=36"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 1 и разделим на 5.",
+            "kk": "1 қосып, 5-ке бөлеміз.",
+            "en": "Add 1 and divide by 5."
+          },
+          "why": {
+            "ru": "Обратные действия выделяют x; 5 ненулевое.",
+            "kk": "Кері амалдар x-ті жеке қалдырады; 5 нөл емес.",
+            "en": "Inverse operations isolate x; 5 is nonzero."
+          },
+          "result": {
+            "ru": "5x=37; x=37/5",
+            "kk": "5x=37; x=37/5",
+            "en": "5x=37; x=37/5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+        "kk": "Тексеру: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+        "en": "Check: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6"
+      },
+      "common_error": {
+        "ru": "Не умножайте только числители одной дроби: множитель действует на всё равенство.",
+        "kk": "Бір бөлшектің алымын ғана көбейтпеңіз: көбейткіш бүкіл теңдікке әсер етеді.",
+        "en": "Do not multiply only one fraction; the factor applies to the entire equation."
+      },
+      "correction": {
+        "ru": "Общий знаменатель позволяет избавиться от дробей без изменения решения.",
+        "kk": "Ортақ бөлім шешімді өзгертпей бөлшектерден құтылуға мүмкіндік береді.",
+        "en": "A common denominator clears fractions without changing solutions."
+      },
+      "hint": {
+        "ru": "Умножим обе части на 6.",
+        "kk": "Екі жақты 6-ға көбейтеміз.",
+        "en": "Multiply both sides by 6."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-002",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "После вычитания 12 из числа и увеличения результата на 25% получается 60. Найдите исходное число.",
+        "kk": "Саннан 12-ні азайтып, нәтижені 25%-ға арттырғанда 60 шығады. Бастапқы санды табыңыз.",
+        "en": "Subtracting 12 from a number and then increasing the result by 25% gives 60. Find the original number."
+      },
+      "source_answer": "60",
+      "track": "sat_math",
+      "sat_skill_id": "linear_one",
+      "prerequisite_school_skills": [
+        "linear_equations",
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Отменяем действия в обратной последовательности. Рост на 25% означает множитель 1,25.",
+        "kk": "Амалдарды кері ретпен орындаймыз. 25% өсім 1,25 көбейткішін білдіреді.",
+        "en": "Undo operations in reverse order. A 25% increase is a factor of 1.25."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим исходное число x и запишем модель.",
+            "kk": "Бастапқы санды x деп белгілеп, модель жазамыз.",
+            "en": "Let x be the original number and write the model."
+          },
+          "why": {
+            "ru": "Процент применяется к разности x−12, а не к x.",
+            "kk": "Пайыз x-ке емес, x−12 айырмасына қолданылады.",
+            "en": "The percent applies to x−12, not x."
+          },
+          "result": {
+            "ru": "1.25(x−12)=60",
+            "kk": "1.25(x−12)=60",
+            "en": "1.25(x−12)=60"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на 1,25.",
+            "kk": "1,25-ке бөлеміз.",
+            "en": "Divide by 1.25."
+          },
+          "why": {
+            "ru": "Это отменяет последнее действие — умножение на 1,25.",
+            "kk": "Бұл соңғы амалды — 1,25-ке көбейтуді кері қайтарады.",
+            "en": "This reverses the last operation, multiplication by 1.25."
+          },
+          "result": {
+            "ru": "x−12=48",
+            "kk": "x−12=48",
+            "en": "x−12=48"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 12.",
+            "kk": "12 қосамыз.",
+            "en": "Add 12."
+          },
+          "why": {
+            "ru": "Это отменяет первоначальное вычитание.",
+            "kk": "Бұл бастапқы азайтуды кері қайтарады.",
+            "en": "This reverses the original subtraction."
+          },
+          "result": {
+            "ru": "x=60",
+            "kk": "x=60",
+            "en": "x=60"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 1.25(60−12)=60",
+        "kk": "Тексеру: 1.25(60−12)=60",
+        "en": "Check: 1.25(60−12)=60"
+      },
+      "common_error": {
+        "ru": "Не вычитайте 25% из 60: обратный процентный множитель — деление на 1,25.",
+        "kk": "60-тан 25%-ды азайтпаңыз: кері пайыздық көбейткіш 1,25-ке бөлу.",
+        "en": "Do not subtract 25% from 60; undo the factor by division."
+      },
+      "correction": {
+        "ru": "Отменяем действия в обратной последовательности. Рост на 25% означает множитель 1,25.",
+        "kk": "Амалдарды кері ретпен орындаймыз. 25% өсім 1,25 көбейткішін білдіреді.",
+        "en": "Undo operations in reverse order. A 25% increase is a factor of 1.25."
+      },
+      "hint": {
+        "ru": "Обозначим исходное число x и запишем модель.",
+        "kk": "Бастапқы санды x деп белгілеп, модель жазамыз.",
+        "en": "Let x be the original number and write the model."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-003",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При каком a уравнение a(x−3)+2x=5x+9 имеет решением x=6?",
+        "kk": "Қандай a кезінде a(x−3)+2x=5x+9 теңдеуінің шешімі x=6 болады?",
+        "en": "For what value of a does a(x−3)+2x=5x+9 have x=6 as a solution?"
+      },
+      "source_answer": "9",
+      "track": "sat_math",
+      "sat_skill_id": "linear_one",
+      "prerequisite_school_skills": [
+        "linear_equations",
+        "expressions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Если задано решение уравнения, подстановка этого значения превращает параметр в единственную неизвестную.",
+        "kk": "Теңдеу шешімі берілсе, оны қою параметрді жалғыз белгісізге айналдырады.",
+        "en": "A specified solution can be substituted to leave the parameter as the sole unknown."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Подставим x=6.",
+            "kk": "x=6 қоямыз.",
+            "en": "Substitute x=6."
+          },
+          "why": {
+            "ru": "По условию именно это число должно удовлетворять равенству.",
+            "kk": "Шарт бойынша дәл осы сан теңдікті қанағаттандыруы керек.",
+            "en": "The given number must satisfy the equation."
+          },
+          "result": {
+            "ru": "a(6−3)+12=30+9",
+            "kk": "a(6−3)+12=30+9",
+            "en": "a(6−3)+12=30+9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим известные числа.",
+            "kk": "Белгілі сандарды есептейміз.",
+            "en": "Evaluate known quantities."
+          },
+          "why": {
+            "ru": "После упрощения остаётся линейное уравнение по a.",
+            "kk": "Ықшамдаудан кейін a бойынша сызықтық теңдеу қалады.",
+            "en": "Simplifying leaves a linear equation in a."
+          },
+          "result": {
+            "ru": "3a+12=39",
+            "kk": "3a+12=39",
+            "en": "3a+12=39"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем 12 и разделим на 3.",
+            "kk": "12-ні азайтып, 3-ке бөлеміз.",
+            "en": "Subtract 12 and divide by 3."
+          },
+          "why": {
+            "ru": "Одинаковые обратные действия сохраняют равенство.",
+            "kk": "Бірдей кері амалдар теңдікті сақтайды.",
+            "en": "Equal inverse operations preserve equality."
+          },
+          "result": {
+            "ru": "3a=27; a=9",
+            "kk": "3a=27; a=9",
+            "en": "3a=27; a=9"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 9(6−3)+12=39=5×6+9",
+        "kk": "Тексеру: 9(6−3)+12=39=5×6+9",
+        "en": "Check: 9(6−3)+12=39=5×6+9"
+      },
+      "common_error": {
+        "ru": "Не решайте относительно x: его значение уже задано.",
+        "kk": "x бойынша шешпеңіз: оның мәні берілген.",
+        "en": "Do not solve for x; it is already given."
+      },
+      "correction": {
+        "ru": "Если задано решение уравнения, подстановка этого значения превращает параметр в единственную неизвестную.",
+        "kk": "Теңдеу шешімі берілсе, оны қою параметрді жалғыз белгісізге айналдырады.",
+        "en": "A specified solution can be substituted to leave the parameter as the sole unknown."
+      },
+      "hint": {
+        "ru": "Подставим x=6.",
+        "kk": "x=6 қоямыз.",
+        "en": "Substitute x=6."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-004",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Линейная функция f удовлетворяет f(−2)=11 и f(4)=−7. Найдите f(0).",
+        "kk": "Сызықтық f функциясы f(−2)=11 және f(4)=−7 шарттарын қанағаттандырады. f(0)-ді табыңыз.",
+        "en": "A linear function f satisfies f(−2)=11 and f(4)=−7. Find f(0)."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_functions",
+      "prerequisite_school_skills": [
+        "linear_functions",
+        "rates"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "У линейной функции постоянная скорость изменения; f(0) — свободный член.",
+        "kk": "Сызықтық функцияның өзгеру жылдамдығы тұрақты; f(0) — бос мүше.",
+        "en": "A linear function has a constant rate of change; f(0) is its intercept."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём наклон по двум точкам.",
+            "kk": "Екі нүкте бойынша көлбеулікті табамыз.",
+            "en": "Find the slope from two points."
+          },
+          "why": {
+            "ru": "Изменение выходов делим на изменение входов в одинаковом порядке.",
+            "kk": "Шығыс өзгерісін кіріс өзгерісіне бірдей ретпен бөлеміз.",
+            "en": "Divide output change by input change in the same order."
+          },
+          "result": {
+            "ru": "m=(−7−11)/(4−(−2))=−3",
+            "kk": "m=(−7−11)/(4−(−2))=−3",
+            "en": "m=(−7−11)/(4−(−2))=−3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим известную точку в f(x)=mx+b.",
+            "kk": "Белгілі нүктені f(x)=mx+b өрнегіне қоямыз.",
+            "en": "Substitute a known point into f(x)=mx+b."
+          },
+          "why": {
+            "ru": "При известном m одна точка определяет b.",
+            "kk": "m белгілі болса бір нүкте b-ны анықтайды.",
+            "en": "With m known, one point determines b."
+          },
+          "result": {
+            "ru": "−7=−3×4+b; b=5",
+            "kk": "−7=−3×4+b; b=5",
+            "en": "−7=−3×4+b; b=5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим f(0).",
+            "kk": "f(0)-ді есептейміз.",
+            "en": "Evaluate f(0)."
+          },
+          "why": {
+            "ru": "При нулевом аргументе линейное слагаемое исчезает.",
+            "kk": "Нөл аргументте сызықтық қосылғыш жойылады.",
+            "en": "The linear term vanishes at zero."
+          },
+          "result": {
+            "ru": "f(0)=−3×0+5=5",
+            "kk": "f(0)=−3×0+5=5",
+            "en": "f(0)=−3×0+5=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: f(−2)=6+5=11; f(4)=−12+5=−7",
+        "kk": "Тексеру: f(−2)=6+5=11; f(4)=−12+5=−7",
+        "en": "Check: f(−2)=6+5=11; f(4)=−12+5=−7"
+      },
+      "common_error": {
+        "ru": "Не принимайте наклон −3 за значение f(0).",
+        "kk": "−3 көлбеулігін f(0) мәні деп алмаңыз.",
+        "en": "Do not confuse the slope −3 with f(0)."
+      },
+      "correction": {
+        "ru": "У линейной функции постоянная скорость изменения; f(0) — свободный член.",
+        "kk": "Сызықтық функцияның өзгеру жылдамдығы тұрақты; f(0) — бос мүше.",
+        "en": "A linear function has a constant rate of change; f(0) is its intercept."
+      },
+      "hint": {
+        "ru": "Найдём наклон по двум точкам.",
+        "kk": "Екі нүкте бойынша көлбеулікті табамыз.",
+        "en": "Find the slope from two points."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-005",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Две линейные функции f и g удовлетворяют f(2)=9, f(6)=21, g(2)=17, g(6)=13. Найдите x, при котором f(x)=g(x).",
+        "kk": "Екі сызықтық f және g функциялары f(2)=9, f(6)=21, g(2)=17, g(6)=13 шарттарын қанағаттандырады. f(x)=g(x) болатын x-ті табыңыз.",
+        "en": "Linear functions f and g satisfy f(2)=9, f(6)=21, g(2)=17, g(6)=13. Find x where f(x)=g(x)."
+      },
+      "source_answer": "4",
+      "track": "sat_math",
+      "sat_skill_id": "linear_functions",
+      "prerequisite_school_skills": [
+        "linear_functions",
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Разность двух линейных функций также линейна. Её нуль соответствует пересечению графиков.",
+        "kk": "Екі сызықтық функцияның айырмасы да сызықтық. Оның нөлі графиктердің қиылысуына сәйкес.",
+        "en": "The difference of two linear functions is linear. Its zero is their intersection."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим разность d=f−g в двух точках.",
+            "kk": "d=f−g айырмасын екі нүктеде есептейміз.",
+            "en": "Compute d=f−g at both inputs."
+          },
+          "why": {
+            "ru": "Равенство f=g означает d=0.",
+            "kk": "f=g теңдігі d=0 дегенді білдіреді.",
+            "en": "Equality f=g means d=0."
+          },
+          "result": {
+            "ru": "d(2)=9−17=−8; d(6)=21−13=8",
+            "kk": "d(2)=9−17=−8; d(6)=21−13=8",
+            "en": "d(2)=9−17=−8; d(6)=21−13=8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём скорость изменения d.",
+            "kk": "d өзгеру жылдамдығын табамыз.",
+            "en": "Find the rate of change of d."
+          },
+          "why": {
+            "ru": "Разность меняется на 16 за четыре единицы аргумента.",
+            "kk": "Айырма аргументтің төрт бірлігінде 16-ға өзгереді.",
+            "en": "The difference changes by 16 over four input units."
+          },
+          "result": {
+            "ru": "m_d=16/4=4",
+            "kk": "m_d=16/4=4",
+            "en": "m_d=16/4=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём аргумент, при котором разность станет нулевой.",
+            "kk": "Айырма нөл болатын аргументті табамыз.",
+            "en": "Find the input where the difference is zero."
+          },
+          "why": {
+            "ru": "От −8 до 0 нужно прибавить 8, то есть пройти две единицы по x.",
+            "kk": "−8-ден 0-ге 8 қосу керек, яғни x бойынша екі бірлік жылжу керек.",
+            "en": "From −8 to zero requires an increase of 8, or two input units."
+          },
+          "result": {
+            "ru": "x=2+8/4=4",
+            "kk": "x=2+8/4=4",
+            "en": "x=2+8/4=4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: f(4)=15; g(4)=15",
+        "kk": "Тексеру: f(4)=15; g(4)=15",
+        "en": "Check: f(4)=15; g(4)=15"
+      },
+      "common_error": {
+        "ru": "Не усредняйте значения функций без проверки скорости изменения; здесь работает линейность разности.",
+        "kk": "Өзгеру жылдамдығын тексермей функция мәндерін орташаламаңыз; мұнда айырманың сызықтылығы қолданылады.",
+        "en": "Do not average outputs without checking rates; the difference is linear."
+      },
+      "correction": {
+        "ru": "Разность двух линейных функций также линейна. Её нуль соответствует пересечению графиков.",
+        "kk": "Екі сызықтық функцияның айырмасы да сызықтық. Оның нөлі графиктердің қиылысуына сәйкес.",
+        "en": "The difference of two linear functions is linear. Its zero is their intersection."
+      },
+      "hint": {
+        "ru": "Вычислим разность d=f−g в двух точках.",
+        "kk": "d=f−g айырмасын екі нүктеде есептейміз.",
+        "en": "Compute d=f−g at both inputs."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-006",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямая 2x+by=12 пересекает положительные полуоси координат, образуя с ними треугольник площади 18. Найдите b.",
+        "kk": "2x+by=12 түзуі координаталардың оң жарты осьтерін қиып, олармен ауданы 18 үшбұрыш құрайды. b-ны табыңыз.",
+        "en": "The line 2x+by=12 intersects both positive coordinate axes, forming a triangle of area 18 with them. Find b."
+      },
+      "source_answer": "2",
+      "track": "sat_math",
+      "sat_skill_id": "linear_two",
+      "prerequisite_school_skills": [
+        "linear_equations",
+        "coordinates",
+        "area"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Пересечения с осями дают перпендикулярные катеты треугольника. Площадь связывает неизвестный коэффициент с длиной катета.",
+        "kk": "Осьтермен қиылысу үшбұрыштың перпендикуляр катеттерін береді. Аудан белгісіз коэффициентті катет ұзындығымен байланыстырады.",
+        "en": "Axis intercepts are perpendicular triangle legs. Area links the unknown coefficient to a leg length."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём пересечение с осью x.",
+            "kk": "x осімен қиылысуды табамыз.",
+            "en": "Find the x-intercept."
+          },
+          "why": {
+            "ru": "На оси x координата y равна нулю.",
+            "kk": "x осінде y координатасы нөлге тең.",
+            "en": "On the x-axis, y is zero."
+          },
+          "result": {
+            "ru": "2x=12; x=6",
+            "kk": "2x=12; x=6",
+            "en": "2x=12; x=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём второй катет из площади.",
+            "kk": "Екінші катетті ауданнан табамыз.",
+            "en": "Find the second leg from the area."
+          },
+          "why": {
+            "ru": "Площадь прямоугольного треугольника — половина произведения катетов.",
+            "kk": "Тікбұрышты үшбұрыш ауданы катеттер көбейтіндісінің жартысы.",
+            "en": "A right triangle's area is half the product of its legs."
+          },
+          "result": {
+            "ru": "18=6h/2; h=6",
+            "kk": "18=6h/2; h=6",
+            "en": "18=6h/2; h=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим точку (0,6) в прямую.",
+            "kk": "(0,6) нүктесін түзу теңдеуіне қоямыз.",
+            "en": "Substitute (0,6) into the line."
+          },
+          "why": {
+            "ru": "Вторая точка лежит на оси y и должна удовлетворять исходному равенству.",
+            "kk": "Екінші нүкте y осінде жатады және бастапқы теңдікті қанағаттандыруы керек.",
+            "en": "The second point lies on the y-axis and satisfies the original equation."
+          },
+          "result": {
+            "ru": "6b=12; b=2",
+            "kk": "6b=12; b=2",
+            "en": "6b=12; b=2"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×6=12; 6×6/2=18",
+        "kk": "Тексеру: 2×6=12; 6×6/2=18",
+        "en": "Check: 2×6=12; 6×6/2=18"
+      },
+      "common_error": {
+        "ru": "Не используйте площадь прямоугольника без деления на 2.",
+        "kk": "2-ге бөлмей тіктөртбұрыш ауданын қолданбаңыз.",
+        "en": "Do not use rectangle area without halving."
+      },
+      "correction": {
+        "ru": "Пересечения с осями дают перпендикулярные катеты треугольника. Площадь связывает неизвестный коэффициент с длиной катета.",
+        "kk": "Осьтермен қиылысу үшбұрыштың перпендикуляр катеттерін береді. Аудан белгісіз коэффициентті катет ұзындығымен байланыстырады.",
+        "en": "Axis intercepts are perpendicular triangle legs. Area links the unknown coefficient to a leg length."
+      },
+      "hint": {
+        "ru": "Найдём пересечение с осью x.",
+        "kk": "x осімен қиылысуды табамыз.",
+        "en": "Find the x-intercept."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-007",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите систему x+y=11, x−y=3. Найдите y.",
+        "kk": "x+y=11, x−y=3 жүйесін шешіңіз. y-ті табыңыз.",
+        "en": "Solve x+y=11 and x−y=3. Find y."
+      },
+      "source_answer": "4",
+      "track": "sat_math",
+      "sat_skill_id": "linear_systems",
+      "prerequisite_school_skills": [
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Вычитание уравнений может исключить переменную с одинаковым коэффициентом.",
+        "kk": "Теңдеулерді азайту коэффициенті бірдей айнымалыны жоя алады.",
+        "en": "Subtracting equations can eliminate a variable with matching coefficients."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычтем второе уравнение из первого.",
+            "kk": "Біріншіден екінші теңдеуді азайтамыз.",
+            "en": "Subtract the second equation from the first."
+          },
+          "why": {
+            "ru": "Одинаковые x сокращаются; знак −y меняется при вычитании.",
+            "kk": "Бірдей x қысқарады; −y таңбасы азайтуда өзгереді.",
+            "en": "The x terms cancel; subtracting −y changes its sign."
+          },
+          "result": {
+            "ru": "(x+y)−(x−y)=11−3",
+            "kk": "(x+y)−(x−y)=11−3",
+            "en": "(x+y)−(x−y)=11−3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Упростим и разделим на 2.",
+            "kk": "Ықшамдап, 2-ге бөлеміз.",
+            "en": "Simplify and divide by 2."
+          },
+          "why": {
+            "ru": "Два одинаковых y дают 2y.",
+            "kk": "Екі бірдей y 2y береді.",
+            "en": "Two copies of y give 2y."
+          },
+          "result": {
+            "ru": "2y=8; y=4",
+            "kk": "2y=8; y=4",
+            "en": "2y=8; y=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём x для проверки.",
+            "kk": "Тексеру үшін x-ті табамыз.",
+            "en": "Recover x for verification."
+          },
+          "why": {
+            "ru": "Оба уравнения должны быть выполнены одной парой.",
+            "kk": "Екі теңдеуді бір жұп қанағаттандыруы тиіс.",
+            "en": "A single pair must satisfy both equations."
+          },
+          "result": {
+            "ru": "x=11−4=7",
+            "kk": "x=11−4=7",
+            "en": "x=11−4=7"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 7+4=11; 7−4=3",
+        "kk": "Тексеру: 7+4=11; 7−4=3",
+        "en": "Check: 7+4=11; 7−4=3"
+      },
+      "common_error": {
+        "ru": "Не вычитайте y−y: во втором уравнении уже стоит −y.",
+        "kk": "y−y деп азайтпаңыз: екінші теңдеуде −y тұр.",
+        "en": "Do not subtract y−y; the second equation contains −y."
+      },
+      "correction": {
+        "ru": "Вычитание уравнений может исключить переменную с одинаковым коэффициентом.",
+        "kk": "Теңдеулерді азайту коэффициенті бірдей айнымалыны жоя алады.",
+        "en": "Subtracting equations can eliminate a variable with matching coefficients."
+      },
+      "hint": {
+        "ru": "Вычтем второе уравнение из первого.",
+        "kk": "Біріншіден екінші теңдеуді азайтамыз.",
+        "en": "Subtract the second equation from the first."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-008",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Система 3x+2y=8 и ax+6y=25 не имеет решений. Найдите a.",
+        "kk": "3x+2y=8 және ax+6y=25 жүйесінің шешімі жоқ. a-ны табыңыз.",
+        "en": "The system 3x+2y=8 and ax+6y=25 has no solution. Find a."
+      },
+      "source_answer": "9",
+      "track": "sat_math",
+      "sat_skill_id": "linear_systems",
+      "prerequisite_school_skills": [
+        "systems",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "Две прямые не пересекаются, когда их коэффициенты пропорциональны, а свободные члены не в той же пропорции.",
+        "kk": "Екі түзудің коэффициенттері пропорционал, бос мүшелері сол пропорцияда болмаса, олар қиылыспайды.",
+        "en": "Two lines do not intersect when their variable coefficients are proportional but their constants are not."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Умножим первое уравнение на 3.",
+            "kk": "Бірінші теңдеуді 3-ке көбейтеміз.",
+            "en": "Multiply the first equation by 3."
+          },
+          "why": {
+            "ru": "Коэффициенты при y станут одинаковыми, что позволяет исключить y.",
+            "kk": "y коэффициенттері бірдей болып, y-ті жоюға мүмкіндік береді.",
+            "en": "Matching y coefficients lets us eliminate y."
+          },
+          "result": {
+            "ru": "9x+6y=24",
+            "kk": "9x+6y=24",
+            "en": "9x+6y=24"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем полученное уравнение из второго.",
+            "kk": "Алынған теңдеуді екіншіден азайтамыз.",
+            "en": "Subtract the scaled equation from the second."
+          },
+          "why": {
+            "ru": "При любом общем решении разность также должна быть верна.",
+            "kk": "Кез келген ортақ шешімде айырма да дұрыс болуы тиіс.",
+            "en": "The difference must hold for every common solution."
+          },
+          "result": {
+            "ru": "(a−9)x=1",
+            "kk": "(a−9)x=1",
+            "en": "(a−9)x=1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Определим, когда равенство невозможно.",
+            "kk": "Теңдік қашан мүмкін емес екенін анықтаймыз.",
+            "en": "Determine when the equality is impossible."
+          },
+          "why": {
+            "ru": "Если a≠9, можно найти x и затем y. При a=9 получается 0=1.",
+            "kk": "a≠9 болса x, кейін y табылады. a=9 кезінде 0=1 шығады.",
+            "en": "If a≠9, solve for x and then y. At a=9 the equation becomes 0=1."
+          },
+          "result": {
+            "ru": "a=9",
+            "kk": "a=9",
+            "en": "a=9"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 9x+6y=24 and 9x+6y=25 cannot both hold",
+        "kk": "Тексеру: 9x+6y=24 and 9x+6y=25 cannot both hold",
+        "en": "Check: 9x+6y=24 and 9x+6y=25 cannot both hold"
+      },
+      "common_error": {
+        "ru": "Не требуйте пропорциональности правых частей: тогда решений было бы бесконечно много.",
+        "kk": "Оң жақтардың пропорционалдығын талап етпеңіз: онда шешім шексіз көп болар еді.",
+        "en": "Do not require proportional constants; that would give infinitely many solutions."
+      },
+      "correction": {
+        "ru": "Две прямые не пересекаются, когда их коэффициенты пропорциональны, а свободные члены не в той же пропорции.",
+        "kk": "Екі түзудің коэффициенттері пропорционал, бос мүшелері сол пропорцияда болмаса, олар қиылыспайды.",
+        "en": "Two lines do not intersect when their variable coefficients are proportional but their constants are not."
+      },
+      "hint": {
+        "ru": "Умножим первое уравнение на 3.",
+        "kk": "Бірінші теңдеуді 3-ке көбейтеміз.",
+        "en": "Multiply the first equation by 3."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-009",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите наименьшее целое x, удовлетворяющее 4x−1≥10.",
+        "kk": "4x−1≥10 шартын қанағаттандыратын ең кіші бүтін x-ті табыңыз.",
+        "en": "Find the least integer x satisfying 4x−1≥10."
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "linear_inequalities",
+      "prerequisite_school_skills": [
+        "linear_inequalities"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "При делении неравенства на положительное число знак сохраняется. Целое решение должно лежать в допустимой области.",
+        "kk": "Теңсіздікті оң санға бөлгенде белгі сақталады. Бүтін шешім жарамды облыста болуы керек.",
+        "en": "Dividing by a positive preserves an inequality; the integer must be in the allowed range."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Прибавим 1 к обеим частям.",
+            "kk": "Екі жаққа 1 қосамыз.",
+            "en": "Add 1 to both sides."
+          },
+          "why": {
+            "ru": "Это отменяет вычитание единицы.",
+            "kk": "Бұл бірді азайтуды кері қайтарады.",
+            "en": "This reverses subtraction of one."
+          },
+          "result": {
+            "ru": "4x≥11",
+            "kk": "4x≥11",
+            "en": "4x≥11"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на 4.",
+            "kk": "4-ке бөлеміз.",
+            "en": "Divide by 4."
+          },
+          "why": {
+            "ru": "4 положительно, поэтому направление знака сохраняется.",
+            "kk": "4 оң, сондықтан белгі бағыты сақталады.",
+            "en": "4 is positive, so the inequality direction stays unchanged."
+          },
+          "result": {
+            "ru": "x≥11/4=2.75",
+            "kk": "x≥11/4=2.75",
+            "en": "x≥11/4=2.75"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем ближайшее целое сверху.",
+            "kk": "Жоғарыдағы ең жақын бүтінді таңдаймыз.",
+            "en": "Choose the nearest integer above."
+          },
+          "why": {
+            "ru": "2 меньше границы, 3 больше и является первым подходящим целым.",
+            "kk": "2 шектен кіші, 3 үлкен және бірінші жарамды бүтін.",
+            "en": "2 falls below the boundary; 3 is the first qualifying integer."
+          },
+          "result": {
+            "ru": "x=3",
+            "kk": "x=3",
+            "en": "x=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 4×3−1=11≥10; 4×2−1=7<10",
+        "kk": "Тексеру: 4×3−1=11≥10; 4×2−1=7<10",
+        "en": "Check: 4×3−1=11≥10; 4×2−1=7<10"
+      },
+      "common_error": {
+        "ru": "Не округляйте границу вниз, если требуется x≥2,75.",
+        "kk": "x≥2,75 болса шекті төмен дөңгелектемеңіз.",
+        "en": "Do not round the boundary down for x≥2.75."
+      },
+      "correction": {
+        "ru": "При делении неравенства на положительное число знак сохраняется. Целое решение должно лежать в допустимой области.",
+        "kk": "Теңсіздікті оң санға бөлгенде белгі сақталады. Бүтін шешім жарамды облыста болуы керек.",
+        "en": "Dividing by a positive preserves an inequality; the integer must be in the allowed range."
+      },
+      "hint": {
+        "ru": "Прибавим 1 к обеим частям.",
+        "kk": "Екі жаққа 1 қосамыз.",
+        "en": "Add 1 to both sides."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-A-010",
+      "source_path": "education/bank/sat_math_r9_3_algebra.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Сколько целых чисел x удовлетворяют одновременно −2x+7>1 и 3x+2≥−4?",
+        "kk": "−2x+7>1 және 3x+2≥−4 шарттарын бір уақытта неше бүтін x қанағаттандырады?",
+        "en": "How many integers x satisfy both −2x+7>1 and 3x+2≥−4?"
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_inequalities",
+      "prerequisite_school_skills": [
+        "linear_inequalities",
+        "rational_numbers"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем объясните каждый переход.",
+        "kk": "Өзіңіз шешіп, кейін әр ауысуды түсіндіріңіз.",
+        "en": "Solve independently, then explain each transition."
+      },
+      "concept": {
+        "ru": "При двух условиях берём пересечение допустимых множеств. Отрицательный делитель меняет направление знака.",
+        "kk": "Екі шартта жарамды жиындардың қиылысуын аламыз. Теріс бөлгіш белгі бағытын өзгертеді.",
+        "en": "With two conditions, take their intersection. A negative divisor reverses the inequality."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Решим первое неравенство.",
+            "kk": "Бірінші теңсіздікті шешеміз.",
+            "en": "Solve the first inequality."
+          },
+          "why": {
+            "ru": "После вычитания 7 делим на −2 и меняем знак.",
+            "kk": "7-ні азайтқан соң −2-ге бөліп, белгіні өзгертеміз.",
+            "en": "Subtract 7, then divide by −2 and reverse the sign."
+          },
+          "result": {
+            "ru": "−2x>−6; x<3",
+            "kk": "−2x>−6; x<3",
+            "en": "−2x>−6; x<3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Решим второе неравенство.",
+            "kk": "Екінші теңсіздікті шешеміз.",
+            "en": "Solve the second inequality."
+          },
+          "why": {
+            "ru": "После вычитания 2 делим на положительное 3, знак сохраняем.",
+            "kk": "2-ні азайтқаннан кейін оң 3-ке бөлеміз, белгі сақталады.",
+            "en": "Subtract 2 and divide by positive 3, preserving direction."
+          },
+          "result": {
+            "ru": "3x≥−6; x≥−2",
+            "kk": "3x≥−6; x≥−2",
+            "en": "3x≥−6; x≥−2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перечислим целые числа в пересечении.",
+            "kk": "Қиылысудағы бүтін сандарды тіземіз.",
+            "en": "List the integers in the intersection."
+          },
+          "why": {
+            "ru": "Левая граница включена, правая исключена.",
+            "kk": "Сол шек кіреді, оң шек кірмейді.",
+            "en": "The left endpoint is included and the right excluded."
+          },
+          "result": {
+            "ru": "−2≤x<3; −2,−1,0,1,2; n=5",
+            "kk": "−2≤x<3; −2,−1,0,1,2; n=5",
+            "en": "−2≤x<3; −2,−1,0,1,2; n=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+        "kk": "Тексеру: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+        "en": "Check: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first"
+      },
+      "common_error": {
+        "ru": "Не включайте 3 и не исключайте −2.",
+        "kk": "3-ті қоспаңыз, −2-ні алып тастамаңыз.",
+        "en": "Do not include 3 or exclude −2."
+      },
+      "correction": {
+        "ru": "При двух условиях берём пересечение допустимых множеств. Отрицательный делитель меняет направление знака.",
+        "kk": "Екі шартта жарамды жиындардың қиылысуын аламыз. Теріс бөлгіш белгі бағытын өзгертеді.",
+        "en": "With two conditions, take their intersection. A negative divisor reverses the inequality."
+      },
+      "hint": {
+        "ru": "Решим первое неравенство.",
+        "kk": "Бірінші теңсіздікті шешеміз.",
+        "en": "Solve the first inequality."
+      },
+      "self_explanation": {
+        "ru": "Почему выбранный метод применим и как проверить результат?",
+        "kk": "Таңдалған әдіс неге қолданылады және нәтижені қалай тексереміз?",
+        "en": "Why does the method apply, and how can you verify the result?"
+      },
+      "status": "draft",
+      "source_ref": "205a5d96ada22770945440a2d1db501fd7818392"
+    }
+  ]
+}
