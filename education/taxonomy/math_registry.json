@@ -1,0 +1,1700 @@
+{
+  "schema_version": 1,
+  "status": "DRAFT_PEDAGOGICAL_TAXONOMY",
+  "note": "Grade lists are proposed practice eligibility (including revision/enrichment), NOT verified official grade-of-introduction. Official learning-objective mapping and profiles for grades 10–11 pending. No normative alignment claim.",
+  "sources": [
+    "https://adilet.zan.kz/rus/docs/V2200029767",
+    "https://satsuite.collegeboard.org/practice/content-domains"
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "name": {
+        "ru": "Базовый",
+        "kk": "Базалық",
+        "en": "Foundation"
+      },
+      "criterion": "Direct recall or single-step application"
+    },
+    {
+      "id": 2,
+      "name": {
+        "ru": "Школьный",
+        "kk": "Мектептік",
+        "en": "Standard"
+      },
+      "criterion": "Routine independent application"
+    },
+    {
+      "id": 3,
+      "name": {
+        "ru": "Средний",
+        "kk": "Орташа",
+        "en": "Intermediate"
+      },
+      "criterion": "Multi-step reasoning or interpretation"
+    },
+    {
+      "id": 4,
+      "name": {
+        "ru": "Продвинутый",
+        "kk": "Жоғары",
+        "en": "Advanced"
+      },
+      "criterion": "Transfer, inverse task, combine rules"
+    },
+    {
+      "id": 5,
+      "name": {
+        "ru": "Экспертный",
+        "kk": "Сараптамалық",
+        "en": "Expert"
+      },
+      "criterion": "Nonroutine reasoning, proof or strategy within prerequisites"
+    }
+  ],
+  "domains": [
+    {
+      "id": "M01",
+      "key": "arithmetic",
+      "title": {
+        "ru": "Арифметика",
+        "kk": "Арифметика",
+        "en": "Arithmetic"
+      }
+    },
+    {
+      "id": "M02",
+      "key": "number_theory",
+      "title": {
+        "ru": "Теория чисел",
+        "kk": "Сандар теориясы",
+        "en": "Number Theory"
+      }
+    },
+    {
+      "id": "M03",
+      "key": "fractions_decimals",
+      "title": {
+        "ru": "Дроби и десятичные числа",
+        "kk": "Бөлшектер және ондық бөлшектер",
+        "en": "Fractions and Decimals"
+      }
+    },
+    {
+      "id": "M04",
+      "key": "ratios_percentages",
+      "title": {
+        "ru": "Пропорции и проценты",
+        "kk": "Пропорциялар және пайыздар",
+        "en": "Ratios and Percentages"
+      }
+    },
+    {
+      "id": "M05",
+      "key": "algebra",
+      "title": {
+        "ru": "Алгебра",
+        "kk": "Алгебра",
+        "en": "Algebra"
+      }
+    },
+    {
+      "id": "M06",
+      "key": "equations_inequalities",
+      "title": {
+        "ru": "Уравнения и неравенства",
+        "kk": "Теңдеулер және теңсіздіктер",
+        "en": "Equations and Inequalities"
+      }
+    },
+    {
+      "id": "M07",
+      "key": "functions_graphs",
+      "title": {
+        "ru": "Функции и графики",
+        "kk": "Функциялар және графиктер",
+        "en": "Functions and Graphs"
+      }
+    },
+    {
+      "id": "M08",
+      "key": "plane_geometry",
+      "title": {
+        "ru": "Планиметрия",
+        "kk": "Планиметрия",
+        "en": "Plane Geometry"
+      }
+    },
+    {
+      "id": "M09",
+      "key": "solid_geometry",
+      "title": {
+        "ru": "Стереометрия",
+        "kk": "Стереометрия",
+        "en": "Solid Geometry"
+      }
+    },
+    {
+      "id": "M10",
+      "key": "trigonometry",
+      "title": {
+        "ru": "Тригонометрия",
+        "kk": "Тригонометрия",
+        "en": "Trigonometry"
+      }
+    },
+    {
+      "id": "M11",
+      "key": "combinatorics",
+      "title": {
+        "ru": "Комбинаторика",
+        "kk": "Комбинаторика",
+        "en": "Combinatorics"
+      }
+    },
+    {
+      "id": "M12",
+      "key": "probability",
+      "title": {
+        "ru": "Теория вероятностей",
+        "kk": "Ықтималдық теориясы",
+        "en": "Probability"
+      }
+    },
+    {
+      "id": "M13",
+      "key": "statistics",
+      "title": {
+        "ru": "Статистика",
+        "kk": "Статистика",
+        "en": "Statistics"
+      }
+    },
+    {
+      "id": "M14",
+      "key": "calculus",
+      "title": {
+        "ru": "Математический анализ",
+        "kk": "Математикалық талдау",
+        "en": "Calculus"
+      }
+    },
+    {
+      "id": "M15",
+      "key": "logic",
+      "title": {
+        "ru": "Логика",
+        "kk": "Логика",
+        "en": "Mathematical Logic"
+      }
+    },
+    {
+      "id": "M16",
+      "key": "applied_math",
+      "title": {
+        "ru": "Прикладная математика",
+        "kk": "Қолданбалы математика",
+        "en": "Applied Mathematics"
+      }
+    },
+    {
+      "id": "M17",
+      "key": "competition_math",
+      "title": {
+        "ru": "Олимпиадная математика",
+        "kk": "Олимпиадалық математика",
+        "en": "Competition Mathematics"
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "addition",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Сложение",
+        "kk": "Қосу",
+        "en": "Addition"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "subtraction",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Вычитание",
+        "kk": "Азайту",
+        "en": "Subtraction"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "multiplication",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Умножение",
+        "kk": "Көбейту",
+        "en": "Multiplication"
+      },
+      "practice_grades": [
+        2,
+        3,
+        4
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "division",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Деление",
+        "kk": "Бөлу",
+        "en": "Division"
+      },
+      "practice_grades": [
+        2,
+        3,
+        4
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "order_operations",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Порядок действий",
+        "kk": "Амалдардың орындалу реті",
+        "en": "Order of Operations"
+      },
+      "practice_grades": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "large_numbers",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Многозначные числа",
+        "kk": "Көптаңбалы сандар",
+        "en": "Multi-digit Numbers"
+      },
+      "practice_grades": [
+        3,
+        4
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "place_value",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Разряды чисел",
+        "kk": "Сан разрядтары",
+        "en": "Place Value"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "rational_numbers",
+      "domain_id": "M01",
+      "title": {
+        "ru": "Рациональные числа",
+        "kk": "Рационал сандар",
+        "en": "Rational Numbers"
+      },
+      "practice_grades": [
+        6,
+        7
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "divisibility",
+      "domain_id": "M02",
+      "title": {
+        "ru": "Делимость",
+        "kk": "Бөлінгіштік",
+        "en": "Divisibility"
+      },
+      "practice_grades": [
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "gcd_lcm",
+      "domain_id": "M02",
+      "title": {
+        "ru": "НОД и НОК",
+        "kk": "ЕҮОБ және ЕКОЕ",
+        "en": "GCD and LCM"
+      },
+      "practice_grades": [
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "primes",
+      "domain_id": "M02",
+      "title": {
+        "ru": "Простые числа",
+        "kk": "Жай сандар",
+        "en": "Prime Numbers"
+      },
+      "practice_grades": [
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "fractions",
+      "domain_id": "M03",
+      "title": {
+        "ru": "Обыкновенные дроби",
+        "kk": "Жай бөлшектер",
+        "en": "Fractions"
+      },
+      "practice_grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "decimals",
+      "domain_id": "M03",
+      "title": {
+        "ru": "Десятичные дроби",
+        "kk": "Ондық бөлшектер",
+        "en": "Decimals"
+      },
+      "practice_grades": [
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "fraction_operations",
+      "domain_id": "M03",
+      "title": {
+        "ru": "Действия с дробями",
+        "kk": "Бөлшектерге амалдар қолдану",
+        "en": "Fraction Operations"
+      },
+      "practice_grades": [
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "proportion",
+      "domain_id": "M04",
+      "title": {
+        "ru": "Отношения и пропорции",
+        "kk": "Қатынастар және пропорциялар",
+        "en": "Ratios and Proportions"
+      },
+      "practice_grades": [
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "percentages",
+      "domain_id": "M04",
+      "title": {
+        "ru": "Проценты",
+        "kk": "Пайыздар",
+        "en": "Percentages"
+      },
+      "practice_grades": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "rates",
+      "domain_id": "M04",
+      "title": {
+        "ru": "Скорость и удельные величины",
+        "kk": "Жылдамдық және бірлікке шаққандағы шамалар",
+        "en": "Rates and Unit Rates"
+      },
+      "practice_grades": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "expressions",
+      "domain_id": "M05",
+      "title": {
+        "ru": "Алгебраические выражения",
+        "kk": "Алгебралық өрнектер",
+        "en": "Algebraic Expressions"
+      },
+      "practice_grades": [
+        6,
+        7
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "polynomials",
+      "domain_id": "M05",
+      "title": {
+        "ru": "Многочлены",
+        "kk": "Көпмүшелер",
+        "en": "Polynomials"
+      },
+      "practice_grades": [
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "powers_roots",
+      "domain_id": "M05",
+      "title": {
+        "ru": "Степени и корни",
+        "kk": "Дәрежелер және түбірлер",
+        "en": "Powers and Roots"
+      },
+      "practice_grades": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "sequences",
+      "domain_id": "M05",
+      "title": {
+        "ru": "Числовые последовательности и прогрессии",
+        "kk": "Сандық тізбектер және прогрессиялар",
+        "en": "Sequences and Progressions"
+      },
+      "practice_grades": [
+        9,
+        10
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "logarithms",
+      "domain_id": "M05",
+      "title": {
+        "ru": "Логарифмы",
+        "kk": "Логарифмдер",
+        "en": "Logarithms"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "linear_equations",
+      "domain_id": "M06",
+      "title": {
+        "ru": "Линейные уравнения",
+        "kk": "Сызықтық теңдеулер",
+        "en": "Linear Equations"
+      },
+      "practice_grades": [
+        5,
+        6,
+        7
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "linear_inequalities",
+      "domain_id": "M06",
+      "title": {
+        "ru": "Линейные неравенства",
+        "kk": "Сызықтық теңсіздіктер",
+        "en": "Linear Inequalities"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "systems",
+      "domain_id": "M06",
+      "title": {
+        "ru": "Системы уравнений",
+        "kk": "Теңдеулер жүйелері",
+        "en": "Systems of Equations"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "quadratics",
+      "domain_id": "M06",
+      "title": {
+        "ru": "Квадратные уравнения",
+        "kk": "Квадрат теңдеулер",
+        "en": "Quadratic Equations"
+      },
+      "practice_grades": [
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "nonlinear_equations",
+      "domain_id": "M06",
+      "title": {
+        "ru": "Нелинейные уравнения",
+        "kk": "Сызықтық емес теңдеулер",
+        "en": "Nonlinear Equations"
+      },
+      "practice_grades": [
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "coordinates",
+      "domain_id": "M07",
+      "title": {
+        "ru": "Координаты",
+        "kk": "Координаталар",
+        "en": "Coordinates"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "linear_functions",
+      "domain_id": "M07",
+      "title": {
+        "ru": "Линейные функции",
+        "kk": "Сызықтық функциялар",
+        "en": "Linear Functions"
+      },
+      "practice_grades": [
+        7,
+        8
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "quadratic_functions",
+      "domain_id": "M07",
+      "title": {
+        "ru": "Квадратичные функции",
+        "kk": "Квадраттық функциялар",
+        "en": "Quadratic Functions"
+      },
+      "practice_grades": [
+        8,
+        9,
+        10
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "function_properties",
+      "domain_id": "M07",
+      "title": {
+        "ru": "Свойства функций",
+        "kk": "Функциялардың қасиеттері",
+        "en": "Function Properties"
+      },
+      "practice_grades": [
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "exponential_log_functions",
+      "domain_id": "M07",
+      "title": {
+        "ru": "Показательные и логарифмические функции",
+        "kk": "Көрсеткіштік және логарифмдік функциялар",
+        "en": "Exponential and Logarithmic Functions"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "shapes",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Геометрические фигуры",
+        "kk": "Геометриялық фигуралар",
+        "en": "Geometric Shapes"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "perimeter",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Периметр",
+        "kk": "Периметр",
+        "en": "Perimeter"
+      },
+      "practice_grades": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "area",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Площадь",
+        "kk": "Аудан",
+        "en": "Area"
+      },
+      "practice_grades": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "angles",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Углы и треугольники",
+        "kk": "Бұрыштар және үшбұрыштар",
+        "en": "Angles and Triangles"
+      },
+      "practice_grades": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "pythagoras",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Теорема Пифагора",
+        "kk": "Пифагор теоремасы",
+        "en": "Pythagorean Theorem"
+      },
+      "practice_grades": [
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "similarity",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Подобие и равенство фигур",
+        "kk": "Фигуралардың ұқсастығы және теңдігі",
+        "en": "Similarity and Congruence"
+      },
+      "practice_grades": [
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "circles",
+      "domain_id": "M08",
+      "title": {
+        "ru": "Окружность и круг",
+        "kk": "Шеңбер және дөңгелек",
+        "en": "Circles"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "volume",
+      "domain_id": "M09",
+      "title": {
+        "ru": "Объём тел",
+        "kk": "Денелердің көлемі",
+        "en": "Volume"
+      },
+      "practice_grades": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "spatial_geometry",
+      "domain_id": "M09",
+      "title": {
+        "ru": "Пространственные отношения",
+        "kk": "Кеңістіктегі қатынастар",
+        "en": "Spatial Geometry"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "solid_surface",
+      "domain_id": "M09",
+      "title": {
+        "ru": "Площади поверхностей",
+        "kk": "Бет аудандары",
+        "en": "Surface Areas"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "trigonometry",
+      "domain_id": "M10",
+      "title": {
+        "ru": "Тригонометрические отношения",
+        "kk": "Тригонометриялық қатынастар",
+        "en": "Trigonometric Ratios"
+      },
+      "practice_grades": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "trig_identities",
+      "domain_id": "M10",
+      "title": {
+        "ru": "Тригонометрические тождества",
+        "kk": "Тригонометриялық тепе-теңдіктер",
+        "en": "Trigonometric Identities"
+      },
+      "practice_grades": [
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "trig_equations",
+      "domain_id": "M10",
+      "title": {
+        "ru": "Тригонометрические уравнения",
+        "kk": "Тригонометриялық теңдеулер",
+        "en": "Trigonometric Equations"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "counting",
+      "domain_id": "M11",
+      "title": {
+        "ru": "Правила подсчёта",
+        "kk": "Санау ережелері",
+        "en": "Counting Principles"
+      },
+      "practice_grades": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "permutations_combinations",
+      "domain_id": "M11",
+      "title": {
+        "ru": "Перестановки и сочетания",
+        "kk": "Алмастырулар және терулер",
+        "en": "Permutations and Combinations"
+      },
+      "practice_grades": [
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "probability",
+      "domain_id": "M12",
+      "title": {
+        "ru": "Вероятность событий",
+        "kk": "Оқиғалар ықтималдығы",
+        "en": "Probability of Events"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "conditional_probability",
+      "domain_id": "M12",
+      "title": {
+        "ru": "Условная вероятность",
+        "kk": "Шартты ықтималдық",
+        "en": "Conditional Probability"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "data_tables",
+      "domain_id": "M13",
+      "title": {
+        "ru": "Таблицы и диаграммы",
+        "kk": "Кестелер және диаграммалар",
+        "en": "Tables and Charts"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "descriptive_statistics",
+      "domain_id": "M13",
+      "title": {
+        "ru": "Описательная статистика",
+        "kk": "Сипаттамалық статистика",
+        "en": "Descriptive Statistics"
+      },
+      "practice_grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "limits",
+      "domain_id": "M14",
+      "title": {
+        "ru": "Пределы и непрерывность",
+        "kk": "Шектер және үздіксіздік",
+        "en": "Limits and Continuity"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "derivatives",
+      "domain_id": "M14",
+      "title": {
+        "ru": "Производные",
+        "kk": "Туындылар",
+        "en": "Derivatives"
+      },
+      "practice_grades": [
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "integrals",
+      "domain_id": "M14",
+      "title": {
+        "ru": "Интегралы",
+        "kk": "Интегралдар",
+        "en": "Integrals"
+      },
+      "practice_grades": [
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "patterns",
+      "domain_id": "M15",
+      "title": {
+        "ru": "Закономерности",
+        "kk": "Заңдылықтар",
+        "en": "Patterns"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "reasoning",
+      "domain_id": "M15",
+      "title": {
+        "ru": "Логические рассуждения",
+        "kk": "Логикалық пайымдау",
+        "en": "Logical Reasoning"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "word_problems",
+      "domain_id": "M16",
+      "title": {
+        "ru": "Текстовые задачи",
+        "kk": "Мәтіндік есептер",
+        "en": "Word Problems"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "measurement",
+      "domain_id": "M16",
+      "title": {
+        "ru": "Величины и единицы",
+        "kk": "Шамалар және өлшем бірліктері",
+        "en": "Measurement and Units"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "financial_math",
+      "domain_id": "M16",
+      "title": {
+        "ru": "Финансовые задачи",
+        "kk": "Қаржылық есептер",
+        "en": "Financial Mathematics"
+      },
+      "practice_grades": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "nonroutine",
+      "domain_id": "M17",
+      "title": {
+        "ru": "Нестандартные задачи",
+        "kk": "Стандартты емес есептер",
+        "en": "Nonroutine Problems"
+      },
+      "practice_grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    },
+    {
+      "id": "invariants",
+      "domain_id": "M17",
+      "title": {
+        "ru": "Инварианты и стратегии",
+        "kk": "Инварианттар және стратегиялар",
+        "en": "Invariants and Strategies"
+      },
+      "practice_grades": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "curriculum_objective_ids": [],
+      "mapping_status": "PENDING"
+    }
+  ],
+  "sat_domains": [
+    "algebra",
+    "advanced_math",
+    "problem_solving_data_analysis",
+    "geometry_trigonometry"
+  ],
+  "policy": {
+    "grade_and_level_independent": true,
+    "competition_is_enrichment": true,
+    "level_calibration": "EDITORIAL_ONLY",
+    "target_per_grade_topic_level": {
+      "study": 3,
+      "independent_transfer": 2
+    },
+    "reserve": "Private; family disjoint; not included in public counts"
+  }
+}
