@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "notes": "Six level ladders, editorial difficulty and grade placement; independent review pending.",
+  "items": [
+    {
+      "id": "BP-M-R22-LADDER-001",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Какой знаменатель у дроби 7/12?",
+        "kk": "7/12 бөлшегінің бөлімі қандай?",
+        "en": "What is the denominator of 7/12?"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Знаменатель показывает число равных частей целого.",
+        "kk": "Бөлім бүтіннің тең бөліктерінің санын көрсетеді.",
+        "en": "The denominator is the number below the fraction bar."
+      },
+      "family_id": "R22-fractions-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-002",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Сократите дробь 18/30.",
+        "kk": "18/30 бөлшегін қысқартыңыз.",
+        "en": "Reduce 18/30 to lowest terms."
+      },
+      "answer": "3/5",
+      "explanation": {
+        "ru": "18/30=(18÷6)/(30÷6)=3/5.",
+        "kk": "18/30=(18÷6)/(30÷6)=3/5.",
+        "en": "18/30=(18÷6)/(30÷6)=3/5."
+      },
+      "family_id": "R22-fractions-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-003",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Ученик прочитал 2/5 книги из 150 страниц. Сколько страниц осталось?",
+        "kk": "Оқушы 150 беттік кітаптың 2/5 бөлігін оқыды. Неше бет қалды?",
+        "en": "A student read 2/5 of a 150-page book. How many pages remain?"
+      },
+      "answer": "90",
+      "explanation": {
+        "ru": "Осталось 3/5 книги: 150×3/5=90.",
+        "kk": "Кітаптың 3/5 бөлігі қалды: 150×3/5=90.",
+        "en": "The unread fraction is 3/5: 150×3/5=90."
+      },
+      "family_id": "R22-fractions-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-004",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "После расходования 3/8 воды осталось 25 литров. Сколько литров было первоначально?",
+        "kk": "Судың 3/8 бөлігі жұмсалғаннан кейін 25 литр қалды. Бастапқыда неше литр болды?",
+        "en": "After using 3/8 of the water, 25 litres remain. How many litres were there originally?"
+      },
+      "answer": "40",
+      "explanation": {
+        "ru": "5/8 объёма равно 25, одна восьмая — 5, весь объём — 40.",
+        "kk": "Көлемнің 5/8 бөлігі 25-ке тең, 1/8 бөлігі 5, толық көлем 40.",
+        "en": "5/8 is 25, so 1/8 is 5 and the total is 40."
+      },
+      "family_id": "R22-fractions-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-005",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Первая половина пути — 12 км. За первую половину и ещё 1/3 оставшегося пути прошли сколько км?",
+        "kk": "Жолдың бірінші жартысы 12 км. Бірінші жартысын және қалған жолдың 1/3 бөлігін жүрсе, барлығы неше км жүреді?",
+        "en": "The first half of a journey is 12 km. How many kilometres are covered by completing that half and then 1/3 of the remaining distance?"
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "Оставшаяся половина тоже 12 км; её треть 4 км. Всего 16.",
+        "kk": "Қалған жартысы да 12 км; оның үштен бірі 4 км. Барлығы 16.",
+        "en": "The remaining half is also 12 km; its third is 4 km. Total: 16."
+      },
+      "family_id": "R22-fractions-L5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-006",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Запишите 25% в виде несократимой обыкновенной дроби.",
+        "kk": "25%-ды қысқартылмайтын жай бөлшек түрінде жазыңыз.",
+        "en": "Write 25% as a fraction in lowest terms."
+      },
+      "answer": "1/4",
+      "explanation": {
+        "ru": "25/100=1/4.",
+        "kk": "25/100=1/4.",
+        "en": "25/100=1/4."
+      },
+      "family_id": "R22-percentages-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-007",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Цена товара 3600 тенге. Скидка 15%. Найдите новую цену в тенге.",
+        "kk": "Тауар бағасы 3600 теңге. Жеңілдік 15%. Жаңа бағаны теңгемен табыңыз.",
+        "en": "An item costs 3600 tenge. A 15% discount applies. Find the new price in tenge."
+      },
+      "answer": "3060",
+      "explanation": {
+        "ru": "3600×0,85=3060.",
+        "kk": "3600×0,85=3060.",
+        "en": "3600×0.85=3060."
+      },
+      "family_id": "R22-percentages-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-008",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Из 240 учеников 35% посещают кружок. Сколько учеников не посещают кружок?",
+        "kk": "240 оқушының 35%-ы үйірмеге қатысады. Неше оқушы үйірмеге қатыспайды?",
+        "en": "Of 240 students, 35% attend a club. How many do not?"
+      },
+      "answer": "156",
+      "explanation": {
+        "ru": "Не посещают 65%: 240×0,65=156.",
+        "kk": "65%-ы қатыспайды: 240×0,65=156.",
+        "en": "65% do not attend: 240×0.65=156."
+      },
+      "family_id": "R22-percentages-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-009",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "После повышения цены на 20% товар стоит 6000 тенге. Найдите прежнюю цену в тенге.",
+        "kk": "Баға 20%-ға өскеннен кейін тауар 6000 теңге тұрады. Алдыңғы бағаны теңгемен табыңыз.",
+        "en": "After a 20% increase, an item costs 6000 tenge. Find its original price in tenge."
+      },
+      "answer": "5000",
+      "explanation": {
+        "ru": "Новая цена составляет 120% исходной: 6000÷1,2=5000.",
+        "kk": "Жаңа баға бастапқының 120%-ы: 6000÷1,2=5000.",
+        "en": "The new price is 120% of the original: 6000÷1.2=5000."
+      },
+      "family_id": "R22-percentages-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-010",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Цену повысили на 25%, затем снизили на 20%. На сколько процентов изменилась первоначальная цена? Укажите величину изменения без знака.",
+        "kk": "Баға 25%-ға көтеріліп, кейін 20%-ға төмендетілді. Бастапқы баға неше пайызға өзгерді? Өзгеріс шамасын таңбасыз жазыңыз.",
+        "en": "A price rises by 25% and then falls by 20%. By what percent does the original price change? Give the magnitude."
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "Второй процент берётся от новой цены: 1,25×0,8=1. Цена не изменилась.",
+        "kk": "Екінші пайыз жаңа бағадан алынады: 1,25×0,8=1. Баға өзгермеді.",
+        "en": "The second percentage uses the new price: 1.25×0.8=1. There is no change."
+      },
+      "family_id": "R22-percentages-L5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-011",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_equations",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите x+9=17.",
+        "kk": "x+9=17 теңдеуін шешіңіз.",
+        "en": "Solve x+9=17."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "x=17−9=8.",
+        "kk": "x=17−9=8.",
+        "en": "x=17−9=8."
+      },
+      "family_id": "R22-linear_equations-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-012",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите 5x−7=28.",
+        "kk": "5x−7=28 теңдеуін шешіңіз.",
+        "en": "Solve 5x−7=28."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "5x=35; x=7.",
+        "kk": "5x=35; x=7.",
+        "en": "5x=35; x=7."
+      },
+      "family_id": "R22-linear_equations-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-013",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_equations",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите 3(x−2)=2x+5.",
+        "kk": "3(x−2)=2x+5 теңдеуін шешіңіз.",
+        "en": "Solve 3(x−2)=2x+5."
+      },
+      "answer": "11",
+      "explanation": {
+        "ru": "3x−6=2x+5; x=11.",
+        "kk": "3x−6=2x+5; x=11.",
+        "en": "3x−6=2x+5; x=11."
+      },
+      "family_id": "R22-linear_equations-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-014",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_equations",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Отец в 3 раза старше сына. Через 8 лет отец будет в 2 раза старше сына. Сколько лет сыну сейчас?",
+        "kk": "Әкенің жасы ұлының жасынан 3 есе үлкен. 8 жылдан кейін әкесінің жасы ұлының жасынан 2 есе үлкен болады. Ұлы қазір неше жаста?",
+        "en": "A father is three times as old as his son. In 8 years he will be twice as old. How old is the son now?"
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Пусть x — возраст сына. 3x+8=2(x+8); x=8.",
+        "kk": "x — ұлдың жасы. 3x+8=2(x+8); x=8.",
+        "en": "Let x be the son's age. 3x+8=2(x+8); x=8."
+      },
+      "family_id": "R22-linear_equations-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-015",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_equations",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "При каком a уравнения 2x+6=18 и ax−4=14 имеют одинаковое решение?",
+        "kk": "a-ның қандай мәнінде 2x+6=18 және ax−4=14 теңдеулерінің шешімі бірдей болады?",
+        "en": "For what a do 2x+6=18 and ax−4=14 have the same solution?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Первое уравнение даёт x=6. Подставим: 6a−4=14; a=3.",
+        "kk": "Бірінші теңдеуден x=6. Орнына қоямыз: 6a−4=14; a=3.",
+        "en": "The first equation gives x=6. Substitute: 6a−4=14; a=3."
+      },
+      "family_id": "R22-linear_equations-L5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-016",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 5 и 12. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 5 және 12. Гипотенузасын табыңыз.",
+        "en": "A right triangle has legs 5 and 12. Find the hypotenuse."
+      },
+      "answer": "13",
+      "explanation": {
+        "ru": "√(25+144)=13.",
+        "kk": "√(25+144)=13.",
+        "en": "√(25+144)=13."
+      },
+      "family_id": "R22-pythagoras-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-017",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Гипотенуза равна 10, один катет равен 6. Найдите другой катет.",
+        "kk": "Гипотенуза 10-ға, бір катет 6-ға тең. Екінші катетті табыңыз.",
+        "en": "A right triangle has hypotenuse 10 and one leg 6. Find the other leg."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "√(100−36)=8.",
+        "kk": "√(100−36)=8.",
+        "en": "√(100−36)=8."
+      },
+      "family_id": "R22-pythagoras-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-018",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Прямоугольный участок имеет стороны 15 и 20 м. На сколько метров диагональный путь короче пути вдоль двух сторон?",
+        "kk": "Тіктөртбұрышты жер телімінің қабырғалары 15 және 20 м. Диагональ бойындағы жол екі қабырға бойындағы жолдан неше метрге қысқа?",
+        "en": "A rectangular plot has sides 15 and 20 m. How many metres shorter is the diagonal than the route along two sides?"
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Диагональ √(225+400)=25. Разница 35−25=10.",
+        "kk": "Диагональ √(225+400)=25. Айырмасы 35−25=10.",
+        "en": "The diagonal is 25. The difference is 35−25=10."
+      },
+      "family_id": "R22-pythagoras-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-019",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Диагональ прямоугольника 17 см, одна сторона 8 см. Найдите площадь в см².",
+        "kk": "Тіктөртбұрыштың диагоналі 17 см, бір қабырғасы 8 см. Ауданын см²-мен табыңыз.",
+        "en": "A rectangle has diagonal 17 cm and one side 8 cm. Find its area in cm²."
+      },
+      "answer": "120",
+      "explanation": {
+        "ru": "Вторая сторона √(289−64)=15; площадь 8×15=120.",
+        "kk": "Екінші қабырға √(289−64)=15; аудан 8×15=120.",
+        "en": "The other side is √(289−64)=15; area 8×15=120."
+      },
+      "family_id": "R22-pythagoras-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-020",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Равнобедренный треугольник имеет боковые стороны 13 см и основание 10 см. Найдите его площадь в см².",
+        "kk": "Теңбүйірлі үшбұрыштың бүйір қабырғалары 13 см, табаны 10 см. Ауданын см²-мен табыңыз.",
+        "en": "An isosceles triangle has equal sides 13 cm and base 10 cm. Find its area in cm²."
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "Высота делит основание пополам. h=√(169−25)=12; S=10×12/2=60.",
+        "kk": "Биіктік табанды тең екіге бөледі. h=√(169−25)=12; S=10×12/2=60.",
+        "en": "The altitude bisects the base. h=√(169−25)=12; area=10×12/2=60."
+      },
+      "family_id": "R22-pythagoras-L5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-021",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите дискриминант x²−6x+5=0.",
+        "kk": "x²−6x+5=0 теңдеуінің дискриминантын табыңыз.",
+        "en": "Find the discriminant of x²−6x+5=0."
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "D=36−20=16.",
+        "kk": "D=36−20=16.",
+        "en": "D=36−20=16."
+      },
+      "family_id": "R22-quadratics-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-022",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите меньший корень x²−9x+20=0.",
+        "kk": "x²−9x+20=0 теңдеуінің кіші түбірін табыңыз.",
+        "en": "Find the smaller root of x²−9x+20=0."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "(x−4)(x−5)=0; меньший корень 4.",
+        "kk": "(x−4)(x−5)=0; кіші түбір 4.",
+        "en": "(x−4)(x−5)=0; smaller root 4."
+      },
+      "family_id": "R22-quadratics-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-023",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "При каком c уравнение x²−10x+c=0 имеет ровно один действительный корень?",
+        "kk": "c-ның қандай мәнінде x²−10x+c=0 теңдеуінің дәл бір нақты түбірі болады?",
+        "en": "For what c does x²−10x+c=0 have exactly one real root?"
+      },
+      "answer": "25",
+      "explanation": {
+        "ru": "D=100−4c=0; c=25.",
+        "kk": "D=100−4c=0; c=25.",
+        "en": "D=100−4c=0; c=25."
+      },
+      "family_id": "R22-quadratics-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-024",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Площадь прямоугольника 84 см². Длина на 5 см больше ширины. Найдите ширину в см.",
+        "kk": "Тіктөртбұрыштың ауданы 84 см². Ұзындығы енінен 5 см артық. Енін см-мен табыңыз.",
+        "en": "A rectangle has area 84 cm². Its length exceeds its width by 5 cm. Find its width in cm."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "x(x+5)=84; (x−7)(x+12)=0. Ширина положительна: 7.",
+        "kk": "x(x+5)=84; (x−7)(x+12)=0. Ені оң сан: 7.",
+        "en": "x(x+5)=84; (x−7)(x+12)=0. The positive width is 7."
+      },
+      "family_id": "R22-quadratics-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-025",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Корни x²−kx+12=0 — положительные целые числа, один в 3 раза больше другого. Найдите k.",
+        "kk": "x²−kx+12=0 теңдеуінің түбірлері оң бүтін сандар, біреуі екіншісінен 3 есе үлкен. k мәнін табыңыз.",
+        "en": "The roots of x²−kx+12=0 are positive integers, one three times the other. Find k."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "По Виету произведение корней 12. Пусть корни r и 3r. Тогда 3r²=12, r=2; сумма 2+6=8.",
+        "kk": "Виет теоремасы бойынша түбірлер көбейтіндісі 12. Түбірлер r және 3r болсын. 3r²=12, r=2; қосындысы 2+6=8.",
+        "en": "By Vieta's formulas, roots r and 3r have product 12. Thus r=2 and their sum is 8."
+      },
+      "family_id": "R22-quadratics-L5",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-026",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите ∫₀³ 2 dx.",
+        "kk": "∫₀³ 2 dx интегралын есептеңіз.",
+        "en": "Evaluate ∫₀³ 2 dx."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "[2x]₀³=6.",
+        "kk": "[2x]₀³=6.",
+        "en": "[2x]₀³=6."
+      },
+      "family_id": "R22-integrals-L1",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-027",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите ∫₁³ 2x dx.",
+        "kk": "∫₁³ 2x dx интегралын есептеңіз.",
+        "en": "Evaluate ∫₁³ 2x dx."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "[x²]₁³=9−1=8.",
+        "kk": "[x²]₁³=9−1=8.",
+        "en": "[x²]₁³=9−1=8."
+      },
+      "family_id": "R22-integrals-L2",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-028",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 3,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите ∫₀² (3x²+2x) dx.",
+        "kk": "∫₀² (3x²+2x) dx интегралын есептеңіз.",
+        "en": "Evaluate ∫₀² (3x²+2x) dx."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "[x³+x²]₀²=8+4=12.",
+        "kk": "[x³+x²]₀²=8+4=12.",
+        "en": "[x³+x²]₀²=8+4=12."
+      },
+      "family_id": "R22-integrals-L3",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-029",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите площадь между графиками y=4 и y=x² на отрезке [0;2].",
+        "kk": "[0;2] кесіндісінде y=4 және y=x² графиктерінің арасындағы ауданды табыңыз.",
+        "en": "Find the area between y=4 and y=x² on [0,2]."
+      },
+      "answer": "16/3",
+      "explanation": {
+        "ru": "Верхняя функция 4. ∫₀²(4−x²)dx=8−8/3=16/3.",
+        "kk": "Жоғарғы функция 4. ∫₀²(4−x²)dx=8−8/3=16/3.",
+        "en": "The upper function is 4. ∫₀²(4−x²)dx=8−8/3=16/3."
+      },
+      "family_id": "R22-integrals-L4",
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-R22-LADDER-030",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите площадь между графиком y=x²−1 и осью Ox на отрезке [−2;2].",
+        "kk": "[−2;2] кесіндісінде y=x²−1 графигі мен Ox осі арасындағы ауданды табыңыз.",
+        "en": "Find the area between y=x²−1 and the x-axis on [−2,2]."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Функция меняет знак при x=±1 и чётная. S=2(∫₀¹(1−x²)dx+∫₁²(x²−1)dx)=2(2/3+4/3)=4.",
+        "kk": "Функция x=±1 нүктелерінде таңбасын өзгертеді және жұп. S=2(∫₀¹(1−x²)dx+∫₁²(x²−1)dx)=2(2/3+4/3)=4.",
+        "en": "The function changes sign at x=±1 and is even. Area=2(∫₀¹(1−x²)dx+∫₁²(x²−1)dx)=2(2/3+4/3)=4."
+      },
+      "family_id": "R22-integrals-L5",
+      "status": "draft"
+    }
+  ]
+}
