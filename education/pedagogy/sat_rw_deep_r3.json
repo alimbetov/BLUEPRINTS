@@ -1,0 +1,1055 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R3-001",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A coastal town replaced some concrete drainage channels with planted swales. The swales slowed rainwater and allowed more of it to soak into the ground. After monitoring several storms, engineers recommended expanding the project to nearby streets. Which choice best states the main idea?"
+      },
+      "source_answer": "Planted drainage channels showed promising results, encouraging engineers to recommend expanding their use.",
+      "source_options": [
+        "Planted drainage channels showed promising results, encouraging engineers to recommend expanding their use.",
+        "Engineers recommended removing every plant in the town.",
+        "The town experienced fewer storms after the project began.",
+        "Concrete drainage channels absorb more water than planted swales."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Главная мысль объединяет изменение, результат и вывод.",
+        "kk": "Негізгі ой өзгерісті, нәтижені және қорытындыны біріктіреді.",
+        "en": "A main idea combines the intervention, outcome, and conclusion."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделите действие: concrete channels replaced with planted swales. Найдите результат: slower runoff and more infiltration.",
+          "kk": "Әрекетті белгілеңіз: бетон арналар өсімдікті ойыстармен алмастырылды. Нәтижені табыңыз: су баяулап, жерге көбірек сіңді.",
+          "en": "Identify the change: planted swales replaced some concrete channels. Find the outcome: slower runoff and more infiltration."
+        },
+        {
+          "ru": "Последнее предложение показывает следствие наблюдений — рекомендацию расширить проект.",
+          "kk": "Соңғы сөйлем бақылау салдарын — жобаны кеңейту ұсынысын көрсетеді.",
+          "en": "The final sentence gives the consequence of the observations: a recommendation to expand."
+        },
+        {
+          "ru": "Ищите обобщение всех этих частей, не утверждение о погоде.",
+          "kk": "Ауа райы туралы тұжырымды емес, осы бөліктердің жинағын іздеңіз.",
+          "en": "Look for a synthesis of these parts, not a claim about weather."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Верно: результат и рекомендация отражены вместе.",
+            "kk": "Дұрыс: нәтиже мен ұсыныс бірге берілген.",
+            "en": "Correct: it combines the outcome and recommendation."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Ничего не говорится об удалении растений.",
+            "kk": "Өсімдіктерді жою айтылмаған.",
+            "en": "Removing plants is not mentioned."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Частота дождей не сравнивается.",
+            "kk": "Жауын жиілігі салыстырылмайды.",
+            "en": "Storm frequency is not compared."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Переворачивает наблюдаемый эффект.",
+            "kk": "Байқалған әсерді кері береді.",
+            "en": "Reverses the reported effect."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "swale = неглубокая водоотводная канава; soak = впитываться",
+        "kk": "swale = су ағатын тайыз ойыс; soak = сіңу",
+        "en": "swale = shallow drainage channel; soak = absorb"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Главная мысль объединяет изменение, результат и вывод.",
+        "kk": "Негізгі ой өзгерісті, нәтижені және қорытындыны біріктіреді.",
+        "en": "A main idea combines the intervention, outcome, and conclusion."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-002",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A museum tested two labels for the same exhibit. One label listed the object's date and material; the other also described how the object had been used. Visitors randomly assigned to see the second label spent longer at the exhibit on average. Which conclusion is most strongly supported?"
+      },
+      "source_answer": "In this test, adding information about use increased average viewing time.",
+      "source_options": [
+        "Every visitor prefers long labels.",
+        "The historical date was inaccurate.",
+        "In this test, adding information about use increased average viewing time.",
+        "The museum should remove all short labels."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Вывод должен сохранять масштаб и измеряемый результат опыта.",
+        "kk": "Қорытынды тәжірибе ауқымы мен өлшенген нәтижені сақтауы керек.",
+        "en": "An inference must preserve the scope and measured outcome of the experiment."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сравните два варианта: предмет один, меняется информация на этикетке. Распределение случайное.",
+          "kk": "Екі нұсқаны салыстырыңыз: зат бір, жапсырма ақпараты өзгереді. Бөлу кездейсоқ.",
+          "en": "Compare the labels: the object is unchanged, and assignment is random."
+        },
+        {
+          "ru": "Измеряется среднее время, а не предпочтение каждого посетителя.",
+          "kk": "Әр келушінің қалауы емес, орташа уақыт өлшенеді.",
+          "en": "The measured outcome is average time, not every visitor's preference."
+        },
+        {
+          "ru": "Выберите осторожное утверждение, ограниченное этим опытом.",
+          "kk": "Осы тәжірибемен шектелген сақ тұжырымды таңдаңыз.",
+          "en": "Select a restrained claim limited to this test."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Every не следует из среднего значения.",
+            "kk": "Every орташа мәннен шықпайды.",
+            "en": "Every is not supported by an average."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Точность даты не проверялась.",
+            "kk": "Күннің дәлдігі тексерілмеген.",
+            "en": "Date accuracy was not tested."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Совпадает с изменением и измеренным средним результатом.",
+            "kk": "Өзгеріс пен өлшенген орташа нәтижеге сәйкес.",
+            "en": "Matches the intervention and measured average outcome."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Рекомендация для всех этикеток выходит за пределы опыта.",
+            "kk": "Барлық жапсырмаға ұсыныс тәжірибе шегінен асады.",
+            "en": "A universal policy goes beyond the test."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "assign = распределять; on average = в среднем",
+        "kk": "assign = бөлу; on average = орташа есеппен",
+        "en": "assign = allocate; on average = as a mean"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Вывод должен сохранять масштаб и измеряемый результат опыта.",
+        "kk": "Қорытынды тәжірибе ауқымы мен өлшенген нәтижені сақтауы керек.",
+        "en": "An inference must preserve the scope and measured outcome of the experiment."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-003",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student argues that placing a sensor in shade reduces its temperature reading during sunny weather. The same sensor was tested at noon on three clear days. Readings in sunlight and shade, respectively, were Day 1: 36°C and 29°C; Day 2: 34°C and 28°C; Day 3: 37°C and 30°C. Which statement best supports the student's claim?"
+      },
+      "source_answer": "The shaded reading was lower than the sunlight reading on every tested day.",
+      "source_options": [
+        "The sunlight readings were all above 30°C.",
+        "The shaded reading was lower than the sunlight reading on every tested day.",
+        "The third day had the highest sunlight reading.",
+        "The average shaded reading was 29°C."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Для подтверждения сравнительного утверждения нужны сопоставимые значения обеих групп.",
+        "kk": "Салыстырмалы тұжырымды растау үшін екі топтың салыстырмалы мәндері керек.",
+        "en": "A comparative claim requires matched evidence from both groups."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сравните показания по каждому дню, а не разные дни между собой.",
+          "kk": "Әр күннің көрсеткіштерін салыстырыңыз, әртүрлі күндерді өзара емес.",
+          "en": "Compare the paired readings within each day."
+        },
+        {
+          "ru": "Разности sunlight minus shade равны 7, 6 и 7 градусов. Все положительны.",
+          "kk": "Күн мен көлеңке айырмалары 7, 6 және 7 градус. Бәрі оң.",
+          "en": "Sunlight minus shade is 7, 6, and 7 degrees, all positive."
+        },
+        {
+          "ru": "Нужен вариант, отражающий направление во всех трёх парах.",
+          "kk": "Үш жұптың бәріндегі бағытты көрсететін нұсқа керек.",
+          "en": "Choose the statement reflecting the direction in all three pairs."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Приведена только одна группа, без сравнения.",
+            "kk": "Тек бір топ берілген, салыстыру жоқ.",
+            "en": "Only one group is reported."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Правильно описывает все парные сравнения.",
+            "kk": "Барлық жұптық салыстыруды дұрыс сипаттайды.",
+            "en": "Accurately reports every paired comparison."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Сравнивает дни, а не солнце и тень.",
+            "kk": "Күндерді салыстырады, күн сәулесі мен көлеңкені емес.",
+            "en": "Compares days rather than conditions."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Среднее верно, но само по себе не показывает снижение.",
+            "kk": "Орташа дұрыс, бірақ өзі төмендеуді көрсетпейді.",
+            "en": "The mean is correct but alone does not establish the reduction."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "reading = показание; respectively = соответственно",
+        "kk": "reading = көрсеткіш; respectively = тиісінше",
+        "en": "reading = measured value; respectively = in the stated order"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Для подтверждения сравнительного утверждения нужны сопоставимые значения обеих групп.",
+        "kk": "Салыстырмалы тұжырымды растау үшін екі топтың салыстырмалы мәндері керек.",
+        "en": "A comparative claim requires matched evidence from both groups."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-004",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Because the early observations were inconsistent, the researcher offered a tentative explanation and emphasized that additional measurements might lead her to revise it. As used in the text, tentative most nearly means:"
+      },
+      "source_answer": "Provisional",
+      "source_options": [
+        "Hostile",
+        "Permanent",
+        "Elaborate",
+        "Provisional"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Контекст может показать степень уверенности автора.",
+        "kk": "Контекст автор сенімділігінің дәрежесін көрсете алады.",
+        "en": "Context may reveal the author's degree of certainty."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Ключевые слова inconsistent и might revise показывают недостаток уверенности.",
+          "kk": "Inconsistent және might revise тіркестері сенімнің жеткіліксіздігін көрсетеді.",
+          "en": "Inconsistent and might revise signal limited certainty."
+        },
+        {
+          "ru": "Подставьте provisional: предварительное объяснение может измениться после новых измерений.",
+          "kk": "Provisional сөзін қойыңыз: алдын ала түсіндірме жаңа өлшеуден кейін өзгеруі мүмкін.",
+          "en": "Substitute provisional: a preliminary explanation may change after further measurement."
+        },
+        {
+          "ru": "Отделите временную неопределённость от сложности или эмоциональной оценки.",
+          "kk": "Уақытша белгісіздікті күрделілік не эмоциялық бағадан ажыратыңыз.",
+          "en": "Distinguish uncertainty from complexity or emotion."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Hostile означает враждебный; эмоции не описаны.",
+            "kk": "Hostile — дұшпандық; эмоция сипатталмаған.",
+            "en": "Hostile concerns antagonism, not uncertainty."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Permanent противоречит возможности пересмотра.",
+            "kk": "Permanent қайта қарау мүмкіндігіне қайшы.",
+            "en": "Permanent contradicts possible revision."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Elaborate относится к детализации, не степени уверенности.",
+            "kk": "Elaborate егжей-тегжейге қатысты, сенім дәрежесіне емес.",
+            "en": "Elaborate concerns detail rather than certainty."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "Provisional означает предварительный, допускающий пересмотр.",
+            "kk": "Provisional — қайта қарауға болатын алдын ала.",
+            "en": "Provisional means subject to revision."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "tentative = предварительный; revise = пересматривать",
+        "kk": "tentative = алдын ала; revise = қайта қарау",
+        "en": "tentative = not yet settled; revise = change after review"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Контекст может показать степень уверенности автора.",
+        "kk": "Контекст автор сенімділігінің дәрежесін көрсете алады.",
+        "en": "Context may reveal the author's degree of certainty."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-005",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Early clocks in the city displayed the same time only when their mechanisms were regularly adjusted. To reduce discrepancies, officials later installed a central signaling device that transmitted a timing reference to public clocks. What is the primary function of the second sentence?"
+      },
+      "source_answer": "To describe a response to the problem introduced in the first sentence.",
+      "source_options": [
+        "To provide an example of an unrelated invention.",
+        "To describe a response to the problem introduced in the first sentence.",
+        "To argue that clock maintenance had never been necessary.",
+        "To identify the person who invented the first clock."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Функция предложения определяется его вкладом в общую логику текста.",
+        "kk": "Сөйлем қызметі мәтіннің жалпы логикасына қосқан үлесімен анықталады.",
+        "en": "Sentence function depends on its contribution to the passage's logic."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение вводит проблему: часы расходятся без корректировки.",
+          "kk": "Бірінші сөйлем мәселені енгізеді: түзетусіз сағаттар сәйкес келмейді.",
+          "en": "The first sentence introduces a problem: clocks diverge without adjustment."
+        },
+        {
+          "ru": "Фраза to reduce discrepancies обозначает цель нового устройства.",
+          "kk": "To reduce discrepancies тіркесі жаңа құрылғы мақсатын білдіреді.",
+          "en": "To reduce discrepancies states the device's purpose."
+        },
+        {
+          "ru": "Следовательно, второе предложение описывает решение проблемы.",
+          "kk": "Демек екінші сөйлем мәселенің шешімін сипаттайды.",
+          "en": "The second sentence therefore describes a response to the problem."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Изобретение непосредственно связано с проблемой часов.",
+            "kk": "Өнертабыс сағат мәселесімен тікелей байланысты.",
+            "en": "The invention directly addresses the clock problem."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно указывает связь проблемы и решения.",
+            "kk": "Мәселе мен шешім байланысын дәл көрсетеді.",
+            "en": "Precisely identifies the problem-response relation."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Первое предложение прямо говорит о необходимости корректировки.",
+            "kk": "Бірінші сөйлем түзету қажеттігін тікелей айтады.",
+            "en": "The first sentence explicitly requires adjustment."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Имя изобретателя не указано.",
+            "kk": "Өнертапқыш есімі көрсетілмеген.",
+            "en": "No inventor is identified."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "discrepancy = расхождение; transmit = передавать",
+        "kk": "discrepancy = сәйкессіздік; transmit = жіберу",
+        "en": "discrepancy = difference; transmit = send"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Функция предложения определяется его вкладом в общую логику текста.",
+        "kk": "Сөйлем қызметі мәтіннің жалпы логикасына қосқан үлесімен анықталады.",
+        "en": "Sentence function depends on its contribution to the passage's logic."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-006",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A researcher argues that digital archives increase access to historical documents by removing travel requirements. Text 2: A librarian notes that many digitized collections remain difficult to navigate because search tools cannot reliably interpret handwritten text. How would the librarian most likely respond to Text 1?"
+      },
+      "source_answer": "Digital archives can increase access, but finding relevant documents may still be difficult.",
+      "source_options": [
+        "Digital archives can increase access, but finding relevant documents may still be difficult.",
+        "Travel is always necessary to consult any historical document.",
+        "Handwritten documents are never included in digital archives.",
+        "Search tools make all archival research effortless."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "В сопоставлении текстов отделяйте доступ к материалу от возможности его эффективно найти.",
+        "kk": "Мәтіндерді салыстырғанда материалға қолжетімділікті оны тиімді табудан ажыратыңыз.",
+        "en": "In paired texts, distinguish access to material from effective discovery."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Текст 1 говорит об устранении необходимости поездки. Текст 2 описывает проблему поиска.",
+          "kk": "1-мәтін сапар қажеттілігін жоюды айтады. 2-мәтін іздеу мәселесін сипаттайды.",
+          "en": "Text 1 removes travel requirements; Text 2 describes a search difficulty."
+        },
+        {
+          "ru": "Это не прямое опровержение: документы доступны, но навигация может быть сложной.",
+          "kk": "Бұл тікелей теріске шығару емес: құжаттар қолжетімді, бірақ іздеу қиын болуы мүмкін.",
+          "en": "This is not a contradiction: documents can be accessible yet hard to find."
+        },
+        {
+          "ru": "Выберите ответ, сохраняющий преимущество и ограничение.",
+          "kk": "Артықшылық пен шектеуді сақтайтын жауапты таңдаңыз.",
+          "en": "Choose the answer preserving both benefit and limitation."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Содержит обе совместимые идеи.",
+            "kk": "Екі үйлесімді ойды қамтиды.",
+            "en": "Contains both compatible ideas."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Always чрезмерно; текст говорит об удалённом доступе.",
+            "kk": "Always тым кең; мәтін қашықтан қолжетімділікті айтады.",
+            "en": "Always overstates; remote access is described."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Never не следует из проблемы распознавания рукописей.",
+            "kk": "Never қолжазбаны тану мәселесінен шықпайды.",
+            "en": "Never does not follow from recognition difficulties."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит трудностям поиска.",
+            "kk": "Іздеу қиындықтарына қайшы.",
+            "en": "Contradicts the reported search difficulty."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "archive = архив; navigate = ориентироваться",
+        "kk": "archive = мұрағат; navigate = бағдарлау",
+        "en": "archive = document collection; navigate = find one's way"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "В сопоставлении текстов отделяйте доступ к материалу от возможности его эффективно найти.",
+        "kk": "Мәтіндерді салыстырғанда материалға қолжетімділікті оны тиімді табудан ажыратыңыз.",
+        "en": "In paired texts, distinguish access to material from effective discovery."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-007",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: A school tested two watering schedules on equal-sized garden plots. Schedule A used 60 liters per week and produced 18 kg of vegetables. Schedule B used 45 liters per week and produced 18 kg. The student wants to emphasize water savings without a change in yield. Which choice best uses the notes?"
+      },
+      "source_answer": "Schedule B produced the same 18 kg as Schedule A while using 15 fewer liters of water per week.",
+      "source_options": [
+        "Both plots were the same size.",
+        "Schedule A used 60 liters of water per week.",
+        "Schedule B produced the same 18 kg as Schedule A while using 15 fewer liters of water per week.",
+        "The school tested two watering schedules."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Риторическая цель определяет, какие факты нужно включить и связать.",
+        "kk": "Риторикалық мақсат қай деректерді қосып байланыстыру керегін анықтайды.",
+        "en": "The rhetorical goal determines which facts to include and connect."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Цель включает два условия: экономию воды и неизменный урожай.",
+          "kk": "Мақсат екі шартты қамтиды: су үнемдеу және өзгермеген өнім.",
+          "en": "The goal has two parts: water savings and unchanged yield."
+        },
+        {
+          "ru": "Вычислите экономию 60−45=15 литров. Урожай в обеих группах равен 18 кг.",
+          "kk": "60−45=15 литр үнемді есептеңіз. Екі топ өнімі 18 кг.",
+          "en": "Compute savings of 15 liters; both yields equal 18 kg."
+        },
+        {
+          "ru": "Выберите вариант, одновременно сообщающий оба результата.",
+          "kk": "Екі нәтижені бірдей жеткізетін нұсқаны таңдаңыз.",
+          "en": "Select the option communicating both outcomes."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Размер участков не показывает экономию или урожай.",
+            "kk": "Телім өлшемі үнемді не өнімді көрсетпейді.",
+            "en": "Plot size reports neither savings nor yield."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Дано только потребление одной группы.",
+            "kk": "Тек бір топ тұтынуы берілген.",
+            "en": "Only one group's consumption is reported."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Точно отражает неизменный урожай и экономию 15 литров.",
+            "kk": "Өзгермеген өнім мен 15 литр үнемді дәл береді.",
+            "en": "Accurately reports equal yield and 15 liters saved."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Факт проведения опыта не сообщает результатов.",
+            "kk": "Тәжірибе фактісі нәтижелерді айтпайды.",
+            "en": "The existence of the trial reports no results."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "yield = урожай; savings = экономия",
+        "kk": "yield = өнім; savings = үнем",
+        "en": "yield = amount produced; savings = reduction in use"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Риторическая цель определяет, какие факты нужно включить и связать.",
+        "kk": "Риторикалық мақсат қай деректерді қосып байланыстыру керегін анықтайды.",
+        "en": "The rhetorical goal determines which facts to include and connect."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-008",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The researchers expected the new coating to reduce scratches. In laboratory tests, it did reduce surface damage. ___, the coating also made the material harder to recycle, a drawback the team had not anticipated. Which transition best completes the text?"
+      },
+      "source_answer": "However",
+      "source_options": [
+        "For instance",
+        "Likewise",
+        "Therefore",
+        "However"
+      ],
+      "source_answer_index": 3,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Контраст может противопоставлять преимущество новому недостатку.",
+        "kk": "Қарама-қарсылық артықшылық пен жаңа кемшілікті салыстыра алады.",
+        "en": "Contrast can oppose a benefit with a new drawback."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первый результат положителен: повреждений меньше. Второй — отрицателен: переработка сложнее.",
+          "kk": "Бірінші нәтиже оң: зақым аз. Екінші теріс: қайта өңдеу қиын.",
+          "en": "The first result is positive: less damage. The second is negative: harder recycling."
+        },
+        {
+          "ru": "Найдите переход, который вводит неожиданное ограничение.",
+          "kk": "Күтпеген шектеуді енгізетін байланыстырушы сөзді табыңыз.",
+          "en": "Find a transition introducing an unexpected limitation."
+        },
+        {
+          "ru": "Подставьте however и проверьте логическую связь всего абзаца.",
+          "kk": "However сөзін қойып, бүкіл абзацтың логикалық байланысын тексеріңіз.",
+          "en": "Insert however and check the paragraph's logic."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Не пример снижения царапин, а другой эффект.",
+            "kk": "Бұл сызат азаюының мысалы емес, басқа әсер.",
+            "en": "This is a different effect, not an example of fewer scratches."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Likewise обозначает сходство; здесь преимущество и недостаток.",
+            "kk": "Likewise ұқсастықты білдіреді; мұнда артықшылық пен кемшілік бар.",
+            "en": "Likewise indicates similarity, not a benefit-drawback contrast."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Причинность между уменьшением царапин и переработкой не установлена.",
+            "kk": "Сызат азаюы мен қайта өңдеу арасында себептік байланыс анықталмаған.",
+            "en": "No causal link between fewer scratches and recycling is established."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "However вводит контраст с положительным результатом.",
+            "kk": "However оң нәтижеге қарама-қарсылық енгізеді.",
+            "en": "However introduces the contrast."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "coating = покрытие; drawback = недостаток",
+        "kk": "coating = жабын; drawback = кемшілік",
+        "en": "coating = surface layer; drawback = disadvantage"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Контраст может противопоставлять преимущество новому недостатку.",
+        "kk": "Қарама-қарсылық артықшылық пен жаңа кемшілікті салыстыра алады.",
+        "en": "Contrast can oppose a benefit with a new drawback."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-009",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The architect revised the original design___ the revised plan required fewer materials. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ";",
+      "source_options": [
+        ",",
+        ";",
+        "",
+        ", and,"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "Два независимых предложения можно соединить точкой с запятой или запятой с подходящим сочинительным союзом.",
+        "kk": "Екі дербес сөйлемді нүктелі үтірмен немесе үтір мен тиісті салаластырушы жалғаулықпен қосуға болады.",
+        "en": "Two independent clauses can be joined by a semicolon or a comma plus an appropriate coordinating conjunction."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите подлежащее и глагол слева: architect revised. Это законченная мысль.",
+          "kk": "Сол жақтағы бастауыш пен етістікті табыңыз: architect revised. Бұл аяқталған ой.",
+          "en": "Find the subject and verb on the left: architect revised. This is complete."
+        },
+        {
+          "ru": "Справа plan required тоже образует самостоятельную часть.",
+          "kk": "Оң жақтағы plan required де дербес бөлік құрайды.",
+          "en": "On the right, plan required also forms an independent clause."
+        },
+        {
+          "ru": "Точка с запятой разделяет эти части без лишнего союза или запятой.",
+          "kk": "Нүктелі үтір артық жалғаулық не үтірсіз бөліктерді ажыратады.",
+          "en": "A semicolon separates the clauses without an unnecessary conjunction or comma."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одна запятая создаёт comma splice.",
+            "kk": "Бір үтір comma splice қатесін жасайды.",
+            "en": "A comma alone creates a comma splice."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Корректно соединяет независимые части.",
+            "kk": "Дербес бөліктерді дұрыс қосады.",
+            "en": "Correctly joins independent clauses."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака получается fused sentence.",
+            "kk": "Белгісіз fused sentence шығады.",
+            "en": "No punctuation produces a fused sentence."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Запятая после and лишняя: нет вводного оборота.",
+            "kk": "And кейінгі үтір артық: кіріспе оралым жоқ.",
+            "en": "The comma after and is unnecessary; no parenthetical follows."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "revise = пересматривать; clause = часть предложения",
+        "kk": "revise = қайта қарау; clause = сөйлем бөлігі",
+        "en": "revise = modify; clause = grammatical unit"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "Два независимых предложения можно соединить точкой с запятой или запятой с подходящим сочинительным союзом.",
+        "kk": "Екі дербес сөйлемді нүктелі үтірмен немесе үтір мен тиісті салаластырушы жалғаулықпен қосуға болады.",
+        "en": "Two independent clauses can be joined by a semicolon or a comma plus an appropriate coordinating conjunction."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    },
+    {
+      "question_id": "BP-SAT-RW-R3-010",
+      "source_path": "education/bank/sat_rw_r3.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Neither the collection of letters nor the two handwritten notebooks ___ included in the digital archive when it was first launched. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": "were",
+      "source_options": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английский текст, ответьте и изучите все четыре варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап беріп, төрт нұсқаны да талдаңыз.",
+        "en": "Read the English text, answer, and review all four choices."
+      },
+      "concept": {
+        "ru": "В конструкции neither...nor согласование обычно определяется ближайшим к глаголу подлежащим. Время определяется контекстом.",
+        "kk": "Neither...nor құрылымында қиысу әдетте етістікке жақын бастауышпен анықталады. Шақ контекстпен анықталады.",
+        "en": "With neither...nor, agreement generally follows the nearer subject. Tense depends on context."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделите две части: collection of letters и two handwritten notebooks. Ближайшая к пропуску часть notebooks — множественная.",
+          "kk": "Екі бөлікті белгілеңіз: collection of letters және two handwritten notebooks. Бос орынға жақын notebooks — көпше.",
+          "en": "Identify both subjects; the nearer subject notebooks is plural."
+        },
+        {
+          "ru": "When it was first launched устанавливает прошедшее время. Нужна множественная форма прошедшего времени be.",
+          "kk": "When it was first launched өткен шақты көрсетеді. Be етістігінің өткен шақтағы көпше түрі керек.",
+          "en": "When it was first launched establishes a past context. Use the plural past form of be."
+        },
+        {
+          "ru": "Подставьте were included и прочитайте всю конструкцию.",
+          "kk": "Were included қойып, бүкіл құрылымды оқыңыз.",
+          "en": "Insert were included and read the full construction."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Was — единственное число.",
+            "kk": "Was — жекеше түр.",
+            "en": "Was is singular."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Is — единственное число и настоящее время.",
+            "kk": "Is — жекеше және осы шақ.",
+            "en": "Is is singular and present."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Were — множественная форма прошедшего времени.",
+            "kk": "Were — өткен шақтың көпше түрі.",
+            "en": "Were is plural past."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Has been согласуется с единственным числом и не соответствует указанному прошлому моменту.",
+            "kk": "Has been жекешемен қиысады және көрсетілген өткен мезетке сәйкес емес.",
+            "en": "Has been is singular and does not fit the specified past time."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "neither...nor = ни...ни; launch = запускать",
+        "kk": "neither...nor = не...не; launch = іске қосу",
+        "en": "neither...nor = excludes both alternatives; launch = start"
+      },
+      "common_error": {
+        "ru": "Выбирать по отдельным знакомым словам, а не по смыслу всей задачи.",
+        "kk": "Бүкіл тапсырма мағынасына емес, жеке таныс сөздерге қарап таңдау.",
+        "en": "Choosing by isolated familiar words rather than the whole task."
+      },
+      "correction": {
+        "ru": "В конструкции neither...nor согласование обычно определяется ближайшим к глаголу подлежащим. Время определяется контекстом.",
+        "kk": "Neither...nor құрылымында қиысу әдетте етістікке жақын бастауышпен анықталады. Шақ контекстпен анықталады.",
+        "en": "With neither...nor, agreement generally follows the nearer subject. Tense depends on context."
+      },
+      "self_explanation": {
+        "ru": "Назовите доказательство правильного ответа и причину исключения каждого другого.",
+        "kk": "Дұрыс жауап дәлелін және әр басқа нұсқаны алып тастау себебін атаңыз.",
+        "en": "State the evidence for the correct answer and the reason to reject each other option."
+      },
+      "status": "draft",
+      "source_ref": "b775d4868c117ce98ec8c14a575ea343d497054d"
+    }
+  ]
+}
