@@ -36,7 +36,8 @@
         "linear_equations",
         "proportion",
         "percentages",
-        "word_problems"
+        "word_problems",
+        "sequences"
       ],
       "prerequisites": [
         "P12",
@@ -370,7 +371,8 @@
         "counting",
         "reasoning",
         "probability",
-        "nonroutine"
+        "nonroutine",
+        "sequences"
       ],
       "prerequisites": [
         "P01",
