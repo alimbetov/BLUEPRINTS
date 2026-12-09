@@ -199,8 +199,8 @@
                 "en": "A letter stands for an unknown number."
               },
               "result": {
-                "ru": "red=2x; blue=3x",
-                "kk": "red=2x; blue=3x",
+                "ru": "Красные: 2x; синие: 3x",
+                "kk": "Қызыл: 2x; көк: 3x",
                 "en": "red=2x; blue=3x"
               }
             },
