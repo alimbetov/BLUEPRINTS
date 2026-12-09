@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-1",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Если 4x − 9 = 23, найдите x.",
+        "kk": "4x − 9 = 23 болса, x мәнін табыңыз.",
+        "en": "If 4x − 9 = 23, what is x?"
+      },
+      "source_answer": "8",
+      "track": "sat_math",
+      "sat_skill_id": "linear_one",
+      "prerequisite_school_skills": [
+        "linear_equations"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Чтобы оставить переменную отдельно, применяйте обратные операции к обеим частям равенства.",
+        "kk": "Айнымалыны жеке қалдыру үшін теңдіктің екі жағына кері амалдар қолданыңыз.",
+        "en": "To isolate the variable, apply inverse operations to both sides."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Прибавьте 9 к обеим частям: −9 исчезает.",
+            "kk": "Екі жаққа 9 қосыңыз: −9 жойылады.",
+            "en": "Add 9 to both sides to cancel −9."
+          },
+          "result": {
+            "ru": "4x=23+9=32",
+            "kk": "4x=23+9=32",
+            "en": "4x=23+9=32"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите обе части на 4: x умножен на 4.",
+            "kk": "Екі жағын 4-ке бөліңіз: x 4-ке көбейтілген.",
+            "en": "Divide both sides by 4 because x is multiplied by 4."
+          },
+          "result": {
+            "ru": "x=32/4=8",
+            "kk": "x=32/4=8",
+            "en": "x=32/4=8"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 4×8−9=23",
+        "kk": "Тексеру: 4×8−9=23",
+        "en": "Check: 4×8−9=23"
+      },
+      "common_error": {
+        "ru": "Не вычитайте 9 повторно; обратная операция к вычитанию — сложение.",
+        "kk": "9-ды қайта азайтпаңыз; азайтудың кері амалы — қосу.",
+        "en": "Do not subtract 9 again; addition reverses subtraction."
+      },
+      "correction": {
+        "ru": "Чтобы оставить переменную отдельно, применяйте обратные операции к обеим частям равенства.",
+        "kk": "Айнымалыны жеке қалдыру үшін теңдіктің екі жағына кері амалдар қолданыңыз.",
+        "en": "To isolate the variable, apply inverse operations to both sides."
+      },
+      "hint": {
+        "ru": "Прибавьте 9 к обеим частям: −9 исчезает.",
+        "kk": "Екі жаққа 9 қосыңыз: −9 жойылады.",
+        "en": "Add 9 to both sides to cancel −9."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "При x=6 левая часть равна 15.",
+            "kk": "x=6 болса сол жағы 15.",
+            "en": "At x=6 the left side is 15."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "При x=8 левая часть равна 23, как требуется.",
+            "kk": "x=8 болса сол жағы шарттағыдай 23.",
+            "en": "At x=8 the left side is 23 as required."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "При x=10 левая часть равна 31.",
+            "kk": "x=10 болса сол жағы 31.",
+            "en": "At x=10 the left side is 31."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "При x=14 левая часть равна 47.",
+            "kk": "x=14 болса сол жағы 47.",
+            "en": "At x=14 the left side is 47."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-2",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямая проходит через (2, 7) и (5, 16). Найдите угловой коэффициент.",
+        "kk": "Түзу (2, 7) және (5, 16) нүктелері арқылы өтеді. Бұрыштық коэффициентін табыңыз.",
+        "en": "A line passes through (2, 7) and (5, 16). What is its slope?"
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "linear_functions",
+      "prerequisite_school_skills": [
+        "linear_functions"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Угловой коэффициент — изменение y, делённое на изменение x, при ненулевом изменении x.",
+        "kk": "Бұрыштық коэффициент — x өзгерісі нөл емес кезде y өзгерісінің x өзгерісіне қатынасы.",
+        "en": "Slope is change in y divided by change in x when the x-change is nonzero."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Вычтите ординаты в порядке вторая минус первая.",
+            "kk": "Ординаталарды екінші минус бірінші ретімен азайтыңыз.",
+            "en": "Subtract y-coordinates in second-minus-first order."
+          },
+          "result": {
+            "ru": "Δy=16−7=9",
+            "kk": "Δy=16−7=9",
+            "en": "Δy=16−7=9"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "В том же порядке вычтите абсциссы; порядок должен совпадать.",
+            "kk": "Сол ретпен абсциссаларды азайтыңыз; реті бірдей болуы керек.",
+            "en": "Subtract x-coordinates in the same order."
+          },
+          "result": {
+            "ru": "Δx=5−2=3",
+            "kk": "Δx=5−2=3",
+            "en": "Δx=5−2=3"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите вертикальное изменение на горизонтальное.",
+            "kk": "Тік өзгерісті көлденең өзгеріске бөліңіз.",
+            "en": "Divide vertical change by horizontal change."
+          },
+          "result": {
+            "ru": "m=9/3=3",
+            "kk": "m=9/3=3",
+            "en": "m=9/3=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 7+3×(5−2)=16",
+        "kk": "Тексеру: 7+3×(5−2)=16",
+        "en": "Check: 7+3×(5−2)=16"
+      },
+      "common_error": {
+        "ru": "Не переворачивайте отношение Δy/Δx.",
+        "kk": "Δy/Δx қатынасын аудармаңыз.",
+        "en": "Do not invert Δy/Δx."
+      },
+      "correction": {
+        "ru": "Угловой коэффициент — изменение y, делённое на изменение x, при ненулевом изменении x.",
+        "kk": "Бұрыштық коэффициент — x өзгерісі нөл емес кезде y өзгерісінің x өзгерісіне қатынасы.",
+        "en": "Slope is change in y divided by change in x when the x-change is nonzero."
+      },
+      "hint": {
+        "ru": "Вычтите ординаты в порядке вторая минус первая.",
+        "kk": "Ординаталарды екінші минус бірінші ретімен азайтыңыз.",
+        "en": "Subtract y-coordinates in second-minus-first order."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Это обратное отношение Δx/Δy.",
+            "kk": "Бұл Δx/Δy кері қатынасы.",
+            "en": "This is the reciprocal Δx/Δy."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Изменение y на единицу x не равно 2: 2×3=6, не 9.",
+            "kk": "x бірлігіне y өзгерісі 2 емес: 2×3=6, 9 емес.",
+            "en": "A slope of 2 gives a rise of 6, not 9."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Девять единиц вверх на три вправо дают 3.",
+            "kk": "Оңға үш бірлікке жоғары тоғыз бірлік 3 береді.",
+            "en": "A rise of nine over a run of three gives 3."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Это только изменение y без деления на Δx.",
+            "kk": "Бұл Δx-ке бөлінбеген y өзгерісі ғана.",
+            "en": "This is only the change in y, without division by Δx."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-3",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите минимум f(x) = (x − 4)² + 7 при действительных x.",
+        "kk": "Нақты x үшін f(x) = (x − 4)² + 7 функциясының ең кіші мәнін табыңыз.",
+        "en": "What is the minimum value of f(x) = (x − 4)² + 7 for real x?"
+      },
+      "source_answer": "7",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "quadratic_functions"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Квадрат действительного числа неотрицателен, а его минимальное значение равно нулю.",
+        "kk": "Нақты сан квадраты теріс емес, ең кіші мәні нөл.",
+        "en": "A real square is nonnegative and has minimum zero."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Определите нижнюю границу квадрата.",
+            "kk": "Квадраттың төменгі шегін анықтаңыз.",
+            "en": "Identify the lower bound of the squared term."
+          },
+          "result": {
+            "ru": "(x−4)²≥0",
+            "kk": "(x−4)²≥0",
+            "en": "(x−4)²≥0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Квадрат равен нулю именно при x=4.",
+            "kk": "Квадрат дәл x=4 кезінде нөл.",
+            "en": "The square is zero exactly when x=4."
+          },
+          "result": {
+            "ru": "(4−4)²=0",
+            "kk": "(4−4)²=0",
+            "en": "(4−4)²=0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Прибавьте постоянное слагаемое 7; это значение функции, а не x.",
+            "kk": "7 тұрақты қосылғышын қосыңыз; бұл x емес, функция мәні.",
+            "en": "Add the constant 7; this is the function value, not x."
+          },
+          "result": {
+            "ru": "f(4)=7",
+            "kk": "f(4)=7",
+            "en": "f(4)=7"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: f(3)=8; f(5)=8; f(x)≥7",
+        "kk": "Тексеру: f(3)=8; f(5)=8; f(x)≥7",
+        "en": "Check: f(3)=8; f(5)=8; f(x)≥7"
+      },
+      "common_error": {
+        "ru": "Не путайте координату x вершины со значением минимума.",
+        "kk": "Төбенің x координатасын минимум мәнімен шатастырмаңыз.",
+        "en": "Do not confuse the vertex x-coordinate with the minimum value."
+      },
+      "correction": {
+        "ru": "Квадрат действительного числа неотрицателен, а его минимальное значение равно нулю.",
+        "kk": "Нақты сан квадраты теріс емес, ең кіші мәні нөл.",
+        "en": "A real square is nonnegative and has minimum zero."
+      },
+      "hint": {
+        "ru": "Определите нижнюю границу квадрата.",
+        "kk": "Квадраттың төменгі шегін анықтаңыз.",
+        "en": "Identify the lower bound of the squared term."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "4 — значение аргумента в вершине.",
+            "kk": "4 — төбедегі аргумент мәні.",
+            "en": "4 is the input at the vertex."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "7 — минимальное значение, достигаемое при x=4.",
+            "kk": "7 — x=4 кезінде жететін минимум.",
+            "en": "7 is the minimum attained at x=4."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "11 больше достигнутого значения 7.",
+            "kk": "11 жеткен 7 мәнінен үлкен.",
+            "en": "11 exceeds the attained value of 7."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "23 больше достигнутого значения 7.",
+            "kk": "23 жеткен 7 мәнінен үлкен.",
+            "en": "23 exceeds the attained value of 7."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-4",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При каком k уравнение x² − 8x + k = 0 имеет ровно один действительный корень?",
+        "kk": "k-ның қандай мәнінде x² − 8x + k = 0 теңдеуінің дәл бір нақты түбірі болады?",
+        "en": "For what value of k does x² − 8x + k = 0 have exactly one real solution?"
+      },
+      "source_answer": "16",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "quadratics"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Квадратное уравнение имеет ровно один различный действительный корень при D=b²−4ac=0.",
+        "kk": "Квадрат теңдеуде D=b²−4ac=0 кезінде дәл бір әртүрлі нақты түбір болады.",
+        "en": "A quadratic has exactly one distinct real root when D=b²−4ac=0."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Выделите коэффициенты, включая знак −8.",
+            "kk": "−8 таңбасын қоса коэффициенттерді белгілеңіз.",
+            "en": "Identify coefficients, including the sign of −8."
+          },
+          "result": {
+            "ru": "a=1; b=−8; c=k",
+            "kk": "a=1; b=−8; c=k",
+            "en": "a=1; b=−8; c=k"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычислите дискриминант и приравняйте к нулю.",
+            "kk": "Дискриминантты есептеп, нөлге теңестіріңіз.",
+            "en": "Calculate the discriminant and set it to zero."
+          },
+          "result": {
+            "ru": "D=64−4k=0",
+            "kk": "D=64−4k=0",
+            "en": "D=64−4k=0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Перенесите 4k вправо и разделите на 4.",
+            "kk": "4k-ны оң жаққа өткізіп, 4-ке бөліңіз.",
+            "en": "Isolate 4k and divide by 4."
+          },
+          "result": {
+            "ru": "k=64/4=16",
+            "kk": "k=64/4=16",
+            "en": "k=64/4=16"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (x−4)²=0",
+        "kk": "Тексеру: (x−4)²=0",
+        "en": "Check: (x−4)²=0"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 4: это корень при найденном k, а не сам параметр.",
+        "kk": "4 деп жауап бермеңіз: бұл табылған k кезіндегі түбір, параметр емес.",
+        "en": "Do not answer 4; it is the root at the required k, not the parameter."
+      },
+      "correction": {
+        "ru": "Квадратное уравнение имеет ровно один различный действительный корень при D=b²−4ac=0.",
+        "kk": "Квадрат теңдеуде D=b²−4ac=0 кезінде дәл бір әртүрлі нақты түбір болады.",
+        "en": "A quadratic has exactly one distinct real root when D=b²−4ac=0."
+      },
+      "hint": {
+        "ru": "Выделите коэффициенты, включая знак −8.",
+        "kk": "−8 таңбасын қоса коэффициенттерді белгілеңіз.",
+        "en": "Identify coefficients, including the sign of −8."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-5",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Цена выросла с 80 до 92 долларов. На сколько процентов?",
+        "kk": "Баға 80 доллардан 92 долларға өсті. Неше пайызға?",
+        "en": "A price increases from $80 to $92. What is the percent increase?"
+      },
+      "source_answer": "15",
+      "track": "sat_math",
+      "sat_skill_id": "percentages",
+      "prerequisite_school_skills": [
+        "percentages"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Процент роста равен изменению, делённому на исходную величину, умноженному на 100.",
+        "kk": "Өсу пайызы өзгерісті бастапқы шамаға бөліп, 100-ге көбейткенге тең.",
+        "en": "Percent increase is change divided by original amount, times 100."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Вычтите первоначальную цену из новой.",
+            "kk": "Жаңа бағадан бастапқы бағаны азайтыңыз.",
+            "en": "Subtract the initial price from the new price."
+          },
+          "result": {
+            "ru": "92−80=12",
+            "kk": "92−80=12",
+            "en": "92−80=12"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите рост на исходную цену, потому что она является базой сравнения.",
+            "kk": "Өсімді бастапқы бағаға бөліңіз, себебі ол салыстыру негізі.",
+            "en": "Divide the increase by the original price, the comparison base."
+          },
+          "result": {
+            "ru": "12/80=0.15",
+            "kk": "12/80=0.15",
+            "en": "12/80=0.15"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Умножьте долю на 100, чтобы выразить её в процентах.",
+            "kk": "Үлесті пайызбен көрсету үшін 100-ге көбейтіңіз.",
+            "en": "Multiply the proportion by 100 to express it as a percentage."
+          },
+          "result": {
+            "ru": "0.15×100=15",
+            "kk": "0.15×100=15",
+            "en": "0.15×100=15"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 80×1.15=92",
+        "kk": "Тексеру: 80×1.15=92",
+        "en": "Check: 80×1.15=92"
+      },
+      "common_error": {
+        "ru": "Не делите на новую цену 92 и не путайте доллары с процентами.",
+        "kk": "92 жаңа бағаға бөлмеңіз, долларды пайызбен шатастырмаңыз.",
+        "en": "Do not divide by the new price 92 or confuse dollars with percent."
+      },
+      "correction": {
+        "ru": "Процент роста равен изменению, делённому на исходную величину, умноженному на 100.",
+        "kk": "Өсу пайызы өзгерісті бастапқы шамаға бөліп, 100-ге көбейткенге тең.",
+        "en": "Percent increase is change divided by original amount, times 100."
+      },
+      "hint": {
+        "ru": "Вычтите первоначальную цену из новой.",
+        "kk": "Жаңа бағадан бастапқы бағаны азайтыңыз.",
+        "en": "Subtract the initial price from the new price."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "12 — изменение в долларах, не процент.",
+            "kk": "12 — доллардағы өзгеріс, пайыз емес.",
+            "en": "12 is the dollar increase, not a percent."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "13 близко к результату деления на новую цену, но база неверна.",
+            "kk": "13 жаңа бағаға бөлудің нәтижесіне жақын, бірақ негіз қате.",
+            "en": "13 approximates division by the new price, the wrong base."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "15% от 80 равно 12.",
+            "kk": "80-нің 15%-ы 12-ге тең.",
+            "en": "15% of 80 is 12."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "20% от 80 равно 16, не 12.",
+            "kk": "80-нің 20%-ы 16, 12 емес.",
+            "en": "20% of 80 is 16, not 12."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-6",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из 200 случайно выбранных учеников 58 ходят пешком. Оцените число таких учеников среди 1500.",
+        "kk": "Кездейсоқ таңдалған 200 оқушының 58-і мектепке жаяу барады. 1500 оқушының ішіндегі осындай оқушылар санын бағалаңыз.",
+        "en": "Of 200 randomly selected students, 58 walk to school. Estimate how many of 1,500 students walk to school."
+      },
+      "source_answer": "435",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "proportion"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Долю случайной выборки можно использовать для приблизительной оценки доли в совокупности; это не точный подсчёт.",
+        "kk": "Кездейсоқ іріктеме үлесін жиындағы үлесті жуық бағалауға қолдануға болады; бұл нақты санақ емес.",
+        "en": "A random sample proportion can estimate the population proportion; it is not an exact count."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Найдите долю пешеходов в выборке.",
+            "kk": "Іріктемедегі жаяу жүретіндер үлесін табыңыз.",
+            "en": "Find the sample proportion walking."
+          },
+          "result": {
+            "ru": "58/200=0.29",
+            "kk": "58/200=0.29",
+            "en": "58/200=0.29"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Умножьте долю на размер всей группы.",
+            "kk": "Үлесті барлық топ санына көбейтіңіз.",
+            "en": "Multiply the proportion by the population size."
+          },
+          "result": {
+            "ru": "0.29×1500=435",
+            "kk": "0.29×1500=435",
+            "en": "0.29×1500=435"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Уточните смысл: это оценка, а не гарантированное число.",
+            "kk": "Мағынасын нақтылаңыз: бұл кепілді сан емес, бағалау.",
+            "en": "Interpret the result as an estimate, not a guaranteed count."
+          },
+          "result": {
+            "ru": "435",
+            "kk": "435",
+            "en": "435"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 435/1500=58/200",
+        "kk": "Тексеру: 435/1500=58/200",
+        "en": "Check: 435/1500=58/200"
+      },
+      "common_error": {
+        "ru": "Не переносите число 58 напрямую на всю группу; переносится доля.",
+        "kk": "58 санын бүкіл топқа тікелей көшірмеңіз; үлес көшіріледі.",
+        "en": "Do not transfer the count 58 directly; transfer the proportion."
+      },
+      "correction": {
+        "ru": "Долю случайной выборки можно использовать для приблизительной оценки доли в совокупности; это не точный подсчёт.",
+        "kk": "Кездейсоқ іріктеме үлесін жиындағы үлесті жуық бағалауға қолдануға болады; бұл нақты санақ емес.",
+        "en": "A random sample proportion can estimate the population proportion; it is not an exact count."
+      },
+      "hint": {
+        "ru": "Найдите долю пешеходов в выборке.",
+        "kk": "Іріктемедегі жаяу жүретіндер үлесін табыңыз.",
+        "en": "Find the sample proportion walking."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-7",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Радиус окружности 6. Площадь круга равна nπ. Найдите n.",
+        "kk": "Шеңбердің радиусы 6. Дөңгелектің ауданы nπ. n мәнін табыңыз.",
+        "en": "A circle has radius 6. Its area is nπ. What is n?"
+      },
+      "source_answer": "36",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Площадь круга равна πr², где r — расстояние от центра до границы.",
+        "kk": "Дөңгелек ауданы πr², r — центрден шекараға дейінгі қашықтық.",
+        "en": "Disk area equals πr², with r the distance from center to boundary."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Подставьте радиус 6 в формулу площади.",
+            "kk": "Аудан формуласына 6 радиусын қойыңыз.",
+            "en": "Substitute radius 6 into the area formula."
+          },
+          "result": {
+            "ru": "A=π×6²",
+            "kk": "A=π×6²",
+            "en": "A=π×6²"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Возведите радиус в квадрат: умножьте его на себя.",
+            "kk": "Радиусты квадраттаңыз: өзіне көбейтіңіз.",
+            "en": "Square the radius: multiply it by itself."
+          },
+          "result": {
+            "ru": "6²=36",
+            "kk": "6²=36",
+            "en": "6²=36"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Прочитайте коэффициент перед π; его и просят.",
+            "kk": "π алдындағы коэффициентті оқыңыз; сол сұралған.",
+            "en": "Read the coefficient of π; that is what is requested."
+          },
+          "result": {
+            "ru": "A=36π; n=36",
+            "kk": "A=36π; n=36",
+            "en": "A=36π; n=36"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 36=6×6",
+        "kk": "Тексеру: 36=6×6",
+        "en": "Check: 36=6×6"
+      },
+      "common_error": {
+        "ru": "Не используйте формулу длины окружности 2πr.",
+        "kk": "2πr шеңбер ұзындығы формуласын қолданбаңыз.",
+        "en": "Do not use circumference formula 2πr."
+      },
+      "correction": {
+        "ru": "Площадь круга равна πr², где r — расстояние от центра до границы.",
+        "kk": "Дөңгелек ауданы πr², r — центрден шекараға дейінгі қашықтық.",
+        "en": "Disk area equals πr², with r the distance from center to boundary."
+      },
+      "hint": {
+        "ru": "Подставьте радиус 6 в формулу площади.",
+        "kk": "Аудан формуласына 6 радиусын қойыңыз.",
+        "en": "Substitute radius 6 into the area formula."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "6 — радиус, а не коэффициент площади.",
+            "kk": "6 — радиус, аудан коэффициенті емес.",
+            "en": "6 is the radius, not the area coefficient."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "12 — диаметр и коэффициент длины окружности.",
+            "kk": "12 — диаметр және шеңбер ұзындығы коэффициенті.",
+            "en": "12 is the diameter and circumference coefficient."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "18 не равно квадрату 6.",
+            "kk": "18 саны 6 квадратына тең емес.",
+            "en": "18 is not the square of 6."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": true,
+          "reason": {
+            "ru": "36 — квадрат радиуса.",
+            "kk": "36 — радиус квадраты.",
+            "en": "36 is the square of the radius."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    },
+    {
+      "question_id": "BP-SAT-M-8",
+      "source_path": "education/bank/sat_math.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике ABC угол C равен 90°, AC = 12, AB = 13. Найдите sin A.",
+        "kk": "ABC тікбұрышты үшбұрышында C бұрышы 90°, AC = 12, AB = 13. sin A мәнін табыңыз.",
+        "en": "In right triangle ABC, angle C is 90°, AC = 12, and AB = 13. What is sin A?"
+      },
+      "source_answer": "5/13",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "trigonometry"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned",
+      "instruction": {
+        "ru": "Решите задачу, объясняя каждое действие.",
+        "kk": "Әр амалды түсіндіріп, есепті шешіңіз.",
+        "en": "Solve the problem, explaining each operation."
+      },
+      "concept": {
+        "ru": "Синус острого угла — противолежащий катет, делённый на гипотенузу. Неизвестный катет находим по Пифагору.",
+        "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы. Белгісіз катетті Пифагор бойынша табамыз.",
+        "en": "Sine is opposite leg over hypotenuse. Find the missing leg using Pythagoras."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Определите гипотенузу AB, так как она напротив прямого угла C.",
+            "kk": "AB гипотенузасын анықтаңыз, ол C тік бұрышына қарсы.",
+            "en": "Identify AB as the hypotenuse opposite right angle C."
+          },
+          "result": {
+            "ru": "AB=13; AC=12",
+            "kk": "AB=13; AC=12",
+            "en": "AB=13; AC=12"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Найдите катет BC, вычитая квадрат AC из квадрата AB.",
+            "kk": "AB квадратынан AC квадратын азайтып, BC катетін табыңыз.",
+            "en": "Find BC by subtracting AC squared from AB squared."
+          },
+          "result": {
+            "ru": "BC²=169−144=25; BC=5",
+            "kk": "BC²=169−144=25; BC=5",
+            "en": "BC²=169−144=25; BC=5"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Для угла A противоположная сторона BC, поэтому делим BC на AB.",
+            "kk": "A бұрышына қарсы BC қабырғасы, сондықтан BC-ны AB-ға бөлеміз.",
+            "en": "BC is opposite angle A, so divide BC by AB."
+          },
+          "result": {
+            "ru": "sin A=5/13",
+            "kk": "sin A=5/13",
+            "en": "sin A=5/13"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 5²+12²=13²",
+        "kk": "Тексеру: 5²+12²=13²",
+        "en": "Check: 5²+12²=13²"
+      },
+      "common_error": {
+        "ru": "Не делите на прилежащий катет: это тангенс, не синус.",
+        "kk": "Іргелес катетке бөлмеңіз: ол синус емес, тангенс.",
+        "en": "Do not divide by the adjacent leg; that gives tangent, not sine."
+      },
+      "correction": {
+        "ru": "Синус острого угла — противолежащий катет, делённый на гипотенузу. Неизвестный катет находим по Пифагору.",
+        "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы. Белгісіз катетті Пифагор бойынша табамыз.",
+        "en": "Sine is opposite leg over hypotenuse. Find the missing leg using Pythagoras."
+      },
+      "hint": {
+        "ru": "Определите гипотенузу AB, так как она напротив прямого угла C.",
+        "kk": "AB гипотенузасын анықтаңыз, ол C тік бұрышына қарсы.",
+        "en": "Identify AB as the hypotenuse opposite right angle C."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните правило и проверьте ответ самостоятельно.",
+        "kk": "Ережені түсіндіріп, жауапты өзіңіз тексеріңіз.",
+        "en": "Explain the rule and verify the answer independently."
+      },
+      "status": "draft",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "5/12 — тангенс угла A.",
+            "kk": "5/12 — A бұрышының тангенсі.",
+            "en": "5/12 is tangent of A."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "5/13 — противоположный катет к гипотенузе.",
+            "kk": "5/13 — қарсы катеттің гипотенузаға қатынасы.",
+            "en": "5/13 is opposite over hypotenuse."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "12/13 — косинус угла A.",
+            "kk": "12/13 — A бұрышының косинусы.",
+            "en": "12/13 is cosine of A."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "13/5 больше 1 и является обратным отношением.",
+            "kk": "13/5 бірден үлкен және кері қатынас.",
+            "en": "13/5 exceeds 1 and is the reciprocal."
+          }
+        }
+      ],
+      "source_ref": "6b6ffb8b4af6e5dc7b2b99faab260ec8fcb9aa11"
+    }
+  ]
+}
