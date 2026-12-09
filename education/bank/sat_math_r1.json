@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R1-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_one",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_one-R1",
+      "prompt": {
+        "ru": "Решите 3(2x−5)=4x+9.",
+        "kk": "3(2x−5)=4x+9 теңдеуін шешіңіз.",
+        "en": "Solve 3(2x−5)=4x+9."
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Распределительное свойство: a(b+c)=ab+ac. Одинаковое действие над обеими частями сохраняет равенство. Умножьте 3 на оба слагаемых в скобках. 6x−15=4x+9. Вычтите 4x из обеих частей, чтобы переменные остались слева. 2x−15=9. Прибавьте 15 к обеим частям, затем разделите обе части на 2. 2x=24; x=12.",
+        "kk": "Үлестірімділік қасиеті: a(b+c)=ab+ac. Екі жаққа бірдей амал қолдану теңдікті сақтайды. 3-ті жақшадағы екі қосылғышқа да көбейтіңіз. 6x−15=4x+9. Айнымалылар сол жақта қалу үшін екі жақтан 4x-ті азайтыңыз. 2x−15=9. Екі жаққа 15 қосып, кейін екі жағын 2-ге бөліңіз. 2x=24; x=12.",
+        "en": "Distributive property: a(b+c)=ab+ac. Applying the same operation to both sides preserves equality. Multiply 3 by both terms inside the parentheses. 6x−15=4x+9. Subtract 4x from both sides to collect variables on the left. 2x−15=9. Add 15 to both sides, then divide both sides by 2. 2x=24; x=12."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_functions",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_functions-R1",
+      "prompt": {
+        "ru": "Такси стоит 4 доллара за посадку и 1,5 доллара за милю. При стоимости 19 долларов сколько миль проехали?",
+        "kk": "Таксиге отыру 4 доллар, әр миль 1,5 доллар. Құны 19 доллар болса, неше миль жүрді?",
+        "en": "A taxi charges $4 plus $1.50 per mile. A ride costs $19. How many miles was it?"
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Линейная модель y=mx+b состоит из постоянной части b и переменной части mx. Обозначьте число миль x; запишите общую цену как сумму фиксированной и переменной частей. 19=4+1.5x. Вычтите плату за посадку: она не зависит от расстояния. 15=1.5x. Разделите оставшуюся стоимость на цену одной мили. x=15/1.5=10.",
+        "kk": "y=mx+b сызықтық моделі b тұрақты және mx айнымалы бөліктерінен тұрады. Миль санын x деп белгілеп, жалпы құнды тұрақты және айнымалы бөліктердің қосындысы түрінде жазыңыз. 19=4+1.5x. Отыру ақысын азайтыңыз: ол қашықтыққа тәуелді емес. 15=1.5x. Қалған құнды бір миль бағасына бөліңіз. x=15/1.5=10.",
+        "en": "A linear model y=mx+b has fixed part b and variable part mx. Let x be miles; write total cost as fixed plus variable cost. 19=4+1.5x. Subtract the starting fee, which does not depend on distance. 15=1.5x. Divide the remaining cost by the cost per mile. x=15/1.5=10."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_two",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_two-R1",
+      "prompt": {
+        "ru": "Если точка (k, 7) лежит на прямой 2x+3y=31, найдите k.",
+        "kk": "(k, 7) нүктесі 2x+3y=31 түзуінде жатса, k-ны табыңыз.",
+        "en": "If (k,7) lies on the line 2x+3y=31, what is k?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Координаты точки на графике удовлетворяют уравнению этого графика. Подставьте x=k и y=7: порядок координат всегда (x,y). 2k+3×7=31. Вычислите произведение и вычтите 21 из обеих частей. 2k=10. Разделите обе части на 2. k=5.",
+        "kk": "Графиктегі нүкте координаталары оның теңдеуін қанағаттандырады. x=k және y=7 қойыңыз: координаталар реті (x,y). 2k+3×7=31. Көбейтіндіні есептеп, екі жақтан 21-ді азайтыңыз. 2k=10. Екі жағын 2-ге бөліңіз. k=5.",
+        "en": "A point on a graph satisfies its equation. Substitute x=k and y=7; coordinates are ordered (x,y). 2k+3×7=31. Evaluate the product and subtract 21 from both sides. 2k=10. Divide both sides by 2. k=5."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_systems",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_systems-R1",
+      "prompt": {
+        "ru": "В системе 2x+y=17 и x−y=4 найдите x.",
+        "kk": "2x+y=17 және x−y=4 жүйесінде x-ті табыңыз.",
+        "en": "In the system 2x+y=17 and x−y=4, what is x?"
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Решение системы удовлетворяет обоим уравнениям; сложение равенств позволяет исключить противоположные члены. Сложите левые и правые части двух уравнений. (2x+y)+(x−y)=17+4. Члены y и −y взаимно уничтожаются, поэтому остаётся 3x. 3x=21. Разделите на 3; затем найдите y для проверки. x=7; y=7−4=3.",
+        "kk": "Жүйе шешімі екі теңдеуді де қанағаттандырады; теңдіктерді қосу қарама-қарсы мүшелерді жояды. Екі теңдеудің сол және оң жақтарын қосыңыз. (2x+y)+(x−y)=17+4. y және −y жойылады, сондықтан 3x қалады. 3x=21. 3-ке бөліңіз; кейін тексеру үшін y-ті табыңыз. x=7; y=7−4=3.",
+        "en": "A system solution satisfies both equations; adding equalities can eliminate opposite terms. Add the left sides and the right sides of the equations. (2x+y)+(x−y)=17+4. The y and −y terms cancel, leaving 3x. 3x=21. Divide by 3, then find y to verify. x=7; y=7−4=3."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_inequalities",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-linear_inequalities-R1",
+      "prompt": {
+        "ru": "Найдите наибольшее целое x, удовлетворяющее −3x+2>−13.",
+        "kk": "−3x+2>−13 теңсіздігін қанағаттандыратын ең үлкен бүтін x-ті табыңыз.",
+        "en": "Find the greatest integer x satisfying −3x+2>−13."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Деление неравенства на отрицательное число меняет направление знака. Вычтите 2 из обеих частей. −3x>−15. Разделите на −3 и обязательно разверните знак. x<5. Число 5 исключено строгим знаком; ближайшее целое снизу равно 4. x=4.",
+        "kk": "Теңсіздікті теріс санға бөлгенде белгі бағыты өзгереді. Екі жақтан 2-ні азайтыңыз. −3x>−15. −3-ке бөліп, белгінің бағытын міндетті түрде өзгертіңіз. x<5. Қатаң белгі 5-ті қамтымайды; одан кіші ең жақын бүтін сан 4. x=4.",
+        "en": "Dividing an inequality by a negative reverses its direction. Subtract 2 from both sides. −3x>−15. Divide by −3 and reverse the inequality. x<5. The strict inequality excludes 5; the largest integer below it is 4. x=4."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_functions",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-nonlinear_functions-R1",
+      "prompt": {
+        "ru": "Высота мяча задана h(t)=−2(t−3)²+18. Какова максимальная высота?",
+        "kk": "Доптың биіктігі h(t)=−2(t−3)²+18. Ең үлкен биіктігі қандай?",
+        "en": "A ball's height is h(t)=−2(t−3)²+18. What is its maximum height?"
+      },
+      "answer": "18",
+      "explanation": {
+        "ru": "Квадрат действительного числа неотрицателен; отрицательный коэффициент перед квадратом даёт параболу с максимумом. Определите, когда квадрат становится наименьшим. (t−3)²≥0. Минимум квадрата равен нулю при t=3; отрицательное слагаемое тогда не уменьшает высоту. h(3)=−2×0+18. Считайте значение высоты, а не время достижения максимума. h_max=18.",
+        "kk": "Нақты санның квадраты теріс емес; квадрат алдындағы теріс коэффициент максимумы бар парабола береді. Квадрат қашан ең кіші болатынын анықтаңыз. (t−3)²≥0. t=3 кезінде квадрат минимумы нөл; теріс қосылғыш биіктікті кемітпейді. h(3)=−2×0+18. Максимумға жету уақытын емес, биіктік мәнін алыңыз. h_max=18.",
+        "en": "A real square is nonnegative; a negative coefficient makes a downward-opening parabola. Find when the square is smallest. (t−3)²≥0. The square reaches zero at t=3; the negative term then subtracts nothing. h(3)=−2×0+18. Read the height, not the time of the maximum. h_max=18."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-nonlinear_one-R1",
+      "prompt": {
+        "ru": "Решите √(x+6)=x. Найдите действительное решение.",
+        "kk": "√(x+6)=x теңдеуін шешіңіз. Нақты шешімді табыңыз.",
+        "en": "Solve √(x+6)=x for real x."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Квадратный корень неотрицателен. Возведение обеих частей в квадрат может породить посторонние корни. Учитывайте, что правая часть x должна быть неотрицательной. x≥0. Возведите обе части в квадрат, затем перенесите все члены в одну сторону. x+6=x²; x²−x−6=0. Разложите на множители и проверьте каждый корень в исходном уравнении. (x−3)(x+2)=0; x=3 или −2; x=3.",
+        "kk": "Квадрат түбір теріс емес. Екі жағын квадраттау бөгде түбір туғызуы мүмкін. Оң жақтағы x теріс болмауы тиіс. x≥0. Екі жағын квадраттап, барлық мүшені бір жаққа жинаңыз. x+6=x²; x²−x−6=0. Көбейткіштерге жіктеп, әр түбірді бастапқы теңдеуде тексеріңіз. (x−3)(x+2)=0; x=3 немесе −2; x=3.",
+        "en": "A square root is nonnegative. Squaring both sides can introduce extraneous solutions. Require x to be nonnegative. x≥0. Square both sides and collect all terms on one side. x+6=x²; x²−x−6=0. Factor and test each candidate in the original equation. (x−3)(x+2)=0; x=3 or −2; x=3."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-nonlinear_systems-R1",
+      "prompt": {
+        "ru": "Графики y=x² и y=5x−6 пересекаются в двух точках. Найдите сумму их x-координат.",
+        "kk": "y=x² және y=5x−6 графиктері екі нүктеде қиылысады. x координаталарының қосындысын табыңыз.",
+        "en": "The graphs y=x² and y=5x−6 intersect twice. Find the sum of their x-coordinates."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "В точке пересечения обе функции имеют одинаковое значение y. Приравняйте правые части, чтобы исключить y. x²=5x−6. Перенесите линейные члены влево; подберите числа с суммой 5 и произведением 6. x²−5x+6=(x−2)(x−3)=0. Найдите оба x и сложите; спрашивают сумму, не координату одной точки. 2+3=5.",
+        "kk": "Қиылысу нүктесінде екі функцияның y мәндері тең. y-ті жою үшін оң жақтарды теңестіріңіз. x²=5x−6. Сызықтық мүшелерді солға өткізіп, қосындысы 5, көбейтіндісі 6 сандарын табыңыз. x²−5x+6=(x−2)(x−3)=0. Екі x-ті тауып қосыңыз; бір нүкте емес, қосынды сұралған. 2+3=5.",
+        "en": "At an intersection, both functions have the same y-value. Set the right sides equal to eliminate y. x²=5x−6. Collect terms on the left; find numbers with sum 5 and product 6. x²−5x+6=(x−2)(x−3)=0. Find both x-values and add; the question asks for their sum. 2+3=5."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-009",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-equivalent_expressions-R1",
+      "prompt": {
+        "ru": "Найдите коэффициент при x в (2x−3)(x+4).",
+        "kk": " (2x−3)(x+4) өрнегіндегі x коэффициентін табыңыз.",
+        "en": "What is the coefficient of x in (2x−3)(x+4)?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "При умножении многочленов каждое слагаемое первого умножают на каждое слагаемое второго. Умножьте 2x на оба члена второй скобки. 2x²+8x. Умножьте −3 на оба члена второй скобки, учитывая знак. −3x−12. Соберите подобные линейные члены; число перед x и есть коэффициент. 2x²+5x−12; 5.",
+        "kk": "Көпмүшелерді көбейткенде бірінші өрнектің әр мүшесін екінші өрнектің әр мүшесіне көбейтеді. 2x-ті екінші жақшаның екі мүшесіне көбейтіңіз. 2x²+8x. −3-ті таңбасын ескеріп, екінші жақшаның екі мүшесіне көбейтіңіз. −3x−12. Ұқсас сызықтық мүшелерді біріктіріңіз; x алдындағы сан коэффициент. 2x²+5x−12; 5.",
+        "en": "When multiplying polynomials, multiply every term in the first by every term in the second. Multiply 2x by both terms in the second factor. 2x²+8x. Multiply −3 by both terms, retaining the negative sign. −3x−12. Combine like linear terms; the number multiplying x is the coefficient. 2x²+5x−12; 5."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-010",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "ratios_rates_units",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-M-ratios_rates_units-R1",
+      "prompt": {
+        "ru": "Насос подаёт 3 литра за 20 секунд. Сколько литров он подаст за 2 минуты при постоянной скорости?",
+        "kk": "Сорғы 20 секундта 3 литр береді. Тұрақты жылдамдықпен 2 минутта неше литр береді?",
+        "en": "A pump delivers 3 liters in 20 seconds. How many liters in 2 minutes at a constant rate?"
+      },
+      "answer": "18",
+      "explanation": {
+        "ru": "Скорость расхода связывает объём и время; единицы времени должны совпадать. Переведите минуты в секунды, потому что исходный расход задан за секунды. 2×60=120. Определите, сколько интервалов по 20 секунд содержится в 120 секундах. 120/20=6. Каждый интервал даёт 3 литра, поэтому умножьте 3 на число интервалов. 3×6=18.",
+        "kk": "Шығын жылдамдығы көлем мен уақытты байланыстырады; уақыт бірліктері бірдей болуы керек. Бастапқы шығын секундпен берілгендіктен минутты секундқа айналдырыңыз. 2×60=120. 120 секундта 20 секундтық неше аралық барын табыңыз. 120/20=6. Әр аралық 3 литр береді, сондықтан 3-ті аралық санына көбейтіңіз. 3×6=18.",
+        "en": "Flow rate relates volume and time; time units must match. Convert minutes to seconds because the given rate uses seconds. 2×60=120. Count 20-second intervals within 120 seconds. 120/20=6. Each interval delivers 3 liters, so multiply by the number of intervals. 3×6=18."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-011",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "percentages",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-percentages-R1",
+      "prompt": {
+        "ru": "Цена товара 150 долларов. Сначала скидка 20%, затем повышение новой цены на 10%. Найдите итоговую цену.",
+        "kk": "Тауар бағасы 150 доллар. Алдымен 20% жеңілдік, кейін жаңа баға 10% өседі. Соңғы бағаны табыңыз.",
+        "en": "An item costs $150. Its price decreases by 20%, then the new price increases by 10%. Find the final price."
+      },
+      "answer": "132",
+      "explanation": {
+        "ru": "Процентное изменение применяется к текущей величине; последовательные множители перемножаются. После скидки остаётся 80% первоначальной цены. 150×0.8=120. Повышение 10% считается от 120, а не от 150. 120×0.1=12. Прибавьте повышение к новой цене. 120+12=132.",
+        "kk": "Пайыздық өзгеріс ағымдағы шамаға қолданылады; кезекті көбейткіштер көбейтіледі. Жеңілдіктен кейін бастапқы бағаның 80%-ы қалады. 150×0.8=120. 10% өсім 150-ден емес, 120-дан есептеледі. 120×0.1=12. Өсімді жаңа бағаға қосыңыз. 120+12=132.",
+        "en": "Percent changes apply to the current amount; successive factors multiply. After the discount, 80% of the initial price remains. 150×0.8=120. The 10% increase is based on 120, not 150. 120×0.1=12. Add the increase to the discounted price. 120+12=132."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-012",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "one_variable_data",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-one_variable_data-R1",
+      "prompt": {
+        "ru": "Среднее пяти чисел равно 18. Четыре числа: 12, 15, 19, 21. Найдите пятое.",
+        "kk": "Бес санның арифметикалық ортасы 18. Төртеуі: 12, 15, 19, 21. Бесіншісін табыңыз.",
+        "en": "The mean of five numbers is 18. Four are 12, 15, 19, 21. Find the fifth."
+      },
+      "answer": "23",
+      "explanation": {
+        "ru": "Среднее арифметическое равно сумме, делённой на количество наблюдений. Восстановите сумму всех пяти чисел умножением среднего на количество. 18×5=90. Сложите четыре известных числа. 12+15+19+21=67. Вычтите известную сумму из общей; остаток равен пятому числу. 90−67=23.",
+        "kk": "Арифметикалық орта қосындыны бақылаулар санына бөлгенге тең. Орташа мәнді санға көбейтіп, бес санның қосындысын қалпына келтіріңіз. 18×5=90. Төрт белгілі санды қосыңыз. 12+15+19+21=67. Жалпы қосындыдан белгілі қосындыны азайтыңыз; қалдық бесінші сан. 90−67=23.",
+        "en": "The mean equals the sum divided by the number of observations. Recover the total by multiplying mean by count. 18×5=90. Add the four known numbers. 12+15+19+21=67. Subtract the known total from the overall total; the remainder is the fifth number. 90−67=23."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-013",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "two_variable_data",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-two_variable_data-R1",
+      "prompt": {
+        "ru": "Модель предсказывает y=2,5x+10. При x=8 наблюдаемое значение равно 34. Найдите остаток: наблюдаемое минус предсказанное.",
+        "kk": "Модель y=2,5x+10 деп болжайды. x=8 кезінде бақыланған мән 34. Қалдықты табыңыз: бақыланған мән минус болжам.",
+        "en": "A model predicts y=2.5x+10. At x=8, the observed value is 34. Find the residual: observed minus predicted."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Остаток показывает отклонение наблюдения от модели: e=y−ŷ. Подставьте x=8 в модель для вычисления прогноза. ŷ=2.5×8+10. Выполните умножение до сложения. ŷ=20+10=30. Вычтите прогноз из наблюдаемого значения; положительный остаток означает наблюдение выше модели. 34−30=4.",
+        "kk": "Қалдық бақылаудың модельден ауытқуын көрсетеді: e=y−ŷ. Болжамды есептеу үшін модельге x=8 қойыңыз. ŷ=2.5×8+10. Қосудан бұрын көбейтуді орындаңыз. ŷ=20+10=30. Бақыланған мәннен болжамды азайтыңыз; оң қалдық бақылаудың модельден жоғары екенін білдіреді. 34−30=4.",
+        "en": "A residual measures deviation from a model: e=y−ŷ. Substitute x=8 into the model to obtain the prediction. ŷ=2.5×8+10. Multiply before adding. ŷ=20+10=30. Subtract prediction from observation; a positive residual is above the model. 34−30=4."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-014",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "probability",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-probability-R1",
+      "prompt": {
+        "ru": "Из 80 учеников 30 изучают французский; из них 12 также изучают испанский. Какова вероятность изучения испанского среди изучающих французский?",
+        "kk": "80 оқушының 30-ы француз тілін оқиды; солардың 12-сі испан тілін де оқиды. Француз тілін оқитындар арасында испан тілін оқу ықтималдығы қандай?",
+        "en": "Of 80 students, 30 study French; 12 of those also study Spanish. Among French students, what is the probability of studying Spanish?"
+      },
+      "answer": "2/5",
+      "explanation": {
+        "ru": "При условной вероятности знаменатель — размер группы, заданной условием, а не вся совокупность. Определите условие: ученик уже относится к изучающим французский. n(F)=30. Выберите подходящие случаи внутри этой группы: 12 изучают оба языка. n(F∩S)=12. Разделите 12 на 30 и сократите дробь на 6. 12/30=2/5.",
+        "kk": "Шартты ықтималдықта бөлім бүкіл жиын емес, шартпен берілген топтың саны. Шартты анықтаңыз: оқушы француз тілін оқитын топқа жатады. n(F)=30. Осы топтағы қолайлы жағдайларды таңдаңыз: 12 оқушы екі тілді де оқиды. n(F∩S)=12. 12-ні 30-ға бөліп, бөлшекті 6-ға қысқартыңыз. 12/30=2/5.",
+        "en": "In conditional probability, the denominator is the group specified by the condition. Identify the condition: the student is already in the French group. n(F)=30. Count favourable cases within that group: 12 study both. n(F∩S)=12. Divide 12 by 30 and reduce by 6. 12/30=2/5."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-015",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-sample_inference-R1",
+      "prompt": {
+        "ru": "В случайной выборке доля поддержки инициативы оценена в 62% с погрешностью 4 процентных пункта. Найдите нижнюю границу интервала в процентах.",
+        "kk": "Кездейсоқ іріктемеде қолдау үлесі 62%, қателік шегі 4 пайыздық тармақ. Интервалдың төменгі шегін пайызбен табыңыз.",
+        "en": "A random sample estimates support at 62% with a margin of error of 4 percentage points. What is the lower endpoint, as a percent?"
+      },
+      "answer": "58",
+      "explanation": {
+        "ru": "Интервал оценки строится как оценка плюс-минус погрешность в тех же единицах. Выделите оценку 62 и погрешность 4 именно в процентных пунктах. 62±4. Для нижней границы вычтите погрешность напрямую, а не 4% от 62. 62−4=58. Для проверки найдите верхнюю границу; интервал симметричен относительно оценки. 62+4=66; [58,66].",
+        "kk": "Бағалау интервалы бағаға сол бірліктегі қателік шегін қосу және азайту арқылы құрылады. 62 бағасын және дәл пайыздық тармақпен берілген 4 қателікті белгілеңіз. 62±4. Төменгі шек үшін 62-нің 4%-ын емес, қателік шегін тікелей азайтыңыз. 62−4=58. Тексеру үшін жоғарғы шекті табыңыз; интервал бағаға қатысты симметриялы. 62+4=66; [58,66].",
+        "en": "An estimate interval is the estimate plus or minus its margin in the same units. Identify estimate 62 and margin 4 percentage points. 62±4. For the lower endpoint, subtract the margin directly, not 4% of 62. 62−4=58. For verification, find the upper endpoint; the interval is symmetric around the estimate. 62+4=66; [58,66]."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-016",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-M-statistical_claims-R1",
+      "prompt": {
+        "ru": "Исследователи случайно распределили добровольцев в две группы: одна получила новый режим сна, другая обычный. Какое свойство исследования лучше всего обосновывает причинное сравнение?",
+        "kk": "Зерттеушілер еріктілерді кездейсоқ екі топқа бөлді: бірі жаңа ұйқы режимін, екіншісі әдеттегі режимді алды. Зерттеудің қай қасиеті себептік салыстыруды жақсы негіздейді?",
+        "en": "Researchers randomly assigned volunteers to a new sleep schedule or the usual schedule. Which feature most supports a causal comparison?"
+      },
+      "answer": "Random assignment",
+      "explanation": {
+        "ru": "Случайное распределение по группам помогает уравновесить смешивающие факторы; случайная выборка служит другой цели — обобщению на население. Определите, кто назначил режим: исследователи, а не сами участники. Случайное распределение. Сравните группы: случайное назначение уменьшает систематическую связь исходных различий с режимом. Экспериментальная и контрольная группы. Не расширяйте вывод на всех людей автоматически: добровольцы не обязательно представляют население. Причинный вывод не равен обобщению на население.",
+        "kk": "Топтарға кездейсоқ бөлу аралас факторларды теңестіруге көмектеседі; кездейсоқ іріктеу басқа мақсатқа — халыққа жалпылауға қызмет етеді. Режимді кім тағайындағанын анықтаңыз: қатысушылар емес, зерттеушілер. Кездейсоқ бөлу. Топтарды салыстырыңыз: кездейсоқ тағайындау бастапқы айырмашылықтардың режиммен жүйелі байланысын азайтады. Тәжірибелік және бақылау топтары. Қорытындыны автоматты түрде барлық адамға таратпаңыз: еріктілер халықтың өкілі болмауы мүмкін. Себептік қорытынды халыққа жалпылаумен тең емес.",
+        "en": "Random assignment helps balance confounders; random sampling serves a different purpose, population generalization. Identify who assigned the schedule: researchers, not participants. Random assignment. Compare groups: random assignment reduces systematic association of baseline differences with treatment. Treatment vs control. Do not automatically generalize to everyone; volunteers may not represent the population. Causal comparison is not population generalization."
+      },
+      "status": "draft",
+      "options": [
+        "Random assignment",
+        "Large city population",
+        "Participants volunteering",
+        "Measuring sleep only once"
+      ],
+      "answer_index": 0
+    },
+    {
+      "id": "BP-SAT-M-R1-017",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "area_volume",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-area_volume-R1",
+      "prompt": {
+        "ru": "Цилиндр радиуса 4 и высоты 9 имеет объём kπ. Найдите k.",
+        "kk": "Радиусы 4, биіктігі 9 цилиндрдің көлемі kπ. k-ны табыңыз.",
+        "en": "A cylinder of radius 4 and height 9 has volume kπ. What is k?"
+      },
+      "answer": "144",
+      "explanation": {
+        "ru": "Объём прямого цилиндра — площадь круглого основания, умноженная на перпендикулярную высоту. Возведите радиус в квадрат, чтобы вычислить площадь основания. A=π×4²=16π. Умножьте площадь основания на высоту: мысленно складываем слои одинакового сечения. V=16π×9=144π. Из выражения kπ выделите коэффициент k; π вычислять не требуется. k=144.",
+        "kk": "Тік цилиндр көлемі дөңгелек табан ауданы мен перпендикуляр биіктігінің көбейтіндісі. Табан ауданын есептеу үшін радиусты квадраттаңыз. A=π×4²=16π. Табан ауданын биіктікке көбейтіңіз: бірдей қималы қабаттарды жинаймыз. V=16π×9=144π. kπ өрнегінен k коэффициентін бөліңіз; π-ді есептеу қажет емес. k=144.",
+        "en": "Volume of a right cylinder equals disk base area times perpendicular height. Square the radius to calculate the base area. A=π×4²=16π. Multiply base area by height; imagine stacking equal cross-sectional layers. V=16π×9=144π. Read coefficient k of kπ; do not approximate π. k=144."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-018",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "lines_angles_triangles",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-lines_angles_triangles-R1",
+      "prompt": {
+        "ru": "В треугольнике углы относятся как 2:3:4. Найдите наибольший угол в градусах.",
+        "kk": "Үшбұрыш бұрыштарының қатынасы 2:3:4. Ең үлкен бұрышты градуспен табыңыз.",
+        "en": "A triangle's angles are in the ratio 2:3:4. Find the largest angle in degrees."
+      },
+      "answer": "80",
+      "explanation": {
+        "ru": "Сумма углов плоского треугольника 180°. Отношение задаёт число равных долей. Обозначьте размер одной доли x; углы равны 2x, 3x и 4x. 2x+3x+4x=180. Сложите коэффициенты и найдите одну долю. 9x=180; x=20. Наибольший угол состоит из четырёх долей. 4×20=80.",
+        "kk": "Жазық үшбұрыш бұрыштарының қосындысы 180°. Қатынас тең үлестер санын береді. Бір үлес мөлшерін x деп белгілеңіз; бұрыштар 2x, 3x және 4x. 2x+3x+4x=180. Коэффициенттерді қосып, бір үлесті табыңыз. 9x=180; x=20. Ең үлкен бұрыш төрт үлестен тұрады. 4×20=80.",
+        "en": "Plane triangle angles sum to 180°. A ratio gives counts of equal parts. Let one part be x; the angles are 2x, 3x and 4x. 2x+3x+4x=180. Add the coefficients and find one part. 9x=180; x=20. The largest angle contains four parts. 4×20=80."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-019",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "right_triangle_trig",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-M-right_triangle_trig-R1",
+      "prompt": {
+        "ru": "В прямоугольном треугольнике tan A=3/4, прилежащий к A катет равен 20. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрышта tan A=3/4, A-ға іргелес катет 20. Гипотенузаны табыңыз.",
+        "en": "In a right triangle, tan A=3/4 and the leg adjacent to A is 20. Find the hypotenuse."
+      },
+      "answer": "25",
+      "explanation": {
+        "ru": "Тангенс — отношение противолежащего катета к прилежащему. Теорема Пифагора связывает оба катета с гипотенузой. Обозначьте противолежащий катет b и составьте отношение. b/20=3/4. Умножьте обе части на 20, чтобы найти второй катет. b=15. Сложите квадраты катетов и извлеките положительный корень. c=√(15²+20²)=√625=25.",
+        "kk": "Тангенс — қарсы катеттің іргелес катетке қатынасы. Пифагор теоремасы екі катетті гипотенузамен байланыстырады. Қарсы катетті b деп белгілеп, қатынас құрыңыз. b/20=3/4. Екінші катетті табу үшін екі жағын 20-ға көбейтіңіз. b=15. Катеттер квадраттарын қосып, оң түбір алыңыз. c=√(15²+20²)=√625=25.",
+        "en": "Tangent is opposite leg divided by adjacent leg. Pythagoras relates both legs to the hypotenuse. Call the opposite leg b and write the ratio. b/20=3/4. Multiply both sides by 20 to find the other leg. b=15. Add squared legs and take the positive square root. c=√(15²+20²)=√625=25."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R1-020",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "circles",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-M-circles-R1",
+      "prompt": {
+        "ru": "Окружность задана уравнением x²+y²−6x+8y=0. Найдите радиус.",
+        "kk": "Шеңбер x²+y²−6x+8y=0 теңдеуімен берілген. Радиусты табыңыз.",
+        "en": "A circle is given by x²+y²−6x+8y=0. Find its radius."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Стандартное уравнение окружности (x−h)²+(y−k)²=r² показывает центр (h,k) и квадрат радиуса. Сгруппируйте члены с x и с y отдельно. (x²−6x)+(y²+8y)=0. Добавьте к каждой группе квадрат половины линейного коэффициента; справа добавьте те же числа. (x−3)²+(y+4)²=9+16=25. Сравните со стандартной формой и извлеките положительный корень. r²=25; r=5.",
+        "kk": "Шеңбердің стандарт теңдеуі (x−h)²+(y−k)²=r² центрді (h,k) және радиус квадратын көрсетеді. x және y мүшелерін бөлек топтаңыз. (x²−6x)+(y²+8y)=0. Әр топқа сызықтық коэффициент жартысының квадратын қосыңыз; оң жаққа да сол сандарды қосыңыз. (x−3)²+(y+4)²=9+16=25. Стандарт түрімен салыстырып, оң түбір алыңыз. r²=25; r=5.",
+        "en": "The standard circle equation (x−h)²+(y−k)²=r² gives center (h,k) and radius squared. Group x-terms and y-terms separately. (x²−6x)+(y²+8y)=0. Add the square of half the linear coefficient to each group; add the same amounts on the right. (x−3)²+(y+4)²=9+16=25. Compare with standard form and take the positive root. r²=25; r=5."
+      },
+      "status": "draft"
+    }
+  ]
+}
