@@ -422,6 +422,271 @@
         "en": "Parts must not overlap when their areas are added."
       },
       "status": "draft"
+    },
+    {
+      "id": "coordinate_reading",
+      "skills": [
+        "coordinates"
+      ],
+      "prerequisites": [
+        "P21"
+      ],
+      "title": {
+        "ru": "Чтение координат",
+        "kk": "Координаталарды оқу",
+        "en": "Read coordinates"
+      },
+      "when": {
+        "ru": "Когда известна запись (x;y).",
+        "kk": "(x;y) жазбасы белгілі болғанда.",
+        "en": "When a point is written (x,y)."
+      },
+      "caution": {
+        "ru": "Не менять местами x и y.",
+        "kk": "x пен y-ті алмастырмау.",
+        "en": "Do not swap x and y."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "coordinate_difference",
+      "skills": [
+        "coordinates"
+      ],
+      "prerequisites": [
+        "P21",
+        "P22"
+      ],
+      "title": {
+        "ru": "Разность координат",
+        "kk": "Координаталар айырмасы",
+        "en": "Coordinate difference"
+      },
+      "when": {
+        "ru": "Для расстояния по горизонтали или вертикали.",
+        "kk": "Көлденең не тік қашықтық үшін.",
+        "en": "For horizontal or vertical distance."
+      },
+      "caution": {
+        "ru": "При разных x и y нужна другая формула.",
+        "kk": "x пен y екеуі де өзгерсе, басқа формула қажет.",
+        "en": "If both coordinates differ, use a different formula."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "substitution",
+      "skills": [
+        "expressions",
+        "linear_equations",
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P13",
+        "P05"
+      ],
+      "title": {
+        "ru": "Подстановка",
+        "kk": "Орнына қою",
+        "en": "Substitution"
+      },
+      "when": {
+        "ru": "Когда известны значения букв.",
+        "kk": "Әріптердің мәндері белгілі болғанда.",
+        "en": "When variable values are known."
+      },
+      "caution": {
+        "ru": "Отрицательные значения заключать в скобки.",
+        "kk": "Теріс мәндерді жақшаға алу.",
+        "en": "Parenthesize negative substituted values."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "scale_factor",
+      "skills": [
+        "similarity",
+        "proportion",
+        "area"
+      ],
+      "prerequisites": [
+        "P35"
+      ],
+      "title": {
+        "ru": "Масштаб площадей",
+        "kk": "Аудан масштабы",
+        "en": "Area scale factor"
+      },
+      "when": {
+        "ru": "Для подобных фигур.",
+        "kk": "Ұқсас фигуралар үшін.",
+        "en": "For similar figures."
+      },
+      "caution": {
+        "ru": "Площадь масштабируется квадратом коэффициента, не самим коэффициентом.",
+        "kk": "Аудан коэффициенттің квадратымен өзгереді.",
+        "en": "Area scales by the square, not the factor itself."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "vertex_form",
+      "skills": [
+        "quadratic_functions",
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P33",
+        "P34"
+      ],
+      "title": {
+        "ru": "Выделенный квадрат",
+        "kk": "Толық квадрат",
+        "en": "Completed square"
+      },
+      "when": {
+        "ru": "Когда функцию можно представить как квадрат плюс константа.",
+        "kk": "Функцияны квадрат пен тұрақтының қосындысы түрінде жазуға болса.",
+        "en": "When a function can be written as a square plus a constant."
+      },
+      "caution": {
+        "ru": "Для отрицательного коэффициента квадрата вершина даёт максимум.",
+        "kk": "Квадрат коэффициенті теріс болса, төбе максимум береді.",
+        "en": "A negative square coefficient makes the vertex a maximum."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "square_root_cases",
+      "skills": [
+        "quadratic_functions",
+        "quadratics"
+      ],
+      "prerequisites": [
+        "P15",
+        "P34"
+      ],
+      "title": {
+        "ru": "Два случая квадратного корня",
+        "kk": "Квадрат түбірдің екі жағдайы",
+        "en": "Two square-root cases"
+      },
+      "when": {
+        "ru": "Когда квадрат равен положительному числу.",
+        "kk": "Квадрат оң санға тең болғанда.",
+        "en": "When a square equals a positive number."
+      },
+      "caution": {
+        "ru": "Не терять отрицательный случай и проверять область.",
+        "kk": "Теріс жағдайды жоғалтпау және анықталу облысын тексеру.",
+        "en": "Do not omit the negative case; check the domain."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "radius_diameter",
+      "skills": [
+        "circles"
+      ],
+      "prerequisites": [
+        "P23"
+      ],
+      "title": {
+        "ru": "Радиус и диаметр",
+        "kk": "Радиус пен диаметр",
+        "en": "Radius and diameter"
+      },
+      "when": {
+        "ru": "Когда отрезок проходит через центр окружности.",
+        "kk": "Кесінді шеңбер центрінен өткенде.",
+        "en": "When the segment goes through the centre."
+      },
+      "caution": {
+        "ru": "Не путать диаметр с произвольной хордой.",
+        "kk": "Диаметрді кез келген хордамен шатастырмау.",
+        "en": "Do not confuse the diameter with an arbitrary chord."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "square_sum_identity",
+      "skills": [
+        "quadratics",
+        "polynomials"
+      ],
+      "prerequisites": [
+        "P31",
+        "P32"
+      ],
+      "title": {
+        "ru": "Тождество суммы квадратов",
+        "kk": "Квадраттар қосындысының тепе-теңдігі",
+        "en": "Sum-of-squares identity"
+      },
+      "when": {
+        "ru": "Когда известны сумма и произведение двух чисел.",
+        "kk": "Екі санның қосындысы мен көбейтіндісі белгілі болғанда.",
+        "en": "When sum and product of two numbers are known."
+      },
+      "caution": {
+        "ru": "Вычитать удвоенное произведение, а не произведение.",
+        "kk": "Көбейтіндіні емес, екі еселенген көбейтіндіні азайту.",
+        "en": "Subtract twice the product, not just the product."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "geometric_steps",
+      "skills": [
+        "sequences"
+      ],
+      "prerequisites": [
+        "P40"
+      ],
+      "title": {
+        "ru": "Последовательное умножение",
+        "kk": "Кезекпен көбейту",
+        "en": "Successive multiplication"
+      },
+      "when": {
+        "ru": "Когда известен постоянный множитель прогрессии.",
+        "kk": "Прогрессияның тұрақты көбейткіші белгілі болғанда.",
+        "en": "When the common ratio is known."
+      },
+      "caution": {
+        "ru": "От первого до n-го члена n−1 умножений.",
+        "kk": "Біріншіден n-ші мүшеге дейін n−1 көбейту.",
+        "en": "There are n−1 multiplications to term n."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "triangle_height",
+      "skills": [
+        "pythagoras",
+        "area"
+      ],
+      "prerequisites": [
+        "P36",
+        "P37",
+        "P38"
+      ],
+      "title": {
+        "ru": "Построение высоты",
+        "kk": "Биіктік жүргізу",
+        "en": "Construct altitude"
+      },
+      "when": {
+        "ru": "Для равнобедренного треугольника с известными сторонами.",
+        "kk": "Қабырғалары белгілі теңбүйірлі үшбұрыш үшін.",
+        "en": "For an isosceles triangle with known sides."
+      },
+      "caution": {
+        "ru": "Высота делит основание пополам именно в равнобедренном случае из вершины.",
+        "kk": "Төбеден түсірілген биіктік теңбүйірлі жағдайда табанды тең бөледі.",
+        "en": "The apex altitude bisects the base in the isosceles case."
+      },
+      "status": "draft"
     }
   ]
 }
