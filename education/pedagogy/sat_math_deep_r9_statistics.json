@@ -1,0 +1,1025 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R9-001",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из 300 учеников случайно выбрали 30 для опроса. Как называется группа из 30 учеников?",
+        "kk": "300 оқушыдан сауалнама үшін 30 оқушы кездейсоқ таңдалды. 30 оқушы тобы қалай аталады?",
+        "en": "From 300 students, 30 are randomly selected for a survey. What is the group of 30 called?"
+      },
+      "source_answer": "Sample",
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Выборка — часть совокупности, которую непосредственно исследуют.",
+        "kk": "Іріктеме — тікелей зерттелетін бас жиынтықтың бөлігі.",
+        "en": "A sample is the subset of the population that is directly studied."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим всю группу, о которой хотят узнать.",
+            "kk": "Зерттелетін толық топты анықтаймыз.",
+            "en": "Identify the full group of interest."
+          },
+          "why": {
+            "ru": "Все 300 учеников образуют генеральную совокупность.",
+            "kk": "Барлық 300 оқушы бас жиынтықты құрайды.",
+            "en": "All 300 students form the population."
+          },
+          "result": {
+            "ru": "N=300",
+            "kk": "N=300",
+            "en": "N=300"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём группу, которую фактически опрашивают.",
+            "kk": "Нақты сауалнамаға қатысатын топты табамыз.",
+            "en": "Identify the group actually surveyed."
+          },
+          "why": {
+            "ru": "Исследователь выбрал только 30 человек, то есть часть совокупности.",
+            "kk": "Зерттеуші тек 30 адамды, яғни бас жиынтықтың бөлігін таңдады.",
+            "en": "The researcher selected only 30 people, a subset of the population."
+          },
+          "result": {
+            "ru": "n=30",
+            "kk": "n=30",
+            "en": "n=30"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сопоставим описание с определением.",
+            "kk": "Сипаттаманы анықтамамен салыстырамыз.",
+            "en": "Match the description to the definition."
+          },
+          "why": {
+            "ru": "Исследуемая часть называется выборкой.",
+            "kk": "Зерттелетін бөлік іріктеме деп аталады.",
+            "en": "The studied subset is a sample."
+          },
+          "result": {
+            "ru": "30/300=0.1",
+            "kk": "30/300=0.1",
+            "en": "30/300=0.1"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: n=30; N=300",
+        "kk": "Тексеру: n=30; N=300",
+        "en": "Check: n=30; N=300"
+      },
+      "common_error": {
+        "ru": "Случайный отбор определяет способ формирования выборки, а не меняет её размер.",
+        "kk": "Кездейсоқ таңдау іріктеменің қалыптасу тәсілін анықтайды, көлемін өзгертпейді.",
+        "en": "Random selection describes how the sample is formed, not its size."
+      },
+      "correction": {
+        "ru": "Выборка — часть совокупности, которую непосредственно исследуют.",
+        "kk": "Іріктеме — тікелей зерттелетін бас жиынтықтың бөлігі.",
+        "en": "A sample is the subset of the population that is directly studied."
+      },
+      "hint": {
+        "ru": "Определим всю группу, о которой хотят узнать.",
+        "kk": "Зерттелетін толық топты анықтаймыз.",
+        "en": "Identify the full group of interest."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_options": [
+        "Sample",
+        "Population",
+        "Mean",
+        "Variable"
+      ],
+      "source_answer_index": 0,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант соответствует определению и результату анализа.",
+            "kk": "Бұл нұсқа анықтама мен талдау нәтижесіне сәйкес.",
+            "en": "This matches the definition and analysis."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Это все 300 учеников.",
+            "kk": "Бұл барлық 300 оқушы.",
+            "en": "This is all 300 students."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Среднее — числовая характеристика, а не группа.",
+            "kk": "Орташа — топ емес, сандық сипаттама.",
+            "en": "A mean is a numerical summary, not a group."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Переменная — измеряемый признак.",
+            "kk": "Айнымалы — өлшенетін белгі.",
+            "en": "A variable is a measured characteristic."
+          }
+        }
+      ],
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-002",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из двух случайно сформированных групп добровольцев одна получает новую методику обучения, другая — прежнюю. Что позволяет лучше оценить причинное влияние методики?",
+        "kk": "Еріктілердің кездейсоқ бөлінген екі тобының бірі жаңа оқыту әдісін, екіншісі бұрынғысын алады. Әдістің себептік әсерін бағалауға не көбірек көмектеседі?",
+        "en": "Volunteers are randomly assigned to a new teaching method or the existing method. Which feature best supports estimating a causal effect?"
+      },
+      "source_answer": "Random assignment to the two methods",
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Случайное распределение по условиям эксперимента уменьшает систематическое смешение факторов. Случайный отбор из населения решает другую задачу — репрезентативность.",
+        "kk": "Тәжірибе шарттарына кездейсоқ бөлу факторлардың жүйелі араласуын азайтады. Халықтан кездейсоқ іріктеу басқа міндетті — репрезентативтілікті шешеді.",
+        "en": "Random assignment reduces systematic confounding. Random sampling addresses a different issue: representativeness."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим, кто участвует в исследовании.",
+            "kk": "Зерттеуге кім қатысатынын анықтаймыз.",
+            "en": "Identify the study participants."
+          },
+          "why": {
+            "ru": "Добровольцы не обязательно представляют всех учеников.",
+            "kk": "Еріктілер барлық оқушыны міндетті түрде сипаттамайды.",
+            "en": "Volunteers need not represent every student."
+          },
+          "result": {
+            "ru": "n= n₁+n₂",
+            "kk": "n= n₁+n₂",
+            "en": "n= n₁+n₂"
+          }
+        },
+        {
+          "action": {
+            "ru": "Определим, как назначают методику.",
+            "kk": "Әдіс қалай тағайындалатынын анықтаймыз.",
+            "en": "Identify how treatment is assigned."
+          },
+          "why": {
+            "ru": "Случайное распределение не позволяет участникам самостоятельно выбирать методику по своему уровню знаний.",
+            "kk": "Кездейсоқ бөлу қатысушыларға білім деңгейіне қарай әдісті өздері таңдауға мүмкіндік бермейді.",
+            "en": "Random assignment prevents participants from selecting treatment based on their own ability."
+          },
+          "result": {
+            "ru": "A/B",
+            "kk": "A/B",
+            "en": "A/B"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим причинный вывод и обобщение.",
+            "kk": "Себептік қорытындыны жалпылаудан ажыратамыз.",
+            "en": "Separate causal inference from generalization."
+          },
+          "why": {
+            "ru": "При корректном эксперименте сравнение групп поддерживает причинный вывод; для обобщения нужна подходящая выборка.",
+            "kk": "Дұрыс тәжірибеде топтарды салыстыру себептік қорытындыны қолдайды; жалпылауға лайық іріктеме қажет.",
+            "en": "A well-run experiment supports causal inference; generalization needs an appropriate sample."
+          },
+          "result": {
+            "ru": "Δ = mean(A)−mean(B)",
+            "kk": "Δ = mean(A)−mean(B)",
+            "en": "Δ = mean(A)−mean(B)"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Случайное распределение по методикам поддерживает причинное сравнение, но добровольная выборка ограничивает обобщение.",
+        "kk": "Әдістерге кездейсоқ бөлу себептік салыстыруды қолдайды, бірақ ерікті іріктеме жалпылауды шектейді.",
+        "en": "Random assignment supports causal comparison, but volunteer sampling limits generalization."
+      },
+      "common_error": {
+        "ru": "Не путайте случайный отбор и случайное распределение.",
+        "kk": "Кездейсоқ іріктеу мен кездейсоқ бөлуді шатастырмаңыз.",
+        "en": "Do not confuse random sampling with random assignment."
+      },
+      "correction": {
+        "ru": "Случайное распределение по условиям эксперимента уменьшает систематическое смешение факторов. Случайный отбор из населения решает другую задачу — репрезентативность.",
+        "kk": "Тәжірибе шарттарына кездейсоқ бөлу факторлардың жүйелі араласуын азайтады. Халықтан кездейсоқ іріктеу басқа міндетті — репрезентативтілікті шешеді.",
+        "en": "Random assignment reduces systematic confounding. Random sampling addresses a different issue: representativeness."
+      },
+      "hint": {
+        "ru": "Определим, кто участвует в исследовании.",
+        "kk": "Зерттеуге кім қатысатынын анықтаймыз.",
+        "en": "Identify the study participants."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_options": [
+        "Every student in the population participated",
+        "Random assignment to the two methods",
+        "The volunteers chose to participate",
+        "Both methods have names"
+      ],
+      "source_answer_index": 1,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Условие этого не утверждает.",
+            "kk": "Шарт мұны айтпайды.",
+            "en": "The prompt does not establish this."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант соответствует определению и результату анализа.",
+            "kk": "Бұл нұсқа анықтама мен талдау нәтижесіне сәйкес.",
+            "en": "This matches the definition and analysis."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Добровольность сама по себе не устраняет смешение факторов.",
+            "kk": "Еріктілік факторлардың араласуын өзі жоймайды.",
+            "en": "Volunteering does not itself remove confounding."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Названия не влияют на дизайн эксперимента.",
+            "kk": "Атаулар тәжірибе дизайнына әсер етпейді.",
+            "en": "Names do not determine experimental validity."
+          }
+        }
+      ],
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-003",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Опрос оценивает поддержку в 40% с погрешностью 3 процентных пункта. Найдите верхнюю границу в процентах.",
+        "kk": "Сауалнама қолдауды 40% деп, қателік шегін 3 пайыздық тармақ деп бағалайды. Жоғарғы шекті пайызбен табыңыз.",
+        "en": "A survey estimates support at 40% with a margin of error of 3 percentage points. Find the upper endpoint as a percent."
+      },
+      "source_answer": "43",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Погрешность в процентных пунктах прибавляется к оценке напрямую.",
+        "kk": "Пайыздық тармақпен берілген қателік шегі бағаға тікелей қосылады.",
+        "en": "A margin in percentage points is added directly to the estimate."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем оценку и погрешность.",
+            "kk": "Баға мен қателік шегін жазамыз.",
+            "en": "Write the estimate and margin."
+          },
+          "why": {
+            "ru": "Обе величины выражены в совместимых единицах.",
+            "kk": "Екі шама үйлесімді бірлікте берілген.",
+            "en": "Both quantities use compatible units."
+          },
+          "result": {
+            "ru": "40±3",
+            "kk": "40±3",
+            "en": "40±3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 3 для верхней границы.",
+            "kk": "Жоғарғы шек үшін 3 қосамыз.",
+            "en": "Add 3 for the upper endpoint."
+          },
+          "why": {
+            "ru": "Верхняя граница должна быть больше точечной оценки.",
+            "kk": "Жоғарғы шек нүктелік бағадан үлкен болуы керек.",
+            "en": "The upper endpoint exceeds the point estimate."
+          },
+          "result": {
+            "ru": "40+3=43",
+            "kk": "40+3=43",
+            "en": "40+3=43"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим симметрию интервала.",
+            "kk": "Интервал симметриясын тексереміз.",
+            "en": "Check interval symmetry."
+          },
+          "why": {
+            "ru": "Нижняя граница на столько же меньше оценки.",
+            "kk": "Төменгі шек бағадан соншаға кіші.",
+            "en": "The lower endpoint is equally far below the estimate."
+          },
+          "result": {
+            "ru": "[37,43]; 43−40=40−37=3",
+            "kk": "[37,43]; 43−40=40−37=3",
+            "en": "[37,43]; 43−40=40−37=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 43−40=3",
+        "kk": "Тексеру: 43−40=3",
+        "en": "Check: 43−40=3"
+      },
+      "common_error": {
+        "ru": "Не вычисляйте 3% от 40: это процентные пункты.",
+        "kk": "40-тың 3%-ын есептемеңіз: мұнда пайыздық тармақтар берілген.",
+        "en": "Do not take 3% of 40; the margin is in percentage points."
+      },
+      "correction": {
+        "ru": "Погрешность в процентных пунктах прибавляется к оценке напрямую.",
+        "kk": "Пайыздық тармақпен берілген қателік шегі бағаға тікелей қосылады.",
+        "en": "A margin in percentage points is added directly to the estimate."
+      },
+      "hint": {
+        "ru": "Запишем оценку и погрешность.",
+        "kk": "Баға мен қателік шегін жазамыз.",
+        "en": "Write the estimate and margin."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-004",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Четыре наблюдения равны 2, 4, 7 и 11. Найдите медиану.",
+        "kk": "Төрт бақылау 2, 4, 7 және 11-ге тең. Медиананы табыңыз.",
+        "en": "Four observations are 2, 4, 7, and 11. Find the median."
+      },
+      "source_answer": "5.5",
+      "track": "sat_math",
+      "sat_skill_id": "one_variable_data",
+      "prerequisite_school_skills": [
+        "descriptive_statistics"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "При чётном числе наблюдений медиана — среднее двух центральных значений упорядоченного набора.",
+        "kk": "Бақылау саны жұп болса, медиана — реттелген жиынның екі ортаңғы мәнінің арифметикалық ортасы.",
+        "en": "For an even-sized ordered data set, the median is the mean of its two central values."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Проверим порядок значений.",
+            "kk": "Мәндердің ретін тексереміз.",
+            "en": "Check the ordering."
+          },
+          "why": {
+            "ru": "Медиана определяется расположением в отсортированном наборе.",
+            "kk": "Медиана сұрыпталған жиындағы орынға тәуелді.",
+            "en": "The median depends on sorted positions."
+          },
+          "result": {
+            "ru": "2<4<7<11",
+            "kk": "2<4<7<11",
+            "en": "2<4<7<11"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем второе и третье значения.",
+            "kk": "Екінші және үшінші мәндерді таңдаймыз.",
+            "en": "Select the second and third values."
+          },
+          "why": {
+            "ru": "В четырёхэлементном наборе нет единственного центрального элемента.",
+            "kk": "Төрт элементті жиында жалғыз ортаңғы элемент жоқ.",
+            "en": "A four-value set has no single central observation."
+          },
+          "result": {
+            "ru": "4; 7",
+            "kk": "4; 7",
+            "en": "4; 7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём среднее двух центральных чисел.",
+            "kk": "Екі ортаңғы санның ортасын табамыз.",
+            "en": "Average the two central values."
+          },
+          "why": {
+            "ru": "Так получаем точку посередине между ними.",
+            "kk": "Осылай олардың дәл ортасындағы мәнді аламыз.",
+            "en": "This gives the midpoint between them."
+          },
+          "result": {
+            "ru": "(4+7)/2=5.5",
+            "kk": "(4+7)/2=5.5",
+            "en": "(4+7)/2=5.5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (4+7)/2=5.5",
+        "kk": "Тексеру: (4+7)/2=5.5",
+        "en": "Check: (4+7)/2=5.5"
+      },
+      "common_error": {
+        "ru": "Не усредняйте все четыре числа: это среднее, а не медиана.",
+        "kk": "Төрт санның бәрін орташаламаңыз: ол медиана емес, арифметикалық орта.",
+        "en": "Do not average all four values; that computes the mean, not median."
+      },
+      "correction": {
+        "ru": "При чётном числе наблюдений медиана — среднее двух центральных значений упорядоченного набора.",
+        "kk": "Бақылау саны жұп болса, медиана — реттелген жиынның екі ортаңғы мәнінің арифметикалық ортасы.",
+        "en": "For an even-sized ordered data set, the median is the mean of its two central values."
+      },
+      "hint": {
+        "ru": "Проверим порядок значений.",
+        "kk": "Мәндердің ретін тексереміз.",
+        "en": "Check the ordering."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-005",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Список A содержит 4 числа со средним 12, список B — 6 чисел со средним 17. После объединения удаляют одно наблюдение 21. Найдите среднее оставшихся чисел в виде точной дроби.",
+        "kk": "A тізімінде ортасы 12 болатын 4 сан, B тізімінде ортасы 17 болатын 6 сан бар. Біріктіргеннен кейін 21 мәнді бір бақылау алынады. Қалған сандардың ортасын дәл бөлшекпен табыңыз.",
+        "en": "List A has 4 values with mean 12; list B has 6 values with mean 17. After merging the lists, one observation of 21 is removed. Find the mean of the remaining values as an exact fraction."
+      },
+      "source_answer": "43/3",
+      "track": "sat_math",
+      "sat_skill_id": "one_variable_data",
+      "prerequisite_school_skills": [
+        "descriptive_statistics",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Среднее рассчитывается из общей суммы и общего числа наблюдений. Средние групп нельзя просто усреднять, если размеры различны.",
+        "kk": "Орташа жалпы қосынды мен бақылаулар санынан есептеледі. Топ көлемдері әртүрлі болса, олардың орташаларын жай орташалауға болмайды.",
+        "en": "A mean uses total sum and count. Do not simply average group means when group sizes differ."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Восстановим суммы обеих групп.",
+            "kk": "Екі топтың қосындыларын қалпына келтіреміз.",
+            "en": "Recover both group totals."
+          },
+          "why": {
+            "ru": "Среднее умножаем на число наблюдений, отменяя исходное деление.",
+            "kk": "Бастапқы бөлуді кері қайтару үшін орташаны бақылау санына көбейтеміз.",
+            "en": "Multiply mean by count to reverse division."
+          },
+          "result": {
+            "ru": "4×12=48; 6×17=102",
+            "kk": "4×12=48; 6×17=102",
+            "en": "4×12=48; 6×17=102"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим суммы и размеры групп.",
+            "kk": "Топтардың қосындылары мен көлемдерін қосамыз.",
+            "en": "Combine totals and counts."
+          },
+          "why": {
+            "ru": "Объединённый список содержит все наблюдения, включая одинаковые значения.",
+            "kk": "Біріккен тізім бірдей мәндерді қоса барлық бақылауды қамтиды.",
+            "en": "The combined list retains all observations, including repeated values."
+          },
+          "result": {
+            "ru": "48+102=150; 4+6=10",
+            "kk": "48+102=150; 4+6=10",
+            "en": "48+102=150; 4+6=10"
+          }
+        },
+        {
+          "action": {
+            "ru": "Удалим одно наблюдение 21.",
+            "kk": "21 мәнді бір бақылауды алып тастаймыз.",
+            "en": "Remove one observation of 21."
+          },
+          "why": {
+            "ru": "Уменьшаются и сумма, и число наблюдений.",
+            "kk": "Қосынды да, бақылау саны да азаяды.",
+            "en": "Both total and count decrease."
+          },
+          "result": {
+            "ru": "150−21=129; 10−1=9",
+            "kk": "150−21=129; 10−1=9",
+            "en": "150−21=129; 10−1=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим обновлённую сумму на новый размер.",
+            "kk": "Жаңартылған қосындыны жаңа көлемге бөлеміз.",
+            "en": "Divide the updated total by the new count."
+          },
+          "why": {
+            "ru": "Старый знаменатель 10 больше не применим.",
+            "kk": "Ескі 10 бөлімі енді қолданылмайды.",
+            "en": "The old denominator 10 no longer applies."
+          },
+          "result": {
+            "ru": "129/9=43/3",
+            "kk": "129/9=43/3",
+            "en": "129/9=43/3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (43/3)×9=129; 129+21=150",
+        "kk": "Тексеру: (43/3)×9=129; 129+21=150",
+        "en": "Check: (43/3)×9=129; 129+21=150"
+      },
+      "common_error": {
+        "ru": "Не делите оставшуюся сумму на 10 и не усредняйте 12 и 17 без весов.",
+        "kk": "Қалған қосындыны 10-ға бөлмеңіз, 12 мен 17-ні салмақсыз орташаламаңыз.",
+        "en": "Do not divide the remaining total by 10 or average 12 and 17 without weights."
+      },
+      "correction": {
+        "ru": "Среднее рассчитывается из общей суммы и общего числа наблюдений. Средние групп нельзя просто усреднять, если размеры различны.",
+        "kk": "Орташа жалпы қосынды мен бақылаулар санынан есептеледі. Топ көлемдері әртүрлі болса, олардың орташаларын жай орташалауға болмайды.",
+        "en": "A mean uses total sum and count. Do not simply average group means when group sizes differ."
+      },
+      "hint": {
+        "ru": "Восстановим суммы обеих групп.",
+        "kk": "Екі топтың қосындыларын қалпына келтіреміз.",
+        "en": "Recover both group totals."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-006",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Модель стоимости y=8x+15, где x — количество изделий, y — цена в долларах. Что означает 8?",
+        "kk": "Құн моделі y=8x+15, x — бұйым саны, y — доллардағы баға. 8 нені білдіреді?",
+        "en": "A cost model is y=8x+15, where x is the number of items and y is dollars. What does 8 represent?"
+      },
+      "source_answer": "The cost increases by $8 per additional item.",
+      "track": "sat_math",
+      "sat_skill_id": "two_variable_data",
+      "prerequisite_school_skills": [
+        "linear_functions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "В линейной модели y=mx+b коэффициент m показывает изменение y на одну единицу x.",
+        "kk": "y=mx+b сызықтық моделінде m коэффициенті x бірлікке өзгергендегі y өзгерісін көрсетеді.",
+        "en": "In y=mx+b, m is the change in y for one additional unit of x."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим стоимость при нуле изделий.",
+            "kk": "Нөл бұйым кезіндегі құнды есептейміз.",
+            "en": "Evaluate cost at zero items."
+          },
+          "why": {
+            "ru": "Это выделяет фиксированную часть модели.",
+            "kk": "Бұл модельдің тұрақты бөлігін көрсетеді.",
+            "en": "This identifies the fixed component."
+          },
+          "result": {
+            "ru": "y(0)=15",
+            "kk": "y(0)=15",
+            "en": "y(0)=15"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим стоимость одного изделия с фиксированной платой.",
+            "kk": "Тұрақты төлеммен бір бұйымның құнын есептейміз.",
+            "en": "Evaluate one item including the fixed charge."
+          },
+          "why": {
+            "ru": "Изменяем x ровно на единицу.",
+            "kk": "x-ті дәл бір бірлікке өзгертеміз.",
+            "en": "Change x by exactly one unit."
+          },
+          "result": {
+            "ru": "y(1)=23",
+            "kk": "y(1)=23",
+            "en": "y(1)=23"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем первоначальное значение.",
+            "kk": "Бастапқы мәнді азайтамыз.",
+            "en": "Subtract the initial value."
+          },
+          "why": {
+            "ru": "Разность показывает добавочную цену за одну единицу.",
+            "kk": "Айырма бір бірлікке қосымша құнды көрсетеді.",
+            "en": "The difference gives the incremental price per item."
+          },
+          "result": {
+            "ru": "23−15=8",
+            "kk": "23−15=8",
+            "en": "23−15=8"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: y(2)−y(1)=31−23=8",
+        "kk": "Тексеру: y(2)−y(1)=31−23=8",
+        "en": "Check: y(2)−y(1)=31−23=8"
+      },
+      "common_error": {
+        "ru": "Не путайте 8 с фиксированной платой 15.",
+        "kk": "8-ді 15 тұрақты төлемімен шатастырмаңыз.",
+        "en": "Do not confuse 8 with the fixed fee of 15."
+      },
+      "correction": {
+        "ru": "В линейной модели y=mx+b коэффициент m показывает изменение y на одну единицу x.",
+        "kk": "y=mx+b сызықтық моделінде m коэффициенті x бірлікке өзгергендегі y өзгерісін көрсетеді.",
+        "en": "In y=mx+b, m is the change in y for one additional unit of x."
+      },
+      "hint": {
+        "ru": "Вычислим стоимость при нуле изделий.",
+        "kk": "Нөл бұйым кезіндегі құнды есептейміз.",
+        "en": "Evaluate cost at zero items."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_options": [
+        "The price decreases by $8 per item.",
+        "The cost increases by $8 per additional item.",
+        "The fixed fee is $8.",
+        "Eight items cost $15."
+      ],
+      "source_answer_index": 1,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Коэффициент положительный, поэтому цена растёт.",
+            "kk": "Коэффициент оң, сондықтан құн өседі.",
+            "en": "The positive slope indicates an increase."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Этот вариант соответствует определению и результату анализа.",
+            "kk": "Бұл нұсқа анықтама мен талдау нәтижесіне сәйкес.",
+            "en": "This matches the definition and analysis."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Фиксированная плата равна 15.",
+            "kk": "Тұрақты төлем 15-ке тең.",
+            "en": "The fixed fee is 15."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "При восьми изделиях цена 79.",
+            "kk": "Сегіз бұйымның құны 79.",
+            "en": "Eight items cost 79."
+          }
+        }
+      ],
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-007",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В коробке 3 красных и 7 синих жетонов. Найдите вероятность того, что случайный жетон не красный.",
+        "kk": "Қорапта 3 қызыл және 7 көк жетон бар. Кездейсоқ жетонның қызыл емес болу ықтималдығын табыңыз.",
+        "en": "A box contains 3 red and 7 blue tokens. Find the probability a randomly drawn token is not red."
+      },
+      "source_answer": "7/10",
+      "track": "sat_math",
+      "sat_skill_id": "probability",
+      "prerequisite_school_skills": [
+        "probability",
+        "fractions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Вероятность противоположного события равна единице минус вероятность исходного события.",
+        "kk": "Қарама-қарсы оқиғаның ықтималдығы бірден бастапқы оқиға ықтималдығын азайтқанға тең.",
+        "en": "The probability of a complement equals one minus the probability of the original event."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём общее количество жетонов.",
+            "kk": "Жетондардың жалпы санын табамыз.",
+            "en": "Count all tokens."
+          },
+          "why": {
+            "ru": "Каждый жетон считается одним равновозможным исходом.",
+            "kk": "Әр жетон тең мүмкіндікті бір нәтиже болып саналады.",
+            "en": "Each token is an equally likely outcome."
+          },
+          "result": {
+            "ru": "3+7=10",
+            "kk": "3+7=10",
+            "en": "3+7=10"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём вероятность красного жетона.",
+            "kk": "Қызыл жетон ықтималдығын табамыз.",
+            "en": "Find the probability of red."
+          },
+          "why": {
+            "ru": "Три благоприятных исхода из десяти.",
+            "kk": "Оннан үш қолайлы нәтиже.",
+            "en": "Three favourable outcomes out of ten."
+          },
+          "result": {
+            "ru": "P(R)=3/10",
+            "kk": "P(R)=3/10",
+            "en": "P(R)=3/10"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем эту вероятность из единицы.",
+            "kk": "Бұл ықтималдықты бірден азайтамыз.",
+            "en": "Subtract from one."
+          },
+          "why": {
+            "ru": "Красный и не красный образуют все возможные исходы без пересечения.",
+            "kk": "Қызыл және қызыл емес оқиғалар қиылыспай барлық нәтижені қамтиды.",
+            "en": "Red and not red partition all outcomes."
+          },
+          "result": {
+            "ru": "1−3/10=7/10",
+            "kk": "1−3/10=7/10",
+            "en": "1−3/10=7/10"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 7/10+3/10=1",
+        "kk": "Тексеру: 7/10+3/10=1",
+        "en": "Check: 7/10+3/10=1"
+      },
+      "common_error": {
+        "ru": "Не берите 3/10: это вероятность красного, а не противоположного события.",
+        "kk": "3/10 алмаңыз: бұл қарама-қарсы емес, қызыл оқиғаның ықтималдығы.",
+        "en": "Do not use 3/10; it is the probability of red, not its complement."
+      },
+      "correction": {
+        "ru": "Вероятность противоположного события равна единице минус вероятность исходного события.",
+        "kk": "Қарама-қарсы оқиғаның ықтималдығы бірден бастапқы оқиға ықтималдығын азайтқанға тең.",
+        "en": "The probability of a complement equals one minus the probability of the original event."
+      },
+      "hint": {
+        "ru": "Найдём общее количество жетонов.",
+        "kk": "Жетондардың жалпы санын табамыз.",
+        "en": "Count all tokens."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    },
+    {
+      "question_id": "BP-SAT-M-R9-008",
+      "source_path": "education/bank/sat_math_r9_statistics.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Модель A предсказывает y=2x+3, модель B — y=3x−1. При x=6 наблюдаемое y=16. Найдите абсолютный остаток B минус абсолютный остаток A.",
+        "kk": "A моделі y=2x+3, B моделі y=3x−1 деп болжайды. x=6 кезінде бақыланған y=16. B абсолют қалдығынан A абсолют қалдығын азайтыңыз.",
+        "en": "Model A predicts y=2x+3, model B predicts y=3x−1. At x=6, observed y=16. Find the absolute residual of B minus the absolute residual of A."
+      },
+      "source_answer": "0",
+      "track": "sat_math",
+      "sat_skill_id": "two_variable_data",
+      "prerequisite_school_skills": [
+        "linear_functions",
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем изучите причины каждого шага.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамның себебін оқыңыз.",
+        "en": "Solve independently, then study the reason for each step."
+      },
+      "concept": {
+        "ru": "Остаток — наблюдение минус прогноз, а абсолютный остаток измеряет величину ошибки без её знака.",
+        "kk": "Қалдық — бақылау минус болжам; абсолют қалдық қате шамасын таңбасыз өлшейді.",
+        "en": "A residual is observed minus predicted; its absolute value measures error magnitude without direction."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Рассчитаем оба прогноза.",
+            "kk": "Екі болжамды есептейміз.",
+            "en": "Compute both predictions."
+          },
+          "why": {
+            "ru": "Обе модели оцениваем на одном и том же входе, чтобы сравнение было сопоставимым.",
+            "kk": "Салыстыру үшін екі модельді бірдей кіріс мәнінде бағалаймыз.",
+            "en": "Evaluate both models at the same input for a fair comparison."
+          },
+          "result": {
+            "ru": "A(6)=15; B(6)=17",
+            "kk": "A(6)=15; B(6)=17",
+            "en": "A(6)=15; B(6)=17"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём остатки со знаками.",
+            "kk": "Таңбалы қалдықтарды табамыз.",
+            "en": "Find signed residuals."
+          },
+          "why": {
+            "ru": "Вычитаем прогноз из наблюдения, а не наоборот.",
+            "kk": "Бақылаудан болжамды азайтамыз, керісінше емес.",
+            "en": "Subtract predicted from observed, not the reverse."
+          },
+          "result": {
+            "ru": "e_A=16−15=1; e_B=16−17=−1",
+            "kk": "e_A=16−15=1; e_B=16−17=−1",
+            "en": "e_A=16−15=1; e_B=16−17=−1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним модули остатков.",
+            "kk": "Қалдықтардың модульдерін салыстырамыз.",
+            "en": "Compare absolute residuals."
+          },
+          "why": {
+            "ru": "Модуль устраняет знак, поэтому одинаковые отклонения в противоположных направлениях равны по величине.",
+            "kk": "Модуль таңбаны жояды, сондықтан қарама-қарсы бағыттағы бірдей ауытқулардың шамасы тең.",
+            "en": "Absolute value removes sign, so equal opposite deviations have equal magnitude."
+          },
+          "result": {
+            "ru": "|e_A|=1; |e_B|=1",
+            "kk": "|e_A|=1; |e_B|=1",
+            "en": "|e_A|=1; |e_B|=1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем первый модуль из второго.",
+            "kk": "Екінші модульден біріншісін азайтамыз.",
+            "en": "Subtract the first magnitude from the second."
+          },
+          "why": {
+            "ru": "Ошибки одинаковы по величине, поэтому преимущества по этому наблюдению нет.",
+            "kk": "Қателердің шамасы тең, сондықтан осы бақылауда артықшылық жоқ.",
+            "en": "The errors have equal magnitude, so neither has an advantage on this observation."
+          },
+          "result": {
+            "ru": "1−1=0",
+            "kk": "1−1=0",
+            "en": "1−1=0"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: |16−17|−|16−15|=0",
+        "kk": "Тексеру: |16−17|−|16−15|=0",
+        "en": "Check: |16−17|−|16−15|=0"
+      },
+      "common_error": {
+        "ru": "Не сравнивайте 1 и −1 как величины ошибок: нужен модуль.",
+        "kk": "1 мен −1-ді қате шамалары ретінде салыстырмаңыз: модуль керек.",
+        "en": "Do not compare signed 1 and −1 as error magnitudes; use absolute values."
+      },
+      "correction": {
+        "ru": "Остаток — наблюдение минус прогноз, а абсолютный остаток измеряет величину ошибки без её знака.",
+        "kk": "Қалдық — бақылау минус болжам; абсолют қалдық қате шамасын таңбасыз өлшейді.",
+        "en": "A residual is observed minus predicted; its absolute value measures error magnitude without direction."
+      },
+      "hint": {
+        "ru": "Рассчитаем оба прогноза.",
+        "kk": "Екі болжамды есептейміз.",
+        "en": "Compute both predictions."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему этот метод подходит к условию.",
+        "kk": "Бұл әдіс шартқа неге сәйкес екенін түсіндіріңіз.",
+        "en": "Explain why this method fits the conditions."
+      },
+      "status": "draft",
+      "source_ref": "927bd8501a8e4ca0cc2a56b489d233f515c454e9"
+    }
+  ]
+}
