@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R2-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-command_evidence-R2-1",
+      "prompt": {
+        "en": "A researcher hypothesizes that access to written instructions, rather than familiarity with a task, explains why some volunteers assemble a model more quickly. Volunteers with and without prior experience are randomly assigned within each experience group to receive instructions or no instructions. Which finding would most directly support the hypothesis?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "options": [
+        "Experienced volunteers without instructions assemble the model faster than inexperienced volunteers without instructions.",
+        "Volunteers who receive instructions assemble the model faster than those without instructions within both experience groups, while assembly times are similar across experience groups receiving the same instruction condition.",
+        "Experienced volunteers report greater confidence before assembly.",
+        "All volunteers complete the model eventually."
+      ],
+      "answer_index": 1,
+      "answer": "Volunteers who receive instructions assemble the model faster than those without instructions within both experience groups, while assembly times are similar across experience groups receiving the same instruction condition.",
+      "explanation": {
+        "ru": "Для проверки гипотезы сравниваем результаты при изменении предполагаемой причины, удерживая другой фактор постоянным. Выделите две конкурирующие причины: доступ к инструкции и предыдущий опыт. Исследование позволяет сравнивать участников с одинаковым опытом. Предскажите картину данных, если гипотеза верна: инструкция ускоряет работу и у опытных, и у новичков; при одинаковой инструкции опыт сам по себе мало различает время. Проверьте, есть ли в варианте оба сравнения. Не заменяйте измеренное время субъективной уверенностью. Выберите B: он прямо поддерживает различие между влиянием инструкции и опыта. Это свидетельство в рамках опыта, а не доказательство универсальной причинности. Указаны оба нужных сравнения, соответствующие предсказанию гипотезы.",
+        "kk": "Гипотезаны тексеру үшін басқа факторды тұрақты ұстап, болжанған себеп өзгергендегі нәтижелерді салыстырамыз. Екі бәсекелес себепті белгілеңіз: нұсқаулыққа қолжетімділік және алдыңғы тәжірибе. Зерттеу тәжірибесі бірдей қатысушыларды салыстыруға мүмкіндік береді. Гипотеза дұрыс болса, деректерді болжаңыз: нұсқаулық тәжірибелілерді де, жаңаларды да жылдамдатады; бірдей нұсқаулық кезінде тәжірибенің өзі уақытты аз өзгертеді. Нұсқада екі салыстыру да барын тексеріңіз. Өлшенген уақытты субъективті сенімділікпен алмастырмаңыз. B нұсқасын таңдаңыз: ол нұсқаулық пен тәжірибе әсерінің айырмасын тікелей қолдайды. Бұл тәжірибе шегіндегі дәлел, әмбебап себептіліктің дәлелі емес. Гипотеза болжамына сай екі қажетті салыстыру да көрсетілген.",
+        "en": "To test a hypothesis, compare outcomes when the proposed cause changes while another factor is held constant. Identify two competing explanations: access to instructions and prior experience. The design permits comparisons within experience groups. Predict the pattern if the hypothesis holds: instructions speed assembly in both experience groups; experience makes little difference under the same instruction condition. Check for both comparisons. Do not substitute subjective confidence for measured assembly time. Choose B: it directly supports the distinction between instruction access and experience. It is evidence within the experiment, not proof of universal causality. It provides both comparisons predicted by the hypothesis."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R2-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-cross_text-R2-2",
+      "prompt": {
+        "en": "Text 1: A historian argues that printed maps standardized the way merchants described distant ports, making trade negotiations easier. Text 2: A historian notes that merchants continued to annotate printed maps with locally acquired information about changing coastlines and harbor conditions. How would the author of Text 2 most likely qualify the claim in Text 1?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "options": [
+        "Printed maps never played a role in trade negotiations.",
+        "Merchants preferred illustrations to geographic information.",
+        "Although printed maps may have provided shared reference points, merchants still relied on updated local knowledge.",
+        "The coastline of every port remained unchanged after maps were printed."
+      ],
+      "answer_index": 2,
+      "answer": "Although printed maps may have provided shared reference points, merchants still relied on updated local knowledge.",
+      "explanation": {
+        "ru": "Оговорка ограничивает исходный тезис, не обязательно отвергая его. Нужно отделить общее основание от нового уточнения. Сформулируйте тезис первого текста: печатные карты создали общую основу для описания портов. Выделите факт второго текста: карты дополнялись местной информацией, поскольку условия могли меняться. Установите отношение: дополнительная информация не опровергает стандартизацию, но показывает её пределы. Выберите вариант, содержащий обе идеи без абсолютных обобщений. Although допускает общую основу, а still подчёркивает необходимость актуальных местных сведений.",
+        "kk": "Ескерту бастапқы тезисті міндетті түрде терістемей шектейді. Ортақ негізді жаңа нақтылаудан ажырату керек. Бірінші мәтіннің тезисін тұжырымдаңыз: баспа карталар порттарды сипаттаудың ортақ негізін жасады. Екінші мәтіннің дерегін белгілеңіз: жағдайлар өзгеруі мүмкін болғандықтан карталар жергілікті ақпаратпен толықтырылған. Қатынасты анықтаңыз: қосымша ақпарат стандарттауды жоққа шығармайды, бірақ оның шегін көрсетеді. Екі ойды абсолют жалпылаусыз қамтитын нұсқаны таңдаңыз. Although ортақ негізді мойындайды, still өзекті жергілікті мәліметтің қажеттігін көрсетеді.",
+        "en": "A qualification narrows a claim without necessarily rejecting it. Separate the shared premise from the added limitation. State Text 1's claim: printed maps provided a shared basis for describing ports. Extract Text 2's fact: merchants annotated maps with local information because conditions could change. Determine the relation: extra information does not refute standardization but reveals its limits. Select the choice containing both ideas without absolute generalizations. Although accepts a shared reference, while still signals reliance on current local information."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R2-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "form_structure_sense",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-form_structure_sense-R2-3",
+      "prompt": {
+        "en": "After comparing soil samples from six sites, ___ that the areas closest to the river contained more organic matter. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "options": [
+        "the conclusion of the researchers was",
+        "the researchers concluded",
+        "more organic matter was found by the researchers",
+        "the areas closest to the river suggested"
+      ],
+      "answer_index": 1,
+      "answer": "the researchers concluded",
+      "explanation": {
+        "ru": "Вводный причастный оборот должен логически относиться к подлежащему следующей основной части. Здесь сравнивали образцы исследователи. Найдите действие во вводном обороте: comparing soil samples. Задайте вопрос: кто сравнивал образцы? Подлежащее после запятой должно называть действующего человека или группу, а не вывод, вещество или участок. Подставьте B. Получится After comparing..., the researchers concluded that...: оборот связан с researchers, а concluded вводит придаточное с that. Прочитайте целое предложение и проверьте грамматику и смысл, а не только отдельное слово. Researchers — правильный исполнитель действия, concluded that — грамматически связное сказуемое с дополнением.",
+        "kk": "Бастапқы есімшелік оралым келесі негізгі бөліктің бастауышына логикалық қатысты болуы керек. Мұнда үлгілерді зерттеушілер салыстырды. Кіріспе оралымдағы әрекетті табыңыз: comparing soil samples. Сұрақ қойыңыз: үлгілерді кім салыстырды? Үтірден кейінгі бастауыш қорытындыны, затты не аумақты емес, әрекет иесін атауы керек. B-ны қойыңыз. After comparing..., the researchers concluded that... шығады: оралым researchers-пен байланысады, concluded that бағыныңқы бөлігін енгізеді. Толық сөйлемді оқып, жеке сөзді ғана емес, грамматика мен мағынаны тексеріңіз. Researchers дұрыс әрекет иесі, concluded that толықтауышпен грамматикалық байланысқан баяндауыш.",
+        "en": "An introductory participial phrase must logically modify the subject of the following main clause. Here the researchers compared the samples. Identify the introductory action: comparing soil samples. Ask who did the comparing. The subject after the comma must name the actor, not the conclusion, substance, or location. Insert B: After comparing..., the researchers concluded that... links the modifier to researchers and introduces a that-clause. Read the full sentence to check both grammar and meaning, not just an isolated word. Researchers is the proper actor; concluded that introduces a grammatical complement."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R2-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-boundaries-R2-4",
+      "prompt": {
+        "en": "The observatory records light from several stars___ because the instrument is highly sensitive, even small variations in brightness can be detected. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "options": [
+        ",",
+        ";",
+        "",
+        "; and,"
+      ],
+      "answer_index": 1,
+      "answer": ";",
+      "explanation": {
+        "ru": "Точка с запятой разделяет самостоятельные предложения. Придаточная часть с because может находиться в начале второго самостоятельного предложения, если за ней есть главная часть. Разделите текст на смысловые блоки: The observatory records light from several stars — законченная мысль. Because the instrument is highly sensitive — зависимая причина. После because-части найдите главную часть: even small variations in brightness can be detected. Вместе они образуют второе полноценное предложение. Следовательно, нужна граница между первым завершённым предложением и вторым, которое начинается с вводной придаточной части. Подставьте точку с запятой и сохраните внутреннюю запятую после sensitive. Проверьте обе самостоятельные части. Точка с запятой создаёт корректную границу; вторая часть содержит причину и главную мысль.",
+        "kk": "Нүктелі үтір дербес сөйлемдерді бөледі. Because бағыныңқы бөлігі екінші дербес сөйлемнің басында тұра алады, егер одан кейін негізгі бөлік болса. Мәтінді мағыналық блоктарға бөліңіз: The observatory records light from several stars аяқталған ой. Because the instrument is highly sensitive тәуелді себеп. Because бөлігінен кейін негізгі бөлікті табыңыз: even small variations in brightness can be detected. Екеуі екінші толық сөйлем құрайды. Демек бірінші аяқталған сөйлем мен кіріспе бағыныңқы бөліктен басталатын екінші сөйлем арасында шекара керек. Нүктелі үтірді қойып, sensitive кейінгі ішкі үтірді сақтаңыз. Екі дербес бөлікті тексеріңіз. Нүктелі үтір дұрыс шекара жасайды; екінші бөлікте себеп пен негізгі ой бар.",
+        "en": "A semicolon separates independent clauses. A because-clause may introduce the second independent clause if followed by its main clause. Divide into units: The observatory records light from several stars is complete. Because the instrument is highly sensitive is dependent. Locate the main clause after because: even small variations in brightness can be detected. Together they form a complete second sentence. Therefore a boundary is needed between the first complete sentence and the second beginning with a dependent introductory clause. Insert the semicolon and retain the internal comma after sensitive. Verify both independent clauses. A semicolon provides a valid boundary; the second sentence contains a cause and a main clause."
+      },
+      "status": "draft"
+    }
+  ]
+}
