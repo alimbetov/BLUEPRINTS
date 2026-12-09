@@ -6,11 +6,11 @@ Independent web-oriented education project. No Unreal Engine dependency.
 
 | Track | Scope | Seed | Target (planning only) |
 |---|---|---:|---:|
-| school_math | Kazakhstan grades 1–11 | 72 | 6275 (provisional matrix) |
+| school_math | Kazakhstan grades 1–11 | 178 | 6275 (provisional matrix) |
 | sat_math | Four College Board math domains | 8 | 1100 |
 | sat_rw | Four College Board reading/writing domains | 8 | 1100 |
 | general_english | CEFR A1–C2 | 12 | 2700 |
-| Total | | 100 | 11175 (provisional) |
+| Total | | 206 | 11175 (provisional) |
 
 School math grade placement and CEFR tags are provisional pending independent curriculum and language review. Grade is separate from difficulty and CEFR; English and SAT tasks are not assigned a fixed grade. First expansion prioritizes grades 6 and 9 and prerequisite gaps.
 
@@ -54,3 +54,11 @@ Prior work: https://github.com/alimbetov/SAT/tree/feat/kz-school-bilingual-pilot
 ## Mathematics taxonomy and levels
 
 [Registry](taxonomy/math_registry.json): 17 domains, 61 topics, 251 proposed grade-topic pairs and 1,255 level cells. Grade eligibility is editorial, not a verified Kazakhstan curriculum mapping. [Level ladders](bank/math_level_ladders.json): ten draft tasks, all five levels for grade 6 proportions and grade 9 sequences. Structural audit: 100 unique IDs total, 72 school math tasks, 34/1,255 occupied cells, no unmapped school math items (legacy `geometry` alias maps to `pythagoras` for the current drills only). Independent review and semantic deduplication pending. Target 3 practice + 2 transfer items per cell = 6,275 public school math items if the entire provisional matrix is retained; private reserve additional. Priority pilot remains 560 tasks. See BANK_FIRST for original decision and prior inventory snapshot.
+
+## R2.1–R2.2 expansion (current inventory)
+
+- [Arithmetic practice](bank/math_r21_arithmetic.json): 50 parameter variants, ten families.
+- [Arithmetic reasoning](bank/math_r21_reasoning.json): 26 authored tasks.
+- [Additional level ladders](bank/math_r22_ladders.json): 30 tasks in six grade-topic ladders.
+
+Current 206 canonical draft IDs, including 178 school math, 8 SAT Math, 8 SAT R&W and 12 English. Prior inventory above is a historical snapshot. Math levels L1/L2/L3/L4/L5: 50/79/19/15/15. Occupied matrix cells: 91/1255; fourteen grade-topic pairs contain every level (not five tasks per cell). One pre-existing identical Pythagoras prompt across grades was revised, with revision=2. No independent semantic/linguistic verification or psychometric calibration; parameter variants are not independent assessment evidence. Simulator deferred. Staged 50 imports excluded.
