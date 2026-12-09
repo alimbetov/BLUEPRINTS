@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "notes": "Staged non-numeric educational prototypes; excluded from canonical counts until format and rubric admission. No automatic proof grading.",
+  "items": [
+    {
+      "id": "GEO-PROOF-001",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "proof",
+      "method_id": "congruence_proof",
+      "prompt": {
+        "ru": "В треугольнике ABC стороны AB и AC равны. D — середина BC. Докажите, что AD перпендикулярна BC.",
+        "kk": "ABC үшбұрышында AB және AC тең. D — BC ортасы. AD-ның BC-ға перпендикуляр екенін дәлелдеңіз.",
+        "en": "In triangle ABC, AB=AC. D is the midpoint of BC. Prove AD is perpendicular to BC."
+      },
+      "given": {
+        "ru": "AB=AC; BD=DC; B,D,C лежат на одной прямой.",
+        "kk": "AB=AC; BD=DC; B,D,C бір түзуде.",
+        "en": "AB=AC; BD=DC; B,D,C are collinear."
+      },
+      "goal": {
+        "ru": "Доказать, что оба угла при D равны 90°.",
+        "kk": "D нүктесіндегі екі бұрыш 90° екенін дәлелдеу.",
+        "en": "Prove both adjacent angles at D are 90°."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Рассмотрим треугольники ABD и ACD.",
+            "kk": "ABD және ACD үшбұрыштарын қарастырамыз.",
+            "en": "Consider triangles ABD and ACD."
+          },
+          "why": {
+            "ru": "Они имеют общую сторону AD.",
+            "kk": "Олардың AD ортақ қабырғасы бар.",
+            "en": "They share side AD."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним три пары сторон: AB=AC, BD=DC, AD=AD.",
+            "kk": "Үш қабырға жұбын салыстырамыз: AB=AC, BD=DC, AD=AD.",
+            "en": "Compare three pairs: AB=AC, BD=DC, AD=AD."
+          },
+          "why": {
+            "ru": "Первые две пары равны по условию, третья — одна и та же сторона.",
+            "kk": "Алғашқы екі жұп шарт бойынша тең, үшіншісі ортақ қабырға.",
+            "en": "The first two equalities are given; the third is the shared side."
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим признак равенства по трём сторонам (SSS).",
+            "kk": "Үш қабырға бойынша теңдік белгісін (SSS) қолданамыз.",
+            "en": "Use side-side-side congruence (SSS)."
+          },
+          "why": {
+            "ru": "Три соответствующие стороны равны, значит ∠ADB=∠ADC.",
+            "kk": "Үш сәйкес қабырға тең, демек ∠ADB=∠ADC.",
+            "en": "All three corresponding sides agree, so ∠ADB=∠ADC."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим углы при D: ∠ADB+∠ADC=180°.",
+            "kk": "D-дегі бұрыштарды қосамыз: ∠ADB+∠ADC=180°.",
+            "en": "Add the angles at D: ∠ADB+∠ADC=180°."
+          },
+          "why": {
+            "ru": "Лучи DB и DC противоположны, поэтому равные смежные углы дают по 90°.",
+            "kk": "DB және DC сәулелері қарама-қарсы, сондықтан тең сыбайлас бұрыштар 90°-тан.",
+            "en": "DB and DC are opposite rays, so the equal adjacent angles are 90° each."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "AD⊥BC.",
+        "kk": "AD⊥BC.",
+        "en": "AD⊥BC."
+      },
+      "rubric": [
+        {
+          "ru": "Обоснованы три равенства сторон.",
+          "kk": "Үш қабырға теңдігі негізделген.",
+          "en": "Three side equalities justified."
+        },
+        {
+          "ru": "Применён SSS, а не сходство рисунка.",
+          "kk": "Сурет ұқсастығы емес, SSS қолданылған.",
+          "en": "Uses SSS, not appearance."
+        },
+        {
+          "ru": "Равные смежные углы дают по 90°.",
+          "kk": "Тең сыбайлас бұрыштар 90°-тан.",
+          "en": "Equal adjacent angles give 90° each."
+        }
+      ],
+      "mistake": {
+        "ru": "Считать AD высотой до доказательства.",
+        "kk": "Дәлелдеуге дейін AD-ны биіктік деп санау.",
+        "en": "Assume AD is an altitude before proving it."
+      },
+      "diagram": {
+        "kind": "triangle_median",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\"><path d=\"M150 20L50 160H250Z M150 20V160\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M95 84l10 7m90 0l10 -7M100 153v14m100 -14v14\" stroke=\"#2563eb\" stroke-width=\"2\"/><g fill=\"#172554\" font-size=\"14\"><text x=\"145\" y=\"15\">A</text><text x=\"35\" y=\"176\">B</text><text x=\"145\" y=\"176\">D</text><text x=\"254\" y=\"176\">C</text></g></svg>",
+        "caption": {
+          "ru": "D — середина основания; прямой угол ещё не отмечен.",
+          "kk": "D — табан ортасы; тік бұрыш әлі белгіленбеген.",
+          "en": "D is the midpoint; the right angle is not marked before proof."
+        },
+        "alt": {
+          "ru": "D — середина основания; прямой угол ещё не отмечен.",
+          "kk": "D — табан ортасы; тік бұрыш әлі белгіленбеген.",
+          "en": "D is the midpoint; the right angle is not marked before proof."
+        }
+      },
+      "status": "draft",
+      "rubric_type": "manual_review",
+      "format_version": 1
+    },
+    {
+      "id": "GEO-CONSTRUCT-001",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "circles",
+      "difficulty": 3,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Дан отрезок AB. Постройте его середину с помощью циркуля и линейки без делений.",
+        "kk": "AB кесіндісі берілген. Оның ортасын циркуль және бөліксіз сызғыш арқылы салыңыз.",
+        "en": "Given segment AB, construct its midpoint using a compass and an unmarked straightedge."
+      },
+      "given": {
+        "ru": "A≠B, циркуль и линейка без делений.",
+        "kk": "A≠B, циркуль және бөліксіз сызғыш.",
+        "en": "A≠B, compass and unmarked straightedge."
+      },
+      "goal": {
+        "ru": "Найти точку M на AB, для которой AM=MB.",
+        "kk": "AB бойында AM=MB болатын M нүктесін табу.",
+        "en": "Find M on AB with AM=MB."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Установим раствор циркуля равным AB.",
+            "kk": "Циркуль ашасын AB-ға тең қоямыз.",
+            "en": "Set compass width to AB."
+          },
+          "why": {
+            "ru": "Так две окружности с центрами A и B имеют одинаковый радиус, больший половины AB.",
+            "kk": "Осылай A және B центрлі екі шеңбер радиусы бірдей әрі AB жартысынан үлкен.",
+            "en": "The circles centred at A and B have equal radii greater than half AB."
+          }
+        },
+        {
+          "action": {
+            "ru": "Проведём две дуги из A и B, сохраняя раствор, и отметим пересечения P и Q.",
+            "kk": "Ашасын өзгертпей A мен B-ден екі доға жүргізіп, P және Q қиылысуларын белгілейміз.",
+            "en": "Draw arcs from A and B without changing width; mark intersections P and Q."
+          },
+          "why": {
+            "ru": "Каждое пересечение равноудалено от A и B по определению окружности.",
+            "kk": "Шеңбер анықтамасы бойынша әр қиылысу A мен B-ден тең қашықтықта.",
+            "en": "Each intersection is equidistant from A and B by the circle definition."
+          }
+        },
+        {
+          "action": {
+            "ru": "Проведём прямую PQ и отметим её пересечение с AB как M.",
+            "kk": "PQ түзуін жүргізіп, AB-мен қиылысуын M деп белгілейміз.",
+            "en": "Draw line PQ and mark its intersection with AB as M."
+          },
+          "why": {
+            "ru": "Множество точек, равноудалённых от A и B, — серединный перпендикуляр. Две различные точки определяют эту прямую.",
+            "kk": "A мен B-ден тең қашықтықтағы нүктелер жиыны — орта перпендикуляр. Екі түрлі нүкте осы түзуді анықтайды.",
+            "en": "The locus equidistant from A and B is the perpendicular bisector; two distinct points determine it."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "AM=MB; M — середина AB.",
+        "kk": "AM=MB; M — AB ортасы.",
+        "en": "AM=MB; M is the midpoint of AB."
+      },
+      "rubric": [
+        {
+          "ru": "Одинаковый радиус больше половины AB.",
+          "kk": "Бірдей радиус AB жартысынан үлкен.",
+          "en": "Equal radii greater than half AB."
+        },
+        {
+          "ru": "Найдены два пересечения дуг.",
+          "kk": "Доғаның екі қиылысуы табылған.",
+          "en": "Two arc intersections found."
+        },
+        {
+          "ru": "Проведена PQ и обосновано равенство AM=MB.",
+          "kk": "PQ жүргізіліп, AM=MB негізделген.",
+          "en": "PQ drawn and AM=MB justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Измерять середину по шкале линейки или менять раствор циркуля.",
+        "kk": "Ортаны сызғыш шкаласымен өлшеу немесе циркуль ашасын өзгерту.",
+        "en": "Measure the midpoint on a ruler scale or change compass width."
+      },
+      "diagram": {
+        "kind": "perpendicular_bisector",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\"><g fill=\"none\" stroke-width=\"1.5\"><circle cx=\"100\" cy=\"115\" r=\"100\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\"/><circle cx=\"200\" cy=\"115\" r=\"100\" stroke=\"#0f766e\" stroke-dasharray=\"4 3\"/><path d=\"M100 115H200M150 10V220\" stroke=\"#334155\" stroke-width=\"2\"/></g><g fill=\"#172554\" font-size=\"13\"><text x=\"87\" y=\"111\">A</text><text x=\"205\" y=\"111\">B</text><text x=\"154\" y=\"24\">P</text><text x=\"154\" y=\"210\">Q</text><text x=\"155\" y=\"130\">M</text></g><g fill=\"#334155\"><circle cx=\"150\" cy=\"28.397\" r=\"3\"/><circle cx=\"150\" cy=\"201.603\" r=\"3\"/><circle cx=\"150\" cy=\"115\" r=\"3\"/></g></svg>",
+        "caption": {
+          "ru": "Две окружности одинакового радиуса и прямая через их пересечения.",
+          "kk": "Радиустары бірдей екі шеңбер және қиылысулары арқылы өтетін түзу.",
+          "en": "Two equal-radius circles and the line through their intersections."
+        },
+        "alt": {
+          "ru": "Две окружности одинакового радиуса и прямая через их пересечения.",
+          "kk": "Радиустары бірдей екі шеңбер және қиылысулары арқылы өтетін түзу.",
+          "en": "Two equal-radius circles and the line through their intersections."
+        }
+      },
+      "status": "draft",
+      "rubric_type": "manual_review",
+      "format_version": 1
+    },
+    {
+      "id": "GEO-PROOF-002",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "pythagoras",
+      "difficulty": 4,
+      "format": "proof",
+      "method_id": "converse_pythagoras",
+      "prompt": {
+        "ru": "Стороны треугольника равны 8, 15 и 17 см. Докажите, что он прямоугольный, и укажите гипотенузу.",
+        "kk": "Үшбұрыш қабырғалары 8, 15 және 17 см. Оның тікбұрышты екенін дәлелдеп, гипотенузасын көрсетіңіз.",
+        "en": "Triangle sides are 8, 15 and 17 cm. Prove it is right-angled and identify its hypotenuse."
+      },
+      "given": {
+        "ru": "Три стороны: 8,15,17 см.",
+        "kk": "Үш қабырға: 8,15,17 см.",
+        "en": "Three sides: 8,15,17 cm."
+      },
+      "goal": {
+        "ru": "Доказать существование прямого угла без измерения на рисунке.",
+        "kk": "Суреттен өлшемей тік бұрыш барын дәлелдеу.",
+        "en": "Prove a right angle exists without measuring a drawing."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Проверим неравенство треугольника: 8+15=23>17.",
+            "kk": "Үшбұрыш теңсіздігін тексереміз: 8+15=23>17.",
+            "en": "Check triangle inequality: 8+15=23>17."
+          },
+          "why": {
+            "ru": "Сумма двух меньших сторон больше самой длинной; треугольник существует.",
+            "kk": "Екі кіші қабырғаның қосындысы ең ұзыннан үлкен; үшбұрыш бар.",
+            "en": "The two shorter sides sum to more than the longest; the triangle exists."
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим 8²+15²=64+225=289 и 17²=289.",
+            "kk": "8²+15²=64+225=289 және 17²=289 есептейміз.",
+            "en": "Compute 8²+15²=64+225=289 and 17²=289."
+          },
+          "why": {
+            "ru": "Квадрат самой длинной стороны равен сумме квадратов двух других.",
+            "kk": "Ең ұзын қабырға квадраты қалған екі қабырға квадраттарының қосындысына тең.",
+            "en": "The longest side squared equals the sum of the other squares."
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим обратную теорему Пифагора.",
+            "kk": "Пифагордың кері теоремасын қолданамыз.",
+            "en": "Apply the converse of Pythagoras."
+          },
+          "why": {
+            "ru": "Равенство квадратов доказывает прямой угол напротив стороны 17.",
+            "kk": "Квадраттар теңдігі 17 қабырғасына қарсы тік бұрышты дәлелдейді.",
+            "en": "The square equality proves a right angle opposite side 17."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "Треугольник прямоугольный; гипотенуза 17 см.",
+        "kk": "Үшбұрыш тікбұрышты; гипотенуза 17 см.",
+        "en": "The triangle is right; hypotenuse 17 cm."
+      },
+      "rubric": [
+        {
+          "ru": "Выбрана самая длинная сторона.",
+          "kk": "Ең ұзын қабырға таңдалған.",
+          "en": "Longest side identified."
+        },
+        {
+          "ru": "Проверено равенство квадратов.",
+          "kk": "Квадраттар теңдігі тексерілген.",
+          "en": "Squared equality verified."
+        },
+        {
+          "ru": "Названа обратная теорема и указан вывод.",
+          "kk": "Кері теорема аталып, қорытынды жасалған.",
+          "en": "Converse named and conclusion stated."
+        }
+      ],
+      "mistake": {
+        "ru": "Сослаться на прямую теорему без доказательства прямого угла.",
+        "kk": "Тік бұрышты дәлелдемей тура теоремаға сілтеме жасау.",
+        "en": "Use the forward theorem without establishing a right angle."
+      },
+      "diagram": {
+        "kind": "triangle_given_sides",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 170\"><path d=\"M45 30L45 142H255Z\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><g fill=\"#172554\" font-size=\"14\"><text x=\"23\" y=\"90\">8</text><text x=\"145\" y=\"158\">15</text><text x=\"155\" y=\"72\">17</text></g></svg>",
+        "caption": {
+          "ru": "Только длины заданы; прямой угол не отмечен.",
+          "kk": "Тек ұзындықтар берілген; тік бұрыш белгіленбеген.",
+          "en": "Only side lengths are given; no right-angle mark."
+        },
+        "alt": {
+          "ru": "Только длины заданы; прямой угол не отмечен.",
+          "kk": "Тек ұзындықтар берілген; тік бұрыш белгіленбеген.",
+          "en": "Only side lengths are given; no right-angle mark."
+        }
+      },
+      "status": "draft",
+      "rubric_type": "manual_review",
+      "format_version": 1
+    }
+  ]
+}
