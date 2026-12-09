@@ -1258,6 +1258,32 @@
         "en": "A closed cylinder has two bases; open cylinder bases depend on the problem."
       },
       "status": "draft"
+    },
+    {
+      "id": "length_scale",
+      "skills": [
+        "similarity"
+      ],
+      "prerequisites": [
+        "P74",
+        "P75"
+      ],
+      "title": {
+        "ru": "Масштаб длин",
+        "kk": "Ұзындық масштабы",
+        "en": "Length scale"
+      },
+      "when": {
+        "ru": "Для соответствующих отрезков подобных фигур.",
+        "kk": "Ұқсас фигуралардың сәйкес кесінділері үшін.",
+        "en": "For corresponding segments of similar figures."
+      },
+      "caution": {
+        "ru": "Для площади используется квадрат коэффициента, для длины — сам коэффициент.",
+        "kk": "Аудан үшін коэффициент квадраты, ұзындық үшін коэффициенттің өзі қолданылады.",
+        "en": "Area uses the square of the factor; length uses the factor itself."
+      },
+      "status": "draft"
     }
   ]
 }
