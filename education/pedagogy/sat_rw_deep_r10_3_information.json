@@ -1,0 +1,950 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R103-A-001",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A town installed public benches near several bus stops. Although the number of passengers remained stable, surveys indicated that waiting became more comfortable, especially for older passengers. The planners concluded that the project's value should be assessed through accessibility as well as ridership. Which choice best states the central idea?"
+      },
+      "source_answer": "The project improved reported waiting comfort, suggesting that ridership alone does not capture its value.",
+      "source_options": [
+        "The benches increased bus ridership substantially.",
+        "The project improved reported waiting comfort, suggesting that ridership alone does not capture its value.",
+        "Older passengers stopped using buses.",
+        "Planners concluded that all bus stops should be removed."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Главная мысль включает наблюдение и вывод о критерии оценки.",
+        "kk": "Негізгі ой бақылауды және бағалау өлшемі туралы қорытындыны қамтиды.",
+        "en": "The central idea combines the observation and the conclusion about evaluation."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Although сообщает, что число пассажиров не изменилось.",
+          "kk": "Although жолаушы саны өзгермегенін көрсетеді.",
+          "en": "Although introduces stable ridership."
+        },
+        {
+          "ru": "Surveys indicated улучшение удобства ожидания, особенно для пожилых.",
+          "kk": "Surveys indicated күту жайлылығы артқанын, әсіресе егде адамдарда, көрсетеді.",
+          "en": "Surveys indicate improved waiting comfort, especially for older riders."
+        },
+        {
+          "ru": "Последнее предложение расширяет критерий успеха: учитывается доступность, а не только число поездок.",
+          "kk": "Соңғы сөйлем табыс өлшемін кеңейтеді: сапар саны ғана емес, қолжетімділік ескеріледі.",
+          "en": "The final sentence broadens evaluation to accessibility, not just ridership."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит неизменному числу пассажиров.",
+            "kk": "Өзгермеген жолаушы санына қайшы.",
+            "en": "Contradicts stable ridership."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Объединяет результат и вывод планировщиков.",
+            "kk": "Нәтиже мен жоспарлаушылар қорытындысын біріктіреді.",
+            "en": "Combines the result and planners' conclusion."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Отказ от автобусов не указан.",
+            "kk": "Автобустан бас тарту айтылмаған.",
+            "en": "No abandonment of buses is reported."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Удаление остановок не обсуждается.",
+            "kk": "Аялдамаларды алып тастау талқыланбаған.",
+            "en": "No removal is discussed."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "ridership = число пассажиров; accessibility = доступность",
+        "kk": "ridership = жолаушылар саны; accessibility = қолжетімділік",
+        "en": "ridership = passenger use; accessibility = ease of access"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Главная мысль включает наблюдение и вывод о критерии оценки.",
+        "kk": "Негізгі ой бақылауды және бағалау өлшемі туралы қорытындыны қамтиды.",
+        "en": "The central idea combines the observation and the conclusion about evaluation."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-002",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A plant on the windowsill grew toward the window. When its pot was turned around, its new growth gradually bent back toward the window. Which inference is best supported?"
+      },
+      "source_answer": "The plant responds to the direction of light.",
+      "source_options": [
+        "The plant responds to the direction of light.",
+        "The pot became heavier.",
+        "The plant needs no light.",
+        "All plants grow at the same rate."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Вывод связывает повторяющееся наблюдение с изменённым условием.",
+        "kk": "Қорытынды қайталанған бақылауды өзгерген шартпен байланыстырады.",
+        "en": "An inference links a repeated observation to the changed condition."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первоначальный рост направлен к окну.",
+          "kk": "Бастапқы өсу терезеге бағытталған.",
+          "en": "Initial growth is toward the window."
+        },
+        {
+          "ru": "Поворот горшка меняет ориентацию, но новый рост снова направлен к окну.",
+          "kk": "Құмыраны бұру бағытын өзгертеді, бірақ жаңа өсу қайта терезеге бағытталады.",
+          "en": "Turning the pot changes orientation; new growth bends toward the window again."
+        },
+        {
+          "ru": "Свет из окна — наиболее обоснованный фактор направления, а не скорости роста.",
+          "kk": "Терезе жарығы өсу жылдамдығының емес, бағытының ең негізді факторы.",
+          "en": "Light direction is the best-supported factor, not growth rate."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Объясняет повторное направление роста.",
+            "kk": "Өсудің қайталанған бағытын түсіндіреді.",
+            "en": "Explains the repeated growth direction."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Вес не измерялся.",
+            "kk": "Салмақ өлшенбеген.",
+            "en": "Weight was not measured."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит наблюдаемой ориентации к свету.",
+            "kk": "Жарыққа бағытталу бақылауына қайшы.",
+            "en": "Conflicts with orientation toward light."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Другие растения и скорость не сравнивались.",
+            "kk": "Басқа өсімдіктер мен жылдамдық салыстырылмаған.",
+            "en": "No species or rate comparison was made."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "gradually = постепенно; bend = изгибаться",
+        "kk": "gradually = біртіндеп; bend = иілу",
+        "en": "gradually = slowly over time; bend = curve"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Вывод связывает повторяющееся наблюдение с изменённым условием.",
+        "kk": "Қорытынды қайталанған бақылауды өзгерген шартпен байланыстырады.",
+        "en": "An inference links a repeated observation to the changed condition."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-003",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Researchers compared two adhesives on identical surfaces. Adhesive A was stronger than B under dry conditions, but B was stronger after repeated exposure to moisture. A manufacturer plans to use one adhesive in an environment with unpredictable humidity. The study did not examine long-term aging. Which inference is most justified?"
+      },
+      "source_answer": "Choosing an adhesive requires considering likely moisture exposure, and the study leaves long-term performance uncertain.",
+      "source_options": [
+        "A is preferable in every environment.",
+        "B must remain stronger after years of use.",
+        "Choosing an adhesive requires considering likely moisture exposure, and the study leaves long-term performance uncertain.",
+        "The results establish that humidity is the only factor affecting adhesion."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Вывод должен учитывать смену сравнительного преимущества и ограничения опыта.",
+        "kk": "Қорытынды салыстырмалы артықшылықтың өзгеруін және тәжірибе шектеуін ескеруі керек.",
+        "en": "An inference must preserve the reversal in relative performance and the study's limits."
+      },
+      "analysis_steps": [
+        {
+          "ru": "В сухих условиях A сильнее B; после влаги порядок обратный.",
+          "kk": "Құрғақ жағдайда A B-дан берік; ылғалдан кейін рет кері.",
+          "en": "A leads when dry; B leads after moisture exposure."
+        },
+        {
+          "ru": "Непредсказуемая влажность делает выбор зависимым от условий эксплуатации.",
+          "kk": "Болжанбайтын ылғалдылық таңдауды пайдалану шартына тәуелді етеді.",
+          "en": "Unpredictable humidity makes selection context-dependent."
+        },
+        {
+          "ru": "Долговременное старение не исследовали, поэтому нельзя обещать результат через годы.",
+          "kk": "Ұзақ мерзімді ескіру зерттелмеді, сондықтан жылдардан кейінгі нәтижеге кепіл жоқ.",
+          "en": "Long-term aging was untested, so future durability is uncertain."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Игнорирует преимущество B после влаги.",
+            "kk": "Ылғалдан кейінгі B артықшылығын елемейді.",
+            "en": "Ignores B's wet-condition advantage."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Долговременность не исследована.",
+            "kk": "Ұзақ мерзім зерттелмеген.",
+            "en": "Long-term aging was not tested."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Сохраняет зависимость от условий и ограничение данных.",
+            "kk": "Шартқа тәуелділік пен дерек шектеуін сақтайды.",
+            "en": "Preserves context dependence and evidence limits."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Only необоснованно исключает иные факторы.",
+            "kk": "Only басқа факторларды негізсіз жоққа шығарады.",
+            "en": "Only unjustifiably excludes other factors."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "adhesive = клей; moisture = влага; aging = старение",
+        "kk": "adhesive = желім; moisture = ылғал; aging = ескіру",
+        "en": "adhesive = bonding material; moisture = water content; aging = change over time"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Вывод должен учитывать смену сравнительного преимущества и ограничения опыта.",
+        "kk": "Қорытынды салыстырмалы артықшылықтың өзгеруін және тәжірибе шектеуін ескеруі керек.",
+        "en": "An inference must preserve the reversal in relative performance and the study's limits."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-004",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student claims that a classroom received more books in April than in March. Records show March: 12 books; April: 19 books; May: 15 books. Which statement directly supports the claim?"
+      },
+      "source_answer": "April had 19 books, seven more than March.",
+      "source_options": [
+        "March had 12 books.",
+        "April had 19 books, seven more than March.",
+        "May had 15 books.",
+        "May had fewer books than April."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Доказательство сравнения должно включать обе сравниваемые величины.",
+        "kk": "Салыстыру дәлелі салыстырылатын екі шаманы да қамтуы керек.",
+        "en": "Evidence for a comparison should include both quantities."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделим нужные месяцы: март и апрель.",
+          "kk": "Қажетті айларды белгілейміз: наурыз және сәуір.",
+          "en": "Identify the required months: March and April."
+        },
+        {
+          "ru": "Вычислим 19−12=7, то есть апрель больше марта.",
+          "kk": "19−12=7 есептейміз, сәуір наурыздан көп.",
+          "en": "Calculate 19−12=7, so April exceeds March."
+        },
+        {
+          "ru": "Найдём вариант, который сообщает именно эту разность.",
+          "kk": "Дәл осы айырманы айтатын нұсқаны табамыз.",
+          "en": "Find the option reporting this comparison."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Только март, сравнения нет.",
+            "kk": "Тек наурыз, салыстыру жоқ.",
+            "en": "March alone provides no comparison."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Оба месяца и верная разность.",
+            "kk": "Екі ай және дұрыс айырма.",
+            "en": "Both months and the correct difference."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Май не относится к тезису.",
+            "kk": "Мамыр тезиске қатысты емес.",
+            "en": "May is irrelevant to the claim."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Сравнивает другие месяцы.",
+            "kk": "Басқа айларды салыстырады.",
+            "en": "Compares the wrong months."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "record = запись; receive = получать",
+        "kk": "record = жазба; receive = алу",
+        "en": "record = documented data; receive = obtain"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Доказательство сравнения должно включать обе сравниваемые величины.",
+        "kk": "Салыстыру дәлелі салыстырылатын екі шаманы да қамтуы керек.",
+        "en": "Evidence for a comparison should include both quantities."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-005",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student argues that a reusable bottle reduces the number of disposable cups used. Which finding, if true, would most directly support the claim?"
+      },
+      "source_answer": "Participants using the bottle discarded fewer disposable cups than comparable participants not using it.",
+      "source_options": [
+        "The bottle is available in several colors.",
+        "Participants using the bottle discarded fewer disposable cups than comparable participants not using it.",
+        "Disposable cups are sold in packs of ten.",
+        "Some participants preferred blue bottles."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Подтверждение должно измерять эффект, о котором говорится в тезисе.",
+        "kk": "Растау тезисте айтылған әсерді өлшеуі керек.",
+        "en": "Supporting evidence should measure the effect claimed."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Тезис касается числа выброшенных одноразовых стаканов.",
+          "kk": "Тезис тасталған бір реттік стақан санына қатысты.",
+          "en": "The claim concerns disposable cup use."
+        },
+        {
+          "ru": "Для проверки нужна сопоставимая группа без многоразовой бутылки.",
+          "kk": "Тексеру үшін көп рет қолданылатын бөтелкесі жоқ салыстырмалы топ керек.",
+          "en": "A comparable group without the reusable bottle provides a contrast."
+        },
+        {
+          "ru": "Выбираем результат о меньшем числе выброшенных стаканов, а не цвете бутылок.",
+          "kk": "Бөтелке түсі емес, тасталған стақан саны аз болған нәтижені таңдаймыз.",
+          "en": "Choose the finding about fewer discarded cups, not bottle color."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Цвет не измеряет расход стаканов.",
+            "kk": "Түс стақан тұтынуын өлшемейді.",
+            "en": "Color does not measure cup use."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Сравнивает нужный результат у двух групп.",
+            "kk": "Екі топтағы қажетті нәтижені салыстырады.",
+            "en": "Compares the relevant outcome across groups."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Размер упаковки не показывает использование.",
+            "kk": "Қаптама көлемі қолдануды көрсетпейді.",
+            "en": "Package size does not establish use."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Предпочтение цвета не подтверждает снижение отходов.",
+            "kk": "Түс қалауы қалдық азаюын растамайды.",
+            "en": "Color preference does not support waste reduction."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "reusable = многоразовый; disposable = одноразовый",
+        "kk": "reusable = көп рет қолданылатын; disposable = бір реттік",
+        "en": "reusable = usable again; disposable = intended for one use"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Подтверждение должно измерять эффект, о котором говорится в тезисе.",
+        "kk": "Растау тезисте айтылған әсерді өлшеуі керек.",
+        "en": "Supporting evidence should measure the effect claimed."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-006",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A researcher claims that a tutoring program is especially beneficial for students with lower initial scores. Average score gains: lower initial scores, tutoring 14 points, comparison 6 points; higher initial scores, tutoring 9 points, comparison 7 points. Which statement best supports the claim?"
+      },
+      "source_answer": "The tutoring-comparison difference was 8 points for lower-score students and 2 points for higher-score students.",
+      "source_options": [
+        "The tutored lower-score group gained 14 points.",
+        "Both comparison groups gained points.",
+        "The tutoring-comparison difference was 8 points for lower-score students and 2 points for higher-score students.",
+        "The higher-score comparison group gained 7 points."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Для сравнения эффектов между подгруппами сравниваем разности внутри каждой подгруппы.",
+        "kk": "Топшалар әсерін салыстыру үшін әр топша ішіндегі айырмаларды салыстырамыз.",
+        "en": "To compare effects across subgroups, compare within-subgroup differences."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Низкие исходные баллы: 14−6=8, а не просто 14.",
+          "kk": "Төмен бастапқы балл: 14−6=8, жай 14 емес.",
+          "en": "Lower initial scores: 14−6=8, not simply 14."
+        },
+        {
+          "ru": "Высокие исходные баллы: 9−7=2.",
+          "kk": "Жоғары бастапқы балл: 9−7=2.",
+          "en": "Higher initial scores: 9−7=2."
+        },
+        {
+          "ru": "Сравним 8 и 2: наблюдаемая разность больше в первой подгруппе; причинность зависит от дизайна.",
+          "kk": "8 бен 2-ні салыстырамыз: бірінші топшада айырма үлкен; себептілік дизайнға тәуелді.",
+          "en": "Compare 8 and 2: the observed difference is larger in the first subgroup; causality depends on design."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одно абсолютное число не учитывает контроль.",
+            "kk": "Бір абсолют сан салыстыру тобын ескермейді.",
+            "en": "One absolute number omits comparison."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Не сравнивает преимущество программы.",
+            "kk": "Бағдарлама артықшылығын салыстырмайды.",
+            "en": "Does not compare tutoring advantage."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Правильно сравнивает разности двух подгрупп.",
+            "kk": "Екі топша айырмасын дұрыс салыстырады.",
+            "en": "Correctly compares the two subgroup differences."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Одна контрольная величина недостаточна.",
+            "kk": "Бір салыстыру шамасы жеткіліксіз.",
+            "en": "One comparison value is insufficient."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "initial = исходный; gain = прирост; comparison group = группа сравнения",
+        "kk": "initial = бастапқы; gain = өсім; comparison group = салыстыру тобы",
+        "en": "initial = starting; gain = increase; comparison group = reference group"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Для сравнения эффектов между подгруппами сравниваем разности внутри каждой подгруппы.",
+        "kk": "Топшалар әсерін салыстыру үшін әр топша ішіндегі айырмаларды салыстырамыз.",
+        "en": "To compare effects across subgroups, compare within-subgroup differences."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-007",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The report did not establish that the policy was ineffective; rather, its authors qualified their earlier endorsement by specifying the limited circumstances in which the policy had been tested. As used in the text, qualified most nearly means:"
+      },
+      "source_answer": "Restricted the scope of",
+      "source_options": [
+        "Earned credentials for",
+        "Restricted the scope of",
+        "Celebrated",
+        "Completely withdrew"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "У многозначного слова значение определяется грамматической ролью и окружающей логикой.",
+        "kk": "Көпмағыналы сөздің мағынасы грамматикалық қызметі мен контекст логикасымен анықталады.",
+        "en": "A polysemous word's meaning depends on its grammatical role and surrounding logic."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Rather противопоставляет полное отрицание более осторожной позиции.",
+          "kk": "Rather толық теріске шығаруды сақ көзқарасқа қарсы қояды.",
+          "en": "Rather contrasts outright rejection with a more careful position."
+        },
+        {
+          "ru": "By specifying the limited circumstances объясняет способ уточнения одобрения.",
+          "kk": "By specifying the limited circumstances қолдауды нақтылау тәсілін түсіндіреді.",
+          "en": "By specifying the limited circumstances explains how the endorsement was narrowed."
+        },
+        {
+          "ru": "Подставьте restricted the scope of: смысл сохраняется без полного отказа от политики.",
+          "kk": "Restricted the scope of қойыңыз: саясаттан толық бас тартпай мағына сақталады.",
+          "en": "Substitute restricted the scope of; it preserves meaning without total withdrawal."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Речь не о получении квалификации.",
+            "kk": "Кәсіби біліктілік алу туралы емес.",
+            "en": "No credentials are being earned."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Ограничивает область предыдущего утверждения.",
+            "kk": "Бұрынғы тұжырымның аясын шектейді.",
+            "en": "Narrows the scope of the earlier claim."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Празднование не связано с ограничением.",
+            "kk": "Мадақтау шектеуге байланысты емес.",
+            "en": "Celebration does not express limitation."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Completely withdrew противоречит did not establish ineffective.",
+            "kk": "Completely withdrew did not establish ineffective тіркесіне қайшы.",
+            "en": "Complete withdrawal conflicts with the stated qualification."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "qualify = ограничивать/уточнять; endorsement = одобрение",
+        "kk": "qualify = шектеу/нақтылау; endorsement = қолдау",
+        "en": "qualify = add limits to a claim; endorsement = support"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "У многозначного слова значение определяется грамматической ролью и окружающей логикой.",
+        "kk": "Көпмағыналы сөздің мағынасы грамматикалық қызметі мен контекст логикасымен анықталады.",
+        "en": "A polysemous word's meaning depends on its grammatical role and surrounding logic."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-008",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The garden's soil dried quickly during summer. To address the problem, volunteers added a layer of mulch around the plants. What is the main function of the second sentence?"
+      },
+      "source_answer": "To describe a solution to the problem.",
+      "source_options": [
+        "To describe a solution to the problem.",
+        "To introduce a different garden.",
+        "To deny that soil dries.",
+        "To provide the project's budget."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Функция предложения зависит от связи с предыдущим предложением.",
+        "kk": "Сөйлем қызметі алдыңғы сөйлеммен байланысына тәуелді.",
+        "en": "Sentence function depends on its relation to the previous sentence."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение сообщает проблему: почва быстро высыхала.",
+          "kk": "Бірінші сөйлем мәселені айтады: топырақ тез кебеді.",
+          "en": "The first sentence states the problem: drying soil."
+        },
+        {
+          "ru": "To address the problem явно указывает цель действия.",
+          "kk": "To address the problem әрекет мақсатын анық көрсетеді.",
+          "en": "To address the problem explicitly signals the action's purpose."
+        },
+        {
+          "ru": "Добавление мульчи — мера решения проблемы.",
+          "kk": "Мульча қосу мәселені шешу шарасы.",
+          "en": "Adding mulch is a response to the problem."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Точно описывает связь причины и меры.",
+            "kk": "Себеп пен шара байланысын дәл сипаттайды.",
+            "en": "Accurately describes the problem-response relation."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Другой сад не упоминается.",
+            "kk": "Басқа бақ айтылмаған.",
+            "en": "No different garden is mentioned."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Проблема признаётся, а не отрицается.",
+            "kk": "Мәселе мойындалады, жоққа шығарылмайды.",
+            "en": "The problem is acknowledged, not denied."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Стоимость не приводится.",
+            "kk": "Құны берілмеген.",
+            "en": "No budget is given."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "soil = почва; mulch = мульча",
+        "kk": "soil = топырақ; mulch = жабын материал",
+        "en": "soil = earth for plants; mulch = protective soil covering"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Функция предложения зависит от связи с предыдущим предложением.",
+        "kk": "Сөйлем қызметі алдыңғы сөйлеммен байланысына тәуелді.",
+        "en": "Sentence function depends on its relation to the previous sentence."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-A-009",
+      "source_path": "education/bank/sat_rw_r10_3_information.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The first prototype operated successfully in laboratory trials. Yet its designers postponed public deployment. The laboratory had provided stable power and carefully controlled temperatures, conditions that could not be assumed outside the laboratory. What is the primary function of the third sentence?"
+      },
+      "source_answer": "To explain the designers' decision despite successful trials.",
+      "source_options": [
+        "To explain the designers' decision despite successful trials.",
+        "To prove that the prototype had failed in the laboratory.",
+        "To describe how the public purchased the prototype.",
+        "To argue that all laboratory trials are useless."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "concept": {
+        "ru": "Поясняющее предложение может раскрывать причину неожиданного решения.",
+        "kk": "Түсіндіруші сөйлем күтпеген шешімнің себебін аша алады.",
+        "en": "An explanatory sentence may supply the reason for an unexpected decision."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первые две фразы создают контраст: успех, но отсрочка.",
+          "kk": "Алғашқы екі сөйлем қарама-қарсылық жасайды: табыс, бірақ кейінге қалдыру.",
+          "en": "The first two sentences establish a contrast: success but delay."
+        },
+        {
+          "ru": "Третья указывает, что лаборатория обеспечивала особые условия.",
+          "kk": "Үшінші сөйлем зертхананың ерекше шарттар бергенін көрсетеді.",
+          "en": "The third identifies special laboratory conditions."
+        },
+        {
+          "ru": "Эти условия не гарантированы при реальном применении, что объясняет осторожность.",
+          "kk": "Нақты қолдануда бұл шарттарға кепіл жоқ, бұл сақтықты түсіндіреді.",
+          "en": "Those conditions may not hold in deployment, explaining caution."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Объясняет отсрочку при лабораторном успехе.",
+            "kk": "Зертханалық табыс кезіндегі кейінге қалдыруды түсіндіреді.",
+            "en": "Explains delay despite lab success."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит operated successfully.",
+            "kk": "Operated successfully тіркесіне қайшы.",
+            "en": "Contradicts operated successfully."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Покупка не описана.",
+            "kk": "Сатып алу сипатталмаған.",
+            "en": "No purchase is described."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Ограничение конкретного опыта не означает бесполезность всех опытов.",
+            "kk": "Нақты тәжірибе шектеуі барлық тәжірибе пайдасыз деген емес.",
+            "en": "One trial's limitation does not invalidate all trials."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "prototype = прототип; deployment = внедрение",
+        "kk": "prototype = прототип; deployment = іске енгізу",
+        "en": "prototype = early model; deployment = putting into use"
+      },
+      "common_error": {
+        "ru": "Выбирать правдоподобный ответ без точной опоры на текст.",
+        "kk": "Мәтінге нақты сүйенбей ықтимал жауапты таңдау.",
+        "en": "Choosing a plausible answer without exact textual support."
+      },
+      "correction": {
+        "ru": "Поясняющее предложение может раскрывать причину неожиданного решения.",
+        "kk": "Түсіндіруші сөйлем күтпеген шешімнің себебін аша алады.",
+        "en": "An explanatory sentence may supply the reason for an unexpected decision."
+      },
+      "self_explanation": {
+        "ru": "Назовите текстовое доказательство и объясните исключение остальных вариантов.",
+        "kk": "Мәтіндік дәлелді атап, басқа нұсқаларды алып тастауды түсіндіріңіз.",
+        "en": "State the textual evidence and explain why other choices fail."
+      },
+      "status": "draft",
+      "source_ref": "dbe48b738c296230fe3b4d1dfe8b860902ead667"
+    }
+  ]
+}
