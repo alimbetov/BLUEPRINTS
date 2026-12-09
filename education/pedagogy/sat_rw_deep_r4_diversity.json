@@ -1,0 +1,845 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R4-001",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Although the two instruments measured different physical properties, their readings converged after the researchers corrected a calibration error. As used in the text, converged most nearly means:"
+      },
+      "source_answer": "Became more similar",
+      "source_options": [
+        "Became more similar",
+        "Were concealed",
+        "Were discarded",
+        "Became less precise"
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Значение слова определяют по изменению, которое описывается в контексте.",
+        "kk": "Сөздің мағынасы контексте сипатталған өзгеріске қарай анықталады.",
+        "en": "Identify the change described by the context to infer the word's meaning."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сначала выделите although: несмотря на различие измеряемых свойств, показания изменились после исправления ошибки.",
+          "kk": "Алдымен although сөзін белгілеңіз: өлшенетін қасиеттер әртүрлі болса да, қате түзетілген соң көрсеткіштер өзгерді.",
+          "en": "Identify although: despite different measured properties, readings changed after correction."
+        },
+        {
+          "ru": "Исправление ошибки калибровки связывается со сближением показаний, а не с исчезновением данных.",
+          "kk": "Калибрлеу қатесін түзету деректердің жоғалуымен емес, көрсеткіштердің жақындауымен байланысты.",
+          "en": "Correcting calibration is linked to readings becoming closer, not disappearing."
+        },
+        {
+          "ru": "Подставьте became more similar и проверьте, остаётся ли предложение логичным.",
+          "kk": "Became more similar тіркесін қойып, сөйлемнің логикасы сақталатынын тексеріңіз.",
+          "en": "Substitute became more similar and check the sentence's logic."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Converged означает сблизились; это согласуется с контекстом.",
+            "kk": "Converged жақындады дегенді білдіреді; контекске сәйкес.",
+            "en": "Converged means came closer; this fits."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Сокрытие данных не описано.",
+            "kk": "Деректерді жасыру сипатталмаған.",
+            "en": "No concealment is described."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Данные не были отброшены; они сравнивались.",
+            "kk": "Деректер тасталмаған; олар салыстырылған.",
+            "en": "The readings were compared, not discarded."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Исправление ошибки не означает снижение точности.",
+            "kk": "Қатені түзету дәлдіктің төмендеуін білдірмейді.",
+            "en": "Correcting an error does not imply reduced precision."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "converge = сближаться; calibration = калибровка",
+        "kk": "converge = жақындасу; calibration = калибрлеу",
+        "en": "converge = come closer; calibration = adjustment to a reference"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Значение слова определяют по изменению, которое описывается в контексте.",
+        "kk": "Сөздің мағынасы контексте сипатталған өзгеріске қарай анықталады.",
+        "en": "Identify the change described by the context to infer the word's meaning."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-002",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The committee did not abandon the proposal after the pilot study. Instead, it sought to mitigate the problems identified during testing by revising the implementation plan. As used in the text, mitigate most nearly means:"
+      },
+      "source_answer": "Reduce",
+      "source_options": [
+        "Document",
+        "Intensify",
+        "Reduce",
+        "Ignore"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Слова instead и by помогают установить цель действия и средство её достижения.",
+        "kk": "Instead және by сөздері әрекеттің мақсаты мен оған жету тәсілін анықтауға көмектеседі.",
+        "en": "Instead and by help identify the action's goal and means."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Комитет не отказался от предложения; он выбрал другой путь.",
+          "kk": "Комитет ұсыныстан бас тартпады; басқа жолды таңдады.",
+          "en": "The committee did not abandon the proposal; it chose another approach."
+        },
+        {
+          "ru": "Пересмотр плана — действие, направленное на ослабление выявленных проблем.",
+          "kk": "Жоспарды қайта қарау анықталған мәселелерді азайтуға бағытталған әрекет.",
+          "en": "Revising the plan is intended to lessen identified problems."
+        },
+        {
+          "ru": "Замените mitigate словом reduce; грамматика и смысл сохраняются.",
+          "kk": "Mitigate орнына reduce қойыңыз; грамматика мен мағына сақталады.",
+          "en": "Replace mitigate with reduce; both grammar and meaning remain intact."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Document — фиксировать, но пересмотр плана направлен не только на запись проблем.",
+            "kk": "Document — тіркеу, бірақ жоспарды қайта қарау мәселені жазумен шектелмейді.",
+            "en": "Document means record, not lessen."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Intensify означает усилить, что противоречит цели.",
+            "kk": "Intensify күшейту дегенді білдіреді, мақсатқа қайшы.",
+            "en": "Intensify means make worse, contrary to the goal."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Reduce означает уменьшить: именно такой смысл имеет mitigate.",
+            "kk": "Reduce азайту дегенді білдіреді: mitigate мағынасына сай.",
+            "en": "Reduce means lessen, matching mitigate."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Ignore — игнорировать, но комитет реагирует на проблемы.",
+            "kk": "Ignore — елемеу, бірақ комитет мәселелерге әрекет етеді.",
+            "en": "Ignore conflicts with the committee's response."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "mitigate = смягчать; abandon = отказываться",
+        "kk": "mitigate = бәсеңдету; abandon = бас тарту",
+        "en": "mitigate = make less severe; abandon = give up"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Слова instead и by помогают установить цель действия и средство её достижения.",
+        "kk": "Instead және by сөздері әрекеттің мақсаты мен оған жету тәсілін анықтауға көмектеседі.",
+        "en": "Instead and by help identify the action's goal and means."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-003",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A researcher claims that a new coating extends battery life primarily at low temperatures, rather than at all temperatures equally. Battery life in hours: at 5°C, untreated 6, coated 10; at 20°C, untreated 12, coated 13; at 35°C, untreated 14, coated 14. Which statement best supports the claim?"
+      },
+      "source_answer": "The coating improved battery life by 4 hours at 5°C, by 1 hour at 20°C, and by 0 hours at 35°C.",
+      "source_options": [
+        "Coated batteries lasted 10 hours at 5°C.",
+        "The coating improved battery life by 4 hours at 5°C, by 1 hour at 20°C, and by 0 hours at 35°C.",
+        "Untreated batteries lasted longer at 35°C than at 5°C.",
+        "Battery life at 20°C was 13 hours for coated batteries."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Сравнительная гипотеза о величине эффекта требует сравнения разностей между группами при каждом условии.",
+        "kk": "Әсер шамасы туралы салыстырмалы гипотеза әр шартта топтар айырмасын салыстыруды талап етеді.",
+        "en": "A claim about relative treatment effects requires comparing group differences at each condition."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите обе группы: coated и untreated; не сравнивайте только абсолютное время.",
+          "kk": "Екі топты табыңыз: coated және untreated; тек абсолют уақытты салыстырмаңыз.",
+          "en": "Identify both groups: coated and untreated; do not compare only absolute durations."
+        },
+        {
+          "ru": "Сначала вычислите разности при каждой температуре: 10−6=4; 13−12=1; 14−14=0.",
+          "kk": "Алдымен әр температурадағы айырманы есептеңіз: 10−6=4; 13−12=1; 14−14=0.",
+          "en": "Calculate the differences at each temperature: 4, 1, and 0 hours."
+        },
+        {
+          "ru": "Сопоставьте эти разности с гипотезой: наибольшее улучшение при низкой температуре.",
+          "kk": "Айырмаларды гипотезамен салыстырыңыз: ең үлкен жақсару төмен температурада.",
+          "en": "Compare these differences to the claim: the largest gain occurs at the low temperature."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одно абсолютное значение не показывает улучшение относительно контроля.",
+            "kk": "Бір абсолют мән бақылаумен салыстырғандағы жақсаруды көрсетпейді.",
+            "en": "One absolute value does not show improvement over control."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Три разности показывают, что эффект максимален при 5°C.",
+            "kk": "Үш айырма әсердің 5°C кезінде ең үлкен екенін көрсетеді.",
+            "en": "The three differences show the greatest effect at 5°C."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Сравниваются температуры только у необработанных батарей.",
+            "kk": "Тек өңделмеген батареялардың температуралары салыстырылады.",
+            "en": "This compares temperatures only in untreated batteries."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Одно значение при 20°C не показывает относительный эффект.",
+            "kk": "20°C-тағы бір мән салыстырмалы әсерді көрсетпейді.",
+            "en": "One value at 20°C does not show the relative effect."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "coating = покрытие; untreated = необработанный",
+        "kk": "coating = жабын; untreated = өңделмеген",
+        "en": "coating = surface layer; untreated = without treatment"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Сравнительная гипотеза о величине эффекта требует сравнения разностей между группами при каждом условии.",
+        "kk": "Әсер шамасы туралы салыстырмалы гипотеза әр шартта топтар айырмасын салыстыруды талап етеді.",
+        "en": "A claim about relative treatment effects requires comparing group differences at each condition."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-004",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A historical record lists the number of books sold in three towns but does not report their populations. A scholar wants to compare how common book purchasing was among residents. Which additional information would be most useful?"
+      },
+      "source_answer": "The populations of the three towns during the recorded period",
+      "source_options": [
+        "The colors of the books' covers",
+        "The names of all publishers",
+        "The populations of the three towns during the recorded period",
+        "The year in which the oldest bookstore was founded"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "inferences",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Для сравнения частоты явления в группах разных размеров необходимы сопоставимые знаменатели.",
+        "kk": "Әртүрлі көлемдегі топтарда құбылыс жиілігін салыстыру үшін салыстырмалы бөлімдер керек.",
+        "en": "To compare rates across groups of different sizes, use comparable denominators."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Определите числитель: количество проданных книг в каждом городе.",
+          "kk": "Алымды анықтаңыз: әр қалада сатылған кітап саны.",
+          "en": "Identify the numerator: books sold in each town."
+        },
+        {
+          "ru": "Для показателя на жителя нужен знаменатель — население за тот же период.",
+          "kk": "Бір тұрғынға шаққан көрсеткіш үшін сол кезеңдегі халық саны бөлім болады.",
+          "en": "For books per resident, the denominator is population in the same period."
+        },
+        {
+          "ru": "Отметьте ограничение: книги на жителя — показатель интенсивности покупок, не доля уникальных покупателей.",
+          "kk": "Шектеуді белгілеңіз: бір тұрғынға кітап саны сатып алу қарқыны, бірегей сатып алушылар үлесі емес.",
+          "en": "Note that books per resident measures purchasing intensity, not the share of unique buyers."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Цвет обложек не позволяет нормализовать объём продаж.",
+            "kk": "Мұқаба түсі сату көлемін қалыптандыруға мүмкіндік бермейді.",
+            "en": "Cover colors cannot normalize sales."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Издатели не дают численность населения.",
+            "kk": "Баспагерлер халық санын бермейді.",
+            "en": "Publisher names do not provide population counts."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Население даёт нужный знаменатель для сравнения продаж на жителя.",
+            "kk": "Халық саны тұрғынға шаққан сатуды салыстыруға қажетті бөлімді береді.",
+            "en": "Population provides the denominator for per-resident sales."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Дата основания магазина не заменяет размер населения.",
+            "kk": "Дүкеннің ашылған күні халық санын алмастырмайды.",
+            "en": "The founding date cannot replace population size."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "record = запись; resident = житель; per capita = на душу населения",
+        "kk": "record = жазба; resident = тұрғын; per capita = жан басына шаққанда",
+        "en": "record = documented information; resident = inhabitant; per capita = per person"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Для сравнения частоты явления в группах разных размеров необходимы сопоставимые знаменатели.",
+        "kk": "Әртүрлі көлемдегі топтарда құбылыс жиілігін салыстыру үшін салыстырмалы бөлімдер керек.",
+        "en": "To compare rates across groups of different sizes, use comparable denominators."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-005",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The team identified three causes of the delay___ a shortage of materials, unexpected equipment repairs, and unusually heavy rain. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ":",
+      "source_options": [
+        ", and",
+        ":",
+        ";",
+        ""
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Двоеточие может вводить перечень после грамматически законченной части предложения.",
+        "kk": "Қос нүкте грамматикалық аяқталған сөйлем бөлігінен кейін тізімді енгізе алады.",
+        "en": "A colon may introduce a list after a grammatically complete clause."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите основу: The team identified three causes of the delay. Это законченная часть.",
+          "kk": "Негізді табыңыз: The team identified three causes of the delay. Бұл аяқталған бөлік.",
+          "en": "Identify the complete clause: The team identified three causes of the delay."
+        },
+        {
+          "ru": "После пропуска идут три именные группы, раскрывающие слово causes. Они не образуют самостоятельного предложения.",
+          "kk": "Бос орыннан кейін causes сөзін ашатын үш есімді топ бар. Олар дербес сөйлем құрмайды.",
+          "en": "The following three noun phrases specify causes; they do not form an independent clause."
+        },
+        {
+          "ru": "Выберите двоеточие, которое вводит поясняющий список.",
+          "kk": "Түсіндіруші тізімді енгізетін қос нүктені таңдаңыз.",
+          "en": "Choose a colon to introduce the explanatory list."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "And создаёт ошибочную структуру перечисления: список уточняет causes, а не добавляет новый объект.",
+            "kk": "And тізім құрылымын бұзады: тізім causes сөзін нақтылайды, жаңа нысан қоспайды.",
+            "en": "And incorrectly makes the list another object instead of specifying causes."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Двоеточие корректно вводит список после законченной мысли.",
+            "kk": "Қос нүкте аяқталған ойдан кейін тізімді дұрыс енгізеді.",
+            "en": "A colon properly introduces the list after a complete clause."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Точка с запятой здесь неверна: справа нет независимой части.",
+            "kk": "Нүктелі үтір қате: оң жақта дербес бөлік жоқ.",
+            "en": "A semicolon is wrong because the following words are not an independent clause."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака граница между общим обозначением и списком не оформлена.",
+            "kk": "Белгісіз жалпы атау мен тізім арасындағы шекара рәсімделмейді.",
+            "en": "Without punctuation the list is not properly introduced."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "shortage = нехватка; delay = задержка",
+        "kk": "shortage = тапшылық; delay = кідіріс",
+        "en": "shortage = insufficient supply; delay = lateness"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Двоеточие может вводить перечень после грамматически законченной части предложения.",
+        "kk": "Қос нүкте грамматикалық аяқталған сөйлем бөлігінен кейін тізімді енгізе алады.",
+        "en": "A colon may introduce a list after a grammatically complete clause."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-006",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "By the time the second survey began, the researchers ___ the responses from the first survey. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": "had analyzed",
+      "source_options": [
+        "will analyze",
+        "analyze",
+        "had analyzed",
+        "are analyzing"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Past perfect обозначает действие, завершённое к определённому моменту в прошлом.",
+        "kk": "Past perfect өткендегі белгілі мезетке дейін аяқталған әрекетті білдіреді.",
+        "en": "The past perfect marks an action completed by a specified past time."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите временную границу: the second survey began. Это событие в прошлом.",
+          "kk": "Уақыт шегін табыңыз: the second survey began. Бұл өткен оқиға.",
+          "en": "Locate the reference point: the second survey began, in the past."
+        },
+        {
+          "ru": "By the time указывает, что анализ завершён к этому моменту, то есть раньше второго опроса.",
+          "kk": "By the time талдаудың осы мезетке дейін, екінші сауалнамадан бұрын аяқталғанын көрсетеді.",
+          "en": "By the time indicates completion before the second survey."
+        },
+        {
+          "ru": "Выберите had + past participle: had analyzed. Прочитайте всё предложение.",
+          "kk": "Had + past participle түрін таңдаңыз: had analyzed. Толық сөйлемді оқыңыз.",
+          "en": "Choose had + past participle: had analyzed, then read the sentence."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Will analyze относится к будущему.",
+            "kk": "Will analyze келер шаққа жатады.",
+            "en": "Will analyze refers to the future."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Analyze — настоящее время, не завершённое прошлое.",
+            "kk": "Analyze осы шақ, аяқталған өткен шақ емес.",
+            "en": "Analyze is present tense, not completed past."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Had analyzed обозначает действие до прошлого момента.",
+            "kk": "Had analyzed өткен мезетке дейінгі әрекетті білдіреді.",
+            "en": "Had analyzed marks an action before a past point."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Are analyzing обозначает текущий процесс.",
+            "kk": "Are analyzing ағымдағы үдерісті білдіреді.",
+            "en": "Are analyzing indicates an ongoing present action."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "by the time = к тому моменту, когда; response = ответ",
+        "kk": "by the time = сол уақытқа қарай; response = жауап",
+        "en": "by the time = before or at the stated point; response = answer"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Past perfect обозначает действие, завершённое к определённому моменту в прошлом.",
+        "kk": "Past perfect өткендегі белгілі мезетке дейін аяқталған әрекетті білдіреді.",
+        "en": "The past perfect marks an action completed by a specified past time."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-007",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The initial study included only participants aged 18 to 25, making it difficult to apply the findings to older adults. ___, the follow-up study recruited participants from several age groups. Which transition best completes the text?"
+      },
+      "source_answer": "In response",
+      "source_options": [
+        "For instance",
+        "In response",
+        "Nevertheless",
+        "Likewise"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Логическая связь может выражать реакцию на ранее выявленную проблему.",
+        "kk": "Логикалық байланыс бұрын анықталған мәселеге жауапты білдіре алады.",
+        "en": "A transition may express a response to a previously identified problem."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение указывает ограничение: узкий возрастной диапазон.",
+          "kk": "Бірінші сөйлем шектеуді көрсетеді: тар жас ауқымы.",
+          "en": "The first sentence identifies a limitation: a narrow age range."
+        },
+        {
+          "ru": "Второе описывает целенаправленное расширение выборки, устраняющее это ограничение.",
+          "kk": "Екінші сөйлем осы шектеуді азайтатын іріктемені мақсатты кеңейтуді сипаттайды.",
+          "en": "The second describes a deliberate expansion addressing the limitation."
+        },
+        {
+          "ru": "In response связывает проблему и предпринятую меру.",
+          "kk": "In response мәселе мен қабылданған шараны байланыстырады.",
+          "en": "In response connects the problem with the corrective action."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Второе предложение не является примером узкого диапазона, а меняет его.",
+            "kk": "Екінші сөйлем тар ауқымның мысалы емес, оны өзгертеді.",
+            "en": "The second is not an example of the narrow range; it changes it."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Переход точно обозначает реакцию на ограничение первого опыта.",
+            "kk": "Байланыстырғыш бірінші тәжірибе шектеуіне жауапты дәл білдіреді.",
+            "en": "This precisely signals a response to the first study's limitation."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Nevertheless обозначает уступительный контраст, менее точно передавая целевую реакцию.",
+            "kk": "Nevertheless қарсылықты білдіреді, мақсатты жауапты азырақ дәл береді.",
+            "en": "Nevertheless signals concession, not the corrective relationship as precisely."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Likewise означает сходство, но выборка была расширена.",
+            "kk": "Likewise ұқсастықты білдіреді, бірақ іріктеме кеңейтілген.",
+            "en": "Likewise signals similarity, but the sample changed."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "recruit = набирать участников; findings = результаты",
+        "kk": "recruit = қатысушыларды тарту; findings = нәтижелер",
+        "en": "recruit = enlist participants; findings = results"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Логическая связь может выражать реакцию на ранее выявленную проблему.",
+        "kk": "Логикалық байланыс бұрын анықталған мәселеге жауапты білдіре алады.",
+        "en": "A transition may express a response to a previously identified problem."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    },
+    {
+      "question_id": "BP-SAT-RW-R4-008",
+      "source_path": "education/bank/sat_rw_r4_diversity.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A scientist argues that urban trees can reduce daytime temperatures through shade and evaporation. Text 2: A researcher reports that the cooling effect varies greatly depending on street width, tree species, and access to water. How would the second researcher most likely respond to the first scientist?"
+      },
+      "source_answer": "Trees may cool urban environments, but the magnitude of cooling depends on local conditions.",
+      "source_options": [
+        "Trees have no effect on urban temperatures.",
+        "Cooling depends only on street width.",
+        "Trees may cool urban environments, but the magnitude of cooling depends on local conditions.",
+        "Evaporation increases temperatures in all cities."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ, затем изучите объяснение каждого варианта.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаның түсіндірмесін оқыңыз.",
+        "en": "Read the English text, select an answer, then study each option's explanation."
+      },
+      "concept": {
+        "ru": "Уточнение величины эффекта не равнозначно отрицанию существования эффекта.",
+        "kk": "Әсер шамасын нақтылау әсердің барын жоққа шығарумен тең емес.",
+        "en": "Qualifying effect size is not equivalent to denying the effect exists."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сформулируйте тезис текста 1: деревья способны охлаждать городскую среду.",
+          "kk": "1-мәтін тезисін тұжырымдаңыз: ағаштар қала ортасын салқындата алады.",
+          "en": "State Text 1's claim: trees can cool urban environments."
+        },
+        {
+          "ru": "Текст 2 описывает факторы, которые меняют величину охлаждения, а не отрицают его.",
+          "kk": "2-мәтін салқындау шамасын өзгертетін факторларды сипаттайды, оны жоққа шығармайды.",
+          "en": "Text 2 identifies factors affecting cooling magnitude rather than denying cooling."
+        },
+        {
+          "ru": "Выберите вариант, который сохраняет общий тезис и добавляет ограничение.",
+          "kk": "Ортақ тезисті сақтап, шектеуді қосатын нұсқаны таңдаңыз.",
+          "en": "Choose the option preserving the shared claim and adding the qualification."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Отрицание эффекта не следует из вариативности его величины.",
+            "kk": "Әсер шамасының өзгеруінен оның жоқтығы шықпайды.",
+            "en": "Variation in magnitude does not imply no effect."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Only исключает другие прямо названные факторы.",
+            "kk": "Only басқа аталған факторларды жоққа шығарады.",
+            "en": "Only excludes other expressly mentioned factors."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Точно передаёт наличие эффекта и зависимость его величины от условий.",
+            "kk": "Әсердің барын және шамасының шарттарға тәуелділігін дәл жеткізеді.",
+            "en": "Accurately conveys the effect and its dependence on conditions."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Ни один текст не утверждает универсальное повышение температуры от испарения.",
+            "kk": "Ешбір мәтін буланудың температураны барлық жерде арттыратынын айтпайды.",
+            "en": "Neither text claims universal warming from evaporation."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "magnitude = величина; evaporation = испарение",
+        "kk": "magnitude = шама; evaporation = булану",
+        "en": "magnitude = size of effect; evaporation = liquid changing into vapor"
+      },
+      "common_error": {
+        "ru": "Выбирать вариант по знакомому слову, не учитывая структуру текста.",
+        "kk": "Мәтін құрылымын ескермей таныс сөз бойынша таңдау.",
+        "en": "Choosing by a familiar word without considering text structure."
+      },
+      "correction": {
+        "ru": "Уточнение величины эффекта не равнозначно отрицанию существования эффекта.",
+        "kk": "Әсер шамасын нақтылау әсердің барын жоққа шығарумен тең емес.",
+        "en": "Qualifying effect size is not equivalent to denying the effect exists."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный ответ и объясните, почему остальные не подходят.",
+        "kk": "Дұрыс жауапты негіздеп, қалғандары неге сәйкес емес екенін түсіндіріңіз.",
+        "en": "Justify the correct answer and explain why every other option fails."
+      },
+      "status": "draft",
+      "source_ref": "95b9f913c330c38e31938c2cd693e9c0c7840493"
+    }
+  ]
+}
