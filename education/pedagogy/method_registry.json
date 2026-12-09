@@ -66,7 +66,8 @@
       "skills": [
         "proportion",
         "rates",
-        "percentages"
+        "percentages",
+        "measurement"
       ],
       "prerequisites": [
         "P03",
@@ -95,7 +96,9 @@
         "linear_equations",
         "percentages",
         "addition",
-        "subtraction"
+        "subtraction",
+        "word_problems",
+        "financial_math"
       ],
       "prerequisites": [
         "P02",
@@ -124,7 +127,8 @@
       "skills": [
         "quadratics",
         "divisibility",
-        "gcd_lcm"
+        "gcd_lcm",
+        "primes"
       ],
       "prerequisites": [
         "P03",
@@ -235,7 +239,8 @@
       "id": "factorization",
       "skills": [
         "polynomials",
-        "quadratics"
+        "quadratics",
+        "limits"
       ],
       "prerequisites": [
         "P14",
@@ -317,7 +322,8 @@
       "skills": [
         "pythagoras",
         "area",
-        "spatial_geometry"
+        "spatial_geometry",
+        "coordinates"
       ],
       "prerequisites": [
         "P15",
@@ -375,7 +381,11 @@
         "reasoning",
         "probability",
         "nonroutine",
-        "sequences"
+        "sequences",
+        "shapes",
+        "patterns",
+        "data_tables",
+        "permutations_combinations"
       ],
       "prerequisites": [
         "P01",
@@ -963,6 +973,289 @@
         "ru": "Для наклонной призмы нельзя использовать эту формулу без дополнительных условий.",
         "kk": "Көлбеу призма үшін бұл формуланы қосымша шартсыз қолдануға болмайды.",
         "en": "Do not apply this formula to an oblique prism without further conditions."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "place_value_decomposition",
+      "skills": [
+        "place_value"
+      ],
+      "prerequisites": [
+        "P61"
+      ],
+      "title": {
+        "ru": "Разложение по разрядам",
+        "kk": "Разрядтарға жіктеу",
+        "en": "Place value decomposition"
+      },
+      "when": {
+        "ru": "Когда нужно определить цифру или значение разряда.",
+        "kk": "Разряд цифрын не мәнін анықтау қажет болғанда.",
+        "en": "When identifying a digit or its place value."
+      },
+      "caution": {
+        "ru": "Не путать цифру разряда с количеством полных групп.",
+        "kk": "Разряд цифрын толық топтар санымен шатастырмау.",
+        "en": "Do not confuse a place digit with the count of complete groups."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "counting_on",
+      "skills": [
+        "addition",
+        "subtraction"
+      ],
+      "prerequisites": [
+        "P01"
+      ],
+      "title": {
+        "ru": "Счёт вперёд и назад",
+        "kk": "Алға және кері санау",
+        "en": "Count on and back"
+      },
+      "when": {
+        "ru": "Для небольших целых чисел.",
+        "kk": "Шағын бүтін сандар үшін.",
+        "en": "For small integers."
+      },
+      "caution": {
+        "ru": "Начальное число не является первым шагом.",
+        "kk": "Бастапқы сан бірінші қадам емес.",
+        "en": "The starting number is not the first step."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "equal_groups",
+      "skills": [
+        "multiplication",
+        "division"
+      ],
+      "prerequisites": [
+        "P03",
+        "P04"
+      ],
+      "title": {
+        "ru": "Равные группы",
+        "kk": "Тең топтар",
+        "en": "Equal groups"
+      },
+      "when": {
+        "ru": "Для одинаковых групп предметов.",
+        "kk": "Заттардың бірдей топтары үшін.",
+        "en": "For equal groups of objects."
+      },
+      "caution": {
+        "ru": "При делении на равные группы проверять остаток.",
+        "kk": "Тең топтарға бөлгенде қалдықты тексеру.",
+        "en": "Check the remainder when sharing."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "operation_order",
+      "skills": [
+        "order_operations"
+      ],
+      "prerequisites": [
+        "P05"
+      ],
+      "title": {
+        "ru": "Порядок действий",
+        "kk": "Амалдар реті",
+        "en": "Order of operations"
+      },
+      "when": {
+        "ru": "Для выражений с несколькими действиями.",
+        "kk": "Бірнеше амалы бар өрнектер үшін.",
+        "en": "For expressions with multiple operations."
+      },
+      "caution": {
+        "ru": "Учитывать скобки и одинаковые приоритеты.",
+        "kk": "Жақшалар мен бірдей басымдықтарды ескеру.",
+        "en": "Respect parentheses and equal precedence."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "multiple_listing",
+      "skills": [
+        "gcd_lcm",
+        "divisibility"
+      ],
+      "prerequisites": [
+        "P41"
+      ],
+      "title": {
+        "ru": "Перечисление кратных",
+        "kk": "Еселіктерді тізу",
+        "en": "List multiples"
+      },
+      "when": {
+        "ru": "Для поиска ближайшего или наименьшего общего кратного.",
+        "kk": "Ең жақын не ең кіші ортақ еселікті табу үшін.",
+        "en": "For the nearest or least common multiple."
+      },
+      "caution": {
+        "ru": "Для положительных кратных не начинать с нуля.",
+        "kk": "Оң еселіктерде нөлден бастамау.",
+        "en": "Do not start at zero for positive multiples."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "power_rules",
+      "skills": [
+        "powers_roots"
+      ],
+      "prerequisites": [
+        "P15",
+        "P97"
+      ],
+      "title": {
+        "ru": "Правила степеней",
+        "kk": "Дәреже ережелері",
+        "en": "Power rules"
+      },
+      "when": {
+        "ru": "Когда основания или показатели связаны степенными правилами.",
+        "kk": "Негіздер не көрсеткіштер дәреже ережелерімен байланысқанда.",
+        "en": "When bases or exponents follow power rules."
+      },
+      "caution": {
+        "ru": "Не переносить правило произведения на сумму степеней.",
+        "kk": "Көбейтінді ережесін дәрежелер қосындысына қолданбау.",
+        "en": "Do not extend product rules to sums."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "mean_balance",
+      "skills": [
+        "descriptive_statistics"
+      ],
+      "prerequisites": [
+        "P95"
+      ],
+      "title": {
+        "ru": "Восстановление суммы по среднему",
+        "kk": "Орташа арқылы қосындыны қалпына келтіру",
+        "en": "Recover total from mean"
+      },
+      "when": {
+        "ru": "Когда известно среднее и число наблюдений.",
+        "kk": "Орташа мен бақылау саны белгілі болса.",
+        "en": "When mean and count are known."
+      },
+      "caution": {
+        "ru": "Учитывать все наблюдения, включая неизвестные.",
+        "kk": "Белгісіздерін қоса барлық бақылауды ескеру.",
+        "en": "Include all observations, including missing ones."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "right_triangle_ratio",
+      "skills": [
+        "trigonometry"
+      ],
+      "prerequisites": [
+        "P79",
+        "P80",
+        "P81"
+      ],
+      "title": {
+        "ru": "Отношения сторон прямоугольного треугольника",
+        "kk": "Тікбұрышты үшбұрыш қабырғаларының қатынастары",
+        "en": "Right triangle ratios"
+      },
+      "when": {
+        "ru": "Для острого угла прямоугольного треугольника.",
+        "kk": "Тікбұрышты үшбұрыштың сүйір бұрышы үшін.",
+        "en": "For an acute angle of a right triangle."
+      },
+      "caution": {
+        "ru": "Определять стороны относительно нужного угла.",
+        "kk": "Қабырғаларды қажетті бұрышқа қатысты анықтау.",
+        "en": "Identify sides relative to the requested angle."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "power_inverse",
+      "skills": [
+        "logarithms"
+      ],
+      "prerequisites": [
+        "P98"
+      ],
+      "title": {
+        "ru": "Переход от логарифма к степени",
+        "kk": "Логарифмнен дәрежеге өту",
+        "en": "Logarithm to power"
+      },
+      "when": {
+        "ru": "Когда аргумент можно представить степенью основания.",
+        "kk": "Аргументті негіз дәрежесімен көрсетуге болса.",
+        "en": "When the argument is a power of the base."
+      },
+      "caution": {
+        "ru": "Проверять положительность аргумента и допустимое основание.",
+        "kk": "Аргументтің оңдығын және жарамды негізді тексеру.",
+        "en": "Check positive argument and valid base."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "power_derivative",
+      "skills": [
+        "derivatives"
+      ],
+      "prerequisites": [
+        "P99"
+      ],
+      "title": {
+        "ru": "Степенное правило производной",
+        "kk": "Туындының дәрежелік ережесі",
+        "en": "Power rule for derivatives"
+      },
+      "when": {
+        "ru": "Для многочленов по отдельным слагаемым.",
+        "kk": "Көпмүшелердің жеке қосылғыштары үшін.",
+        "en": "For polynomial terms individually."
+      },
+      "caution": {
+        "ru": "Не путать производную со значением функции.",
+        "kk": "Туындыны функция мәнімен шатастырмау.",
+        "en": "Do not confuse derivative with function value."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "cylinder_surface",
+      "skills": [
+        "solid_surface"
+      ],
+      "prerequisites": [
+        "P76",
+        "P77"
+      ],
+      "title": {
+        "ru": "Развёртка цилиндра",
+        "kk": "Цилиндр жаймасы",
+        "en": "Cylinder net"
+      },
+      "when": {
+        "ru": "Для прямого кругового цилиндра.",
+        "kk": "Тік дөңгелек цилиндр үшін.",
+        "en": "For a right circular cylinder."
+      },
+      "caution": {
+        "ru": "У закрытого цилиндра два основания, у открытого число оснований зависит от условия.",
+        "kk": "Жабық цилиндрде екі табан бар, ашықта табан саны шартқа тәуелді.",
+        "en": "A closed cylinder has two bases; open cylinder bases depend on the problem."
       },
       "status": "draft"
     }
