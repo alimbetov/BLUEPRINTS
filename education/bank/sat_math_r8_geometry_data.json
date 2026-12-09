@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R8-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "lines_angles_triangles",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R8-1",
+      "prompt": {
+        "ru": "Две прямые пересекаются. Один угол равен 63°. Найдите вертикальный ему угол в градусах.",
+        "kk": "Екі түзу қиылысады. Бір бұрыш 63°. Оған вертикаль бұрышты градуспен табыңыз.",
+        "en": "Two lines intersect. One angle measures 63°. Find the measure of its vertical angle, in degrees."
+      },
+      "answer": "63",
+      "explanation": {
+        "ru": "Вертикальные углы — противоположные углы при пересечении двух прямых. Они равны. Найдём соседний угол. Смежные углы в сумме дают 180°. 180−63=117° Найдём угол, противоположный исходному. Он также смежен с углом 117°; поэтому его величина равна исходной. 180−117=63° Проверка: 63+117=180",
+        "kk": "Вертикаль бұрыштар — екі түзу қиылысындағы қарама-қарсы бұрыштар. Олар тең. Көршілес бұрышты табамыз. Сыбайлас бұрыштардың қосындысы 180°. 180−63=117° Бастапқы бұрышқа қарама-қарсы бұрышты табамыз. Ол да 117° бұрышпен сыбайлас; сондықтан бастапқы бұрышқа тең. 180−117=63° Тексеру: 63+117=180",
+        "en": "Vertical angles are opposite angles formed by intersecting lines. They have equal measures. Find an adjacent angle. A linear pair sums to 180°. 180−63=117° Find the angle opposite the original. It also forms a linear pair with 117°, so it equals the original angle. 180−117=63° Check: 63+117=180"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "lines_angles_triangles",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R8-2",
+      "prompt": {
+        "ru": "Внешний угол треугольника равен 126°. Два несмежных с ним внутренних угла равны x и 2x. Найдите x.",
+        "kk": "Үшбұрыштың сыртқы бұрышы 126°. Онымен сыбайлас емес екі ішкі бұрыш x және 2x. x-ті табыңыз.",
+        "en": "An exterior angle of a triangle measures 126°. The two remote interior angles measure x and 2x. Find x."
+      },
+      "answer": "42",
+      "explanation": {
+        "ru": "Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним. Это следует из суммы внутренних углов 180°. Найдём внутренний угол рядом с внешним. Они образуют линейную пару. 180−126=54° Запишем сумму внутренних углов. Три внутренних угла любого плоского треугольника дают 180°. x+2x+54=180 Вычтем 54, затем разделим на 3. Равные преобразования выделяют неизвестную величину. 3x=126; x=42 Проверка: 42+84+54=180; 54+126=180",
+        "kk": "Үшбұрыштың сыртқы бұрышы онымен сыбайлас емес екі ішкі бұрыштың қосындысына тең. Бұл ішкі бұрыштар қосындысының 180° болуынан шығады. Сыртқы бұрышқа сыбайлас ішкі бұрышты табамыз. Олар сыбайлас бұрыштар құрайды. 180−126=54° Ішкі бұрыштар қосындысын жазамыз. Кез келген жазық үшбұрыштың үш ішкі бұрышы 180° береді. x+2x+54=180 54-ті азайтып, кейін 3-ке бөлеміз. Тең түрлендірулер белгісіз шаманы жеке қалдырады. 3x=126; x=42 Тексеру: 42+84+54=180; 54+126=180",
+        "en": "A triangle's exterior angle equals the sum of its two remote interior angles, following from the 180° interior sum. Find the interior angle adjacent to the exterior. They form a linear pair. 180−126=54° Write the interior angle sum. The three interior angles of a plane triangle sum to 180°. x+2x+54=180 Subtract 54, then divide by 3. Equivalent transformations isolate the unknown. 3x=126; x=42 Check: 42+84+54=180; 54+126=180"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "circles",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R8-3",
+      "prompt": {
+        "ru": "Окружность имеет центр (−3,4) и проходит через точку (1,7). Найдите её радиус.",
+        "kk": "Шеңбердің центрі (−3,4), ол (1,7) нүктесі арқылы өтеді. Радиусын табыңыз.",
+        "en": "A circle has center (−3,4) and passes through (1,7). Find its radius."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Радиус — расстояние от центра до любой точки окружности. Разности координат образуют катеты прямоугольного треугольника. Найдём горизонтальное смещение. Вычитаем x центра из x точки, учитывая отрицательный знак. Δx=1−(−3)=4 Найдём вертикальное смещение. Вычитаем соответствующие y-координаты. Δy=7−4=3 Применим теорему Пифагора. Горизонтальное и вертикальное смещения перпендикулярны. r=√(4²+3²)=5 Проверка: (1+3)²+(7−4)²=25=5²",
+        "kk": "Радиус — центрден шеңбердің кез келген нүктесіне дейінгі қашықтық. Координаталар айырмасы тікбұрышты үшбұрыштың катеттерін құрайды. Көлденең ығысуды табамыз. Нүктенің x мәнінен центрдің x мәнін теріс таңбасын ескеріп азайтамыз. Δx=1−(−3)=4 Тік ығысуды табамыз. Сәйкес y координаталарын азайтамыз. Δy=7−4=3 Пифагор теоремасын қолданамыз. Көлденең және тік ығысулар перпендикуляр. r=√(4²+3²)=5 Тексеру: (1+3)²+(7−4)²=25=5²",
+        "en": "A radius is the distance from the center to any point on the circle. Coordinate differences form perpendicular legs. Find the horizontal displacement. Subtract the center's x-coordinate, retaining its negative sign. Δx=1−(−3)=4 Find the vertical displacement. Subtract corresponding y-coordinates. Δy=7−4=3 Apply the Pythagorean theorem. Horizontal and vertical displacements are perpendicular. r=√(4²+3²)=5 Check: (1+3)²+(7−4)²=25=5²"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "area_volume",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R8-4",
+      "prompt": {
+        "ru": "Два подобных тела имеют объёмы 64 и 216. Площадь поверхности меньшего равна 40. Найдите площадь поверхности большего.",
+        "kk": "Екі ұқсас дененің көлемдері 64 және 216. Кіші дененің бет ауданы 40. Үлкен дененің бет ауданын табыңыз.",
+        "en": "Two similar solids have volumes 64 and 216. The smaller has surface area 40. Find the surface area of the larger."
+      },
+      "answer": "90",
+      "explanation": {
+        "ru": "При подобии пространственных тел длина масштабируется в k раз, площадь в k², а объём в k³. Найдём отношение объёмов. Сравниваем большее тело с меньшим. 216/64=27/8 Извлечём кубический корень. Отношение объёмов равно кубу линейного масштаба. k=∛(27/8)=3/2 Возведём масштаб длин в квадрат. Площадь зависит от двух линейных размеров. k²=9/4 Умножим исходную площадь на найденный масштаб площадей. Требуется площадь, а не объём и не длина. 40×9/4=90 Проверка: 90/40=9/4; (3/2)³=27/8",
+        "kk": "Ұқсас кеңістіктік денелерде ұзындық k есе, аудан k² есе, көлем k³ есе масштабталады. Көлемдер қатынасын табамыз. Үлкен денені кіші денемен салыстырамыз. 216/64=27/8 Куб түбірін аламыз. Көлемдер қатынасы сызықтық масштабтың кубына тең. k=∛(27/8)=3/2 Ұзындық масштабын квадраттаймыз. Аудан екі сызықтық өлшемге тәуелді. k²=9/4 Бастапқы ауданды табылған аудан масштабына көбейтеміз. Көлем не ұзындық емес, аудан қажет. 40×9/4=90 Тексеру: 90/40=9/4; (3/2)³=27/8",
+        "en": "For similar solids, length scales by k, area by k², and volume by k³. Find the volume ratio. Compare the larger solid with the smaller. 216/64=27/8 Take the cube root. The volume ratio is the cube of the length scale. k=∛(27/8)=3/2 Square the length scale. Area depends on two linear dimensions. k²=9/4 Multiply the original area by the area scale. The question asks for area, not volume or length. 40×9/4=90 Check: 90/40=9/4; (3/2)³=27/8"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "ratios_rates_units",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-R8-5",
+      "prompt": {
+        "ru": "Машина движется со скоростью 72 км/ч. Сколько метров она проезжает за 15 секунд при постоянной скорости?",
+        "kk": "Көлік 72 км/сағ жылдамдықпен жүреді. Тұрақты жылдамдықпен 15 секундта неше метр жүреді?",
+        "en": "A vehicle travels at 72 km/h. How many meters does it travel in 15 seconds at constant speed?"
+      },
+      "answer": "300",
+      "explanation": {
+        "ru": "Перед умножением скорости на время единицы должны согласоваться. 1 км=1000 м, 1 час=3600 секунд. Переведём километры в метры. Один километр содержит тысячу метров. 72×1000=72000 Переведём час в секунды и найдём скорость за секунду. 72 000 метров распределяются по 3600 секундам. 72000/3600=20 Умножим скорость на 15 секунд. Секунды сокращаются, остаётся расстояние в метрах. 20×15=300 Проверка: 300/15=20; 20×3600/1000=72",
+        "kk": "Жылдамдықты уақытқа көбейтпес бұрын өлшемдер сәйкес болуы керек. 1 км=1000 м, 1 сағат=3600 секунд. Километрді метрге айналдырамыз. Бір километрде мың метр бар. 72×1000=72000 Сағатты секундқа айналдырып, секундтық жылдамдықты табамыз. 72 000 метр 3600 секундқа бөлінеді. 72000/3600=20 Жылдамдықты 15 секундқа көбейтеміз. Секундтар қысқарады, метрмен қашықтық қалады. 20×15=300 Тексеру: 300/15=20; 20×3600/1000=72",
+        "en": "Before multiplying speed by time, use consistent units. 1 km=1000 m and 1 hour=3600 seconds. Convert kilometers to meters. One kilometer contains one thousand meters. 72×1000=72000 Convert the hour to seconds and find speed per second. 72,000 meters are covered over 3,600 seconds. 72000/3600=20 Multiply speed by 15 seconds. Seconds cancel, leaving distance in meters. 20×15=300 Check: 300/15=20; 20×3600/1000=72"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "probability",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R8-6",
+      "prompt": {
+        "ru": "В мешке 4 белых и 6 чёрных шаров. Два шара выбирают случайно без возвращения. Найдите вероятность, что оба белые.",
+        "kk": "Қапта 4 ақ және 6 қара шар бар. Екі шар қайтарусыз кездейсоқ алынады. Екеуінің де ақ болу ықтималдығын табыңыз.",
+        "en": "A bag contains 4 white and 6 black balls. Two balls are randomly drawn without replacement. Find the probability both are white."
+      },
+      "answer": "2/15",
+      "explanation": {
+        "ru": "При последовательных событиях вероятность пересечения равна вероятности первого события, умноженной на условную вероятность второго после первого. Найдём вероятность первого белого шара. До выбора есть 4 подходящих шара из 10. P(W₁)=4/10 Обновим состав мешка при условии первого белого шара. Белых осталось 3, всего шаров 9; возврата не было. P(W₂∣W₁)=3/9 Перемножим вероятности и сократим дробь. Оба события должны произойти последовательно. 4/10×3/9=12/90=2/15 Проверка: C(4,2)/C(10,2)=6/45=2/15",
+        "kk": "Кезекті оқиғалар қиылысуының ықтималдығы бірінші оқиға ықтималдығы мен одан кейінгі екінші оқиғаның шартты ықтималдығының көбейтіндісіне тең. Бірінші ақ шар ықтималдығын табамыз. Таңдауға дейін 10 шардың 4-еуі қолайлы. P(W₁)=4/10 Бірінші ақ шар шартымен қап құрамын жаңартамыз. Ақ шар үшеу, барлығы тоғыз қалды; шар қайтарылмады. P(W₂∣W₁)=3/9 Ықтималдықтарды көбейтіп, бөлшекті қысқартамыз. Екі оқиға да кезекпен орындалуы керек. 4/10×3/9=12/90=2/15 Тексеру: C(4,2)/C(10,2)=6/45=2/15",
+        "en": "For sequential events, multiply the first probability by the second probability conditioned on the first. Find the probability of a white first draw. Before drawing, 4 of 10 balls qualify. P(W₁)=4/10 Update the bag given a white first draw. Three white and nine total remain; there was no replacement. P(W₂∣W₁)=3/9 Multiply probabilities and reduce. Both events must occur in sequence. 4/10×3/9=12/90=2/15 Check: C(4,2)/C(10,2)=6/45=2/15"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "one_variable_data",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R8-7",
+      "prompt": {
+        "ru": "Найдите медиану набора 8, 2, 11, 4, 5.",
+        "kk": "8, 2, 11, 4, 5 жиынының медианасын табыңыз.",
+        "en": "Find the median of 8, 2, 11, 4, 5."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Медиана — центральное значение упорядоченного набора с нечётным числом элементов. Расположим числа по возрастанию. Медиана определяется порядком, а не порядком записи в условии. 2, 4, 5, 8, 11 Найдём номер среднего элемента. В наборе из пяти чисел два находятся слева и два справа от третьего. (5+1)/2=3 Прочитаем третье число. Это середина упорядоченного набора. 5 Проверка: 2<4<5<8<11",
+        "kk": "Медиана — элемент саны тақ реттелген жиынның ортаңғы мәні. Сандарды өсу ретімен орналастырамыз. Медиана шарттағы жазылу ретімен емес, сұрыпталған ретпен анықталады. 2, 4, 5, 8, 11 Ортаңғы элементтің ретін табамыз. Бес сандық жиында үшіншінің сол жағында екі, оң жағында екі сан бар. (5+1)/2=3 Үшінші санды оқимыз. Бұл реттелген жиынның ортасы. 5 Тексеру: 2<4<5<8<11",
+        "en": "The median of an odd-sized ordered data set is its middle value. Sort the values in ascending order. The median depends on sorted order, not the original listing. 2, 4, 5, 8, 11 Find the middle position. In a five-value set, two lie on each side of the third. (5+1)/2=3 Read the third value. This is the middle of the ordered set. 5 Check: 2<4<5<8<11"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R8-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-R8-8",
+      "prompt": {
+        "ru": "Два случайных опроса оценивают долю поддержки в 48%±3 и 54%±4 процентных пункта. Найдите наибольшее число процентов, принадлежащее обоим интервалам.",
+        "kk": "Екі кездейсоқ сауалнама қолдау үлесін 48%±3 және 54%±4 пайыздық тармақ деп бағалайды. Екі интервалға да кіретін ең үлкен пайыздық санды табыңыз.",
+        "en": "Two random surveys estimate support at 48%±3 and 54%±4 percentage points. Find the greatest percentage value contained in both intervals."
+      },
+      "answer": "51",
+      "explanation": {
+        "ru": "Пересечение интервалов содержит только значения, принадлежащие обоим. Это арифметическая операция над интервалами, а не формальный статистический тест. Вычислим границы первого интервала. От оценки вычитаем и прибавляем её погрешность. [45,51] Вычислим границы второго интервала. Используем его собственную погрешность, равную 4. [50,58] Найдём общую часть. Общая нижняя граница — больший минимум, общая верхняя — меньший максимум. [50,51] Выберем наибольшую общую величину. 51 принадлежит обоим интервалам; любое число выше 51 выходит за первый. 51 Проверка: 45≤51≤51; 50≤51≤58",
+        "kk": "Интервалдар қиылысуы екеуіне де кіретін мәндерді ғана қамтиды. Бұл интервалдармен арифметикалық амал, ресми статистикалық тест емес. Бірінші интервал шектерін есептейміз. Бағадан оның қателік шегін азайтып және қосамыз. [45,51] Екінші интервал шектерін есептейміз. Оның өз қателік шегін, 4-ті қолданамыз. [50,58] Ортақ бөлікті табамыз. Ортақ төменгі шек — үлкен минимум, жоғарғы шек — кіші максимум. [50,51] Ең үлкен ортақ шаманы таңдаймыз. 51 екі интервалға да кіреді; 51-ден жоғары сан бірінші интервалдан шығады. 51 Тексеру: 45≤51≤51; 50≤51≤58",
+        "en": "An interval intersection contains values common to both. This is interval arithmetic, not a formal statistical test. Find endpoints of the first interval. Subtract and add its margin to the estimate. [45,51] Find endpoints of the second interval. Use its own margin of 4. [50,58] Find the overlap. The common lower endpoint is the larger minimum; upper is the smaller maximum. [50,51] Choose the greatest common value. 51 belongs to both; anything larger leaves the first interval. 51 Check: 45≤51≤51; 50≤51≤58"
+      },
+      "status": "draft"
+    }
+  ]
+}
