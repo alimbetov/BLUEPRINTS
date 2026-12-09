@@ -1,0 +1,1845 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R1-001",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите 3(2x−5)=4x+9.",
+        "kk": "3(2x−5)=4x+9 теңдеуін шешіңіз.",
+        "en": "Solve 3(2x−5)=4x+9."
+      },
+      "source_answer": "12",
+      "track": "sat_math",
+      "sat_skill_id": "linear_one",
+      "prerequisite_school_skills": [
+        "linear_equations"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Распределительное свойство: a(b+c)=ab+ac. Одинаковое действие над обеими частями сохраняет равенство.",
+        "kk": "Үлестірімділік қасиеті: a(b+c)=ab+ac. Екі жаққа бірдей амал қолдану теңдікті сақтайды.",
+        "en": "Distributive property: a(b+c)=ab+ac. Applying the same operation to both sides preserves equality."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Умножьте 3 на оба слагаемых в скобках.",
+            "kk": "3-ті жақшадағы екі қосылғышқа да көбейтіңіз.",
+            "en": "Multiply 3 by both terms inside the parentheses."
+          },
+          "result": {
+            "ru": "6x−15=4x+9",
+            "kk": "6x−15=4x+9",
+            "en": "6x−15=4x+9"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычтите 4x из обеих частей, чтобы переменные остались слева.",
+            "kk": "Айнымалылар сол жақта қалу үшін екі жақтан 4x-ті азайтыңыз.",
+            "en": "Subtract 4x from both sides to collect variables on the left."
+          },
+          "result": {
+            "ru": "2x−15=9",
+            "kk": "2x−15=9",
+            "en": "2x−15=9"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Прибавьте 15 к обеим частям, затем разделите обе части на 2.",
+            "kk": "Екі жаққа 15 қосып, кейін екі жағын 2-ге бөліңіз.",
+            "en": "Add 15 to both sides, then divide both sides by 2."
+          },
+          "result": {
+            "ru": "2x=24; x=12",
+            "kk": "2x=24; x=12",
+            "en": "2x=24; x=12"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 3(24−5)=57=48+9",
+        "kk": "Тексеру: 3(24−5)=57=48+9",
+        "en": "Check: 3(24−5)=57=48+9"
+      },
+      "common_error": {
+        "ru": "Не умножайте только 2x: число −5 тоже внутри скобок.",
+        "kk": "Тек 2x-ті көбейтпеңіз: −5 те жақша ішінде.",
+        "en": "Do not multiply only 2x; −5 is inside the parentheses too."
+      },
+      "correction": {
+        "ru": "Распределительное свойство: a(b+c)=ab+ac. Одинаковое действие над обеими частями сохраняет равенство.",
+        "kk": "Үлестірімділік қасиеті: a(b+c)=ab+ac. Екі жаққа бірдей амал қолдану теңдікті сақтайды.",
+        "en": "Distributive property: a(b+c)=ab+ac. Applying the same operation to both sides preserves equality."
+      },
+      "hint": {
+        "ru": "Умножьте 3 на оба слагаемых в скобках.",
+        "kk": "3-ті жақшадағы екі қосылғышқа да көбейтіңіз.",
+        "en": "Multiply 3 by both terms inside the parentheses."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-002",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Такси стоит 4 доллара за посадку и 1,5 доллара за милю. При стоимости 19 долларов сколько миль проехали?",
+        "kk": "Таксиге отыру 4 доллар, әр миль 1,5 доллар. Құны 19 доллар болса, неше миль жүрді?",
+        "en": "A taxi charges $4 plus $1.50 per mile. A ride costs $19. How many miles was it?"
+      },
+      "source_answer": "10",
+      "track": "sat_math",
+      "sat_skill_id": "linear_functions",
+      "prerequisite_school_skills": [
+        "linear_functions"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Линейная модель y=mx+b состоит из постоянной части b и переменной части mx.",
+        "kk": "y=mx+b сызықтық моделі b тұрақты және mx айнымалы бөліктерінен тұрады.",
+        "en": "A linear model y=mx+b has fixed part b and variable part mx."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Обозначьте число миль x; запишите общую цену как сумму фиксированной и переменной частей.",
+            "kk": "Миль санын x деп белгілеп, жалпы құнды тұрақты және айнымалы бөліктердің қосындысы түрінде жазыңыз.",
+            "en": "Let x be miles; write total cost as fixed plus variable cost."
+          },
+          "result": {
+            "ru": "19=4+1.5x",
+            "kk": "19=4+1.5x",
+            "en": "19=4+1.5x"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычтите плату за посадку: она не зависит от расстояния.",
+            "kk": "Отыру ақысын азайтыңыз: ол қашықтыққа тәуелді емес.",
+            "en": "Subtract the starting fee, which does not depend on distance."
+          },
+          "result": {
+            "ru": "15=1.5x",
+            "kk": "15=1.5x",
+            "en": "15=1.5x"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите оставшуюся стоимость на цену одной мили.",
+            "kk": "Қалған құнды бір миль бағасына бөліңіз.",
+            "en": "Divide the remaining cost by the cost per mile."
+          },
+          "result": {
+            "ru": "x=15/1.5=10",
+            "kk": "x=15/1.5=10",
+            "en": "x=15/1.5=10"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 4+1.5×10=19",
+        "kk": "Тексеру: 4+1.5×10=19",
+        "en": "Check: 4+1.5×10=19"
+      },
+      "common_error": {
+        "ru": "Не делите полную цену на тариф за милю: сначала исключите посадку.",
+        "kk": "Жалпы құнды миль тарифіне бірден бөлмеңіз: алдымен отыру ақысын алыңыз.",
+        "en": "Do not divide total cost by mileage rate before removing the fixed fee."
+      },
+      "correction": {
+        "ru": "Линейная модель y=mx+b состоит из постоянной части b и переменной части mx.",
+        "kk": "y=mx+b сызықтық моделі b тұрақты және mx айнымалы бөліктерінен тұрады.",
+        "en": "A linear model y=mx+b has fixed part b and variable part mx."
+      },
+      "hint": {
+        "ru": "Обозначьте число миль x; запишите общую цену как сумму фиксированной и переменной частей.",
+        "kk": "Миль санын x деп белгілеп, жалпы құнды тұрақты және айнымалы бөліктердің қосындысы түрінде жазыңыз.",
+        "en": "Let x be miles; write total cost as fixed plus variable cost."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-003",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Если точка (k, 7) лежит на прямой 2x+3y=31, найдите k.",
+        "kk": "(k, 7) нүктесі 2x+3y=31 түзуінде жатса, k-ны табыңыз.",
+        "en": "If (k,7) lies on the line 2x+3y=31, what is k?"
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_two",
+      "prerequisite_school_skills": [
+        "coordinates"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Координаты точки на графике удовлетворяют уравнению этого графика.",
+        "kk": "Графиктегі нүкте координаталары оның теңдеуін қанағаттандырады.",
+        "en": "A point on a graph satisfies its equation."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Подставьте x=k и y=7: порядок координат всегда (x,y).",
+            "kk": "x=k және y=7 қойыңыз: координаталар реті (x,y).",
+            "en": "Substitute x=k and y=7; coordinates are ordered (x,y)."
+          },
+          "result": {
+            "ru": "2k+3×7=31",
+            "kk": "2k+3×7=31",
+            "en": "2k+3×7=31"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычислите произведение и вычтите 21 из обеих частей.",
+            "kk": "Көбейтіндіні есептеп, екі жақтан 21-ді азайтыңыз.",
+            "en": "Evaluate the product and subtract 21 from both sides."
+          },
+          "result": {
+            "ru": "2k=10",
+            "kk": "2k=10",
+            "en": "2k=10"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите обе части на 2.",
+            "kk": "Екі жағын 2-ге бөліңіз.",
+            "en": "Divide both sides by 2."
+          },
+          "result": {
+            "ru": "k=5",
+            "kk": "k=5",
+            "en": "k=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×5+3×7=31",
+        "kk": "Тексеру: 2×5+3×7=31",
+        "en": "Check: 2×5+3×7=31"
+      },
+      "common_error": {
+        "ru": "Не меняйте местами абсциссу и ординату.",
+        "kk": "Абсцисса мен ординатаның орнын ауыстырмаңыз.",
+        "en": "Do not swap the x- and y-coordinates."
+      },
+      "correction": {
+        "ru": "Координаты точки на графике удовлетворяют уравнению этого графика.",
+        "kk": "Графиктегі нүкте координаталары оның теңдеуін қанағаттандырады.",
+        "en": "A point on a graph satisfies its equation."
+      },
+      "hint": {
+        "ru": "Подставьте x=k и y=7: порядок координат всегда (x,y).",
+        "kk": "x=k және y=7 қойыңыз: координаталар реті (x,y).",
+        "en": "Substitute x=k and y=7; coordinates are ordered (x,y)."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-004",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В системе 2x+y=17 и x−y=4 найдите x.",
+        "kk": "2x+y=17 және x−y=4 жүйесінде x-ті табыңыз.",
+        "en": "In the system 2x+y=17 and x−y=4, what is x?"
+      },
+      "source_answer": "7",
+      "track": "sat_math",
+      "sat_skill_id": "linear_systems",
+      "prerequisite_school_skills": [
+        "systems"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Решение системы удовлетворяет обоим уравнениям; сложение равенств позволяет исключить противоположные члены.",
+        "kk": "Жүйе шешімі екі теңдеуді де қанағаттандырады; теңдіктерді қосу қарама-қарсы мүшелерді жояды.",
+        "en": "A system solution satisfies both equations; adding equalities can eliminate opposite terms."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Сложите левые и правые части двух уравнений.",
+            "kk": "Екі теңдеудің сол және оң жақтарын қосыңыз.",
+            "en": "Add the left sides and the right sides of the equations."
+          },
+          "result": {
+            "ru": "(2x+y)+(x−y)=17+4",
+            "kk": "(2x+y)+(x−y)=17+4",
+            "en": "(2x+y)+(x−y)=17+4"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Члены y и −y взаимно уничтожаются, поэтому остаётся 3x.",
+            "kk": "y және −y жойылады, сондықтан 3x қалады.",
+            "en": "The y and −y terms cancel, leaving 3x."
+          },
+          "result": {
+            "ru": "3x=21",
+            "kk": "3x=21",
+            "en": "3x=21"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите на 3; затем найдите y для проверки.",
+            "kk": "3-ке бөліңіз; кейін тексеру үшін y-ті табыңыз.",
+            "en": "Divide by 3, then find y to verify."
+          },
+          "result": {
+            "ru": "x=7; y=7−4=3",
+            "kk": "x=7; y=7−4=3",
+            "en": "x=7; y=7−4=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×7+3=17; 7−3=4",
+        "kk": "Тексеру: 2×7+3=17; 7−3=4",
+        "en": "Check: 2×7+3=17; 7−3=4"
+      },
+      "common_error": {
+        "ru": "Не складывайте только левые части: правые тоже нужно сложить.",
+        "kk": "Тек сол жақтарды қоспаңыз: оң жақтарды да қосу керек.",
+        "en": "Do not add only the left sides; add the right sides too."
+      },
+      "correction": {
+        "ru": "Решение системы удовлетворяет обоим уравнениям; сложение равенств позволяет исключить противоположные члены.",
+        "kk": "Жүйе шешімі екі теңдеуді де қанағаттандырады; теңдіктерді қосу қарама-қарсы мүшелерді жояды.",
+        "en": "A system solution satisfies both equations; adding equalities can eliminate opposite terms."
+      },
+      "hint": {
+        "ru": "Сложите левые и правые части двух уравнений.",
+        "kk": "Екі теңдеудің сол және оң жақтарын қосыңыз.",
+        "en": "Add the left sides and the right sides of the equations."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-005",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите наибольшее целое x, удовлетворяющее −3x+2>−13.",
+        "kk": "−3x+2>−13 теңсіздігін қанағаттандыратын ең үлкен бүтін x-ті табыңыз.",
+        "en": "Find the greatest integer x satisfying −3x+2>−13."
+      },
+      "source_answer": "4",
+      "track": "sat_math",
+      "sat_skill_id": "linear_inequalities",
+      "prerequisite_school_skills": [
+        "linear_inequalities"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Деление неравенства на отрицательное число меняет направление знака.",
+        "kk": "Теңсіздікті теріс санға бөлгенде белгі бағыты өзгереді.",
+        "en": "Dividing an inequality by a negative reverses its direction."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Вычтите 2 из обеих частей.",
+            "kk": "Екі жақтан 2-ні азайтыңыз.",
+            "en": "Subtract 2 from both sides."
+          },
+          "result": {
+            "ru": "−3x>−15",
+            "kk": "−3x>−15",
+            "en": "−3x>−15"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите на −3 и обязательно разверните знак.",
+            "kk": "−3-ке бөліп, белгінің бағытын міндетті түрде өзгертіңіз.",
+            "en": "Divide by −3 and reverse the inequality."
+          },
+          "result": {
+            "ru": "x<5",
+            "kk": "x<5",
+            "en": "x<5"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Число 5 исключено строгим знаком; ближайшее целое снизу равно 4.",
+            "kk": "Қатаң белгі 5-ті қамтымайды; одан кіші ең жақын бүтін сан 4.",
+            "en": "The strict inequality excludes 5; the largest integer below it is 4."
+          },
+          "result": {
+            "ru": "x=4",
+            "kk": "x=4",
+            "en": "x=4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: −3×4+2=−10>−13; −3×5+2=−13",
+        "kk": "Тексеру: −3×4+2=−10>−13; −3×5+2=−13",
+        "en": "Check: −3×4+2=−10>−13; −3×5+2=−13"
+      },
+      "common_error": {
+        "ru": "Не оставляйте знак > после деления на отрицательное число.",
+        "kk": "Теріс санға бөлгеннен кейін > белгісін қалдырмаңыз.",
+        "en": "Do not keep > after dividing by a negative."
+      },
+      "correction": {
+        "ru": "Деление неравенства на отрицательное число меняет направление знака.",
+        "kk": "Теңсіздікті теріс санға бөлгенде белгі бағыты өзгереді.",
+        "en": "Dividing an inequality by a negative reverses its direction."
+      },
+      "hint": {
+        "ru": "Вычтите 2 из обеих частей.",
+        "kk": "Екі жақтан 2-ні азайтыңыз.",
+        "en": "Subtract 2 from both sides."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-006",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Высота мяча задана h(t)=−2(t−3)²+18. Какова максимальная высота?",
+        "kk": "Доптың биіктігі h(t)=−2(t−3)²+18. Ең үлкен биіктігі қандай?",
+        "en": "A ball's height is h(t)=−2(t−3)²+18. What is its maximum height?"
+      },
+      "source_answer": "18",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "quadratic_functions"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Квадрат действительного числа неотрицателен; отрицательный коэффициент перед квадратом даёт параболу с максимумом.",
+        "kk": "Нақты санның квадраты теріс емес; квадрат алдындағы теріс коэффициент максимумы бар парабола береді.",
+        "en": "A real square is nonnegative; a negative coefficient makes a downward-opening parabola."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Определите, когда квадрат становится наименьшим.",
+            "kk": "Квадрат қашан ең кіші болатынын анықтаңыз.",
+            "en": "Find when the square is smallest."
+          },
+          "result": {
+            "ru": "(t−3)²≥0",
+            "kk": "(t−3)²≥0",
+            "en": "(t−3)²≥0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Минимум квадрата равен нулю при t=3; отрицательное слагаемое тогда не уменьшает высоту.",
+            "kk": "t=3 кезінде квадрат минимумы нөл; теріс қосылғыш биіктікті кемітпейді.",
+            "en": "The square reaches zero at t=3; the negative term then subtracts nothing."
+          },
+          "result": {
+            "ru": "h(3)=−2×0+18",
+            "kk": "h(3)=−2×0+18",
+            "en": "h(3)=−2×0+18"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Считайте значение высоты, а не время достижения максимума.",
+            "kk": "Максимумға жету уақытын емес, биіктік мәнін алыңыз.",
+            "en": "Read the height, not the time of the maximum."
+          },
+          "result": {
+            "ru": "h_max=18",
+            "kk": "h_max=18",
+            "en": "h_max=18"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: h(2)=16; h(4)=16; h(t)≤18",
+        "kk": "Тексеру: h(2)=16; h(4)=16; h(t)≤18",
+        "en": "Check: h(2)=16; h(4)=16; h(t)≤18"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 3: это момент времени, не высота.",
+        "kk": "3 деп жауап бермеңіз: бұл уақыт, биіктік емес.",
+        "en": "Do not answer 3; that is the time, not the height."
+      },
+      "correction": {
+        "ru": "Квадрат действительного числа неотрицателен; отрицательный коэффициент перед квадратом даёт параболу с максимумом.",
+        "kk": "Нақты санның квадраты теріс емес; квадрат алдындағы теріс коэффициент максимумы бар парабола береді.",
+        "en": "A real square is nonnegative; a negative coefficient makes a downward-opening parabola."
+      },
+      "hint": {
+        "ru": "Определите, когда квадрат становится наименьшим.",
+        "kk": "Квадрат қашан ең кіші болатынын анықтаңыз.",
+        "en": "Find when the square is smallest."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-007",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите √(x+6)=x. Найдите действительное решение.",
+        "kk": "√(x+6)=x теңдеуін шешіңіз. Нақты шешімді табыңыз.",
+        "en": "Solve √(x+6)=x for real x."
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "nonlinear_equations"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Квадратный корень неотрицателен. Возведение обеих частей в квадрат может породить посторонние корни.",
+        "kk": "Квадрат түбір теріс емес. Екі жағын квадраттау бөгде түбір туғызуы мүмкін.",
+        "en": "A square root is nonnegative. Squaring both sides can introduce extraneous solutions."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Учитывайте, что правая часть x должна быть неотрицательной.",
+            "kk": "Оң жақтағы x теріс болмауы тиіс.",
+            "en": "Require x to be nonnegative."
+          },
+          "result": {
+            "ru": "x≥0",
+            "kk": "x≥0",
+            "en": "x≥0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Возведите обе части в квадрат, затем перенесите все члены в одну сторону.",
+            "kk": "Екі жағын квадраттап, барлық мүшені бір жаққа жинаңыз.",
+            "en": "Square both sides and collect all terms on one side."
+          },
+          "result": {
+            "ru": "x+6=x²; x²−x−6=0",
+            "kk": "x+6=x²; x²−x−6=0",
+            "en": "x+6=x²; x²−x−6=0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разложите на множители и проверьте каждый корень в исходном уравнении.",
+            "kk": "Көбейткіштерге жіктеп, әр түбірді бастапқы теңдеуде тексеріңіз.",
+            "en": "Factor and test each candidate in the original equation."
+          },
+          "result": {
+            "ru": "(x−3)(x+2)=0; x=3 или −2; x=3",
+            "kk": "(x−3)(x+2)=0; x=3 немесе −2; x=3",
+            "en": "(x−3)(x+2)=0; x=3 or −2; x=3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: √(3+6)=3; √(−2+6)=2≠−2",
+        "kk": "Тексеру: √(3+6)=3; √(−2+6)=2≠−2",
+        "en": "Check: √(3+6)=3; √(−2+6)=2≠−2"
+      },
+      "common_error": {
+        "ru": "Не принимайте −2 после возведения в квадрат: он нарушает исходное равенство.",
+        "kk": "Квадраттаудан кейін −2-ні қабылдамаңыз: бастапқы теңдік бұзылады.",
+        "en": "Do not accept −2 after squaring; it fails the original equation."
+      },
+      "correction": {
+        "ru": "Квадратный корень неотрицателен. Возведение обеих частей в квадрат может породить посторонние корни.",
+        "kk": "Квадрат түбір теріс емес. Екі жағын квадраттау бөгде түбір туғызуы мүмкін.",
+        "en": "A square root is nonnegative. Squaring both sides can introduce extraneous solutions."
+      },
+      "hint": {
+        "ru": "Учитывайте, что правая часть x должна быть неотрицательной.",
+        "kk": "Оң жақтағы x теріс болмауы тиіс.",
+        "en": "Require x to be nonnegative."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-008",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Графики y=x² и y=5x−6 пересекаются в двух точках. Найдите сумму их x-координат.",
+        "kk": "y=x² және y=5x−6 графиктері екі нүктеде қиылысады. x координаталарының қосындысын табыңыз.",
+        "en": "The graphs y=x² and y=5x−6 intersect twice. Find the sum of their x-coordinates."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "systems"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "В точке пересечения обе функции имеют одинаковое значение y.",
+        "kk": "Қиылысу нүктесінде екі функцияның y мәндері тең.",
+        "en": "At an intersection, both functions have the same y-value."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Приравняйте правые части, чтобы исключить y.",
+            "kk": "y-ті жою үшін оң жақтарды теңестіріңіз.",
+            "en": "Set the right sides equal to eliminate y."
+          },
+          "result": {
+            "ru": "x²=5x−6",
+            "kk": "x²=5x−6",
+            "en": "x²=5x−6"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Перенесите линейные члены влево; подберите числа с суммой 5 и произведением 6.",
+            "kk": "Сызықтық мүшелерді солға өткізіп, қосындысы 5, көбейтіндісі 6 сандарын табыңыз.",
+            "en": "Collect terms on the left; find numbers with sum 5 and product 6."
+          },
+          "result": {
+            "ru": "x²−5x+6=(x−2)(x−3)=0",
+            "kk": "x²−5x+6=(x−2)(x−3)=0",
+            "en": "x²−5x+6=(x−2)(x−3)=0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Найдите оба x и сложите; спрашивают сумму, не координату одной точки.",
+            "kk": "Екі x-ті тауып қосыңыз; бір нүкте емес, қосынды сұралған.",
+            "en": "Find both x-values and add; the question asks for their sum."
+          },
+          "result": {
+            "ru": "2+3=5",
+            "kk": "2+3=5",
+            "en": "2+3=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2²=5×2−6=4; 3²=5×3−6=9",
+        "kk": "Тексеру: 2²=5×2−6=4; 3²=5×3−6=9",
+        "en": "Check: 2²=5×2−6=4; 3²=5×3−6=9"
+      },
+      "common_error": {
+        "ru": "Не складывайте y-координаты: нужны только x.",
+        "kk": "y координаталарын қоспаңыз: тек x керек.",
+        "en": "Do not add the y-coordinates; only x-values are requested."
+      },
+      "correction": {
+        "ru": "В точке пересечения обе функции имеют одинаковое значение y.",
+        "kk": "Қиылысу нүктесінде екі функцияның y мәндері тең.",
+        "en": "At an intersection, both functions have the same y-value."
+      },
+      "hint": {
+        "ru": "Приравняйте правые части, чтобы исключить y.",
+        "kk": "y-ті жою үшін оң жақтарды теңестіріңіз.",
+        "en": "Set the right sides equal to eliminate y."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-009",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите коэффициент при x в (2x−3)(x+4).",
+        "kk": " (2x−3)(x+4) өрнегіндегі x коэффициентін табыңыз.",
+        "en": "What is the coefficient of x in (2x−3)(x+4)?"
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "polynomials"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "При умножении многочленов каждое слагаемое первого умножают на каждое слагаемое второго.",
+        "kk": "Көпмүшелерді көбейткенде бірінші өрнектің әр мүшесін екінші өрнектің әр мүшесіне көбейтеді.",
+        "en": "When multiplying polynomials, multiply every term in the first by every term in the second."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Умножьте 2x на оба члена второй скобки.",
+            "kk": "2x-ті екінші жақшаның екі мүшесіне көбейтіңіз.",
+            "en": "Multiply 2x by both terms in the second factor."
+          },
+          "result": {
+            "ru": "2x²+8x",
+            "kk": "2x²+8x",
+            "en": "2x²+8x"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Умножьте −3 на оба члена второй скобки, учитывая знак.",
+            "kk": "−3-ті таңбасын ескеріп, екінші жақшаның екі мүшесіне көбейтіңіз.",
+            "en": "Multiply −3 by both terms, retaining the negative sign."
+          },
+          "result": {
+            "ru": "−3x−12",
+            "kk": "−3x−12",
+            "en": "−3x−12"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Соберите подобные линейные члены; число перед x и есть коэффициент.",
+            "kk": "Ұқсас сызықтық мүшелерді біріктіріңіз; x алдындағы сан коэффициент.",
+            "en": "Combine like linear terms; the number multiplying x is the coefficient."
+          },
+          "result": {
+            "ru": "2x²+5x−12; 5",
+            "kk": "2x²+5x−12; 5",
+            "en": "2x²+5x−12; 5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (2×1−3)(1+4)=−5=2+5−12",
+        "kk": "Тексеру: (2×1−3)(1+4)=−5=2+5−12",
+        "en": "Check: (2×1−3)(1+4)=−5=2+5−12"
+      },
+      "common_error": {
+        "ru": "Не включайте коэффициент при x²: это другой член.",
+        "kk": "x² коэффициентін қоспаңыз: ол басқа мүше.",
+        "en": "Do not include the coefficient of x²; that is a different term."
+      },
+      "correction": {
+        "ru": "При умножении многочленов каждое слагаемое первого умножают на каждое слагаемое второго.",
+        "kk": "Көпмүшелерді көбейткенде бірінші өрнектің әр мүшесін екінші өрнектің әр мүшесіне көбейтеді.",
+        "en": "When multiplying polynomials, multiply every term in the first by every term in the second."
+      },
+      "hint": {
+        "ru": "Умножьте 2x на оба члена второй скобки.",
+        "kk": "2x-ті екінші жақшаның екі мүшесіне көбейтіңіз.",
+        "en": "Multiply 2x by both terms in the second factor."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-010",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Насос подаёт 3 литра за 20 секунд. Сколько литров он подаст за 2 минуты при постоянной скорости?",
+        "kk": "Сорғы 20 секундта 3 литр береді. Тұрақты жылдамдықпен 2 минутта неше литр береді?",
+        "en": "A pump delivers 3 liters in 20 seconds. How many liters in 2 minutes at a constant rate?"
+      },
+      "source_answer": "18",
+      "track": "sat_math",
+      "sat_skill_id": "ratios_rates_units",
+      "prerequisite_school_skills": [
+        "rates"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Скорость расхода связывает объём и время; единицы времени должны совпадать.",
+        "kk": "Шығын жылдамдығы көлем мен уақытты байланыстырады; уақыт бірліктері бірдей болуы керек.",
+        "en": "Flow rate relates volume and time; time units must match."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Переведите минуты в секунды, потому что исходный расход задан за секунды.",
+            "kk": "Бастапқы шығын секундпен берілгендіктен минутты секундқа айналдырыңыз.",
+            "en": "Convert minutes to seconds because the given rate uses seconds."
+          },
+          "result": {
+            "ru": "2×60=120",
+            "kk": "2×60=120",
+            "en": "2×60=120"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Определите, сколько интервалов по 20 секунд содержится в 120 секундах.",
+            "kk": "120 секундта 20 секундтық неше аралық барын табыңыз.",
+            "en": "Count 20-second intervals within 120 seconds."
+          },
+          "result": {
+            "ru": "120/20=6",
+            "kk": "120/20=6",
+            "en": "120/20=6"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Каждый интервал даёт 3 литра, поэтому умножьте 3 на число интервалов.",
+            "kk": "Әр аралық 3 литр береді, сондықтан 3-ті аралық санына көбейтіңіз.",
+            "en": "Each interval delivers 3 liters, so multiply by the number of intervals."
+          },
+          "result": {
+            "ru": "3×6=18",
+            "kk": "3×6=18",
+            "en": "3×6=18"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 18/120=3/20",
+        "kk": "Тексеру: 18/120=3/20",
+        "en": "Check: 18/120=3/20"
+      },
+      "common_error": {
+        "ru": "Не подставляйте 2 вместо 120: это минуты, а не секунды.",
+        "kk": "120 орнына 2 қоймаңыз: ол секунд емес, минут.",
+        "en": "Do not use 2 instead of 120; that is minutes, not seconds."
+      },
+      "correction": {
+        "ru": "Скорость расхода связывает объём и время; единицы времени должны совпадать.",
+        "kk": "Шығын жылдамдығы көлем мен уақытты байланыстырады; уақыт бірліктері бірдей болуы керек.",
+        "en": "Flow rate relates volume and time; time units must match."
+      },
+      "hint": {
+        "ru": "Переведите минуты в секунды, потому что исходный расход задан за секунды.",
+        "kk": "Бастапқы шығын секундпен берілгендіктен минутты секундқа айналдырыңыз.",
+        "en": "Convert minutes to seconds because the given rate uses seconds."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-011",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Цена товара 150 долларов. Сначала скидка 20%, затем повышение новой цены на 10%. Найдите итоговую цену.",
+        "kk": "Тауар бағасы 150 доллар. Алдымен 20% жеңілдік, кейін жаңа баға 10% өседі. Соңғы бағаны табыңыз.",
+        "en": "An item costs $150. Its price decreases by 20%, then the new price increases by 10%. Find the final price."
+      },
+      "source_answer": "132",
+      "track": "sat_math",
+      "sat_skill_id": "percentages",
+      "prerequisite_school_skills": [
+        "percentages"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Процентное изменение применяется к текущей величине; последовательные множители перемножаются.",
+        "kk": "Пайыздық өзгеріс ағымдағы шамаға қолданылады; кезекті көбейткіштер көбейтіледі.",
+        "en": "Percent changes apply to the current amount; successive factors multiply."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "После скидки остаётся 80% первоначальной цены.",
+            "kk": "Жеңілдіктен кейін бастапқы бағаның 80%-ы қалады.",
+            "en": "After the discount, 80% of the initial price remains."
+          },
+          "result": {
+            "ru": "150×0.8=120",
+            "kk": "150×0.8=120",
+            "en": "150×0.8=120"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Повышение 10% считается от 120, а не от 150.",
+            "kk": "10% өсім 150-ден емес, 120-дан есептеледі.",
+            "en": "The 10% increase is based on 120, not 150."
+          },
+          "result": {
+            "ru": "120×0.1=12",
+            "kk": "120×0.1=12",
+            "en": "120×0.1=12"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Прибавьте повышение к новой цене.",
+            "kk": "Өсімді жаңа бағаға қосыңыз.",
+            "en": "Add the increase to the discounted price."
+          },
+          "result": {
+            "ru": "120+12=132",
+            "kk": "120+12=132",
+            "en": "120+12=132"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 150×0.8×1.1=132",
+        "kk": "Тексеру: 150×0.8×1.1=132",
+        "en": "Check: 150×0.8×1.1=132"
+      },
+      "common_error": {
+        "ru": "Не вычитайте проценты как 20−10: базы различны.",
+        "kk": "20−10 деп пайыздарды азайтпаңыз: негіздері әртүрлі.",
+        "en": "Do not subtract percentages as 20−10; their bases differ."
+      },
+      "correction": {
+        "ru": "Процентное изменение применяется к текущей величине; последовательные множители перемножаются.",
+        "kk": "Пайыздық өзгеріс ағымдағы шамаға қолданылады; кезекті көбейткіштер көбейтіледі.",
+        "en": "Percent changes apply to the current amount; successive factors multiply."
+      },
+      "hint": {
+        "ru": "После скидки остаётся 80% первоначальной цены.",
+        "kk": "Жеңілдіктен кейін бастапқы бағаның 80%-ы қалады.",
+        "en": "After the discount, 80% of the initial price remains."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-012",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Среднее пяти чисел равно 18. Четыре числа: 12, 15, 19, 21. Найдите пятое.",
+        "kk": "Бес санның арифметикалық ортасы 18. Төртеуі: 12, 15, 19, 21. Бесіншісін табыңыз.",
+        "en": "The mean of five numbers is 18. Four are 12, 15, 19, 21. Find the fifth."
+      },
+      "source_answer": "23",
+      "track": "sat_math",
+      "sat_skill_id": "one_variable_data",
+      "prerequisite_school_skills": [
+        "descriptive_statistics"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Среднее арифметическое равно сумме, делённой на количество наблюдений.",
+        "kk": "Арифметикалық орта қосындыны бақылаулар санына бөлгенге тең.",
+        "en": "The mean equals the sum divided by the number of observations."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Восстановите сумму всех пяти чисел умножением среднего на количество.",
+            "kk": "Орташа мәнді санға көбейтіп, бес санның қосындысын қалпына келтіріңіз.",
+            "en": "Recover the total by multiplying mean by count."
+          },
+          "result": {
+            "ru": "18×5=90",
+            "kk": "18×5=90",
+            "en": "18×5=90"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Сложите четыре известных числа.",
+            "kk": "Төрт белгілі санды қосыңыз.",
+            "en": "Add the four known numbers."
+          },
+          "result": {
+            "ru": "12+15+19+21=67",
+            "kk": "12+15+19+21=67",
+            "en": "12+15+19+21=67"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычтите известную сумму из общей; остаток равен пятому числу.",
+            "kk": "Жалпы қосындыдан белгілі қосындыны азайтыңыз; қалдық бесінші сан.",
+            "en": "Subtract the known total from the overall total; the remainder is the fifth number."
+          },
+          "result": {
+            "ru": "90−67=23",
+            "kk": "90−67=23",
+            "en": "90−67=23"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (67+23)/5=18",
+        "kk": "Тексеру: (67+23)/5=18",
+        "en": "Check: (67+23)/5=18"
+      },
+      "common_error": {
+        "ru": "Не делите сумму четырёх известных чисел на пять: неизвестное ещё не включено.",
+        "kk": "Төрт белгілі сан қосындысын беске бөлмеңіз: белгісіз сан әлі қосылмаған.",
+        "en": "Do not divide the four known values by five; the missing value is not included."
+      },
+      "correction": {
+        "ru": "Среднее арифметическое равно сумме, делённой на количество наблюдений.",
+        "kk": "Арифметикалық орта қосындыны бақылаулар санына бөлгенге тең.",
+        "en": "The mean equals the sum divided by the number of observations."
+      },
+      "hint": {
+        "ru": "Восстановите сумму всех пяти чисел умножением среднего на количество.",
+        "kk": "Орташа мәнді санға көбейтіп, бес санның қосындысын қалпына келтіріңіз.",
+        "en": "Recover the total by multiplying mean by count."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-013",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Модель предсказывает y=2,5x+10. При x=8 наблюдаемое значение равно 34. Найдите остаток: наблюдаемое минус предсказанное.",
+        "kk": "Модель y=2,5x+10 деп болжайды. x=8 кезінде бақыланған мән 34. Қалдықты табыңыз: бақыланған мән минус болжам.",
+        "en": "A model predicts y=2.5x+10. At x=8, the observed value is 34. Find the residual: observed minus predicted."
+      },
+      "source_answer": "4",
+      "track": "sat_math",
+      "sat_skill_id": "two_variable_data",
+      "prerequisite_school_skills": [
+        "linear_functions"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Остаток показывает отклонение наблюдения от модели: e=y−ŷ.",
+        "kk": "Қалдық бақылаудың модельден ауытқуын көрсетеді: e=y−ŷ.",
+        "en": "A residual measures deviation from a model: e=y−ŷ."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Подставьте x=8 в модель для вычисления прогноза.",
+            "kk": "Болжамды есептеу үшін модельге x=8 қойыңыз.",
+            "en": "Substitute x=8 into the model to obtain the prediction."
+          },
+          "result": {
+            "ru": "ŷ=2.5×8+10",
+            "kk": "ŷ=2.5×8+10",
+            "en": "ŷ=2.5×8+10"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Выполните умножение до сложения.",
+            "kk": "Қосудан бұрын көбейтуді орындаңыз.",
+            "en": "Multiply before adding."
+          },
+          "result": {
+            "ru": "ŷ=20+10=30",
+            "kk": "ŷ=20+10=30",
+            "en": "ŷ=20+10=30"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Вычтите прогноз из наблюдаемого значения; положительный остаток означает наблюдение выше модели.",
+            "kk": "Бақыланған мәннен болжамды азайтыңыз; оң қалдық бақылаудың модельден жоғары екенін білдіреді.",
+            "en": "Subtract prediction from observation; a positive residual is above the model."
+          },
+          "result": {
+            "ru": "34−30=4",
+            "kk": "34−30=4",
+            "en": "34−30=4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 30+4=34",
+        "kk": "Тексеру: 30+4=34",
+        "en": "Check: 30+4=34"
+      },
+      "common_error": {
+        "ru": "Не меняйте порядок вычитания: получится противоположный знак.",
+        "kk": "Азайту ретін өзгертпеңіз: таңба қарама-қарсы болады.",
+        "en": "Do not reverse subtraction; that changes the sign."
+      },
+      "correction": {
+        "ru": "Остаток показывает отклонение наблюдения от модели: e=y−ŷ.",
+        "kk": "Қалдық бақылаудың модельден ауытқуын көрсетеді: e=y−ŷ.",
+        "en": "A residual measures deviation from a model: e=y−ŷ."
+      },
+      "hint": {
+        "ru": "Подставьте x=8 в модель для вычисления прогноза.",
+        "kk": "Болжамды есептеу үшін модельге x=8 қойыңыз.",
+        "en": "Substitute x=8 into the model to obtain the prediction."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-014",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из 80 учеников 30 изучают французский; из них 12 также изучают испанский. Какова вероятность изучения испанского среди изучающих французский?",
+        "kk": "80 оқушының 30-ы француз тілін оқиды; солардың 12-сі испан тілін де оқиды. Француз тілін оқитындар арасында испан тілін оқу ықтималдығы қандай?",
+        "en": "Of 80 students, 30 study French; 12 of those also study Spanish. Among French students, what is the probability of studying Spanish?"
+      },
+      "source_answer": "2/5",
+      "track": "sat_math",
+      "sat_skill_id": "probability",
+      "prerequisite_school_skills": [
+        "conditional_probability"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "При условной вероятности знаменатель — размер группы, заданной условием, а не вся совокупность.",
+        "kk": "Шартты ықтималдықта бөлім бүкіл жиын емес, шартпен берілген топтың саны.",
+        "en": "In conditional probability, the denominator is the group specified by the condition."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Определите условие: ученик уже относится к изучающим французский.",
+            "kk": "Шартты анықтаңыз: оқушы француз тілін оқитын топқа жатады.",
+            "en": "Identify the condition: the student is already in the French group."
+          },
+          "result": {
+            "ru": "n(F)=30",
+            "kk": "n(F)=30",
+            "en": "n(F)=30"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Выберите подходящие случаи внутри этой группы: 12 изучают оба языка.",
+            "kk": "Осы топтағы қолайлы жағдайларды таңдаңыз: 12 оқушы екі тілді де оқиды.",
+            "en": "Count favourable cases within that group: 12 study both."
+          },
+          "result": {
+            "ru": "n(F∩S)=12",
+            "kk": "n(F∩S)=12",
+            "en": "n(F∩S)=12"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Разделите 12 на 30 и сократите дробь на 6.",
+            "kk": "12-ні 30-ға бөліп, бөлшекті 6-ға қысқартыңыз.",
+            "en": "Divide 12 by 30 and reduce by 6."
+          },
+          "result": {
+            "ru": "12/30=2/5",
+            "kk": "12/30=2/5",
+            "en": "12/30=2/5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 30×2/5=12",
+        "kk": "Тексеру: 30×2/5=12",
+        "en": "Check: 30×2/5=12"
+      },
+      "common_error": {
+        "ru": "Не используйте 80 в знаменателе: это вероятность другого события.",
+        "kk": "Бөлімде 80 қолданбаңыз: ол басқа оқиғаның ықтималдығы.",
+        "en": "Do not use 80 as denominator; that answers a different question."
+      },
+      "correction": {
+        "ru": "При условной вероятности знаменатель — размер группы, заданной условием, а не вся совокупность.",
+        "kk": "Шартты ықтималдықта бөлім бүкіл жиын емес, шартпен берілген топтың саны.",
+        "en": "In conditional probability, the denominator is the group specified by the condition."
+      },
+      "hint": {
+        "ru": "Определите условие: ученик уже относится к изучающим французский.",
+        "kk": "Шартты анықтаңыз: оқушы француз тілін оқитын топқа жатады.",
+        "en": "Identify the condition: the student is already in the French group."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-015",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В случайной выборке доля поддержки инициативы оценена в 62% с погрешностью 4 процентных пункта. Найдите нижнюю границу интервала в процентах.",
+        "kk": "Кездейсоқ іріктемеде қолдау үлесі 62%, қателік шегі 4 пайыздық тармақ. Интервалдың төменгі шегін пайызбен табыңыз.",
+        "en": "A random sample estimates support at 62% with a margin of error of 4 percentage points. What is the lower endpoint, as a percent?"
+      },
+      "source_answer": "58",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "descriptive_statistics"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Интервал оценки строится как оценка плюс-минус погрешность в тех же единицах.",
+        "kk": "Бағалау интервалы бағаға сол бірліктегі қателік шегін қосу және азайту арқылы құрылады.",
+        "en": "An estimate interval is the estimate plus or minus its margin in the same units."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Выделите оценку 62 и погрешность 4 именно в процентных пунктах.",
+            "kk": "62 бағасын және дәл пайыздық тармақпен берілген 4 қателікті белгілеңіз.",
+            "en": "Identify estimate 62 and margin 4 percentage points."
+          },
+          "result": {
+            "ru": "62±4",
+            "kk": "62±4",
+            "en": "62±4"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Для нижней границы вычтите погрешность напрямую, а не 4% от 62.",
+            "kk": "Төменгі шек үшін 62-нің 4%-ын емес, қателік шегін тікелей азайтыңыз.",
+            "en": "For the lower endpoint, subtract the margin directly, not 4% of 62."
+          },
+          "result": {
+            "ru": "62−4=58",
+            "kk": "62−4=58",
+            "en": "62−4=58"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Для проверки найдите верхнюю границу; интервал симметричен относительно оценки.",
+            "kk": "Тексеру үшін жоғарғы шекті табыңыз; интервал бағаға қатысты симметриялы.",
+            "en": "For verification, find the upper endpoint; the interval is symmetric around the estimate."
+          },
+          "result": {
+            "ru": "62+4=66; [58,66]",
+            "kk": "62+4=66; [58,66]",
+            "en": "62+4=66; [58,66]"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (58+66)/2=62; 62−58=4",
+        "kk": "Тексеру: (58+66)/2=62; 62−58=4",
+        "en": "Check: (58+66)/2=62; 62−58=4"
+      },
+      "common_error": {
+        "ru": "Не утверждайте, что истинная доля гарантированно внутри интервала.",
+        "kk": "Нақты үлес интервал ішінде міндетті түрде деп айтпаңыз.",
+        "en": "Do not claim the true population proportion is guaranteed to be inside the interval."
+      },
+      "correction": {
+        "ru": "Интервал оценки строится как оценка плюс-минус погрешность в тех же единицах.",
+        "kk": "Бағалау интервалы бағаға сол бірліктегі қателік шегін қосу және азайту арқылы құрылады.",
+        "en": "An estimate interval is the estimate plus or minus its margin in the same units."
+      },
+      "hint": {
+        "ru": "Выделите оценку 62 и погрешность 4 именно в процентных пунктах.",
+        "kk": "62 бағасын және дәл пайыздық тармақпен берілген 4 қателікті белгілеңіз.",
+        "en": "Identify estimate 62 and margin 4 percentage points."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-016",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Исследователи случайно распределили добровольцев в две группы: одна получила новый режим сна, другая обычный. Какое свойство исследования лучше всего обосновывает причинное сравнение?",
+        "kk": "Зерттеушілер еріктілерді кездейсоқ екі топқа бөлді: бірі жаңа ұйқы режимін, екіншісі әдеттегі режимді алды. Зерттеудің қай қасиеті себептік салыстыруды жақсы негіздейді?",
+        "en": "Researchers randomly assigned volunteers to a new sleep schedule or the usual schedule. Which feature most supports a causal comparison?"
+      },
+      "source_answer": "Random assignment",
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "reasoning"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Случайное распределение по группам помогает уравновесить смешивающие факторы; случайная выборка служит другой цели — обобщению на население.",
+        "kk": "Топтарға кездейсоқ бөлу аралас факторларды теңестіруге көмектеседі; кездейсоқ іріктеу басқа мақсатқа — халыққа жалпылауға қызмет етеді.",
+        "en": "Random assignment helps balance confounders; random sampling serves a different purpose, population generalization."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Определите, кто назначил режим: исследователи, а не сами участники.",
+            "kk": "Режимді кім тағайындағанын анықтаңыз: қатысушылар емес, зерттеушілер.",
+            "en": "Identify who assigned the schedule: researchers, not participants."
+          },
+          "result": {
+            "ru": "Случайное распределение",
+            "kk": "Кездейсоқ бөлу",
+            "en": "Random assignment"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Сравните группы: случайное назначение уменьшает систематическую связь исходных различий с режимом.",
+            "kk": "Топтарды салыстырыңыз: кездейсоқ тағайындау бастапқы айырмашылықтардың режиммен жүйелі байланысын азайтады.",
+            "en": "Compare groups: random assignment reduces systematic association of baseline differences with treatment."
+          },
+          "result": {
+            "ru": "Экспериментальная и контрольная группы",
+            "kk": "Тәжірибелік және бақылау топтары",
+            "en": "Treatment vs control"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Не расширяйте вывод на всех людей автоматически: добровольцы не обязательно представляют население.",
+            "kk": "Қорытындыны автоматты түрде барлық адамға таратпаңыз: еріктілер халықтың өкілі болмауы мүмкін.",
+            "en": "Do not automatically generalize to everyone; volunteers may not represent the population."
+          },
+          "result": {
+            "ru": "Причинный вывод не равен обобщению на население",
+            "kk": "Себептік қорытынды халыққа жалпылаумен тең емес",
+            "en": "Causal comparison is not population generalization"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "При корректном эксперименте случайное распределение поддерживает причинный вывод, но не гарантирует репрезентативность.",
+        "kk": "Дұрыс экспериментте кездейсоқ бөлу себептік қорытындыны қолдайды, бірақ репрезентативтілікті кепілдемейді.",
+        "en": "Under appropriate experimental conditions random assignment supports causal inference but does not guarantee representativeness."
+      },
+      "common_error": {
+        "ru": "Не путайте случайное распределение с репрезентативной случайной выборкой.",
+        "kk": "Кездейсоқ бөлуді репрезентативті кездейсоқ іріктеумен шатастырмаңыз.",
+        "en": "Do not confuse random assignment with representative random sampling."
+      },
+      "correction": {
+        "ru": "Случайное распределение по группам помогает уравновесить смешивающие факторы; случайная выборка служит другой цели — обобщению на население.",
+        "kk": "Топтарға кездейсоқ бөлу аралас факторларды теңестіруге көмектеседі; кездейсоқ іріктеу басқа мақсатқа — халыққа жалпылауға қызмет етеді.",
+        "en": "Random assignment helps balance confounders; random sampling serves a different purpose, population generalization."
+      },
+      "hint": {
+        "ru": "Определите, кто назначил режим: исследователи, а не сами участники.",
+        "kk": "Режимді кім тағайындағанын анықтаңыз: қатысушылар емес, зерттеушілер.",
+        "en": "Identify who assigned the schedule: researchers, not participants."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-017",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Цилиндр радиуса 4 и высоты 9 имеет объём kπ. Найдите k.",
+        "kk": "Радиусы 4, биіктігі 9 цилиндрдің көлемі kπ. k-ны табыңыз.",
+        "en": "A cylinder of radius 4 and height 9 has volume kπ. What is k?"
+      },
+      "source_answer": "144",
+      "track": "sat_math",
+      "sat_skill_id": "area_volume",
+      "prerequisite_school_skills": [
+        "volume"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Объём прямого цилиндра — площадь круглого основания, умноженная на перпендикулярную высоту.",
+        "kk": "Тік цилиндр көлемі дөңгелек табан ауданы мен перпендикуляр биіктігінің көбейтіндісі.",
+        "en": "Volume of a right cylinder equals disk base area times perpendicular height."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Возведите радиус в квадрат, чтобы вычислить площадь основания.",
+            "kk": "Табан ауданын есептеу үшін радиусты квадраттаңыз.",
+            "en": "Square the radius to calculate the base area."
+          },
+          "result": {
+            "ru": "A=π×4²=16π",
+            "kk": "A=π×4²=16π",
+            "en": "A=π×4²=16π"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Умножьте площадь основания на высоту: мысленно складываем слои одинакового сечения.",
+            "kk": "Табан ауданын биіктікке көбейтіңіз: бірдей қималы қабаттарды жинаймыз.",
+            "en": "Multiply base area by height; imagine stacking equal cross-sectional layers."
+          },
+          "result": {
+            "ru": "V=16π×9=144π",
+            "kk": "V=16π×9=144π",
+            "en": "V=16π×9=144π"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Из выражения kπ выделите коэффициент k; π вычислять не требуется.",
+            "kk": "kπ өрнегінен k коэффициентін бөліңіз; π-ді есептеу қажет емес.",
+            "en": "Read coefficient k of kπ; do not approximate π."
+          },
+          "result": {
+            "ru": "k=144",
+            "kk": "k=144",
+            "en": "k=144"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 144π/9=16π",
+        "kk": "Тексеру: 144π/9=16π",
+        "en": "Check: 144π/9=16π"
+      },
+      "common_error": {
+        "ru": "Не используйте длину окружности 2πr вместо площади основания.",
+        "kk": "Табан ауданының орнына 2πr шеңбер ұзындығын қолданбаңыз.",
+        "en": "Do not use circumference 2πr instead of base area."
+      },
+      "correction": {
+        "ru": "Объём прямого цилиндра — площадь круглого основания, умноженная на перпендикулярную высоту.",
+        "kk": "Тік цилиндр көлемі дөңгелек табан ауданы мен перпендикуляр биіктігінің көбейтіндісі.",
+        "en": "Volume of a right cylinder equals disk base area times perpendicular height."
+      },
+      "hint": {
+        "ru": "Возведите радиус в квадрат, чтобы вычислить площадь основания.",
+        "kk": "Табан ауданын есептеу үшін радиусты квадраттаңыз.",
+        "en": "Square the radius to calculate the base area."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-018",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В треугольнике углы относятся как 2:3:4. Найдите наибольший угол в градусах.",
+        "kk": "Үшбұрыш бұрыштарының қатынасы 2:3:4. Ең үлкен бұрышты градуспен табыңыз.",
+        "en": "A triangle's angles are in the ratio 2:3:4. Find the largest angle in degrees."
+      },
+      "source_answer": "80",
+      "track": "sat_math",
+      "sat_skill_id": "lines_angles_triangles",
+      "prerequisite_school_skills": [
+        "angles"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Сумма углов плоского треугольника 180°. Отношение задаёт число равных долей.",
+        "kk": "Жазық үшбұрыш бұрыштарының қосындысы 180°. Қатынас тең үлестер санын береді.",
+        "en": "Plane triangle angles sum to 180°. A ratio gives counts of equal parts."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Обозначьте размер одной доли x; углы равны 2x, 3x и 4x.",
+            "kk": "Бір үлес мөлшерін x деп белгілеңіз; бұрыштар 2x, 3x және 4x.",
+            "en": "Let one part be x; the angles are 2x, 3x and 4x."
+          },
+          "result": {
+            "ru": "2x+3x+4x=180",
+            "kk": "2x+3x+4x=180",
+            "en": "2x+3x+4x=180"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Сложите коэффициенты и найдите одну долю.",
+            "kk": "Коэффициенттерді қосып, бір үлесті табыңыз.",
+            "en": "Add the coefficients and find one part."
+          },
+          "result": {
+            "ru": "9x=180; x=20",
+            "kk": "9x=180; x=20",
+            "en": "9x=180; x=20"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Наибольший угол состоит из четырёх долей.",
+            "kk": "Ең үлкен бұрыш төрт үлестен тұрады.",
+            "en": "The largest angle contains four parts."
+          },
+          "result": {
+            "ru": "4×20=80",
+            "kk": "4×20=80",
+            "en": "4×20=80"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 40+60+80=180",
+        "kk": "Тексеру: 40+60+80=180",
+        "en": "Check: 40+60+80=180"
+      },
+      "common_error": {
+        "ru": "Не делите 180 на 4: всего девять долей.",
+        "kk": "180-ді 4-ке бөлмеңіз: барлығы тоғыз үлес.",
+        "en": "Do not divide 180 by 4; there are nine parts in total."
+      },
+      "correction": {
+        "ru": "Сумма углов плоского треугольника 180°. Отношение задаёт число равных долей.",
+        "kk": "Жазық үшбұрыш бұрыштарының қосындысы 180°. Қатынас тең үлестер санын береді.",
+        "en": "Plane triangle angles sum to 180°. A ratio gives counts of equal parts."
+      },
+      "hint": {
+        "ru": "Обозначьте размер одной доли x; углы равны 2x, 3x и 4x.",
+        "kk": "Бір үлес мөлшерін x деп белгілеңіз; бұрыштар 2x, 3x және 4x.",
+        "en": "Let one part be x; the angles are 2x, 3x and 4x."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-019",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике tan A=3/4, прилежащий к A катет равен 20. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрышта tan A=3/4, A-ға іргелес катет 20. Гипотенузаны табыңыз.",
+        "en": "In a right triangle, tan A=3/4 and the leg adjacent to A is 20. Find the hypotenuse."
+      },
+      "source_answer": "25",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "trigonometry"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Тангенс — отношение противолежащего катета к прилежащему. Теорема Пифагора связывает оба катета с гипотенузой.",
+        "kk": "Тангенс — қарсы катеттің іргелес катетке қатынасы. Пифагор теоремасы екі катетті гипотенузамен байланыстырады.",
+        "en": "Tangent is opposite leg divided by adjacent leg. Pythagoras relates both legs to the hypotenuse."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Обозначьте противолежащий катет b и составьте отношение.",
+            "kk": "Қарсы катетті b деп белгілеп, қатынас құрыңыз.",
+            "en": "Call the opposite leg b and write the ratio."
+          },
+          "result": {
+            "ru": "b/20=3/4",
+            "kk": "b/20=3/4",
+            "en": "b/20=3/4"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Умножьте обе части на 20, чтобы найти второй катет.",
+            "kk": "Екінші катетті табу үшін екі жағын 20-ға көбейтіңіз.",
+            "en": "Multiply both sides by 20 to find the other leg."
+          },
+          "result": {
+            "ru": "b=15",
+            "kk": "b=15",
+            "en": "b=15"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Сложите квадраты катетов и извлеките положительный корень.",
+            "kk": "Катеттер квадраттарын қосып, оң түбір алыңыз.",
+            "en": "Add squared legs and take the positive square root."
+          },
+          "result": {
+            "ru": "c=√(15²+20²)=√625=25",
+            "kk": "c=√(15²+20²)=√625=25",
+            "en": "c=√(15²+20²)=√625=25"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 15/20=3/4; 15²+20²=25²",
+        "kk": "Тексеру: 15/20=3/4; 15²+20²=25²",
+        "en": "Check: 15/20=3/4; 15²+20²=25²"
+      },
+      "common_error": {
+        "ru": "Не принимайте 3/4 за синус: тангенс не включает гипотенузу.",
+        "kk": "3/4-ті синус деп қабылдамаңыз: тангенсте гипотенуза жоқ.",
+        "en": "Do not treat 3/4 as sine; tangent does not involve the hypotenuse."
+      },
+      "correction": {
+        "ru": "Тангенс — отношение противолежащего катета к прилежащему. Теорема Пифагора связывает оба катета с гипотенузой.",
+        "kk": "Тангенс — қарсы катеттің іргелес катетке қатынасы. Пифагор теоремасы екі катетті гипотенузамен байланыстырады.",
+        "en": "Tangent is opposite leg divided by adjacent leg. Pythagoras relates both legs to the hypotenuse."
+      },
+      "hint": {
+        "ru": "Обозначьте противолежащий катет b и составьте отношение.",
+        "kk": "Қарсы катетті b деп белгілеп, қатынас құрыңыз.",
+        "en": "Call the opposite leg b and write the ratio."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    },
+    {
+      "question_id": "BP-SAT-M-R1-020",
+      "source_path": "education/bank/sat_math_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Окружность задана уравнением x²+y²−6x+8y=0. Найдите радиус.",
+        "kk": "Шеңбер x²+y²−6x+8y=0 теңдеуімен берілген. Радиусты табыңыз.",
+        "en": "A circle is given by x²+y²−6x+8y=0. Find its radius."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles"
+      ],
+      "teaching_policy": "explain prerequisite concepts before SAT-level reasoning; grade not assigned to SAT",
+      "instruction": {
+        "ru": "Решите задачу. В экзаменационном режиме используйте английское условие.",
+        "kk": "Есепті шешіңіз. Емтихан режимінде ағылшын шартын пайдаланыңыз.",
+        "en": "Solve the problem. In exam mode use the English prompt."
+      },
+      "concept": {
+        "ru": "Стандартное уравнение окружности (x−h)²+(y−k)²=r² показывает центр (h,k) и квадрат радиуса.",
+        "kk": "Шеңбердің стандарт теңдеуі (x−h)²+(y−k)²=r² центрді (h,k) және радиус квадратын көрсетеді.",
+        "en": "The standard circle equation (x−h)²+(y−k)²=r² gives center (h,k) and radius squared."
+      },
+      "steps": [
+        {
+          "action_reason": {
+            "ru": "Сгруппируйте члены с x и с y отдельно.",
+            "kk": "x және y мүшелерін бөлек топтаңыз.",
+            "en": "Group x-terms and y-terms separately."
+          },
+          "result": {
+            "ru": "(x²−6x)+(y²+8y)=0",
+            "kk": "(x²−6x)+(y²+8y)=0",
+            "en": "(x²−6x)+(y²+8y)=0"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Добавьте к каждой группе квадрат половины линейного коэффициента; справа добавьте те же числа.",
+            "kk": "Әр топқа сызықтық коэффициент жартысының квадратын қосыңыз; оң жаққа да сол сандарды қосыңыз.",
+            "en": "Add the square of half the linear coefficient to each group; add the same amounts on the right."
+          },
+          "result": {
+            "ru": "(x−3)²+(y+4)²=9+16=25",
+            "kk": "(x−3)²+(y+4)²=9+16=25",
+            "en": "(x−3)²+(y+4)²=9+16=25"
+          }
+        },
+        {
+          "action_reason": {
+            "ru": "Сравните со стандартной формой и извлеките положительный корень.",
+            "kk": "Стандарт түрімен салыстырып, оң түбір алыңыз.",
+            "en": "Compare with standard form and take the positive root."
+          },
+          "result": {
+            "ru": "r²=25; r=5",
+            "kk": "r²=25; r=5",
+            "en": "r²=25; r=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Точка (0,0) удовлетворяет исходному уравнению и находится на расстоянии 5 от центра (3,−4): (0−3)²+(0+4)²=25.",
+        "kk": "(0,0) нүктесі бастапқы теңдеуді қанағаттандырады және (3,−4) центрінен 5 қашықтықта: (0−3)²+(0+4)²=25.",
+        "en": "Point (0,0) satisfies the original equation and is distance 5 from (3,−4): (0−3)²+(0+4)²=25."
+      },
+      "common_error": {
+        "ru": "Не отвечайте 25: это квадрат радиуса.",
+        "kk": "25 деп жауап бермеңіз: ол радиус квадраты.",
+        "en": "Do not answer 25; it is radius squared."
+      },
+      "correction": {
+        "ru": "Стандартное уравнение окружности (x−h)²+(y−k)²=r² показывает центр (h,k) и квадрат радиуса.",
+        "kk": "Шеңбердің стандарт теңдеуі (x−h)²+(y−k)²=r² центрді (h,k) және радиус квадратын көрсетеді.",
+        "en": "The standard circle equation (x−h)²+(y−k)²=r² gives center (h,k) and radius squared."
+      },
+      "hint": {
+        "ru": "Сгруппируйте члены с x и с y отдельно.",
+        "kk": "x және y мүшелерін бөлек топтаңыз.",
+        "en": "Group x-terms and y-terms separately."
+      },
+      "transfer_prompt": {
+        "ru": "Объясните, почему правило подходит, затем решите похожую задачу с другими данными.",
+        "kk": "Ереженің неге сәйкес екенін түсіндіріп, басқа деректері бар ұқсас есепті шешіңіз.",
+        "en": "Explain why the rule applies, then solve a similar problem with different data."
+      },
+      "status": "draft",
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+    }
+  ]
+}
