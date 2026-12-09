@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "notes": "Seven distinct proof structures, staged pending manual rubric and independent review. Diagrams are schematic.",
+  "items": [
+    {
+      "id": "GEO-PROOF-003",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "proof",
+      "method_id": "angle_chase",
+      "prompt": {
+        "ru": "Две прямые AB и CD пересекаются в O. Докажите, что ∠AOC=∠BOD.",
+        "kk": "AB және CD түзулері O-да қиылысады. ∠AOC=∠BOD екенін дәлелдеңіз.",
+        "en": "Lines AB and CD intersect at O. Prove ∠AOC=∠BOD."
+      },
+      "given": {
+        "ru": "A,O,B и C,O,D лежат на соответствующих прямых.",
+        "kk": "A,O,B және C,O,D сәйкес түзулерде жатады.",
+        "en": "A,O,B and C,O,D are collinear respectively."
+      },
+      "goal": {
+        "ru": "Доказать равенство вертикальных углов.",
+        "kk": "Вертикаль бұрыштар теңдігін дәлелдеу.",
+        "en": "Prove vertically opposite angles equal."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Рассмотрим углы AOC и COB.",
+            "kk": "AOC және COB бұрыштарын қарастырамыз.",
+            "en": "Consider angles AOC and COB."
+          },
+          "why": {
+            "ru": "OA и OB противоположные лучи: ∠AOC+∠COB=180°.",
+            "kk": "OA және OB қарама-қарсы сәулелер: ∠AOC+∠COB=180°.",
+            "en": "OA and OB are opposite rays: ∠AOC+∠COB=180°."
+          }
+        },
+        {
+          "action": {
+            "ru": "Рассмотрим COB и BOD.",
+            "kk": "COB және BOD бұрыштарын қарастырамыз.",
+            "en": "Consider COB and BOD."
+          },
+          "why": {
+            "ru": "OC и OD противоположны: ∠COB+∠BOD=180°.",
+            "kk": "OC және OD қарама-қарсы: ∠COB+∠BOD=180°.",
+            "en": "OC and OD are opposite: ∠COB+∠BOD=180°."
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем общий угол COB из обоих равенств.",
+            "kk": "Екі теңдіктен ортақ COB бұрышын азайтамыз.",
+            "en": "Subtract the shared angle COB from both equations."
+          },
+          "why": {
+            "ru": "Обе оставшиеся величины равны 180°−∠COB.",
+            "kk": "Қалған екі шама да 180°−∠COB-ға тең.",
+            "en": "Both remaining quantities equal 180°−∠COB."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "∠AOC=∠BOD.",
+        "kk": "∠AOC=∠BOD.",
+        "en": "∠AOC=∠BOD."
+      },
+      "rubric": [
+        {
+          "ru": "Записаны два равенства смежных углов.",
+          "kk": "Екі сыбайлас бұрыш теңдігі жазылған.",
+          "en": "Two linear-pair equations written."
+        },
+        {
+          "ru": "Вычтен общий угол.",
+          "kk": "Ортақ бұрыш азайтылған.",
+          "en": "Shared angle subtracted."
+        }
+      ],
+      "mistake": {
+        "ru": "Сослаться только на одинаковый вид углов.",
+        "kk": "Тек бұрыштардың бірдей көрінуіне сүйену.",
+        "en": "Rely only on apparent equality."
+      },
+      "diagram": {
+        "kind": "vertical_angles",
+        "caption": {
+          "ru": "Две пересекающиеся прямые.",
+          "kk": "Екі қиылысатын түзу.",
+          "en": "Two intersecting lines."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M30 145L270 55 M35 35L265 165\"/><text x=\"20\" y=\"155\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"282\" y=\"54\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"26\" y=\"28\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"277\" y=\"179\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text><text x=\"150\" y=\"117\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">O</text></svg>",
+        "alt": {
+          "ru": "Две пересекающиеся прямые.",
+          "kk": "Екі қиылысатын түзу.",
+          "en": "Two intersecting lines."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-004",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "proof",
+      "method_id": "congruence_proof",
+      "prompt": {
+        "ru": "В треугольнике ABC AB=AC. Докажите, что ∠ABC=∠BCA.",
+        "kk": "ABC үшбұрышында AB=AC. ∠ABC=∠BCA екенін дәлелдеңіз.",
+        "en": "In triangle ABC, AB=AC. Prove ∠ABC=∠BCA."
+      },
+      "given": {
+        "ru": "Две боковые стороны равны.",
+        "kk": "Екі бүйір қабырға тең.",
+        "en": "The two equal sides are given."
+      },
+      "goal": {
+        "ru": "Обосновать равенство углов при основании.",
+        "kk": "Табан бұрыштарының теңдігін негіздеу.",
+        "en": "Justify equal base angles."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Проведём биссектрису AD угла A до BC.",
+            "kk": "A бұрышының AD биссектрисасын BC-ға дейін жүргіземіз.",
+            "en": "Draw angle bisector AD to BC."
+          },
+          "why": {
+            "ru": "Биссектриса делит угол на два равных: ∠BAD=∠DAC.",
+            "kk": "Биссектриса бұрышты екі тең бөлікке бөледі: ∠BAD=∠DAC.",
+            "en": "An angle bisector gives ∠BAD=∠DAC."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним ABD и ACD.",
+            "kk": "ABD және ACD-ны салыстырамыз.",
+            "en": "Compare ABD and ACD."
+          },
+          "why": {
+            "ru": "AB=AC, AD общая, углы между этими сторонами равны. Применяем SAS.",
+            "kk": "AB=AC, AD ортақ, олардың арасындағы бұрыштар тең. SAS қолданамыз.",
+            "en": "AB=AC, AD is shared, and included angles match. Apply SAS."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним соответствующие углы при B и C.",
+            "kk": "B және C-дегі сәйкес бұрыштарды салыстырамыз.",
+            "en": "Compare corresponding angles at B and C."
+          },
+          "why": {
+            "ru": "У равных треугольников соответствующие углы равны; D лежит на BC.",
+            "kk": "Тең үшбұрыштардың сәйкес бұрыштары тең; D BC бойында.",
+            "en": "Congruent triangles have equal corresponding angles; D lies on BC."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "∠ABC=∠BCA.",
+        "kk": "∠ABC=∠BCA.",
+        "en": "∠ABC=∠BCA."
+      },
+      "rubric": [
+        {
+          "ru": "Введена биссектриса.",
+          "kk": "Биссектриса жүргізілген.",
+          "en": "Bisector introduced."
+        },
+        {
+          "ru": "Обоснован SAS и соответствие углов.",
+          "kk": "SAS және бұрыштар сәйкестігі негізделген.",
+          "en": "SAS and angle correspondence justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Заранее считать AD медианой.",
+        "kk": "AD-ны алдын ала медиана деп санау.",
+        "en": "Assume AD is a median beforehand."
+      },
+      "diagram": {
+        "kind": "isosceles_bisector",
+        "caption": {
+          "ru": "AD — введённая биссектриса.",
+          "kk": "AD — жүргізілген биссектриса.",
+          "en": "AD is the added bisector."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M150 20L50 165H250Z M150 20V165\"/><path d=\"M138 37Q145 45 150 40 M150 40Q155 45 162 37\" stroke=\"#0f766e\"/><text x=\"150\" y=\"15\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"42\" y=\"182\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"258\" y=\"182\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"150\" y=\"182\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text></svg>",
+        "alt": {
+          "ru": "AD — введённая биссектриса.",
+          "kk": "AD — жүргізілген биссектриса.",
+          "en": "AD is the added bisector."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-005",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "similarity",
+      "difficulty": 4,
+      "format": "proof",
+      "method_id": "similarity_proof",
+      "prompt": {
+        "ru": "В ABC точки D и E лежат внутри сторон AB и AC, DE∥BC. Докажите AD/AB=AE/AC.",
+        "kk": "ABC-де D және E нүктелері AB және AC қабырғаларының ішінде, DE∥BC. AD/AB=AE/AC екенін дәлелдеңіз.",
+        "en": "In ABC, D and E lie inside sides AB and AC, DE∥BC. Prove AD/AB=AE/AC."
+      },
+      "given": {
+        "ru": "DE параллельна BC; общий угол A.",
+        "kk": "DE BC-ға параллель; A бұрышы ортақ.",
+        "en": "DE is parallel to BC; angle A is shared."
+      },
+      "goal": {
+        "ru": "Установить подобие и пропорцию.",
+        "kk": "Ұқсастық пен пропорцияны анықтау.",
+        "en": "Establish similarity and a proportion."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Сравним ∠DAE и ∠BAC.",
+            "kk": "∠DAE және ∠BAC-ты салыстырамыз.",
+            "en": "Compare ∠DAE and ∠BAC."
+          },
+          "why": {
+            "ru": "Лучи AD и AB совпадают по направлению; AE и AC тоже.",
+            "kk": "AD және AB сәулелері бағыттас; AE және AC да.",
+            "en": "Rays AD and AB coincide in direction; so do AE and AC."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним ∠ADE и ∠ABC.",
+            "kk": "∠ADE және ∠ABC-ты салыстырамыз.",
+            "en": "Compare ∠ADE and ∠ABC."
+          },
+          "why": {
+            "ru": "Это соответственные углы параллельных DE и BC при секущей AB.",
+            "kk": "Бұлар DE және BC параллельдерінің AB қиюшысы кезіндегі сәйкес бұрыштар.",
+            "en": "These are corresponding angles of parallel DE and BC with transversal AB."
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим AA: ADE∼ABC.",
+            "kk": "AA қолданамыз: ADE∼ABC.",
+            "en": "Use AA: ADE∼ABC."
+          },
+          "why": {
+            "ru": "Две пары углов равны; соответствие A↔A,D↔B,E↔C.",
+            "kk": "Екі бұрыш жұбы тең; сәйкестік A↔A,D↔B,E↔C.",
+            "en": "Two angle pairs agree; correspondence A↔A,D↔B,E↔C."
+          }
+        },
+        {
+          "action": {
+            "ru": "Запишем отношения соответствующих сторон.",
+            "kk": "Сәйкес қабырғалар қатынастарын жазамыз.",
+            "en": "Write ratios of corresponding sides."
+          },
+          "why": {
+            "ru": "В подобных треугольниках эти отношения одинаковы.",
+            "kk": "Ұқсас үшбұрыштарда бұл қатынастар бірдей.",
+            "en": "Similar triangles have equal corresponding side ratios."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "AD/AB=AE/AC=DE/BC.",
+        "kk": "AD/AB=AE/AC=DE/BC.",
+        "en": "AD/AB=AE/AC=DE/BC."
+      },
+      "rubric": [
+        {
+          "ru": "Доказаны две пары углов.",
+          "kk": "Екі бұрыш жұбы дәлелденген.",
+          "en": "Two angle pairs justified."
+        },
+        {
+          "ru": "Стороны сопоставлены в правильном порядке.",
+          "kk": "Қабырғалар дұрыс ретте сәйкестенген.",
+          "en": "Sides matched in correct order."
+        }
+      ],
+      "mistake": {
+        "ru": "Сравнить AD с AC, перепутав соответствие.",
+        "kk": "Сәйкестікті шатастырып AD-ны AC-пен салыстыру.",
+        "en": "Match AD with AC incorrectly."
+      },
+      "diagram": {
+        "kind": "parallel_segment",
+        "caption": {
+          "ru": "DE∥BC по условию.",
+          "kk": "DE∥BC шарт бойынша.",
+          "en": "DE∥BC is given."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M125 20L35 165H265Z M80 92.5H195\" /><path d=\"M132 87l8 5-8 5M132 160l8 5-8 5\" stroke=\"#0f766e\"/><text x=\"125\" y=\"15\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"29\" y=\"183\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"271\" y=\"183\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"67\" y=\"92\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text><text x=\"208\" y=\"91\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">E</text></svg>",
+        "alt": {
+          "ru": "DE∥BC по условию.",
+          "kk": "DE∥BC шарт бойынша.",
+          "en": "DE∥BC is given."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-006",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "similarity",
+      "difficulty": 4,
+      "format": "proof",
+      "method_id": "similarity_proof",
+      "prompt": {
+        "ru": "В треугольнике ABC D и E — середины AB и AC. Докажите DE∥BC и DE=BC/2.",
+        "kk": "ABC үшбұрышында D және E — AB және AC орталары. DE∥BC және DE=BC/2 екенін дәлелдеңіз.",
+        "en": "In ABC, D and E are midpoints of AB and AC. Prove DE∥BC and DE=BC/2."
+      },
+      "given": {
+        "ru": "AD=DB; AE=EC.",
+        "kk": "AD=DB; AE=EC.",
+        "en": "AD=DB; AE=EC."
+      },
+      "goal": {
+        "ru": "Доказать свойство средней линии, не предполагая параллельность.",
+        "kk": "Параллельдікті жорамалдамай орта сызық қасиетін дәлелдеу.",
+        "en": "Prove the midpoint theorem without assuming parallelism."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем отношения AD/AB и AE/AC.",
+            "kk": "AD/AB және AE/AC қатынастарын жазамыз.",
+            "en": "Write AD/AB and AE/AC."
+          },
+          "why": {
+            "ru": "Каждая середина делит сторону на две равные части: оба отношения 1/2.",
+            "kk": "Әр орта қабырғаны екі тең бөлікке бөледі: екі қатынас 1/2.",
+            "en": "Each midpoint halves a side, so both ratios are 1/2."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним угол между этими сторонами.",
+            "kk": "Осы қабырғалар арасындағы бұрышты салыстырамыз.",
+            "en": "Compare their included angle."
+          },
+          "why": {
+            "ru": "Угол A общий, поэтому по двум пропорциональным сторонам и равному углу между ними треугольники подобны.",
+            "kk": "A бұрышы ортақ, сондықтан екі пропорционал қабырға және аралық тең бұрыш бойынша үшбұрыштар ұқсас.",
+            "en": "Angle A is shared; two proportional sides and equal included angle establish SAS similarity."
+          }
+        },
+        {
+          "action": {
+            "ru": "Используем соответствие углов и сторон.",
+            "kk": "Бұрыштар мен қабырғалар сәйкестігін қолданамыз.",
+            "en": "Use corresponding angles and sides."
+          },
+          "why": {
+            "ru": "∠ADE=∠ABC означает параллельность по обратному признаку соответственных углов; DE/BC=1/2.",
+            "kk": "∠ADE=∠ABC сәйкес бұрыштардың кері белгісі бойынша параллельдікті білдіреді; DE/BC=1/2.",
+            "en": "∠ADE=∠ABC gives parallelism by the converse corresponding-angle criterion; DE/BC=1/2."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "DE∥BC; DE=BC/2.",
+        "kk": "DE∥BC; DE=BC/2.",
+        "en": "DE∥BC; DE=BC/2."
+      },
+      "rubric": [
+        {
+          "ru": "Использованы отношения 1/2 и общий угол.",
+          "kk": "1/2 қатынастары мен ортақ бұрыш қолданылған.",
+          "en": "Half-ratios and shared angle used."
+        },
+        {
+          "ru": "Параллельность выведена из равенства углов.",
+          "kk": "Параллельдік бұрыштар теңдігінен шығарылған.",
+          "en": "Parallelism derived from angle equality."
+        }
+      ],
+      "mistake": {
+        "ru": "Использовать параллельность как исходное условие.",
+        "kk": "Параллельдікті бастапқы шарт деп қолдану.",
+        "en": "Use parallelism as a given."
+      },
+      "diagram": {
+        "kind": "midsegment",
+        "caption": {
+          "ru": "Отмечены только середины сторон, без знаков параллельности.",
+          "kk": "Тек қабырға орталары белгіленген, параллельдік белгісі жоқ.",
+          "en": "Only midpoints are marked, not parallelism."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M125 20L35 165H265Z M80 92.5H195\"/><text x=\"125\" y=\"15\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"29\" y=\"183\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"271\" y=\"183\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"67\" y=\"92\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text><text x=\"208\" y=\"91\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">E</text></svg>",
+        "alt": {
+          "ru": "Отмечены только середины сторон, без знаков параллельности.",
+          "kk": "Тек қабырға орталары белгіленген, параллельдік белгісі жоқ.",
+          "en": "Only midpoints are marked, not parallelism."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-007",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "angles",
+      "difficulty": 4,
+      "format": "proof",
+      "method_id": "congruence_proof",
+      "prompt": {
+        "ru": "ABCD — параллелограмм. Диагонали пересекаются в O. Докажите AO=OC и BO=OD.",
+        "kk": "ABCD — параллелограмм. Диагональдары O-да қиылысады. AO=OC және BO=OD екенін дәлелдеңіз.",
+        "en": "ABCD is a parallelogram. Its diagonals intersect at O. Prove AO=OC and BO=OD."
+      },
+      "given": {
+        "ru": "AB∥CD, AD∥BC, AB=CD (свойство противоположных сторон).",
+        "kk": "AB∥CD, AD∥BC, AB=CD (қарама-қарсы қабырғалар қасиеті).",
+        "en": "AB∥CD, AD∥BC, AB=CD (opposite-side property)."
+      },
+      "goal": {
+        "ru": "Доказать, что диагонали делятся пополам.",
+        "kk": "Диагональдар тең екіге бөлінетінін дәлелдеу.",
+        "en": "Prove the diagonals bisect each other."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Рассмотрим AOB и COD.",
+            "kk": "AOB және COD үшбұрыштарын қарастырамыз.",
+            "en": "Consider AOB and COD."
+          },
+          "why": {
+            "ru": "AB и CD — равные противоположные стороны.",
+            "kk": "AB және CD — тең қарама-қарсы қабырғалар.",
+            "en": "AB and CD are equal opposite sides."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним углы при A и C, затем B и D.",
+            "kk": "A мен C, кейін B мен D бұрыштарын салыстырамыз.",
+            "en": "Compare angles at A and C, then B and D."
+          },
+          "why": {
+            "ru": "∠BAO=∠DCO и ∠ABO=∠CDO как накрест лежащие при AB∥CD.",
+            "kk": "∠BAO=∠DCO және ∠ABO=∠CDO AB∥CD кезінде айқыш бұрыштар.",
+            "en": "∠BAO=∠DCO and ∠ABO=∠CDO as alternate interior angles with AB∥CD."
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим признак по стороне и двум прилежащим углам (ASA).",
+            "kk": "Қабырға және екі іргелес бұрыш (ASA) белгісін қолданамыз.",
+            "en": "Apply angle-side-angle (ASA)."
+          },
+          "why": {
+            "ru": "AB=CD и оба прилежащих угла совпадают; треугольники равны.",
+            "kk": "AB=CD және екі іргелес бұрыш тең; үшбұрыштар тең.",
+            "en": "AB=CD and both adjacent angles agree; the triangles are congruent."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "AO=OC; BO=OD.",
+        "kk": "AO=OC; BO=OD.",
+        "en": "AO=OC; BO=OD."
+      },
+      "rubric": [
+        {
+          "ru": "Обоснованы два равенства углов и сторона.",
+          "kk": "Екі бұрыш теңдігі мен қабырға негізделген.",
+          "en": "Two angle equalities and a side justified."
+        },
+        {
+          "ru": "Указано соответствие A↔C, B↔D.",
+          "kk": "A↔C, B↔D сәйкестігі көрсетілген.",
+          "en": "Correspondence A↔C, B↔D given."
+        }
+      ],
+      "mistake": {
+        "ru": "Использовать деление диагоналей пополам для доказательства самого этого свойства.",
+        "kk": "Диагональдардың тең бөлінуін сол қасиетті дәлелдеуге қолдану.",
+        "en": "Use diagonal bisection to prove itself."
+      },
+      "diagram": {
+        "kind": "parallelogram_diagonals",
+        "caption": {
+          "ru": "Диагонали пересекаются; равенства половин нужно доказать.",
+          "kk": "Диагональдар қиылысады; жартылар теңдігін дәлелдеу керек.",
+          "en": "Diagonals intersect; equal halves are to be proved."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M70 40H270L230 155H30Z M70 40L230 155 M270 40L30 155\"/><text x=\"65\" y=\"30\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"275\" y=\"30\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"235\" y=\"172\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"23\" y=\"172\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text><text x=\"150\" y=\"91\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">O</text></svg>",
+        "alt": {
+          "ru": "Диагонали пересекаются; равенства половин нужно доказать.",
+          "kk": "Диагональдар қиылысады; жартылар теңдігін дәлелдеу керек.",
+          "en": "Diagonals intersect; equal halves are to be proved."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-008",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "proof",
+      "method_id": "counterexample",
+      "prompt": {
+        "ru": "Ученик утверждает: если диагонали четырёхугольника равны, то он квадрат. Опровергните.",
+        "kk": "Оқушы: төртбұрыш диагональдары тең болса, ол шаршы дейді. Тұжырымды терістеңіз.",
+        "en": "A student claims equal diagonals imply a quadrilateral is a square. Disprove it."
+      },
+      "given": {
+        "ru": "Утверждение относится ко всем четырёхугольникам.",
+        "kk": "Тұжырым барлық төртбұрышқа қатысты.",
+        "en": "The claim is universal."
+      },
+      "goal": {
+        "ru": "Построить один контрпример.",
+        "kk": "Бір қарсы мысал құру.",
+        "en": "Construct one counterexample."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Возьмём прямоугольник со сторонами 3 и 4.",
+            "kk": "Қабырғалары 3 және 4 тіктөртбұрыш аламыз.",
+            "en": "Take a rectangle of sides 3 and 4."
+          },
+          "why": {
+            "ru": "У него четыре прямых угла, но соседние стороны не равны.",
+            "kk": "Төрт тік бұрышы бар, бірақ іргелес қабырғалары тең емес.",
+            "en": "It has four right angles but unequal adjacent sides."
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём обе диагонали.",
+            "kk": "Екі диагональді табамыз.",
+            "en": "Find both diagonals."
+          },
+          "why": {
+            "ru": "Каждая — гипотенуза треугольника с катетами 3 и 4: √(9+16)=5.",
+            "kk": "Әрқайсысы катеттері 3 және 4 үшбұрыштың гипотенузасы: √(9+16)=5.",
+            "en": "Each is the hypotenuse with legs 3 and 4: √(9+16)=5."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним с определением квадрата.",
+            "kk": "Шаршы анықтамасымен салыстырамыз.",
+            "en": "Compare with the definition of a square."
+          },
+          "why": {
+            "ru": "У квадрата все стороны равны, а здесь 3≠4.",
+            "kk": "Шаршының барлық қабырғалары тең, мұнда 3≠4.",
+            "en": "A square has all sides equal, but 3≠4."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "Прямоугольник 3×4 имеет равные диагонали и не является квадратом. Утверждение ложно.",
+        "kk": "3×4 тіктөртбұрышының диагональдары тең, өзі шаршы емес. Тұжырым жалған.",
+        "en": "A 3×4 rectangle has equal diagonals but is not a square. The claim is false."
+      },
+      "rubric": [
+        {
+          "ru": "Показано равенство диагоналей.",
+          "kk": "Диагональдар теңдігі көрсетілген.",
+          "en": "Equal diagonals shown."
+        },
+        {
+          "ru": "Объяснено, почему это не квадрат.",
+          "kk": "Неліктен шаршы емес екені түсіндірілген.",
+          "en": "Explains why it is not a square."
+        }
+      ],
+      "mistake": {
+        "ru": "Привести квадрат как подтверждающий пример вместо опровержения.",
+        "kk": "Теріске шығару орнына шаршыны растайтын мысал ретінде келтіру.",
+        "en": "Give a square as a confirming example rather than a counterexample."
+      },
+      "diagram": {
+        "kind": "rectangle_counterexample",
+        "caption": {
+          "ru": "Прямоугольник со сторонами 3 и 4.",
+          "kk": "Қабырғалары 3 және 4 тіктөртбұрыш.",
+          "en": "Rectangle of sides 3 and 4."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><rect x=\"70\" y=\"35\" width=\"160\" height=\"120\"/><path d=\"M70 35L230 155M230 35L70 155\" stroke=\"#0f766e\"/><text x=\"150\" y=\"175\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">4</text><text x=\"55\" y=\"98\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">3</text></svg>",
+        "alt": {
+          "ru": "Прямоугольник со сторонами 3 и 4.",
+          "kk": "Қабырғалары 3 және 4 тіктөртбұрыш.",
+          "en": "Rectangle of sides 3 and 4."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-PROOF-009",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "area",
+      "difficulty": 4,
+      "format": "proof",
+      "method_id": "auxiliary_line",
+      "prompt": {
+        "ru": "Диагональ AC делит параллелограмм ABCD на два треугольника. Докажите, что их площади равны.",
+        "kk": "AC диагоналі ABCD параллелограмын екі үшбұрышқа бөледі. Олардың аудандары тең екенін дәлелдеңіз.",
+        "en": "Diagonal AC divides parallelogram ABCD into two triangles. Prove their areas equal."
+      },
+      "given": {
+        "ru": "AB=CD, BC=AD; AC общая.",
+        "kk": "AB=CD, BC=AD; AC ортақ.",
+        "en": "AB=CD, BC=AD; AC is shared."
+      },
+      "goal": {
+        "ru": "Обосновать равенство площадей через равенство фигур.",
+        "kk": "Фигуралар теңдігі арқылы аудандар теңдігін негіздеу.",
+        "en": "Justify equal areas using congruence."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Рассмотрим ABC и CDA.",
+            "kk": "ABC және CDA үшбұрыштарын қарастырамыз.",
+            "en": "Consider ABC and CDA."
+          },
+          "why": {
+            "ru": "Они лежат по разные стороны диагонали AC.",
+            "kk": "Олар AC диагоналінің екі жағында жатады.",
+            "en": "They lie on opposite sides of AC."
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним три стороны.",
+            "kk": "Үш қабырғаны салыстырамыз.",
+            "en": "Compare three sides."
+          },
+          "why": {
+            "ru": "Противоположные стороны параллелограмма равны: AB=CD, BC=DA; AC=CA.",
+            "kk": "Параллелограммның қарама-қарсы қабырғалары тең: AB=CD, BC=DA; AC=CA.",
+            "en": "Opposite sides of a parallelogram are equal: AB=CD, BC=DA; AC=CA."
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим SSS.",
+            "kk": "SSS қолданамыз.",
+            "en": "Apply SSS."
+          },
+          "why": {
+            "ru": "Треугольники равны, значит имеют одинаковую площадь.",
+            "kk": "Үшбұрыштар тең, демек аудандары бірдей.",
+            "en": "Congruent triangles have equal areas."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "S(ABC)=S(CDA)=S(ABCD)/2.",
+        "kk": "S(ABC)=S(CDA)=S(ABCD)/2.",
+        "en": "S(ABC)=S(CDA)=S(ABCD)/2."
+      },
+      "rubric": [
+        {
+          "ru": "Использованы три равенства сторон.",
+          "kk": "Үш қабырға теңдігі қолданылған.",
+          "en": "Three side equalities used."
+        },
+        {
+          "ru": "Равенство площадей выведено из равенства треугольников.",
+          "kk": "Аудан теңдігі үшбұрыштар теңдігінен шығарылған.",
+          "en": "Equal areas follow from congruence."
+        }
+      ],
+      "mistake": {
+        "ru": "Предполагать, что диагональ любого четырёхугольника делит площадь пополам.",
+        "kk": "Кез келген төртбұрыш диагоналі ауданды тең бөледі деп жорамалдау.",
+        "en": "Assume every quadrilateral diagonal halves its area."
+      },
+      "diagram": {
+        "kind": "parallelogram_area",
+        "caption": {
+          "ru": "AC — общая сторона треугольников.",
+          "kk": "AC — үшбұрыштардың ортақ қабырғасы.",
+          "en": "AC is shared by the triangles."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M70 40H270L230 155H30Z M70 40L230 155\"/><text x=\"65\" y=\"30\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"275\" y=\"30\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"235\" y=\"172\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"23\" y=\"172\" fill=\"#172554\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text></svg>",
+        "alt": {
+          "ru": "AC — общая сторона треугольников.",
+          "kk": "AC — үшбұрыштардың ортақ қабырғасы.",
+          "en": "AC is shared by the triangles."
+        }
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    }
+  ]
+}
