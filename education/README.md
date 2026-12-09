@@ -6,17 +6,20 @@ Independent web-oriented education project. No Unreal Engine dependency.
 
 | Track | Scope | Seed | Target (planning only) |
 |---|---|---:|---:|
-| school_math | Kazakhstan grades 1–11 | 22 | 4000 |
+| school_math | Kazakhstan grades 1–11 | 62 | 4000 |
 | sat_math | Four College Board math domains | 8 | 1100 |
 | sat_rw | Four College Board reading/writing domains | 8 | 1100 |
 | general_english | CEFR A1–C2 | 12 | 2700 |
-| Total | | 50 | 8900 |
+| Total | | 90 | 8900 |
 
 School math grade placement and CEFR tags are provisional pending independent curriculum and language review. Grade is separate from difficulty and CEFR; English and SAT tasks are not assigned a fixed grade. First expansion prioritizes grades 6 and 9 and prerequisite gaps.
 
 ## Files
 
 - [School math](bank/school_math.json)
+- [Grade 6 and 9 drills](bank/grade6_grade9_drills.json)
+- [Staged SAT pilot](imports/sat-pilot-staged.json) — 50 source records, excluded from canonical count
+- [Bank-first decision and simulator compatibility](BANK_FIRST.md)
 - [SAT Math](bank/sat_math.json)
 - [SAT Reading and Writing](bank/sat_rw.json)
 - [English](bank/english.json)
