@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R1-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "central_ideas",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-RW-central_ideas-R1",
+      "prompt": {
+        "en": "A library introduced a shelf of tools that residents could borrow instead of buying. Within six months, many visitors reported completing small household repairs they had previously postponed. The library therefore began offering workshops on safe tool use. Which choice best states the main idea of the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "The library stopped lending books.",
+        "A tool-lending program helped residents undertake repairs and prompted related workshops.",
+        "Most residents purchased their own tools.",
+        "Workshops were introduced before the lending program."
+      ],
+      "answer_index": 1,
+      "answer": "A tool-lending program helped residents undertake repairs and prompted related workshops.",
+      "explanation": {
+        "ru": "Главная мысль объединяет центральное событие и его результат, а не отдельную деталь. Выделите действующее лицо и действие: library introduced a shelf of tools. Затем найдите результат: residents completed repairs, library offered workshops. Проверьте, включает ли вариант обе части без новых утверждений. Вариант связывает выдачу инструментов, выполненные ремонты и последующие занятия.",
+        "kk": "Негізгі ой басты оқиға мен оның нәтижесін біріктіреді, жеке детальды ғана емес. Іс иесі мен әрекетті табыңыз: library introduced a shelf of tools. Кейін нәтижені табыңыз: residents completed repairs, library offered workshops. Нұсқа екі бөлікті де жаңа тұжырым қоспай қамти ма, тексеріңіз. Нұсқа құралдарды беру, жөндеулер және кейінгі сабақтарды байланыстырады.",
+        "en": "A main idea combines the central event with its outcome, not merely a detail. Identify the actor and action: the library introduced tool lending. Then identify its outcome: residents completed repairs and the library offered workshops. Check whether the option includes both parts without introducing new claims. This connects tool lending, completed repairs, and later workshops."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "inferences",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-inferences-R1",
+      "prompt": {
+        "en": "A student tested two materials for keeping water warm. Both cups started at the same temperature and were placed in the same room. After thirty minutes, the cup wrapped in wool was warmer than the cup wrapped in paper. Which conclusion is most strongly supported by the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "Wool always prevents all heat loss.",
+        "Paper generates cold.",
+        "Under the tested conditions, wool reduced heat loss more effectively than paper.",
+        "The experiment proved that wool is the best possible insulation."
+      ],
+      "answer_index": 2,
+      "answer": "Under the tested conditions, wool reduced heat loss more effectively than paper.",
+      "explanation": {
+        "ru": "Вывод должен логически следовать из данных и не выходить за пределы опыта. Найдите контролируемые условия: одинаковая начальная температура, комната и время. Затем сравните конечную температуру. Ограничьте вывод двумя материалами и испытанными условиями; не используйте абсолютные утверждения. Более тёплая вода при одинаковом начале означает меньшую потерю тепла в данном опыте.",
+        "kk": "Қорытынды деректерден логикалық шығып, тәжірибе шегінен аспауы керек. Бақыланатын шарттарды табыңыз: бірдей бастапқы температура, бөлме және уақыт. Кейін соңғы температураны салыстырыңыз. Қорытындыны екі материалмен және сыналған шарттармен шектеңіз; абсолют тұжырым қолданбаңыз. Бірдей басталғанда жылырақ су осы тәжірибеде жылу жоғалту аз болғанын білдіреді.",
+        "en": "An inference must follow from the evidence without exceeding the experiment's scope. Identify controls: equal starting temperature, room and time. Then compare final temperatures. Limit the conclusion to the two materials and tested conditions; avoid absolutes. Warmer water from equal starting conditions indicates less heat loss in this test."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-command_evidence-R1",
+      "prompt": {
+        "en": "A student claims that adding a reflective cover reduced the temperature inside a model greenhouse. In a trial, each model received the same light exposure. The following table reports temperatures after 20 minutes. No cover: 34°C; reflective cover: 27°C; clear cover: 33°C. Which choice best supports the student's claim?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "The model with no cover reached 34°C, while the reflective-cover model reached 27°C.",
+        "The clear-cover model reached 33°C.",
+        "All models received the same exposure to light.",
+        "The reflective-cover model was warmer than the uncovered model."
+      ],
+      "answer_index": 0,
+      "answer": "The model with no cover reached 34°C, while the reflective-cover model reached 27°C.",
+      "explanation": {
+        "ru": "Доказательство должно непосредственно подтверждать конкретное сравнение из утверждения. Определите сравниваемые группы: reflective cover и no cover. Считайте обе температуры из таблицы. Вычислите разность 34−27=7°C и найдите вариант, явно показывающий снижение. Оба необходимых значения приведены и показывают снижение на 7°C.",
+        "kk": "Дәлел тұжырымдағы нақты салыстыруды тікелей растауы керек. Салыстырылатын топтарды анықтаңыз: reflective cover және no cover. Кестеден екі температураны оқыңыз. 34−27=7°C айырмасын есептеп, төмендеуді анық көрсететін нұсқаны табыңыз. Екі қажетті мән берілген және 7°C төмендеуді көрсетеді.",
+        "en": "Evidence should directly support the specific comparison in the claim. Identify the compared groups: reflective cover and no cover. Read both temperatures. Compute the difference, 34−27=7°C, and find the option explicitly showing a decrease. Both relevant values are given and show a 7°C reduction."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "words_context",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-RW-words_context-R1",
+      "prompt": {
+        "en": "The researchers initially proposed a complex model, but later adopted a more parsimonious explanation that accounted for the same observations with fewer assumptions. In this context, parsimonious most nearly means which of the following?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "Wasteful",
+        "Economical",
+        "Unreliable",
+        "Temporary"
+      ],
+      "answer_index": 1,
+      "answer": "Economical",
+      "explanation": {
+        "ru": "Значение слова определяется контекстом, особенно пояснениями и противопоставлениями. Найдите ключевые слова fewer assumptions: меньше допущений при тех же наблюдениях. Замените неизвестное слово каждым вариантом и проверьте, сохраняется ли смысл экономности объяснения. Economical передаёт использование меньшего числа допущений без потери объяснительной силы.",
+        "kk": "Сөз мағынасы контекстен, әсіресе түсіндірме мен қарама-қарсылықтан анықталады. fewer assumptions тіркесін табыңыз: сол бақылауларға азырақ жорамал. Белгісіз сөзді әр нұсқамен алмастырып, түсіндірменің үнемділік мағынасы сақтала ма, тексеріңіз. Economical түсіндіру күшін жоғалтпай аз жорамал қолдануды білдіреді.",
+        "en": "Word meaning is determined by context, especially explanations and contrasts. Find the clue fewer assumptions: the same observations with fewer assumptions. Substitute each option and test whether it preserves the idea of explanatory economy. Economical captures using fewer assumptions while explaining the same observations."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-text_purpose-R1",
+      "prompt": {
+        "en": "Engineers designed a small bridge using a new lightweight material. Initial tests showed that it supported the expected load. However, the team also subjected the material to repeated freezing and thawing before approving it for use. What is the main purpose of the final sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "To describe an additional test addressing durability.",
+        "To show that the initial test failed.",
+        "To explain how the bridge was decorated.",
+        "To argue that lightweight materials are never useful."
+      ],
+      "answer_index": 0,
+      "answer": "To describe an additional test addressing durability.",
+      "explanation": {
+        "ru": "Цель предложения определяется его функцией в развитии мысли: уточнение, пример, противопоставление или дополнительное доказательство. Начало сообщает об успешной проверке нагрузки. Последнее предложение с however вводит другую проверку — устойчивость к циклам замерзания. Сформулируйте роль последнего предложения, не делая вывода об окончательном результате испытаний. Описана дополнительная проверка долговечности перед одобрением.",
+        "kk": "Сөйлем мақсаты ойдың дамуындағы қызметіне қарай анықталады: нақтылау, мысал, қарама-қарсылық не қосымша дәлел. Басы жүктеме сынағының сәттілігін айтады. Соңғы however сөйлемі басқа сынақты — мұздау циклдеріне төзімділікті енгізеді. Соңғы сөйлемнің қызметін сынақтың соңғы нәтижесі туралы жорамалсыз тұжырымдаңыз. Мақұлдау алдында төзімділіктің қосымша сынағы сипатталған.",
+        "en": "A sentence's purpose depends on its role: clarification, example, contrast, or additional evidence. The opening reports a successful load test. The final sentence uses however to introduce a different test: freeze-thaw durability. State the role of the final sentence without inventing the final test result. It describes an additional durability test before approval."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-RW-cross_text-R1",
+      "prompt": {
+        "en": "Text 1: A researcher argues that remote work can reduce travel time and thereby give employees more time for personal activities. Text 2: Another researcher agrees that commuting may decrease but notes that employees sometimes spend the saved time responding to work messages. How would the author of Text 2 most likely respond to Text 1?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "By denying that remote work can reduce travel time.",
+        "By suggesting that saved travel time does not necessarily become personal time.",
+        "By claiming that all employees prefer commuting.",
+        "By asserting that work messages are always unrelated to remote work."
+      ],
+      "answer_index": 1,
+      "answer": "By suggesting that saved travel time does not necessarily become personal time.",
+      "explanation": {
+        "ru": "При сопоставлении текстов сначала определите тезис каждого, затем согласие и различие. Текст 1 связывает сокращение поездок с личным временем. Текст 2 принимает сокращение поездок, но уточняет использование этого времени. Ищите частичное согласие с оговоркой, а не полное опровержение. Точно передаёт оговорку: время может быть потрачено на рабочие сообщения.",
+        "kk": "Мәтіндерді салыстырғанда алдымен әрқайсының тезисін, кейін келісім мен айырманы анықтаңыз. 1-мәтін жол уақытын қысқартуды жеке уақытпен байланыстырады. 2-мәтін жол азаюымен келіседі, бірақ сол уақыттың жұмсалуын нақтылайды. Толық теріске шығаруды емес, ескертпемен ішінара келісімді іздеңіз. Ескертпені дәл жеткізеді: уақыт жұмыс хабарларына жұмсалуы мүмкін.",
+        "en": "For paired texts, identify each claim, then the agreement and difference. Text 1 links reduced commuting to personal time. Text 2 accepts reduced commuting but qualifies how the saved time is used. Look for partial agreement with a qualification, not outright rejection. Accurately captures the qualification: saved time may be used for work messages."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-007",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-rhetorical_synthesis-R1",
+      "prompt": {
+        "en": "A student took these notes: A town installed solar panels on its school roof in 2022. The panels generated 40,000 kWh in their first year. A second installation on the library roof generated 25,000 kWh in its first year. Both projects used the same type of panel. The student wants to compare first-year electricity production. Which choice most effectively uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "The town installed solar panels on a school in 2022.",
+        "Both projects used the same type of solar panel.",
+        "The school installation generated 40,000 kWh in its first year, whereas the library installation generated 25,000 kWh.",
+        "The library had solar panels on its roof."
+      ],
+      "answer_index": 2,
+      "answer": "The school installation generated 40,000 kWh in its first year, whereas the library installation generated 25,000 kWh.",
+      "explanation": {
+        "ru": "При синтезе заметок выбирайте сведения, прямо отвечающие заданной риторической цели. Подчеркните цель compare first-year electricity production. Найдите в заметках две величины производства, а не даты или тип панели. Проверьте, названы ли обе установки, оба значения и одинаковый период сравнения. Названы обе установки и их выработка за одинаковый период; whereas явно сопоставляет.",
+        "kk": "Жазбаларды жинақтағанда берілген риторикалық мақсатқа тікелей сай мәліметтерді таңдаңыз. compare first-year electricity production мақсатын белгілеңіз. Жазбадан күн не панель түрін емес, екі өндіру шамасын табыңыз. Екі қондырғы, екі мән және бірдей салыстыру кезеңі аталғанын тексеріңіз. Екі қондырғы және бірдей кезеңдегі өндіруі аталған; whereas анық салыстырады.",
+        "en": "In note synthesis, select facts that directly meet the stated rhetorical goal. Underline the goal: compare first-year electricity production. Locate the two output figures, not dates or panel type. Check that both installations, both figures and the same period are stated. Both installations and their same-period output are stated; whereas makes the comparison explicit."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-008",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "transitions",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-RW-transitions-R1",
+      "prompt": {
+        "en": "The team expected the new sensor to work well outdoors because it performed accurately in the laboratory. ___, field tests revealed that changes in humidity reduced its accuracy. The engineers then revised the sensor's protective housing. Which transition best completes the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "For example",
+        "Therefore",
+        "Similarly",
+        "However"
+      ],
+      "answer_index": 3,
+      "answer": "However",
+      "explanation": {
+        "ru": "Связующее слово показывает логическое отношение между мыслями: причина, результат, пример или контраст. Первое предложение выражает положительное ожидание. Следующее сообщает отрицательное наблюдение в реальных условиях. Определите связь как контраст между ожиданием и результатом; подберите союзный переход. However обозначает контраст между ожидаемой и реальной точностью.",
+        "kk": "Байланыстырушы сөз ойлар арасындағы логикалық қатынасты көрсетеді: себеп, нәтиже, мысал не қарама-қарсылық. Бірінші сөйлем оң күтімді білдіреді. Келесі нақты шарттағы теріс бақылауды айтады. Күтім мен нәтиже арасындағы байланысты қарама-қарсылық деп анықтап, байланыстырушы сөзді таңдаңыз. However күтілген және нақты дәлдік арасындағы қарама-қарсылықты білдіреді.",
+        "en": "A transition signals a logical relation: cause, result, example or contrast. The first sentence expresses a positive expectation. The next reports a negative field observation. Identify the relation as contrast between expectation and result; choose the transition. However signals the contrast between expected and observed accuracy."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-009",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-boundaries-R1",
+      "prompt": {
+        "en": "The first prototype was inexpensive to manufacture___ its battery lasted only two hours, so the team redesigned the power system. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        ",",
+        ";",
+        "",
+        ": and"
+      ],
+      "answer_index": 1,
+      "answer": ";",
+      "explanation": {
+        "ru": "Две самостоятельные части нельзя соединять одной запятой без союза; точка с запятой может соединять связанные независимые части. Найдите подлежащее и сказуемое слева: prototype was. Справа: battery lasted; далее so the team redesigned. Обе стороны способны быть отдельными предложениями. Выберите знак, который разделяет независимые предложения без добавления неверного союза. Точка с запятой корректно разделяет две связанные независимые части.",
+        "kk": "Екі дербес бөлікті жалғаулықсыз бір үтірмен қосуға болмайды; нүктелі үтір байланысты дербес бөліктерді қоса алады. Сол жақтағы бастауыш пен баяндауышты табыңыз: prototype was. Оң жақта: battery lasted; кейін so the team redesigned. Екі жақ та жеке сөйлем бола алады. Қате жалғаулық қоспай дербес сөйлемдерді ажырататын белгіні таңдаңыз. Нүктелі үтір байланысты екі дербес бөлікті дұрыс ажыратады.",
+        "en": "Two independent clauses cannot be joined by a comma alone; a semicolon can join related independent clauses. Find subject and finite verb on the left: prototype was. On the right: battery lasted, followed by so the team redesigned. Both sides can stand as sentences. Choose punctuation that separates independent clauses without adding an incorrect conjunction. A semicolon correctly separates two related independent clauses."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R1-010",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "form_structure_sense",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-RW-form_structure_sense-R1",
+      "prompt": {
+        "en": "The results of the survey, which included responses from more than two hundred residents, ___ that the neighborhood would benefit from additional bicycle parking. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст. Определите задачу и выберите один вариант. Перевод пояснений доступен после ответа.",
+        "kk": "Ағылшын мәтінін оқыңыз. Тапсырманы анықтап, бір нұсқаны таңдаңыз. Түсіндірме аудармасы жауаптан кейін беріледі.",
+        "en": "Read the English text. Identify the task and choose one option. Explanations are available after answering."
+      },
+      "options": [
+        "suggests",
+        "suggest",
+        "suggesting",
+        "has suggested"
+      ],
+      "answer_index": 1,
+      "answer": "suggest",
+      "explanation": {
+        "ru": "Сказуемое согласуется с главным словом подлежащего, а не с ближайшим существительным; основное предложение требует личной формы глагола. Временно уберите вставку which included responses... и предложную группу of the survey. Остаётся The results ___ that.... Results — множественное число; для настоящего времени нужен suggest без -s. Suggest — личная форма настоящего времени для множественного подлежащего results.",
+        "kk": "Баяндауыш жақын зат есіммен емес, бастауыштың негізгі сөзімен қиысады; негізгі сөйлемге жіктелген етістік қажет. which included responses... кірістірмесін және of the survey тобын уақытша алып тастаңыз. The results ___ that... қалады. Results көпше түрде; осы шақта -s жалғауынсыз suggest керек. Suggest — results көпше бастауышына сай осы шақтың жіктелген түрі.",
+        "en": "A verb agrees with the head of its subject, not the nearest noun; the main clause needs a finite verb. Temporarily remove which included responses... and of the survey. The core is The results ___ that.... Results is plural; the present-tense verb is suggest without -s. Suggest is the finite present form for the plural subject results."
+      },
+      "status": "draft"
+    }
+  ]
+}
