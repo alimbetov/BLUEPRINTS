@@ -1,0 +1,950 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R103-B-001",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The archive's catalogue listed a series of letters as anonymous. Paper analysis linked several letters to one workshop, whereas handwriting analysis suggested that several people used its supplies. The researchers therefore cautioned against treating common materials as proof of common authorship. What is the function of the final sentence?"
+      },
+      "source_answer": "To draw a methodological conclusion from the preceding evidence.",
+      "source_options": [
+        "To draw a methodological conclusion from the preceding evidence.",
+        "To establish every writer's identity.",
+        "To dismiss paper analysis as useless.",
+        "To explain why the letters were never catalogued."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Последнее предложение может устанавливать границы вывода из доказательств.",
+        "kk": "Соңғы сөйлем дәлелден шығатын қорытындының шегін белгілей алады.",
+        "en": "A final sentence can establish limits on inference."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Общая бумага указывает на мастерскую, а различный почерк — на возможных разных авторов.",
+          "kk": "Ортақ қағаз шеберхананы, әртүрлі қолтаңба ықтимал әртүрлі авторларды көрсетеді.",
+          "en": "Shared paper links the workshop, whereas handwriting suggests multiple writers."
+        },
+        {
+          "ru": "Therefore вводит методологический вывод: общий материал не доказывает общего автора.",
+          "kk": "Therefore әдістемелік қорытынды енгізеді: ортақ материал ортақ авторды дәлелдемейді.",
+          "en": "Therefore introduces a methodological conclusion: shared material does not prove shared authorship."
+        },
+        {
+          "ru": "Нужен вариант о функции вывода, а не новое утверждение о личности автора.",
+          "kk": "Автор тұлғасы туралы жаңа тұжырым емес, қорытынды қызметі туралы нұсқа керек.",
+          "en": "Select the function of the conclusion, not a new identification claim."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Верно: ограничивает интерпретацию доказательств.",
+            "kk": "Дұрыс: дәлелдерді түсіндіруді шектейді.",
+            "en": "Correct: it limits interpretation of evidence."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Личности не установлены.",
+            "kk": "Тұлғалар анықталмаған.",
+            "en": "Identities are not established."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Анализ бумаги установил полезную связь.",
+            "kk": "Қағаз талдауы пайдалы байланыс орнатты.",
+            "en": "Paper analysis established a useful link."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Каталог существовал.",
+            "kk": "Каталог болған.",
+            "en": "A catalogue existed."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "authorship = авторство; caution = предостерегать",
+        "kk": "authorship = авторлық; caution = ескерту",
+        "en": "authorship = identity of a writer; caution = warn"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Последнее предложение может устанавливать границы вывода из доказательств.",
+        "kk": "Соңғы сөйлем дәлелден шығатын қорытындының шегін белгілей алады.",
+        "en": "A final sentence can establish limits on inference."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-002",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: Walking to school can give children daily exercise. Text 2: Walking to school provides a regular opportunity for physical activity. How are the texts related?"
+      },
+      "source_answer": "They describe a similar benefit of walking.",
+      "source_options": [
+        "They describe a similar benefit of walking.",
+        "Text 2 denies that walking is exercise.",
+        "Both discuss the cost of buses.",
+        "Text 1 argues that children should never walk."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Выделяем основную мысль каждого текста и сравниваем смысл.",
+        "kk": "Әр мәтіннің негізгі ойын бөліп, мағынасын салыстырамыз.",
+        "en": "Identify each main idea and compare meanings."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первый текст связывает ходьбу с упражнениями.",
+          "kk": "Бірінші мәтін жүруді жаттығумен байланыстырады.",
+          "en": "Text 1 connects walking and exercise."
+        },
+        {
+          "ru": "Второй говорит о регулярной физической активности.",
+          "kk": "Екінші тұрақты дене белсенділігін айтады.",
+          "en": "Text 2 describes regular physical activity."
+        },
+        {
+          "ru": "Exercise и physical activity обозначают сходную пользу.",
+          "kk": "Exercise және physical activity ұқсас пайданы білдіреді.",
+          "en": "Exercise and physical activity indicate a similar benefit."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Оба описывают пользу ходьбы.",
+            "kk": "Екеуі де жүру пайдасын сипаттайды.",
+            "en": "Both describe walking's benefit."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Второй текст не отрицает пользу.",
+            "kk": "Екінші мәтін пайданы жоққа шығармайды.",
+            "en": "Text 2 does not deny the benefit."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Автобусные расходы не упоминаются.",
+            "kk": "Автобус шығыны айтылмаған.",
+            "en": "Bus costs are not mentioned."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Первый текст называет преимущество ходьбы.",
+            "kk": "Бірінші мәтін жүру артықшылығын атайды.",
+            "en": "Text 1 identifies a benefit."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "exercise = упражнение; opportunity = возможность",
+        "kk": "exercise = жаттығу; opportunity = мүмкіндік",
+        "en": "exercise = physical activity; opportunity = chance"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Выделяем основную мысль каждого текста и сравниваем смысл.",
+        "kk": "Әр мәтіннің негізгі ойын бөліп, мағынасын салыстырамыз.",
+        "en": "Identify each main idea and compare meanings."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-003",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: Recorded lectures allow students to review difficult explanations. Text 2: A teacher observes that some students postpone reviewing recordings unless weekly assignments require them to use the recordings. How would the teacher most likely respond to Text 1?"
+      },
+      "source_answer": "The usefulness of recordings may depend partly on whether students are encouraged to review them.",
+      "source_options": [
+        "Recordings cannot contain useful explanations.",
+        "The usefulness of recordings may depend partly on whether students are encouraged to review them.",
+        "All assignments should be eliminated.",
+        "Every student reviews recordings immediately."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Уточнение признаёт потенциальную пользу, но добавляет условие её реализации.",
+        "kk": "Нақтылау ықтимал пайданы мойындап, іске асыру шартын қосады.",
+        "en": "A qualification accepts a potential benefit while adding a condition."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первый текст говорит о возможности повторения.",
+          "kk": "Бірінші мәтін қайталау мүмкіндігін айтады.",
+          "en": "Text 1 identifies a review opportunity."
+        },
+        {
+          "ru": "Второй отличает доступность записей от фактического использования.",
+          "kk": "Екінші жазбалардың қолжетімділігі мен нақты қолданылуын ажыратады.",
+          "en": "Text 2 distinguishes availability from actual use."
+        },
+        {
+          "ru": "Ищем ответ, совмещающий пользу с условием использования.",
+          "kk": "Пайда мен қолдану шартын біріктіретін жауап іздейміз.",
+          "en": "Choose the option combining benefit and usage conditions."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Отсутствие полезных объяснений не доказано.",
+            "kk": "Пайдалы түсіндірмелердің жоқтығы дәлелденбеген.",
+            "en": "No lack of useful content is established."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Учитывает оба текста.",
+            "kk": "Екі мәтінді де ескереді.",
+            "en": "Accounts for both texts."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Отмена заданий не предлагается.",
+            "kk": "Тапсырмаларды жою ұсынылмайды.",
+            "en": "Elimination of assignments is not proposed."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит наблюдению об откладывании.",
+            "kk": "Кейінге қалдыру бақылауына қайшы.",
+            "en": "Contradicts postponed review."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "postpone = откладывать; encourage = побуждать",
+        "kk": "postpone = кейінге қалдыру; encourage = ынталандыру",
+        "en": "postpone = delay; encourage = promote"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Уточнение признаёт потенциальную пользу, но добавляет условие её реализации.",
+        "kk": "Нақтылау ықтимал пайданы мойындап, іске асыру шартын қосады.",
+        "en": "A qualification accepts a potential benefit while adding a condition."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-004",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: The school garden opened in 2022. It contains ten planting beds. The student wants to state when the garden opened. Which choice best uses the notes?"
+      },
+      "source_answer": "The school garden opened in 2022.",
+      "source_options": [
+        "The garden contains ten planting beds.",
+        "The school garden opened in 2022.",
+        "The garden is the largest in the country.",
+        "The garden opened in 2012."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Выбираем факт, который непосредственно отвечает заявленной цели.",
+        "kk": "Берілген мақсатқа тікелей жауап беретін деректі таңдаймыз.",
+        "en": "Select the fact that directly meets the stated goal."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Цель — назвать время открытия, не размер сада.",
+          "kk": "Мақсат — бақ көлемін емес, ашылған уақытын атау.",
+          "en": "The goal is opening time, not size."
+        },
+        {
+          "ru": "Заметки дают дату 2022.",
+          "kk": "Жазбалар 2022 жылды береді.",
+          "en": "The notes give 2022."
+        },
+        {
+          "ru": "Передаём дату без добавления новых фактов.",
+          "kk": "Жаңа дерек қоспай датаны жеткіземіз.",
+          "en": "Report the date without inventing facts."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Верно, но не отвечает цели.",
+            "kk": "Дұрыс, бірақ мақсатқа жауап бермейді.",
+            "en": "True but irrelevant."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно сообщает дату.",
+            "kk": "Датаны дәл айтады.",
+            "en": "Reports the exact date."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Рейтинг не указан.",
+            "kk": "Рейтинг көрсетілмеген.",
+            "en": "No ranking is given."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "2012 противоречит заметкам.",
+            "kk": "2012 жазбаларға қайшы.",
+            "en": "2012 contradicts the notes."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "planting bed = грядка; open = открыться",
+        "kk": "planting bed = жүйек; open = ашылу",
+        "en": "planting bed = prepared planting area; open = begin operation"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Выбираем факт, который непосредственно отвечает заявленной цели.",
+        "kk": "Берілген мақсатқа тікелей жауап беретін деректі таңдаймыз.",
+        "en": "Select the fact that directly meets the stated goal."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-005",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: Route A is 12 kilometers long. Route B is 9 kilometers long. Both connect the same two villages. The student wants to compare distances. Which choice best uses the notes?"
+      },
+      "source_answer": "Route B is 3 kilometers shorter than Route A.",
+      "source_options": [
+        "Both routes connect villages.",
+        "Route B is 3 kilometers shorter than Route A.",
+        "Route A is 3 kilometers shorter than Route B.",
+        "Route B takes exactly 9 minutes."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Сравниваем величины в одинаковых единицах и правильном направлении.",
+        "kk": "Шамаларды бірдей бірлікпен және дұрыс бағытта салыстырамыз.",
+        "en": "Compare quantities in matching units and correct direction."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Длины равны 12 и 9 км.",
+          "kk": "Ұзындықтар 12 және 9 км.",
+          "en": "The lengths are 12 and 9 km."
+        },
+        {
+          "ru": "12−9=3 км, маршрут B короче.",
+          "kk": "12−9=3 км, B бағыты қысқа.",
+          "en": "12−9=3 km; B is shorter."
+        },
+        {
+          "ru": "Выбираем сравнение длины, не времени.",
+          "kk": "Уақыт емес, ұзындық салыстыруын таңдаймыз.",
+          "en": "Select distance, not time."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Длины не сравниваются.",
+            "kk": "Ұзындықтар салыстырылмайды.",
+            "en": "No distance comparison."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Верная разность и направление.",
+            "kk": "Дұрыс айырма мен бағыт.",
+            "en": "Correct difference and direction."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Направление обратное.",
+            "kk": "Бағыт кері.",
+            "en": "Direction is reversed."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Скорость неизвестна, километры не минуты.",
+            "kk": "Жылдамдық белгісіз, километр минут емес.",
+            "en": "Speed is unknown; kilometers are not minutes."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "route = маршрут; distance = расстояние",
+        "kk": "route = бағыт; distance = қашықтық",
+        "en": "route = path; distance = length"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Сравниваем величины в одинаковых единицах и правильном направлении.",
+        "kk": "Шамаларды бірдей бірлікпен және дұрыс бағытта салыстырамыз.",
+        "en": "Compare quantities in matching units and correct direction."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-006",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: An old machine produces 80 parts per hour and uses 10 kWh per hour. A new machine produces 100 parts per hour and uses 10 kWh per hour. The student wants to emphasize improved energy efficiency per part. Which choice best uses the notes?"
+      },
+      "source_answer": "The new machine uses 0.1 kWh per part, compared with 0.125 kWh per part for the old machine.",
+      "source_options": [
+        "Both machines use 10 kWh per hour.",
+        "The new machine uses 0.1 kWh per part, compared with 0.125 kWh per part for the old machine.",
+        "The new machine uses 25% more energy per hour.",
+        "The old machine produces more parts per hour."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Энергоэффективность на единицу продукции требует деления расхода энергии на выпуск.",
+        "kk": "Өнім бірлігіне тиімділік энергия шығынын өнім санына бөлуді талап етеді.",
+        "en": "Energy use per unit requires dividing energy by output."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Нужная единица — кВт·ч на изделие.",
+          "kk": "Қажетті бірлік — бұйымға кВт·сағ.",
+          "en": "The target unit is kWh per part."
+        },
+        {
+          "ru": "Старый станок: 10/80=0,125; новый: 10/100=0,1.",
+          "kk": "Ескі станок: 10/80=0,125; жаңа: 10/100=0,1.",
+          "en": "Old: 10/80=0.125; new: 10/100=0.1."
+        },
+        {
+          "ru": "Меньший расход на изделие подтверждает улучшение.",
+          "kk": "Бұйымға аз шығын жақсаруды растайды.",
+          "en": "Lower energy per part supports improvement."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Верно, но выпуск продукции не учтён.",
+            "kk": "Дұрыс, бірақ өнім саны ескерілмеген.",
+            "en": "True but omits output."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точное сравнение на единицу продукции.",
+            "kk": "Өнім бірлігіне дәл салыстыру.",
+            "en": "Correct per-unit comparison."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Энергия за час одинакова.",
+            "kk": "Сағаттық энергия бірдей.",
+            "en": "Hourly use is equal."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Новый выпускает 100, старый 80.",
+            "kk": "Жаңа 100, ескі 80 шығарады.",
+            "en": "New output is 100 versus 80."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "efficiency = эффективность; per part = на изделие",
+        "kk": "efficiency = тиімділік; per part = бұйымға шаққанда",
+        "en": "efficiency = output relative to resources; per part = for each item"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Энергоэффективность на единицу продукции требует деления расхода энергии на выпуск.",
+        "kk": "Өнім бірлігіне тиімділік энергия шығынын өнім санына бөлуді талап етеді.",
+        "en": "Energy use per unit requires dividing energy by output."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-007",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Residents living near parks reported greater neighborhood satisfaction. Researchers noted, however, that people who value outdoor activities might choose homes near parks. ___, the findings should not be interpreted as proof that park proximity alone increases satisfaction. Which transition best completes the text?"
+      },
+      "source_answer": "Accordingly",
+      "source_options": [
+        "Similarly",
+        "For instance",
+        "Accordingly",
+        "Nevertheless"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "transitions",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Переход определяется связью соседних предложений.",
+        "kk": "Байланыстырғыш көрші сөйлемдердің байланысымен анықталады.",
+        "en": "A transition follows the relation between adjacent sentences."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первая фраза описывает связь, а не причину.",
+          "kk": "Бірінші сөйлем себепті емес, байланысты сипаттайды.",
+          "en": "The first sentence reports an association, not causation."
+        },
+        {
+          "ru": "Вторая вводит возможный самоотбор по предпочтениям.",
+          "kk": "Екінші қалауға байланысты ықтимал өзіндік іріктеуді енгізеді.",
+          "en": "The second introduces possible self-selection."
+        },
+        {
+          "ru": "Последняя выводит ограничение причинности из второго предложения; accordingly выражает следствие.",
+          "kk": "Соңғы сөйлем екіншіден себептілік шектеуін шығарады; accordingly салдарды білдіреді.",
+          "en": "The last sentence draws a causal limitation from the second; accordingly signals consequence."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Здесь следствие, не сходство.",
+            "kk": "Мұнда ұқсастық емес, салдар.",
+            "en": "Consequence, not similarity."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Последняя фраза не пример.",
+            "kk": "Соңғы сөйлем мысал емес.",
+            "en": "The final sentence is not an example."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Точно выражает вывод.",
+            "kk": "Қорытындыны дәл білдіреді.",
+            "en": "Accurately signals the conclusion."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Контраст не подходит: последняя фраза согласуется со второй.",
+            "kk": "Қарама-қарсылық сәйкес емес: соңғы сөйлем екіншісімен үйлеседі.",
+            "en": "Contrast is inappropriate because the last sentence follows the second."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "proximity = близость; accordingly = следовательно",
+        "kk": "proximity = жақындық; accordingly = сондықтан",
+        "en": "proximity = nearness; accordingly = as a result"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Переход определяется связью соседних предложений.",
+        "kk": "Байланыстырғыш көрші сөйлемдердің байланысымен анықталады.",
+        "en": "A transition follows the relation between adjacent sentences."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-008",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The team collected three samples___ water, soil, and air. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ":",
+      "source_options": [
+        ":",
+        ";",
+        "",
+        "and"
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "Двоеточие вводит поясняющий перечень после законченной части.",
+        "kk": "Қос нүкте аяқталған бөліктен кейін түсіндіруші тізімді енгізеді.",
+        "en": "A colon introduces an explanatory list after a complete clause."
+      },
+      "analysis_steps": [
+        {
+          "ru": "До пропуска team — подлежащее, collected — сказуемое, three samples — дополнение.",
+          "kk": "Бос орынға дейін team бастауыш, collected баяндауыш, three samples толықтауыш.",
+          "en": "Before the blank are subject team, verb collected, object three samples."
+        },
+        {
+          "ru": "После пропуска список, а не самостоятельное предложение.",
+          "kk": "Бос орыннан кейін дербес сөйлем емес, тізім бар.",
+          "en": "A list, not an independent clause, follows."
+        },
+        {
+          "ru": "Двоеточие связывает общее название с перечнем.",
+          "kk": "Қос нүкте жалпы атауды тізіммен байланыстырады.",
+          "en": "A colon connects the general label to its list."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Вводит перечень корректно.",
+            "kk": "Тізімді дұрыс енгізеді.",
+            "en": "Correctly introduces the list."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Справа нет самостоятельной части.",
+            "kk": "Оң жақта дербес бөлік жоқ.",
+            "en": "There is no independent clause on the right."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без знака список не отделён.",
+            "kk": "Белгісіз тізім бөлінбеген.",
+            "en": "No punctuation separates the list."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "And ошибочно добавляет отдельный объект вместо уточнения.",
+            "kk": "And нақтылаудың орнына бөлек нысанды қате қосады.",
+            "en": "And incorrectly adds objects instead of specifying the samples."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "sample = образец; collect = собирать",
+        "kk": "sample = үлгі; collect = жинау",
+        "en": "sample = specimen; collect = gather"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "Двоеточие вводит поясняющий перечень после законченной части.",
+        "kk": "Қос нүкте аяқталған бөліктен кейін түсіндіруші тізімді енгізеді.",
+        "en": "A colon introduces an explanatory list after a complete clause."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    },
+    {
+      "question_id": "BP-SAT-RW-R103-B-009",
+      "source_path": "education/bank/sat_rw_r10_3_expression.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The new sensor, designed to operate at low temperatures, produced reliable readings in the laboratory___ however, its accuracy decreased when exposed to repeated temperature changes. Which choice completes the text according to Standard English conventions?"
+      },
+      "source_answer": ";",
+      "source_options": [
+        ",",
+        ";",
+        "",
+        ",:"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "concept": {
+        "ru": "However — связующее наречие, не сочинительный союз. Независимым частям нужна корректная граница.",
+        "kk": "However салаластырушы жалғаулық емес, байланыстырушы үстеу. Дербес бөліктерге дұрыс шекара қажет.",
+        "en": "However is a conjunctive adverb, not a coordinating conjunction; independent clauses need a proper boundary."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Уберите вставку designed to operate at low temperatures. Первая основа: sensor produced readings.",
+          "kk": "Designed to operate at low temperatures кірістірмесін алып тастаңыз. Бірінші негіз: sensor produced readings.",
+          "en": "Remove the insertion. The first core is sensor produced readings."
+        },
+        {
+          "ru": "Вторая основа: its accuracy decreased. Это независимая часть.",
+          "kk": "Екінші негіз: its accuracy decreased. Бұл дербес бөлік.",
+          "en": "The second core is its accuracy decreased, an independent clause."
+        },
+        {
+          "ru": "Ставим точку с запятой перед however; после него запятая уже дана.",
+          "kk": "However алдына нүктелі үтір қоямыз; одан кейін үтір берілген.",
+          "en": "Use a semicolon before however; its following comma is supplied."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Одна запятая создаёт comma splice.",
+            "kk": "Бір үтір comma splice қатесін жасайды.",
+            "en": "A comma alone creates a comma splice."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точка с запятой разделяет независимые части.",
+            "kk": "Нүктелі үтір дербес бөліктерді бөледі.",
+            "en": "The semicolon separates independent clauses."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без границы части слиты.",
+            "kk": "Шекарасыз бөліктер бірігіп кеткен.",
+            "en": "Without a boundary the clauses are fused."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Запятая и двоеточие подряд недопустимы здесь.",
+            "kk": "Үтір мен қос нүкте қатар мұнда жарамсыз.",
+            "en": "A comma-colon sequence is invalid here."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "sensor = датчик; accuracy = точность",
+        "kk": "sensor = датчик; accuracy = дәлдік",
+        "en": "sensor = measuring device; accuracy = closeness to true value"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо проверки логики и грамматики.",
+        "kk": "Логика мен грамматиканы тексерудің орнына таныс сөздермен таңдау.",
+        "en": "Choosing by familiar words instead of checking logic and grammar."
+      },
+      "correction": {
+        "ru": "However — связующее наречие, не сочинительный союз. Независимым частям нужна корректная граница.",
+        "kk": "However салаластырушы жалғаулық емес, байланыстырушы үстеу. Дербес бөліктерге дұрыс шекара қажет.",
+        "en": "However is a conjunctive adverb, not a coordinating conjunction; independent clauses need a proper boundary."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и причину исключения каждого неправильного варианта.",
+        "kk": "Ережені және әр қате нұсқаны алып тастау себебін түсіндіріңіз.",
+        "en": "Explain the rule and why each incorrect choice fails."
+      },
+      "status": "draft",
+      "source_ref": "7d71cd06cbee919ad0678c1e5f0bdaefb85681a9"
+    }
+  ]
+}
