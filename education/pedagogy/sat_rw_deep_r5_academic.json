@@ -1,0 +1,650 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R5-001",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The trail was difficult to follow after the storm because fallen branches obstructed the path. As used in the text, obstructed most nearly means:"
+      },
+      "source_answer": "Blocked",
+      "source_options": [
+        "Blocked",
+        "Lengthened",
+        "Cleaned",
+        "Marked"
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "words_context",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "Значение слова часто раскрывается причиной события.",
+        "kk": "Сөз мағынасы көбіне оқиға себебінен ашылады.",
+        "en": "A word's meaning often follows from the cause of an event."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите следствие: difficult to follow — по тропе трудно идти.",
+          "kk": "Салдарды табыңыз: difficult to follow — соқпақпен жүру қиын.",
+          "en": "Locate the effect: difficult to follow."
+        },
+        {
+          "ru": "Because вводит причину: fallen branches — упавшие ветки.",
+          "kk": "Because себепті енгізеді: fallen branches — құлаған бұтақтар.",
+          "en": "Because introduces the cause: fallen branches."
+        },
+        {
+          "ru": "Подставьте blocked: ветки перекрыли путь, поэтому идти трудно.",
+          "kk": "Blocked сөзін қойыңыз: бұтақтар жолды бөгеді, сондықтан жүру қиын.",
+          "en": "Substitute blocked: branches blocked the path, making it difficult to follow."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Перекрытие пути объясняет затруднение.",
+            "kk": "Жолдың бөгелуі қиындықты түсіндіреді.",
+            "en": "Blocking explains the difficulty."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Длина пути не обсуждается.",
+            "kk": "Жол ұзындығы айтылмаған.",
+            "en": "Path length is not discussed."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Очистка обычно облегчает движение; ветки мешали.",
+            "kk": "Тазалау әдетте жүруді жеңілдетеді; бұтақтар кедергі болды.",
+            "en": "Cleaning generally helps movement; the branches hindered it."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Разметка пути не указана.",
+            "kk": "Жолды белгілеу айтылмаған.",
+            "en": "No marking is described."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "trail = тропа; obstruct = преграждать",
+        "kk": "trail = соқпақ; obstruct = бөгеу",
+        "en": "trail = path; obstruct = block"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "Значение слова часто раскрывается причиной события.",
+        "kk": "Сөз мағынасы көбіне оқиға себебінен ашылады.",
+        "en": "A word's meaning often follows from the cause of an event."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    },
+    {
+      "question_id": "BP-SAT-RW-R5-002",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A student wanted to reduce food waste at school. She began by recording how much uneaten food was discarded each day. What is the function of the second sentence?"
+      },
+      "source_answer": "To state the project's first step.",
+      "source_options": [
+        "To state the project's first step.",
+        "To reject the student's goal.",
+        "To describe the final result.",
+        "To introduce an unrelated topic."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "text_purpose",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "Вопрос о функции предложения требует определить, зачем оно помещено в текст.",
+        "kk": "Сөйлем қызметі туралы сұрақ оның мәтінде не үшін берілгенін анықтауды талап етеді.",
+        "en": "A purpose question asks why the sentence is included."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Первое предложение сообщает цель: уменьшить отходы.",
+          "kk": "Бірінші сөйлем мақсатты айтады: қалдықты азайту.",
+          "en": "The first sentence states the goal: reduce waste."
+        },
+        {
+          "ru": "Began by означает «начала с». Далее описано измерение отходов.",
+          "kk": "Began by «бастады» дегенді білдіреді. Кейін қалдықты өлшеу сипатталады.",
+          "en": "Began by introduces the initial activity: measuring waste."
+        },
+        {
+          "ru": "Это первый шаг проекта, а не его завершение.",
+          "kk": "Бұл жобаның аяқталуы емес, алғашқы қадамы.",
+          "en": "This is the first step, not the final outcome."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Верно: запись количества отходов — первое действие.",
+            "kk": "Дұрыс: қалдық мөлшерін жазу — алғашқы әрекет.",
+            "en": "Correct: recording waste is the first action."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Цель не отвергается, начата работа над ней.",
+            "kk": "Мақсат жоққа шығарылмайды, оған жұмыс басталды.",
+            "en": "The goal is being pursued, not rejected."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Результат уменьшения отходов ещё не приведён.",
+            "kk": "Қалдық азаюының нәтижесі әлі берілмеген.",
+            "en": "No final reduction is reported."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Измерение отходов непосредственно связано с целью.",
+            "kk": "Қалдықты өлшеу мақсатпен тікелей байланысты.",
+            "en": "Measuring waste directly relates to the goal."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "discard = выбрасывать; began by = начать с",
+        "kk": "discard = тастау; began by = бастау",
+        "en": "discard = throw away; began by = started with"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "Вопрос о функции предложения требует определить, зачем оно помещено в текст.",
+        "kk": "Сөйлем қызметі туралы сұрақ оның мәтінде не үшін берілгенін анықтауды талап етеді.",
+        "en": "A purpose question asks why the sentence is included."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    },
+    {
+      "question_id": "BP-SAT-RW-R5-003",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A study of traditional repair workshops found that apprentices initially copied the actions of experienced workers without understanding their purposes. Over time, the apprentices learned to identify the conditions under which a particular repair would fail. Researchers argued that the apprentices' progress was best measured not by how closely they reproduced demonstrations, but by how appropriately they modified techniques in unfamiliar situations. Which choice best states the central idea?"
+      },
+      "source_answer": "The study treats adapting repair methods to new conditions as a better indicator of learning than imitation alone.",
+      "source_options": [
+        "Repair techniques must always be copied without modification.",
+        "Experienced workers failed to demonstrate any useful techniques.",
+        "The study treats adapting repair methods to new conditions as a better indicator of learning than imitation alone.",
+        "The study proves that practical instruction is superior to all classroom teaching."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "central_ideas",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "Главная мысль сложного текста часто заключается в различии между первоначальным наблюдением и выводом автора о его значении.",
+        "kk": "Күрделі мәтіннің негізгі ойы көбіне бастапқы бақылау мен автордың оның мағынасы туралы қорытындысының айырмасында болады.",
+        "en": "A complex passage's central idea often distinguishes an initial observation from the author's interpretation."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сначала ученики копируют действия. Это начальный этап, а не вывод исследования.",
+          "kk": "Алдымен шәкірттер әрекеттерді қайталайды. Бұл бастапқы кезең, зерттеу қорытындысы емес.",
+          "en": "Apprentices initially imitate actions; this is the starting point, not the conclusion."
+        },
+        {
+          "ru": "Over time вводит развитие: они начинают распознавать условия неудачи метода.",
+          "kk": "Over time дамуды енгізеді: олар әдіс сәтсіз болатын шарттарды таниды.",
+          "en": "Over time signals progress: apprentices recognize when a technique may fail."
+        },
+        {
+          "ru": "Конструкция not by... but by... прямо показывает критерий, который авторы считают более важным.",
+          "kk": "Not by... but by... құрылымы авторлар маңыздырақ деп санайтын өлшемді тікелей көрсетеді.",
+          "en": "Not by... but by... explicitly identifies the preferred learning criterion."
+        },
+        {
+          "ru": "Выберите ответ, передающий переход от имитации к осознанной адаптации без сравнения с другими видами обучения.",
+          "kk": "Еліктеуден саналы бейімдеуге өтуді басқа оқу түрлерімен салыстырмай жеткізетін нұсқаны таңдаңыз.",
+          "en": "Choose the answer capturing adaptation beyond imitation without introducing comparisons with other instructional settings."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Always противоречит необходимости адаптации.",
+            "kk": "Always бейімделу қажеттігіне қайшы.",
+            "en": "Always contradicts the need to adapt."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Текст не отрицает пользу демонстраций.",
+            "kk": "Мәтін көрсетілімдердің пайдасын жоққа шығармайды.",
+            "en": "The passage does not deny the value of demonstrations."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Охватывает ключевой контраст между имитацией и переносом метода.",
+            "kk": "Еліктеу мен әдісті жаңа жағдайда қолдану арасындағы негізгі айырманы қамтиды.",
+            "en": "Captures the central contrast between imitation and transfer."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Сравнение со всеми классными методиками не проводилось.",
+            "kk": "Барлық сыныптық әдістермен салыстыру жүргізілмеген.",
+            "en": "No comparison with all classroom teaching was made."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "apprentice = ученик мастера; reproduce = воспроизводить; appropriately = уместно",
+        "kk": "apprentice = шебердің шәкірті; reproduce = қайталау; appropriately = орынды",
+        "en": "apprentice = trainee; reproduce = replicate; appropriately = suitably"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "Главная мысль сложного текста часто заключается в различии между первоначальным наблюдением и выводом автора о его значении.",
+        "kk": "Күрделі мәтіннің негізгі ойы көбіне бастапқы бақылау мен автордың оның мағынасы туралы қорытындысының айырмасында болады.",
+        "en": "A complex passage's central idea often distinguishes an initial observation from the author's interpretation."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    },
+    {
+      "question_id": "BP-SAT-RW-R5-004",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Notes: A pilot program distributed identical water-saving devices to 120 households. Sixty households also received monthly usage reports; sixty received no reports. Average weekly water use fell by 12 liters in the report group and by 5 liters in the other group. The notes do not state that assignment was random. The student wants to describe the difference without making an unsupported causal claim. Which choice best accomplishes the goal?"
+      },
+      "source_answer": "Both groups received devices, and the group receiving reports recorded a 7-liter greater average weekly reduction than the group without reports.",
+      "source_options": [
+        "Monthly reports caused every household to save exactly 7 liters per week.",
+        "Both groups received devices, and the group receiving reports recorded a 7-liter greater average weekly reduction than the group without reports.",
+        "The devices had no effect because both groups used them.",
+        "The report group used exactly 12 liters of water per week."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "rhetorical_synthesis",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "Риторическая цель требует одновременно сообщить количественное сравнение и не выходить за пределы дизайна исследования.",
+        "kk": "Риторикалық мақсат сандық салыстыруды жеткізуді және зерттеу дизайны шегінен аспауды бірге талап етеді.",
+        "en": "The rhetorical goal requires a quantitative comparison without exceeding what the study design supports."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделите общую часть опыта: обе группы получили одинаковые устройства.",
+          "kk": "Тәжірибенің ортақ бөлігін белгілеңіз: екі топ та бірдей құрылғылар алды.",
+          "en": "Identify what both groups share: identical devices."
+        },
+        {
+          "ru": "Сравните именно снижение расхода, не итоговый расход: 12−5=7 литров.",
+          "kk": "Соңғы тұтынуды емес, тұтынудың кемуін салыстырыңыз: 12−5=7 литр.",
+          "en": "Compare reductions, not final consumption: 12−5=7 liters."
+        },
+        {
+          "ru": "Не используйте causal verbs вроде caused: случайное распределение не указано.",
+          "kk": "Caused сияқты себептілік етістіктерін қолданбаңыз: кездейсоқ бөлу көрсетілмеген.",
+          "en": "Avoid causal verbs such as caused: random assignment is not stated."
+        },
+        {
+          "ru": "Проверьте, что речь идёт о среднем различии групп, а не о каждом домохозяйстве.",
+          "kk": "Әр үй шаруашылығы емес, топтардың орташа айырмасы айтылғанын тексеріңіз.",
+          "en": "Check that the claim concerns group averages rather than each household."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Подменяет среднее индивидуальным результатом и утверждает причинность.",
+            "kk": "Орташаны жеке нәтижемен алмастырып, себептілік айтады.",
+            "en": "Turns a mean into an individual outcome and asserts causality."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точно передаёт наблюдаемую разность и не утверждает причину.",
+            "kk": "Байқалған айырманы дәл жеткізіп, себептілік айтпайды.",
+            "en": "Reports the observed difference without asserting causality."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Нет группы без устройства, поэтому эффект устройств не установлен.",
+            "kk": "Құрылғысыз топ жоқ, сондықтан құрылғылар әсері анықталмаған.",
+            "en": "There is no device-free group, so device effects are not established."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "12 литров — снижение, не общий расход.",
+            "kk": "12 литр — кему, жалпы тұтыну емес.",
+            "en": "12 liters is a reduction, not total usage."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "household = домохозяйство; reduction = снижение; assignment = распределение",
+        "kk": "household = үй шаруашылығы; reduction = кему; assignment = бөлу",
+        "en": "household = domestic unit; reduction = decrease; assignment = allocation"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "Риторическая цель требует одновременно сообщить количественное сравнение и не выходить за пределы дизайна исследования.",
+        "kk": "Риторикалық мақсат сандық салыстыруды жеткізуді және зерттеу дизайны шегінен аспауды бірге талап етеді.",
+        "en": "The rhetorical goal requires a quantitative comparison without exceeding what the study design supports."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    },
+    {
+      "question_id": "BP-SAT-RW-R5-005",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The set of measurements collected during the first trial, unlike the preliminary observations recorded before the experiment, ___ consistent with the model's predictions. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "source_answer": "was",
+      "source_options": [
+        "were",
+        "have been",
+        "was",
+        "are"
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "Согласование определяется главным существительным подлежащего, даже если между ним и сказуемым стоят длинные уточнения.",
+        "kk": "Қиысу бастауыштың негізгі зат есіміне тәуелді, арада ұзақ нақтылаулар тұрса да.",
+        "en": "Agreement follows the head noun of the subject, even across long intervening phrases."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите главное подлежащее: The set. Of measurements — зависимая группа, а не новое подлежащее.",
+          "kk": "Негізгі бастауышты табыңыз: The set. Of measurements — тәуелді топ, жаңа бастауыш емес.",
+          "en": "Find the subject head: The set. Of measurements is a dependent phrase."
+        },
+        {
+          "ru": "Уберите вставку unlike... и причастные уточнения. Остаётся The set ___ consistent.",
+          "kk": "Unlike... кірістірмесін және есімшелік анықтауыштарды алыңыз. The set ___ consistent қалады.",
+          "en": "Remove the unlike phrase and participial modifiers. The core is The set ___ consistent."
+        },
+        {
+          "ru": "Set — единственное число. Из предложенных форм только was согласуется с ним.",
+          "kk": "Set жекеше. Ұсынылған формалардың тек was түрі онымен қиысады.",
+          "en": "Set is singular. Of the choices, only was agrees with it."
+        },
+        {
+          "ru": "Прочитайте полное предложение: длинная вставка не меняет число подлежащего.",
+          "kk": "Толық сөйлемді оқыңыз: ұзақ кірістірме бастауыштың санын өзгертпейді.",
+          "en": "Read the full sentence: the long insertion does not change subject number."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Were — множественная форма прошедшего времени.",
+            "kk": "Were — өткен шақтың көпше түрі.",
+            "en": "Were is plural past."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Have been не согласуется с единственным set; требовалось бы has been.",
+            "kk": "Have been жекеше set-пен қиыспайды; has been керек болар еді.",
+            "en": "Have been disagrees with singular set; has been would be needed."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Was — единственная предложенная форма, согласующаяся с set.",
+            "kk": "Was — set-пен қиысатын жалғыз ұсынылған форма.",
+            "en": "Was is the only offered form agreeing with set."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Are — множественная форма настоящего времени.",
+            "kk": "Are — осы шақтың көпше түрі.",
+            "en": "Are is plural present."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "set = набор; preliminary = предварительный; consistent with = согласующийся с",
+        "kk": "set = жиын; preliminary = алдын ала; consistent with = сәйкес",
+        "en": "set = collection; preliminary = initial; consistent with = in agreement with"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "Согласование определяется главным существительным подлежащего, даже если между ним и сказуемым стоят длинные уточнения.",
+        "kk": "Қиысу бастауыштың негізгі зат есіміне тәуелді, арада ұзақ нақтылаулар тұрса да.",
+        "en": "Agreement follows the head noun of the subject, even across long intervening phrases."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    },
+    {
+      "question_id": "BP-SAT-RW-R5-006",
+      "source_path": "education/bank/sat_rw_r5_academic.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A librarian says that digital books allow readers to search for words quickly. Text 2: A teacher says that searchable digital books help students locate unfamiliar terms. How are the two views related?"
+      },
+      "source_answer": "Both describe a benefit of searching digital books.",
+      "source_options": [
+        "Both describe a benefit of searching digital books.",
+        "The teacher denies that digital books can be searched.",
+        "The librarian argues against helping students.",
+        "Both claim that paper books are useless."
+      ],
+      "source_answer_index": 0,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "concept": {
+        "ru": "При сравнении текстов начните с определения того, согласны ли авторы по основному вопросу.",
+        "kk": "Мәтіндерді салыстырғанда алдымен авторлардың негізгі мәселеде келісетінін анықтаңыз.",
+        "en": "When comparing texts, first identify whether the authors agree on the main issue."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Текст 1: поиск слов ускоряет работу читателей.",
+          "kk": "1-мәтін: сөздерді іздеу оқырман жұмысын жылдамдатады.",
+          "en": "Text 1: searching words helps readers work faster."
+        },
+        {
+          "ru": "Текст 2: поиск помогает ученикам находить незнакомые термины.",
+          "kk": "2-мәтін: іздеу оқушыларға бейтаныс терминдерді табуға көмектеседі.",
+          "en": "Text 2: search helps students locate unfamiliar terms."
+        },
+        {
+          "ru": "Оба описывают пользу одной функции. Второй текст приводит конкретный учебный случай.",
+          "kk": "Екеуі бір қызметтің пайдасын сипаттайды. Екінші мәтін нақты оқу жағдайын келтіреді.",
+          "en": "Both describe a benefit of the same feature; the second gives a learning application."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Правильно объединяет обе позиции.",
+            "kk": "Екі көзқарасты дұрыс біріктіреді.",
+            "en": "Correctly unites both views."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Учитель прямо говорит о пользе поиска.",
+            "kk": "Мұғалім іздеу пайдасын тікелей айтады.",
+            "en": "The teacher explicitly describes a search benefit."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Библиотекарь не выступает против помощи ученикам.",
+            "kk": "Кітапханашы оқушыларға көмекке қарсы емес.",
+            "en": "The librarian does not oppose helping students."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Бумажные книги не оцениваются.",
+            "kk": "Қағаз кітаптар бағаланбайды.",
+            "en": "Paper books are not evaluated."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "locate = находить; unfamiliar = незнакомый",
+        "kk": "locate = табу; unfamiliar = бейтаныс",
+        "en": "locate = find; unfamiliar = not known"
+      },
+      "common_error": {
+        "ru": "Выбрать знакомую фразу без проверки связи с вопросом.",
+        "kk": "Сұрақпен байланысын тексермей таныс тіркесті таңдау.",
+        "en": "Choosing a familiar phrase without checking its relevance."
+      },
+      "correction": {
+        "ru": "При сравнении текстов начните с определения того, согласны ли авторы по основному вопросу.",
+        "kk": "Мәтіндерді салыстырғанда алдымен авторлардың негізгі мәселеде келісетінін анықтаңыз.",
+        "en": "When comparing texts, first identify whether the authors agree on the main issue."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте ответ правилом или текстом и отвергните каждый отвлекающий вариант.",
+        "kk": "Жауапты ережемен не мәтінмен негіздеп, әр қате нұсқаны жоққа шығарыңыз.",
+        "en": "Justify the answer using a rule or textual evidence and reject every distractor."
+      },
+      "status": "draft",
+      "source_ref": "93841da837e8aaa4cddb3d87b0bd6dd87d04a0ed"
+    }
+  ]
+}
