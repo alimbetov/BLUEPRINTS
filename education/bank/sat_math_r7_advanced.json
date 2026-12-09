@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R7-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_systems",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R7-1",
+      "prompt": {
+        "ru": "Система y=x²−2x и y=4−x имеет два решения. Найдите произведение их x-координат.",
+        "kk": "y=x²−2x және y=4−x жүйесінің екі шешімі бар. Олардың x координаталарының көбейтіндісін табыңыз.",
+        "en": "The system y=x²−2x and y=4−x has two solutions. Find the product of their x-coordinates."
+      },
+      "options": [
+        "-4",
+        "1",
+        "4",
+        "17"
+      ],
+      "answer_index": 0,
+      "answer": "-4",
+      "explanation": {
+        "ru": "При пересечении графиков значения y совпадают. Для квадратного уравнения ax²+bx+c=0 произведение корней равно c/a, если корни существуют. Приравняем функции. Общее значение y позволяет исключить переменную y. x²−2x=4−x Перенесём все члены влево. Для применения теоремы Виета нужна стандартная форма квадратного уравнения. x²−x−4=0 Проверим число действительных корней. Положительный дискриминант подтверждает два различных корня. D=1+16=17>0 Используем произведение корней по Виету. Коэффициент a=1, свободный член c=−4; вычислять каждый корень необязательно. x₁x₂=−4/1=−4 Проверка: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4",
+        "kk": "Графиктер қиылысқанда y мәндері тең. ax²+bx+c=0 квадрат теңдеуінің түбірлері бар болса, көбейтіндісі c/a-ға тең. Функцияларды теңестіреміз. Ортақ y мәні y айнымалысын жоюға мүмкіндік береді. x²−2x=4−x Барлық мүшені сол жаққа өткіземіз. Виет теоремасын қолдану үшін квадрат теңдеудің стандарт түрі керек. x²−x−4=0 Нақты түбірлер санын тексереміз. Оң дискриминант екі түрлі түбірді растайды. D=1+16=17>0 Виет бойынша түбірлер көбейтіндісін қолданамыз. a=1, бос мүше c=−4; әр түбірді бөлек есептеу міндетті емес. x₁x₂=−4/1=−4 Тексеру: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4",
+        "en": "At intersections the y-values agree. For ax²+bx+c=0 the product of the roots is c/a when the roots exist. Equate the functions. The shared y-value allows us to eliminate y. x²−2x=4−x Collect all terms on the left. Vieta's formula uses the standard quadratic form. x²−x−4=0 Check the number of real roots. A positive discriminant confirms two distinct roots. D=1+16=17>0 Use Vieta's product formula. a=1 and c=−4; calculating individual roots is unnecessary. x₁x₂=−4/1=−4 Check: ((1+√17)/2)×((1−√17)/2)=(1−17)/4=−4"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_functions",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R7-2",
+      "prompt": {
+        "ru": "Парабола f(x) имеет нули −2 и 6, а f(0)=−24. Найдите минимальное значение f.",
+        "kk": "f(x) параболасының нөлдері −2 және 6, f(0)=−24. f-тің ең кіші мәнін табыңыз.",
+        "en": "A quadratic function f has zeros −2 and 6 and f(0)=−24. Find its minimum value."
+      },
+      "options": [
+        "-16",
+        "-32",
+        "2",
+        "-24"
+      ],
+      "answer_index": 1,
+      "answer": "-32",
+      "explanation": {
+        "ru": "Корни определяют множители квадратной функции с неизвестным масштабом a. Ось симметрии проходит посередине между корнями. Запишем функцию в факторизованной форме. При x=−2 или x=6 один множитель обращается в ноль. f(x)=a(x+2)(x−6) Найдём a из известного значения f(0). Подстановка нуля устраняет неизвестный аргумент и даёт уравнение для масштаба. −24=a×2×(−6); a=2 Найдём абсциссу вершины. Корни равноудалены от оси симметрии; среднее их координат даёт её положение. x_v=(−2+6)/2=2 Подставим x=2 и определим тип экстремума. a=2 положительно, поэтому ветви направлены вверх и вершина является минимумом. f(2)=2×4×(−4)=−32 Проверка: f(x)=2(x−2)²−32; 2(x−2)²≥0",
+        "kk": "Түбірлер квадрат функцияның белгісіз a масштабы бар көбейткіштерін анықтайды. Симметрия осі түбірлердің ортасынан өтеді. Функцияны көбейткіштер түрінде жазамыз. x=−2 не x=6 кезінде бір көбейткіш нөл болады. f(x)=a(x+2)(x−6) Белгілі f(0) мәнінен a-ны табамыз. Нөлді қою аргументті жойып, масштаб теңдеуін береді. −24=a×2×(−6); a=2 Төбенің абсциссасын табамыз. Түбірлер симметрия осінен тең қашықтықта; координаталар ортасы ось орнын береді. x_v=(−2+6)/2=2 x=2 қойып, экстремум түрін анықтаймыз. a=2 оң, сондықтан тармақтар жоғары бағытталып, төбе минимум болады. f(2)=2×4×(−4)=−32 Тексеру: f(x)=2(x−2)²−32; 2(x−2)²≥0",
+        "en": "Zeros determine a quadratic's factors up to a scale a. Its symmetry axis lies midway between the roots. Write the function in factored form. At either zero, one factor vanishes. f(x)=a(x+2)(x−6) Find a from f(0). Substitution of zero gives an equation for the scale. −24=a×2×(−6); a=2 Find the vertex input. The roots are equidistant from the symmetry axis; their mean locates it. x_v=(−2+6)/2=2 Evaluate at x=2 and identify the extremum. a=2 is positive, so the parabola opens upward and its vertex is a minimum. f(2)=2×4×(−4)=−32 Check: f(x)=2(x−2)²−32; 2(x−2)²≥0"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_one",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R7-3",
+      "prompt": {
+        "ru": "Решите 4^(x+1)=8^(x−1). Найдите x.",
+        "kk": "4^(x+1)=8^(x−1) теңдеуін шешіңіз. x-ті табыңыз.",
+        "en": "Solve 4^(x+1)=8^(x−1). Find x."
+      },
+      "options": [
+        "-5",
+        "2",
+        "5",
+        "1"
+      ],
+      "answer_index": 2,
+      "answer": "5",
+      "explanation": {
+        "ru": "Если обе степени имеют одинаковое положительное основание, отличное от 1, равенство степеней означает равенство показателей. Представим 4 и 8 как степени двойки. Общее основание позволяет сравнивать показатели. 4=2²; 8=2³ Применим правило степени степени. В выражении (a^m)^n показатели перемножаются. 2^(2x+2)=2^(3x−3) Приравняем показатели и решим линейное уравнение. Функция 2^t строго возрастает, поэтому разные показатели не дают одинаковых значений. 2x+2=3x−3; x=5 Проверка: 4^6=4096=8^4",
+        "kk": "Екі дәреженің бірдей оң, 1-ден өзге негізі болса, дәрежелер теңдігі көрсеткіштердің теңдігін білдіреді. 4 пен 8-ді екі дәрежесі түрінде жазамыз. Ортақ негіз көрсеткіштерді салыстыруға мүмкіндік береді. 4=2²; 8=2³ Дәреженің дәрежесі ережесін қолданамыз. (a^m)^n өрнегінде көрсеткіштер көбейтіледі. 2^(2x+2)=2^(3x−3) Көрсеткіштерді теңеп, сызықтық теңдеуді шешеміз. 2^t функциясы қатаң өседі, сондықтан әртүрлі көрсеткіштер бірдей мән бермейді. 2x+2=3x−3; x=5 Тексеру: 4^6=4096=8^4",
+        "en": "For powers with the same positive base other than 1, equal powers imply equal exponents. Write 4 and 8 as powers of 2. A common base allows comparison of exponents. 4=2²; 8=2³ Apply the power-of-a-power rule. In (a^m)^n, multiply the exponents. 2^(2x+2)=2^(3x−3) Equate exponents and solve the linear equation. 2^t is strictly increasing, so distinct exponents cannot give equal values. 2x+2=3x−3; x=5 Check: 4^6=4096=8^4"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R7-4",
+      "prompt": {
+        "ru": "При a>0 выражение √(a³)·√a равно a^k. Найдите k.",
+        "kk": "a>0 кезінде √(a³)·√a өрнегі a^k-ға тең. k-ны табыңыз.",
+        "en": "For a>0, the expression √(a³)·√a equals a^k. Find k."
+      },
+      "options": [
+        "3/4",
+        "3/2",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "answer": "2",
+      "explanation": {
+        "ru": "При положительном основании квадратный корень равен степени с показателем 1/2. При умножении степеней одного основания показатели складываются. Запишем оба корня в степенной форме. Условие a>0 разрешает стандартные преобразования действительных степеней. (a³)^(1/2)·a^(1/2) Перемножим показатели во вложенной степени. Степень степени умножает показатели. a^(3/2)·a^(1/2) Сложим показатели одинаковых оснований. Объединяем множители, а не складываем сами основания. a^(3/2+1/2)=a²; k=2 Проверка: a=4: √64×√4=8×2=16=4²",
+        "kk": "Оң негізде квадрат түбір 1/2 көрсеткішті дәрежеге тең. Бір негізді дәрежелерді көбейткенде көрсеткіштер қосылады. Екі түбірді дәрежелік түрде жазамыз. a>0 шарты нақты дәрежелердің стандарт түрлендірулеріне мүмкіндік береді. (a³)^(1/2)·a^(1/2) Ішкі дәрежедегі көрсеткіштерді көбейтеміз. Дәреженің дәрежесінде көрсеткіштер көбейтіледі. a^(3/2)·a^(1/2) Бірдей негіздердің көрсеткіштерін қосамыз. Көбейткіштерді біріктіреміз, негіздерді қоспаймыз. a^(3/2+1/2)=a²; k=2 Тексеру: a=4: √64×√4=8×2=16=4²",
+        "en": "For a positive base, a square root is a power of 1/2. When multiplying powers of the same base, add the exponents. Rewrite both radicals as powers. a>0 permits standard real-power transformations. (a³)^(1/2)·a^(1/2) Multiply the nested exponents. A power of a power multiplies exponents. a^(3/2)·a^(1/2) Add exponents with the same base. Combine factors; do not add bases. a^(3/2+1/2)=a²; k=2 Check: a=4: √64×√4=8×2=16=4²"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R7-5",
+      "prompt": {
+        "ru": "Выражение x²+10x+31 записано как (x+h)²+k. Найдите k.",
+        "kk": "x²+10x+31 өрнегі (x+h)²+k түрінде жазылған. k-ны табыңыз.",
+        "en": "The expression x²+10x+31 is written as (x+h)²+k. Find k."
+      },
+      "options": [
+        "6",
+        "5",
+        "25",
+        "31"
+      ],
+      "answer_index": 0,
+      "answer": "6",
+      "explanation": {
+        "ru": "Выделение полного квадрата основано на тождестве (x+h)²=x²+2hx+h². Сравним линейные коэффициенты. При раскрытии квадрата коэффициент при x равен удвоенному h. 2h=10; h=5 Вычислим добавку, необходимую для полного квадрата. Квадрат половины линейного коэффициента равен 25. x²+10x+25=(x+5)² Разделим исходное число 31 на 25 и остаток. Мы не изменяем значение выражения: 25 входит в квадрат, а остаток остаётся снаружи. 31=25+6; (x+5)²+6 Прочитаем k и раскроем скобки для проверки. Совпадение всех коэффициентов доказывает тождество для любого x. k=6; x²+10x+25+6=x²+10x+31 Проверка: (x+5)²+6=x²+10x+31",
+        "kk": "Толық квадратты бөліп алу (x+h)²=x²+2hx+h² тепе-теңдігіне негізделген. Сызықтық коэффициенттерді салыстырамыз. Квадратты ашқанда x коэффициенті екі еселенген h-қа тең. 2h=10; h=5 Толық квадратқа қажетті қосындыны есептейміз. Сызықтық коэффициент жартысының квадраты 25. x²+10x+25=(x+5)² Бастапқы 31 санын 25 пен қалдыққа жіктейміз. Өрнек мәнін өзгертпейміз: 25 квадратқа кіреді, қалдық сыртында қалады. 31=25+6; (x+5)²+6 k-ны оқып, тексеру үшін жақшаны ашамыз. Барлық коэффициенттің сәйкестігі кез келген x үшін тепе-теңдікті дәлелдейді. k=6; x²+10x+25+6=x²+10x+31 Тексеру: (x+5)²+6=x²+10x+31",
+        "en": "Completing the square uses the identity (x+h)²=x²+2hx+h². Compare linear coefficients. Expanding the square gives twice h as the x coefficient. 2h=10; h=5 Compute the term needed for a perfect square. The square of half the linear coefficient is 25. x²+10x+25=(x+5)² Split 31 into 25 and its remainder. The expression is unchanged: 25 enters the square and the remainder stays outside. 31=25+6; (x+5)²+6 Read k and expand to verify. Matching all coefficients proves the identity for every x. k=6; x²+10x+25+6=x²+10x+31 Check: (x+5)²+6=x²+10x+31"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "nonlinear_functions",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R7-6",
+      "prompt": {
+        "ru": "Функция P(t)=240(0,8)^t моделирует количество вещества через t часов. На сколько процентов уменьшается количество за два часа?",
+        "kk": "P(t)=240(0,8)^t функциясы t сағаттан кейінгі зат мөлшерін модельдейді. Екі сағатта мөлшер неше пайызға кемиді?",
+        "en": "P(t)=240(0.8)^t models an amount after t hours. By what percent does the amount decrease over two hours?"
+      },
+      "options": [
+        "64",
+        "36",
+        "20",
+        "40"
+      ],
+      "answer_index": 1,
+      "answer": "36",
+      "explanation": {
+        "ru": "Экспоненциальный множитель 0,8 означает сохранение 80% текущего количества каждый час. Определим начальное количество. В момент t=0 степень равна единице. P(0)=240 Найдём долю, оставшуюся через два часа. Повторное изменение применяется к текущему количеству, поэтому множители перемножаются. 0.8²=0.64 Вычтем оставшуюся долю из единицы и переведём в проценты. 64% осталось, следовательно, 36% потеряно. (1−0.64)×100=36% Проверка: 240−240×0.64=86.4; 86.4/240=0.36",
+        "kk": "0,8 экспоненциалдық көбейткіші әр сағатта ағымдағы мөлшердің 80%-ы сақталатынын білдіреді. Бастапқы мөлшерді анықтаймыз. t=0 кезінде дәреже бірге тең. P(0)=240 Екі сағаттан кейін қалған үлесті табамыз. Қайталанатын өзгеріс ағымдағы мөлшерге қолданылады, сондықтан көбейткіштер көбейтіледі. 0.8²=0.64 Қалған үлесті бірден азайтып, пайызға айналдырамыз. 64% қалды, демек 36% жоғалды. (1−0.64)×100=36% Тексеру: 240−240×0.64=86.4; 86.4/240=0.36",
+        "en": "The factor 0.8 means 80% of the current amount remains each hour. Find the initial amount. At t=0 the power equals one. P(0)=240 Find the fraction remaining after two hours. Repeated change applies to the current amount, so multiply the factors. 0.8²=0.64 Subtract the retained fraction from one and convert to percent. 64% remains, so 36% was lost. (1−0.64)×100=36% Check: 240−240×0.64=86.4; 86.4/240=0.36"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R7-7",
+      "prompt": {
+        "ru": "Оценка доли жителей, поддерживающих проект, равна 54% с погрешностью 6 процентных пунктов. Какое утверждение наиболее обосновано?",
+        "kk": "Жобаны қолдайтын тұрғындар үлесінің бағасы 54%, қателік шегі 6 пайыздық тармақ. Қай тұжырым ең негізді?",
+        "en": "Estimated support for a project is 54% with a margin of error of 6 percentage points. Which statement is best supported?"
+      },
+      "options": [
+        "The interval is 50% to 58%.",
+        "Exactly 54% of all residents support it.",
+        "The interval includes values below and above 50%.",
+        "Support is guaranteed to exceed 50%."
+      ],
+      "answer_index": 2,
+      "answer": "The interval includes values below and above 50%.",
+      "explanation": {
+        "ru": "Интервал оценки строится прибавлением и вычитанием погрешности. Если интервал включает 50%, результат не даёт уверенного вывода о большинстве на основе этого интервала. Найдём нижнюю границу. Погрешность дана в процентных пунктах, поэтому вычитаем 6 напрямую. 54−6=48 Найдём верхнюю границу. Погрешность применяется симметрично относительно оценки. 54+6=60 Сравним границы с 50%. В интервале есть доли как меньше, так и больше половины. 48<50<60 Проверка: [48%,60%]",
+        "kk": "Бағалау интервалы қателік шегін қосу және азайту арқылы құрылады. Интервал 50%-ды қамтыса, осы интервалға сүйеніп көпшілік туралы сенімді қорытынды жасауға болмайды. Төменгі шекті табамыз. Қателік пайыздық тармақпен берілген, сондықтан 6-ны тікелей азайтамыз. 54−6=48 Жоғарғы шекті табамыз. Қателік шегі бағаға қатысты симметриялы қолданылады. 54+6=60 Шектерді 50%-бен салыстырамыз. Интервалда жартыдан кіші де, үлкен де үлестер бар. 48<50<60 Тексеру: [48%,60%]",
+        "en": "An estimate interval adds and subtracts the margin. If it includes 50%, the interval does not establish a majority. Find the lower endpoint. The margin is in percentage points, so subtract 6 directly. 54−6=48 Find the upper endpoint. The margin is applied symmetrically around the estimate. 54+6=60 Compare the endpoints with 50%. The interval contains proportions both below and above half. 48<50<60 Check: [48%,60%]"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R7-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R7-8",
+      "prompt": {
+        "ru": "Школа опросила учеников, которые добровольно пришли на математический кружок, об интересе к математике. 90% ответили положительно. Какой вывод наиболее оправдан?",
+        "kk": "Мектеп математика үйірмесіне өз еркімен келген оқушылардан математикаға қызығушылығы туралы сұрады. 90%-ы оң жауап берді. Қай қорытынды ең негізді?",
+        "en": "A school surveyed students who voluntarily attended a math club. 90% of respondents reported enjoying math. Which conclusion is most justified?"
+      },
+      "options": [
+        "Exactly 90% of all students enjoy math.",
+        "Attending the club causes students to enjoy math.",
+        "No student outside the club enjoys math.",
+        "The result describes the respondents, but may not represent all students."
+      ],
+      "answer_index": 3,
+      "answer": "The result describes the respondents, but may not represent all students.",
+      "explanation": {
+        "ru": "Выборка добровольцев может систематически отличаться от всей совокупности. Большой процент сам по себе не устраняет смещение отбора. Определим изученную группу. Опрос включал участников математического кружка, а не случайную выборку школы. 90% опрошенных Сравним группу с целевой совокупностью. Участники кружка могут чаще интересоваться математикой, чем остальные ученики. Участники кружка не равны всем ученикам Ограничим вывод фактическими данными. Можно описать ответы опрошенных, но перенос на всю школу требует репрезентативной выборки. Вывод ограничен опрошенной группой 90% — доля выборки, а не установленная доля всей школы.",
+        "kk": "Еріктілер іріктемесі бүкіл бас жиынтықтан жүйелі ерекшеленуі мүмкін. Үлкен пайыз іріктеу ығысуын өзі жоймайды. Зерттелген топты анықтаймыз. Сауалнама мектептің кездейсоқ іріктемесін емес, математика үйірмесі қатысушыларын қамтыды. Сауалнамаға қатысқандардың 90%-ы Топты мақсатты бас жиынтықпен салыстырамыз. Үйірме қатысушылары басқа оқушыларға қарағанда математикаға көбірек қызығуы мүмкін. Үйірме қатысушылары барлық оқушыларға тең емес Қорытындыны нақты деректермен шектейміз. Сауалнама жауаптарын сипаттауға болады, бірақ бүкіл мектепке жалпылау репрезентативті іріктемені қажет етеді. Қорытынды сауалнама тобымен шектелген 90% — іріктеме үлесі, бүкіл мектептің анықталған үлесі емес.",
+        "en": "A volunteer sample may differ systematically from the population. A high percentage does not remove selection bias. Identify the surveyed group. The survey included club participants, not a random school sample. 90% of respondents Compare the group with the target population. Club participants may enjoy math more often than other students. Club respondents are not all students Restrict the conclusion to the data. The responses describe respondents; schoolwide generalization requires representative sampling. Conclusion is limited to respondents 90% is a sample statistic, not an established population proportion."
+      },
+      "status": "draft"
+    }
+  ]
+}
