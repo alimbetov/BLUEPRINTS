@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "source_ref": "0ef4c1237a691dc4a1fdd5910655bdfaae3a8ebc",
+  "records": [
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-001",
+      "parent_question_id": "BP-SAT-M-R2-001",
+      "sat_skill_id": "linear_systems",
+      "prompt": {
+        "ru": "При каком k система 2x−3y=8 и 4x+ky=16 имеет бесконечно много решений?",
+        "kk": "Қандай k кезінде 2x−3y=8 және 4x+ky=16 жүйесінің шешімдері шексіз көп болады?",
+        "en": "For what k does 2x−3y=8 and 4x+ky=16 have infinitely many solutions?"
+      },
+      "answer": "-6",
+      "transfer_reason": {
+        "ru": "В отличие от исходной задачи, здесь нужны совпадающие прямые, а не различные параллельные.",
+        "kk": "Бастапқы есептен айырмашылығы, мұнда әртүрлі параллель емес, беттесетін түзулер керек.",
+        "en": "Unlike the source task, this requires identical lines rather than distinct parallel lines."
+      },
+      "hint": {
+        "ru": "Умножьте первое уравнение на 2 и сравните все коэффициенты.",
+        "kk": "Бірінші теңдеуді 2-ге көбейтіп, барлық коэффициентті салыстырыңыз.",
+        "en": "Multiply the first equation by 2 and compare every coefficient."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Умножим первое уравнение на 2.",
+            "kk": "Бірінші теңдеуді 2-ге көбейтеміз.",
+            "en": "Multiply the first equation by 2."
+          },
+          "why": {
+            "ru": "Чтобы сравнить уравнения с одинаковым коэффициентом при x.",
+            "kk": "x коэффициенттері бірдей теңдеулерді салыстыру үшін.",
+            "en": "To compare equations with the same x coefficient."
+          },
+          "result": {
+            "ru": "4x−6y=16",
+            "kk": "4x−6y=16",
+            "en": "4x−6y=16"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним правые части и коэффициенты при y.",
+            "kk": "Оң жақтар мен y коэффициенттерін салыстырамыз.",
+            "en": "Compare the right sides and y coefficients."
+          },
+          "why": {
+            "ru": "Правые части уже одинаковы. Для совпадения левых частей k должен быть равен −6.",
+            "kk": "Оң жақтар бірдей. Сол жақтар беттесу үшін k −6-ға тең болуы тиіс.",
+            "en": "The right sides already match; matching left sides requires k=−6."
+          },
+          "result": {
+            "ru": "k=−6",
+            "kk": "k=−6",
+            "en": "k=−6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим, что второе уравнение стало удвоенным первым.",
+            "kk": "Екінші теңдеу бірінші теңдеудің екі есесі болғанын тексереміз.",
+            "en": "Check that the second equation is twice the first."
+          },
+          "why": {
+            "ru": "Любая точка на первой прямой удовлетворяет и второй. Таких точек бесконечно много.",
+            "kk": "Бірінші түзудің кез келген нүктесі екіншісін де қанағаттандырады. Мұндай нүктелер шексіз көп.",
+            "en": "Every point on the first line satisfies the second; there are infinitely many."
+          },
+          "result": {
+            "ru": "4x−6y=16",
+            "kk": "4x−6y=16",
+            "en": "4x−6y=16"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-002",
+      "parent_question_id": "BP-SAT-M-R2-002",
+      "sat_skill_id": "nonlinear_functions",
+      "prompt": {
+        "ru": "Начальная стоимость оборудования 8000 долларов. Через каждый год она уменьшается на 25% от текущей. Какова стоимость через два года?",
+        "kk": "Жабдықтың бастапқы құны 8000 доллар. Әр жылы ол ағымдағы құнның 25%-ына азаяды. Екі жылдан кейінгі құны қандай?",
+        "en": "Equipment initially costs $8,000. Its value decreases by 25% of its current value each year. What is its value after two years?"
+      },
+      "answer": "4500",
+      "transfer_reason": {
+        "ru": "Удвоение заменено экспоненциальным убыванием. Множитель теперь меньше единицы.",
+        "kk": "Екі еселену экспоненциалдық кемумен алмастырылды. Көбейткіш енді бірден кіші.",
+        "en": "Doubling is replaced by exponential decay; the multiplier is now below one."
+      },
+      "hint": {
+        "ru": "Найдите долю стоимости, которая остаётся каждый год.",
+        "kk": "Әр жылы қалатын құн үлесін табыңыз.",
+        "en": "Find the fraction of value retained each year."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём годовой множитель.",
+            "kk": "Жылдық көбейткішті табамыз.",
+            "en": "Find the annual multiplier."
+          },
+          "why": {
+            "ru": "Если теряется четверть стоимости, остаётся три четверти.",
+            "kk": "Құнның төрттен бірі жоғалса, төрттен үші қалады.",
+            "en": "Losing a quarter leaves three quarters."
+          },
+          "result": {
+            "ru": "1−0.25=0.75",
+            "kk": "1−0.25=0.75",
+            "en": "1−0.25=0.75"
+          }
+        },
+        {
+          "action": {
+            "ru": "Рассчитаем стоимость после первого года.",
+            "kk": "Бірінші жылдан кейінгі құнды есептейміз.",
+            "en": "Calculate value after the first year."
+          },
+          "why": {
+            "ru": "Умножаем исходную цену на оставшуюся долю.",
+            "kk": "Бастапқы бағаны қалған үлеске көбейтеміз.",
+            "en": "Multiply initial value by the retained fraction."
+          },
+          "result": {
+            "ru": "8000×0.75=6000",
+            "kk": "8000×0.75=6000",
+            "en": "8000×0.75=6000"
+          }
+        },
+        {
+          "action": {
+            "ru": "Применим множитель к новой стоимости.",
+            "kk": "Көбейткішті жаңа құнға қолданамыз.",
+            "en": "Apply the multiplier to the updated value."
+          },
+          "why": {
+            "ru": "Второе снижение считается от 6000, не от 8000.",
+            "kk": "Екінші кему 8000-нан емес, 6000-нан есептеледі.",
+            "en": "The second loss is based on 6000, not 8000."
+          },
+          "result": {
+            "ru": "6000×0.75=4500",
+            "kk": "6000×0.75=4500",
+            "en": "6000×0.75=4500"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-003",
+      "parent_question_id": "BP-SAT-M-R2-003",
+      "sat_skill_id": "equivalent_expressions",
+      "prompt": {
+        "ru": "При x≠−4 выражение (x²+7x+12)/(x+4) равно x+c. Найдите c.",
+        "kk": "x≠−4 кезінде (x²+7x+12)/(x+4) өрнегі x+c-ға тең. c-ны табыңыз.",
+        "en": "For x≠−4, (x²+7x+12)/(x+4) equals x+c. Find c."
+      },
+      "answer": "3",
+      "transfer_reason": {
+        "ru": "Теперь числитель — трёхчлен, а не разность квадратов. Общий множитель нужно найти разложением.",
+        "kk": "Енді алым квадраттар айырмасы емес, үшмүше. Ортақ көбейткішті жіктеу арқылы табу керек.",
+        "en": "The numerator is now a trinomial rather than a difference of squares; find a common factor by factoring."
+      },
+      "hint": {
+        "ru": "Найдите два числа с суммой 7 и произведением 12.",
+        "kk": "Қосындысы 7, көбейтіндісі 12 болатын екі санды табыңыз.",
+        "en": "Find two numbers with sum 7 and product 12."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Подберём числа 3 и 4.",
+            "kk": "3 және 4 сандарын таңдаймыз.",
+            "en": "Choose 3 and 4."
+          },
+          "why": {
+            "ru": "Их сумма даёт линейный коэффициент, произведение — свободный член.",
+            "kk": "Олардың қосындысы сызықтық коэффициентті, көбейтіндісі бос мүшені береді.",
+            "en": "Their sum gives the linear coefficient and product gives the constant."
+          },
+          "result": {
+            "ru": "3+4=7; 3×4=12",
+            "kk": "3+4=7; 3×4=12",
+            "en": "3+4=7; 3×4=12"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разложим числитель и сократим общий множитель.",
+            "kk": "Алымды жіктеп, ортақ көбейткішті қысқартамыз.",
+            "en": "Factor and cancel the common factor."
+          },
+          "why": {
+            "ru": "При x≠−4 множитель x+4 не равен нулю, поэтому сокращение разрешено.",
+            "kk": "x≠−4 кезінде x+4 көбейткіші нөл емес, сондықтан қысқартуға болады.",
+            "en": "For x≠−4, x+4 is nonzero, so cancellation is valid."
+          },
+          "result": {
+            "ru": "(x+3)(x+4)/(x+4)=x+3",
+            "kk": "(x+3)(x+4)/(x+4)=x+3",
+            "en": "(x+3)(x+4)/(x+4)=x+3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним свободные члены.",
+            "kk": "Бос мүшелерді салыстырамыз.",
+            "en": "Compare constant terms."
+          },
+          "why": {
+            "ru": "В требуемом выражении x+c постоянное число равно 3. Исходное ограничение сохраняется.",
+            "kk": "Қажетті x+c өрнегінде тұрақты сан 3. Бастапқы шектеу сақталады.",
+            "en": "The required form has constant 3; the original restriction remains."
+          },
+          "result": {
+            "ru": "c=3; x≠−4",
+            "kk": "c=3; x≠−4",
+            "en": "c=3; x≠−4"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-004",
+      "parent_question_id": "BP-SAT-M-R2-004",
+      "sat_skill_id": "nonlinear_one",
+      "prompt": {
+        "ru": "Решите 1/(x−2)+1/(x+2)=2/3. Найдите положительное решение.",
+        "kk": "1/(x−2)+1/(x+2)=2/3 теңдеуін шешіңіз. Оң шешімді табыңыз.",
+        "en": "Solve 1/(x−2)+1/(x+2)=2/3. Find the positive solution."
+      },
+      "answer": "4",
+      "transfer_reason": {
+        "ru": "Прежний метод сохраняется, но изменились оба ограничения и коэффициенты квадратного уравнения.",
+        "kk": "Алдыңғы әдіс сақталады, бірақ екі шектеу мен квадрат теңдеудің коэффициенттері өзгерді.",
+        "en": "The method remains applicable, but the domain restrictions and quadratic coefficients change."
+      },
+      "hint": {
+        "ru": "Запишите ограничения и используйте общий знаменатель x²−4.",
+        "kk": "Шектеулерді жазып, x²−4 ортақ бөлімін қолданыңыз.",
+        "en": "Write restrictions and use common denominator x²−4."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем область определения.",
+            "kk": "Анықталу облысын жазамыз.",
+            "en": "State the domain."
+          },
+          "why": {
+            "ru": "Оба знаменателя должны быть ненулевыми.",
+            "kk": "Екі бөлім де нөл болмауы керек.",
+            "en": "Both denominators must be nonzero."
+          },
+          "result": {
+            "ru": "x≠±2",
+            "kk": "x≠±2",
+            "en": "x≠±2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим дроби и умножим на общий знаменатель.",
+            "kk": "Бөлшектерді қосып, ортақ бөлімге көбейтеміз.",
+            "en": "Combine fractions and clear denominators."
+          },
+          "why": {
+            "ru": "При допустимых x общий знаменатель не равен нулю.",
+            "kk": "Жарамды x кезінде ортақ бөлім нөл емес.",
+            "en": "For allowed x the common denominator is nonzero."
+          },
+          "result": {
+            "ru": "2x/(x²−4)=2/3; 6x=2(x²−4)",
+            "kk": "2x/(x²−4)=2/3; 6x=2(x²−4)",
+            "en": "2x/(x²−4)=2/3; 6x=2(x²−4)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на 2, перенесём члены и разложим.",
+            "kk": "2-ге бөліп, мүшелерді өткізіп, жіктейміз.",
+            "en": "Divide by 2, collect terms and factor."
+          },
+          "why": {
+            "ru": "Числа −4 и 1 дают сумму −3 и произведение −4.",
+            "kk": "−4 және 1 сандары −3 қосындысын және −4 көбейтіндісін береді.",
+            "en": "Numbers −4 and 1 sum to −3 and multiply to −4."
+          },
+          "result": {
+            "ru": "x²−3x−4=(x−4)(x+1)=0",
+            "kk": "x²−3x−4=(x−4)(x+1)=0",
+            "en": "x²−3x−4=(x−4)(x+1)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем положительный корень и проверим.",
+            "kk": "Оң түбірді таңдап, тексереміз.",
+            "en": "Select the positive root and verify."
+          },
+          "why": {
+            "ru": "Оба корня допустимы, но −1 отрицателен. Подстановка 4 выполняет равенство.",
+            "kk": "Екі түбір жарамды, бірақ −1 теріс. 4-ті қою теңдікті орындайды.",
+            "en": "Both roots are allowed, but −1 is negative; substituting 4 satisfies the equation."
+          },
+          "result": {
+            "ru": "x=4; 1/2+1/6=2/3",
+            "kk": "x=4; 1/2+1/6=2/3",
+            "en": "x=4; 1/2+1/6=2/3"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-005",
+      "parent_question_id": "BP-SAT-M-R2-005",
+      "sat_skill_id": "one_variable_data",
+      "prompt": {
+        "ru": "Данные: 2, 5, 9. Каждое значение умножают на 3 и затем прибавляют 4. Найдите новый размах.",
+        "kk": "Деректер: 2, 5, 9. Әр мәнді 3-ке көбейтіп, кейін 4 қосады. Жаңа құлашты табыңыз.",
+        "en": "Data: 2, 5, 9. Each value is multiplied by 3 and then increased by 4. Find the new range."
+      },
+      "answer": "21",
+      "transfer_reason": {
+        "ru": "Сдвиг не влияет на размах, а положительное масштабирование умножает его на коэффициент.",
+        "kk": "Жылжыту құлашқа әсер етпейді, ал оң масштабтау оны коэффициентке көбейтеді.",
+        "en": "A shift does not affect range, while positive scaling multiplies it by the scale factor."
+      },
+      "hint": {
+        "ru": "Сначала найдите исходный размах и подумайте, что делают умножение и сложение.",
+        "kk": "Алдымен бастапқы құлашты тауып, көбейту мен қосудың әсерін ойлаңыз.",
+        "en": "Find the original range and consider the effects of multiplication and addition."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём исходный размах.",
+            "kk": "Бастапқы құлашты табамыз.",
+            "en": "Find the original range."
+          },
+          "why": {
+            "ru": "Размах — разность максимума и минимума.",
+            "kk": "Құлаш — максимум мен минимум айырмасы.",
+            "en": "Range is maximum minus minimum."
+          },
+          "result": {
+            "ru": "9−2=7",
+            "kk": "9−2=7",
+            "en": "9−2=7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Преобразуем крайние значения.",
+            "kk": "Шеткі мәндерді түрлендіреміз.",
+            "en": "Transform the extreme values."
+          },
+          "why": {
+            "ru": "Положительное умножение и одинаковое сложение сохраняют порядок.",
+            "kk": "Оң көбейту мен бірдей қосу ретті сақтайды.",
+            "en": "Positive scaling and a common addition preserve order."
+          },
+          "result": {
+            "ru": "2×3+4=10; 9×3+4=31",
+            "kk": "2×3+4=10; 9×3+4=31",
+            "en": "2×3+4=10; 9×3+4=31"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем новый минимум из нового максимума.",
+            "kk": "Жаңа максимумнан жаңа минимумды азайтамыз.",
+            "en": "Subtract the new minimum from the new maximum."
+          },
+          "why": {
+            "ru": "Добавки 4 сократились, а исходный размах увеличился в три раза.",
+            "kk": "4 қосындылары қысқарды, бастапқы құлаш үш есе артты.",
+            "en": "The shifts cancel, and the original range triples."
+          },
+          "result": {
+            "ru": "31−10=21=3×7",
+            "kk": "31−10=21=3×7",
+            "en": "31−10=21=3×7"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R2-TRANSFER-006",
+      "parent_question_id": "BP-SAT-M-R2-006",
+      "sat_skill_id": "circles",
+      "prompt": {
+        "ru": "Площадь сектора круга радиуса 9 равна 18π. Найдите центральный угол в градусах.",
+        "kk": "Радиусы 9 дөңгелектің сектор ауданы 18π. Центрлік бұрышты градуспен табыңыз.",
+        "en": "A sector of a circle with radius 9 has area 18π. Find its central angle in degrees."
+      },
+      "answer": "80",
+      "transfer_reason": {
+        "ru": "Это обратная задача: известна площадь сектора, нужно восстановить угол.",
+        "kk": "Бұл кері есеп: сектор ауданы белгілі, бұрышты қалпына келтіру керек.",
+        "en": "This reverses the original task: sector area is known, and the angle is required."
+      },
+      "hint": {
+        "ru": "Найдите долю сектора от всей площади, затем такую же долю от 360°.",
+        "kk": "Сектордың бүкіл ауданнан үлесін, кейін 360°-тан сондай үлесті табыңыз.",
+        "en": "Find the sector fraction of the disk, then the same fraction of 360°."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим площадь круга.",
+            "kk": "Дөңгелек ауданын есептейміз.",
+            "en": "Compute the entire disk area."
+          },
+          "why": {
+            "ru": "Радиус 9 возводим в квадрат и умножаем на π.",
+            "kk": "9 радиусын квадраттап, π-ге көбейтеміз.",
+            "en": "Square radius 9 and multiply by π."
+          },
+          "result": {
+            "ru": "A=81π",
+            "kk": "A=81π",
+            "en": "A=81π"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём долю площади сектора.",
+            "kk": "Сектор ауданының үлесін табамыз.",
+            "en": "Find the sector area fraction."
+          },
+          "why": {
+            "ru": "Общий множитель π сокращается.",
+            "kk": "Ортақ π көбейткіші қысқарады.",
+            "en": "The common factor π cancels."
+          },
+          "result": {
+            "ru": "18π/81π=2/9",
+            "kk": "18π/81π=2/9",
+            "en": "18π/81π=2/9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим соответствующую долю полного угла.",
+            "kk": "Толық бұрыштың сәйкес үлесін есептейміз.",
+            "en": "Find the corresponding fraction of the full turn."
+          },
+          "why": {
+            "ru": "Доля угла совпадает с долей площади, поскольку радиус постоянен.",
+            "kk": "Радиус тұрақты болғандықтан бұрыш үлесі аудан үлесіне тең.",
+            "en": "The angle fraction equals the area fraction because radius is fixed."
+          },
+          "result": {
+            "ru": "360×2/9=80°",
+            "kk": "360×2/9=80°",
+            "en": "360×2/9=80°"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    }
+  ]
+}
