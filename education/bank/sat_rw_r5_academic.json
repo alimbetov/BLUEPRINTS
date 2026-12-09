@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R5-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "words_context",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-1",
+      "prompt": {
+        "en": "The trail was difficult to follow after the storm because fallen branches obstructed the path. As used in the text, obstructed most nearly means:"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "Blocked",
+        "Lengthened",
+        "Cleaned",
+        "Marked"
+      ],
+      "answer_index": 0,
+      "answer": "Blocked",
+      "explanation": {
+        "ru": "Значение слова часто раскрывается причиной события. Найдите следствие: difficult to follow — по тропе трудно идти. Because вводит причину: fallen branches — упавшие ветки. Подставьте blocked: ветки перекрыли путь, поэтому идти трудно. Перекрытие пути объясняет затруднение.",
+        "kk": "Сөз мағынасы көбіне оқиға себебінен ашылады. Салдарды табыңыз: difficult to follow — соқпақпен жүру қиын. Because себепті енгізеді: fallen branches — құлаған бұтақтар. Blocked сөзін қойыңыз: бұтақтар жолды бөгеді, сондықтан жүру қиын. Жолдың бөгелуі қиындықты түсіндіреді.",
+        "en": "A word's meaning often follows from the cause of an event. Locate the effect: difficult to follow. Because introduces the cause: fallen branches. Substitute blocked: branches blocked the path, making it difficult to follow. Blocking explains the difficulty."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R5-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-2",
+      "prompt": {
+        "en": "A student wanted to reduce food waste at school. She began by recording how much uneaten food was discarded each day. What is the function of the second sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "To state the project's first step.",
+        "To reject the student's goal.",
+        "To describe the final result.",
+        "To introduce an unrelated topic."
+      ],
+      "answer_index": 0,
+      "answer": "To state the project's first step.",
+      "explanation": {
+        "ru": "Вопрос о функции предложения требует определить, зачем оно помещено в текст. Первое предложение сообщает цель: уменьшить отходы. Began by означает «начала с». Далее описано измерение отходов. Это первый шаг проекта, а не его завершение. Верно: запись количества отходов — первое действие.",
+        "kk": "Сөйлем қызметі туралы сұрақ оның мәтінде не үшін берілгенін анықтауды талап етеді. Бірінші сөйлем мақсатты айтады: қалдықты азайту. Began by «бастады» дегенді білдіреді. Кейін қалдықты өлшеу сипатталады. Бұл жобаның аяқталуы емес, алғашқы қадамы. Дұрыс: қалдық мөлшерін жазу — алғашқы әрекет.",
+        "en": "A purpose question asks why the sentence is included. The first sentence states the goal: reduce waste. Began by introduces the initial activity: measuring waste. This is the first step, not the final outcome. Correct: recording waste is the first action."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R5-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "central_ideas",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-3",
+      "prompt": {
+        "en": "A study of traditional repair workshops found that apprentices initially copied the actions of experienced workers without understanding their purposes. Over time, the apprentices learned to identify the conditions under which a particular repair would fail. Researchers argued that the apprentices' progress was best measured not by how closely they reproduced demonstrations, but by how appropriately they modified techniques in unfamiliar situations. Which choice best states the central idea?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "Repair techniques must always be copied without modification.",
+        "Experienced workers failed to demonstrate any useful techniques.",
+        "The study treats adapting repair methods to new conditions as a better indicator of learning than imitation alone.",
+        "The study proves that practical instruction is superior to all classroom teaching."
+      ],
+      "answer_index": 2,
+      "answer": "The study treats adapting repair methods to new conditions as a better indicator of learning than imitation alone.",
+      "explanation": {
+        "ru": "Главная мысль сложного текста часто заключается в различии между первоначальным наблюдением и выводом автора о его значении. Сначала ученики копируют действия. Это начальный этап, а не вывод исследования. Over time вводит развитие: они начинают распознавать условия неудачи метода. Конструкция not by... but by... прямо показывает критерий, который авторы считают более важным. Выберите ответ, передающий переход от имитации к осознанной адаптации без сравнения с другими видами обучения. Охватывает ключевой контраст между имитацией и переносом метода.",
+        "kk": "Күрделі мәтіннің негізгі ойы көбіне бастапқы бақылау мен автордың оның мағынасы туралы қорытындысының айырмасында болады. Алдымен шәкірттер әрекеттерді қайталайды. Бұл бастапқы кезең, зерттеу қорытындысы емес. Over time дамуды енгізеді: олар әдіс сәтсіз болатын шарттарды таниды. Not by... but by... құрылымы авторлар маңыздырақ деп санайтын өлшемді тікелей көрсетеді. Еліктеуден саналы бейімдеуге өтуді басқа оқу түрлерімен салыстырмай жеткізетін нұсқаны таңдаңыз. Еліктеу мен әдісті жаңа жағдайда қолдану арасындағы негізгі айырманы қамтиды.",
+        "en": "A complex passage's central idea often distinguishes an initial observation from the author's interpretation. Apprentices initially imitate actions; this is the starting point, not the conclusion. Over time signals progress: apprentices recognize when a technique may fail. Not by... but by... explicitly identifies the preferred learning criterion. Choose the answer capturing adaptation beyond imitation without introducing comparisons with other instructional settings. Captures the central contrast between imitation and transfer."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R5-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-4",
+      "prompt": {
+        "en": "Notes: A pilot program distributed identical water-saving devices to 120 households. Sixty households also received monthly usage reports; sixty received no reports. Average weekly water use fell by 12 liters in the report group and by 5 liters in the other group. The notes do not state that assignment was random. The student wants to describe the difference without making an unsupported causal claim. Which choice best accomplishes the goal?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "Monthly reports caused every household to save exactly 7 liters per week.",
+        "Both groups received devices, and the group receiving reports recorded a 7-liter greater average weekly reduction than the group without reports.",
+        "The devices had no effect because both groups used them.",
+        "The report group used exactly 12 liters of water per week."
+      ],
+      "answer_index": 1,
+      "answer": "Both groups received devices, and the group receiving reports recorded a 7-liter greater average weekly reduction than the group without reports.",
+      "explanation": {
+        "ru": "Риторическая цель требует одновременно сообщить количественное сравнение и не выходить за пределы дизайна исследования. Выделите общую часть опыта: обе группы получили одинаковые устройства. Сравните именно снижение расхода, не итоговый расход: 12−5=7 литров. Не используйте causal verbs вроде caused: случайное распределение не указано. Проверьте, что речь идёт о среднем различии групп, а не о каждом домохозяйстве. Точно передаёт наблюдаемую разность и не утверждает причину.",
+        "kk": "Риторикалық мақсат сандық салыстыруды жеткізуді және зерттеу дизайны шегінен аспауды бірге талап етеді. Тәжірибенің ортақ бөлігін белгілеңіз: екі топ та бірдей құрылғылар алды. Соңғы тұтынуды емес, тұтынудың кемуін салыстырыңыз: 12−5=7 литр. Caused сияқты себептілік етістіктерін қолданбаңыз: кездейсоқ бөлу көрсетілмеген. Әр үй шаруашылығы емес, топтардың орташа айырмасы айтылғанын тексеріңіз. Байқалған айырманы дәл жеткізіп, себептілік айтпайды.",
+        "en": "The rhetorical goal requires a quantitative comparison without exceeding what the study design supports. Identify what both groups share: identical devices. Compare reductions, not final consumption: 12−5=7 liters. Avoid causal verbs such as caused: random assignment is not stated. Check that the claim concerns group averages rather than each household. Reports the observed difference without asserting causality."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R5-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "form_structure_sense",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-5",
+      "prompt": {
+        "en": "The set of measurements collected during the first trial, unlike the preliminary observations recorded before the experiment, ___ consistent with the model's predictions. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "were",
+        "have been",
+        "was",
+        "are"
+      ],
+      "answer_index": 2,
+      "answer": "was",
+      "explanation": {
+        "ru": "Согласование определяется главным существительным подлежащего, даже если между ним и сказуемым стоят длинные уточнения. Найдите главное подлежащее: The set. Of measurements — зависимая группа, а не новое подлежащее. Уберите вставку unlike... и причастные уточнения. Остаётся The set ___ consistent. Set — единственное число. Из предложенных форм только was согласуется с ним. Прочитайте полное предложение: длинная вставка не меняет число подлежащего. Was — единственная предложенная форма, согласующаяся с set.",
+        "kk": "Қиысу бастауыштың негізгі зат есіміне тәуелді, арада ұзақ нақтылаулар тұрса да. Негізгі бастауышты табыңыз: The set. Of measurements — тәуелді топ, жаңа бастауыш емес. Unlike... кірістірмесін және есімшелік анықтауыштарды алыңыз. The set ___ consistent қалады. Set жекеше. Ұсынылған формалардың тек was түрі онымен қиысады. Толық сөйлемді оқыңыз: ұзақ кірістірме бастауыштың санын өзгертпейді. Was — set-пен қиысатын жалғыз ұсынылған форма.",
+        "en": "Agreement follows the head noun of the subject, even across long intervening phrases. Find the subject head: The set. Of measurements is a dependent phrase. Remove the unlike phrase and participial modifiers. The core is The set ___ consistent. Set is singular. Of the choices, only was agrees with it. Read the full sentence: the long insertion does not change subject number. Was is the only offered form agreeing with set."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R5-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-RW-R5-6",
+      "prompt": {
+        "en": "Text 1: A librarian says that digital books allow readers to search for words quickly. Text 2: A teacher says that searchable digital books help students locate unfamiliar terms. How are the two views related?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст и выберите один ответ; затем объясните каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, бір жауап таңдаңыз; кейін әр нұсқаны түсіндіріңіз.",
+        "en": "Read the English text and choose one answer, then explain every option."
+      },
+      "options": [
+        "Both describe a benefit of searching digital books.",
+        "The teacher denies that digital books can be searched.",
+        "The librarian argues against helping students.",
+        "Both claim that paper books are useless."
+      ],
+      "answer_index": 0,
+      "answer": "Both describe a benefit of searching digital books.",
+      "explanation": {
+        "ru": "При сравнении текстов начните с определения того, согласны ли авторы по основному вопросу. Текст 1: поиск слов ускоряет работу читателей. Текст 2: поиск помогает ученикам находить незнакомые термины. Оба описывают пользу одной функции. Второй текст приводит конкретный учебный случай. Правильно объединяет обе позиции.",
+        "kk": "Мәтіндерді салыстырғанда алдымен авторлардың негізгі мәселеде келісетінін анықтаңыз. 1-мәтін: сөздерді іздеу оқырман жұмысын жылдамдатады. 2-мәтін: іздеу оқушыларға бейтаныс терминдерді табуға көмектеседі. Екеуі бір қызметтің пайдасын сипаттайды. Екінші мәтін нақты оқу жағдайын келтіреді. Екі көзқарасты дұрыс біріктіреді.",
+        "en": "When comparing texts, first identify whether the authors agree on the main issue. Text 1: searching words helps readers work faster. Text 2: search helps students locate unfamiliar terms. Both describe a benefit of the same feature; the second gives a learning application. Correctly unites both views."
+      },
+      "status": "draft"
+    }
+  ]
+}
