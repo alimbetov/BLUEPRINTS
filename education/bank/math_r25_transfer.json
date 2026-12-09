@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "notes": "16 varied authored transfer tasks, editorial difficulty; public training, not independent reserve.",
+  "items": [
+    {
+      "id": "BP-M-R25-TRANSFER-01",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "perimeter",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Из 24 одинаковых квадратных плиток со стороной 1 см составили прямоугольник шириной 4 см. Найдите периметр в см.",
+        "kk": "Қабырғасы 1 см болатын 24 бірдей шаршы тақташадан ені 4 см тіктөртбұрыш құрастырылды. Периметрін см-мен табыңыз.",
+        "en": "A rectangle of width 4 cm is made from 24 unit-square tiles. Find its perimeter in cm."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Длина 24/4=6; периметр 2(4+6)=20.",
+        "kk": "Ұзындығы 24/4=6; периметрі 2(4+6)=20.",
+        "en": "Length 24/4=6; perimeter 2(4+6)=20."
+      },
+      "family_id": "R25-transfer-1",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-02",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "perimeter",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Прямоугольник составлен из 18 единичных квадратов. Стороны имеют целую длину. Каков наименьший возможный периметр?",
+        "kk": "Тіктөртбұрыш 18 бірлік шаршыдан құралған. Қабырғаларының ұзындығы бүтін сан. Ең кіші мүмкін периметр қандай?",
+        "en": "A rectangle is made from 18 unit squares. Its side lengths are integers. What is the smallest possible perimeter?"
+      },
+      "answer": "18",
+      "explanation": {
+        "ru": "Пары сторон: 1 и 18, 2 и 9, 3 и 6. Периметры 38, 22 и 18. Минимум 18.",
+        "kk": "Қабырғалар жұптары: 1 және 18, 2 және 9, 3 және 6. Периметрлері 38, 22, 18. Ең кішісі 18.",
+        "en": "Factor pairs are (1,18), (2,9), (3,6), giving perimeters 38, 22, 18. Minimum 18."
+      },
+      "family_id": "R25-transfer-2",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-03",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "area",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Квадрат со стороной 9 см разделили на 9 равных квадратов. Из пяти маленьких квадратов составили фигуру без наложений. Найдите её площадь в см².",
+        "kk": "Қабырғасы 9 см шаршы 9 бірдей шаршыға бөлінді. Бес кіші шаршыдан қабаттаспайтын фигура жасалды. Ауданын см²-мен табыңыз.",
+        "en": "A square of side 9 cm is divided into 9 equal squares. Five small squares form a shape without overlap. Find its area in cm²."
+      },
+      "answer": "45",
+      "explanation": {
+        "ru": "Площадь одного малого квадрата 81/9=9; пяти — 45.",
+        "kk": "Бір кіші шаршының ауданы 81/9=9; бесеуінікі 45.",
+        "en": "Each small square has area 81/9=9; five have area 45."
+      },
+      "family_id": "R25-transfer-3",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-04",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "area",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Из прямоугольника 10×8 см вырезали по углам четыре квадрата 2×2 см. Затем разрезами без потери материала оставшуюся фигуру превратили в квадрат. Найдите сторону нового квадрата в см.",
+        "kk": "Өлшемдері 10×8 см тіктөртбұрыштың бұрыштарынан төрт 2×2 см шаршы қиылды. Қалған фигураны материал жоғалтпай қиып, шаршыға айналдырды. Жаңа шаршының қабырғасын см-мен табыңыз.",
+        "en": "Four 2-by-2 cm corner squares are removed from a 10-by-8 cm rectangle. The remainder is cut and rearranged without loss into a square. Find its side in cm."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Оставшаяся площадь 80−4×4=64; сторона 8, поскольку 8×8=64.",
+        "kk": "Қалған аудан 80−4×4=64; қабырға 8, өйткені 8×8=64.",
+        "en": "Remaining area 80−4×4=64; the side is 8 since 8×8=64."
+      },
+      "family_id": "R25-transfer-4",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-05",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "linear_equations",
+      "difficulty": 4,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Задумали число, прибавили 7 и удвоили результат. Получили 34. Найдите задуманное число.",
+        "kk": "Бір сан ойланды, оған 7 қосып, нәтижесін екі еселеді. 34 шықты. Ойланған санды табыңыз.",
+        "en": "A number is increased by 7 and then doubled, giving 34. Find the original number."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Действуем в обратном порядке: 34/2−7=10.",
+        "kk": "Кері ретпен орындаймыз: 34/2−7=10.",
+        "en": "Reverse the operations: 34/2−7=10."
+      },
+      "family_id": "R25-transfer-5",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-06",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Три коробки содержат одинаковое число яблок. После переноса 6 яблок из первой коробки во вторую вторая содержит вдвое больше первой. Сколько яблок было во всех коробках вместе?",
+        "kk": "Үш қорапта алма саны бірдей. Бірінші қораптан екіншісіне 6 алма ауыстырғанда, екіншісінде біріншіден екі есе көп алма болды. Бастапқыда барлығы неше алма болды?",
+        "en": "Three boxes contain equal numbers of apples. Moving 6 apples from the first to the second makes the second contain twice as many as the first. How many apples are there in total?"
+      },
+      "answer": "54",
+      "explanation": {
+        "ru": "x+6=2(x−6); x=18. Всего 3×18=54.",
+        "kk": "x+6=2(x−6); x=18. Барлығы 3×18=54.",
+        "en": "x+6=2(x−6); x=18. Total 3×18=54."
+      },
+      "family_id": "R25-transfer-6",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-07",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "systems",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "У кур и кроликов всего 21 голова и 58 ног. После обмена каждой курицы на кролика, а каждого кролика на курицу, сколько ног будет у всех животных?",
+        "kk": "Тауықтар мен қояндардың барлығы 21 басы және 58 аяғы бар. Әр тауықты қоянға, әр қоянды тауыққа ауыстырса, барлығы неше аяқ болады?",
+        "en": "Chickens and rabbits have 21 heads and 58 legs in total. If every chicken is replaced by a rabbit and every rabbit by a chicken, how many legs will there be?"
+      },
+      "answer": "68",
+      "explanation": {
+        "ru": "Каждая пара «животное до и после» даёт 6 ног. После обмена 21×6−58=68.",
+        "kk": "Әр жануардың бұрынғы және кейінгі аяқ санының қосындысы 6. Ауыстырғаннан кейін 21×6−58=68.",
+        "en": "Each animal before and after contributes 6 legs combined. The new total is 21×6−58=68."
+      },
+      "family_id": "R25-transfer-7",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-08",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_functions",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Две прямые y=2x+b и y=−x+10 пересекаются на оси Ox. Найдите b.",
+        "kk": "y=2x+b және y=−x+10 түзулері Ox осінде қиылысады. b мәнін табыңыз.",
+        "en": "The lines y=2x+b and y=−x+10 intersect on the x-axis. Find b."
+      },
+      "answer": "-20",
+      "explanation": {
+        "ru": "В точке пересечения y=0, из второй прямой x=10. Из первой b=−20.",
+        "kk": "Қиылысу нүктесінде y=0, екінші түзуден x=10. Бірінші түзуден b=−20.",
+        "en": "At the intersection y=0; the second line gives x=10, the first gives b=−20."
+      },
+      "family_id": "R25-transfer-8",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-09",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "quadratic_functions",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Парабола y=x²−6x+c касается горизонтальной прямой y=7. Найдите c.",
+        "kk": "y=x²−6x+c параболасы y=7 көлденең түзуіне жанасады. c мәнін табыңыз.",
+        "en": "The parabola y=x²−6x+c is tangent to the horizontal line y=7. Find c."
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "Вершина имеет ординату c−9. При касании c−9=7; c=16.",
+        "kk": "Төбесінің ординатасы c−9. Жанасу кезінде c−9=7; c=16.",
+        "en": "The vertex has y-coordinate c−9. Tangency gives c−9=7; c=16."
+      },
+      "family_id": "R25-transfer-9",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-10",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "similarity",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Высота из вершины треугольника к основанию равна 12 см. Параллельный основанию отрезок проведён так, что верхний подобный треугольник имеет 1/4 площади исходного. На каком расстоянии от основания проходит отрезок (в см)?",
+        "kk": "Үшбұрыштың төбесінен табанына түсірілген биіктік 12 см. Табанға параллель кесінді жоғарғы ұқсас үшбұрыштың ауданы бастапқы ауданның 1/4 бөлігі болатындай жүргізілген. Кесінді табаннан неше см қашықтықта?",
+        "en": "A triangle has altitude 12 cm. A segment parallel to its base cuts off a similar triangle of one quarter of the original area. How far from the base is the segment in cm?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Коэффициент подобия √(1/4)=1/2; верхняя высота 6, расстояние от основания 12−6=6.",
+        "kk": "Ұқсастық коэффициенті √(1/4)=1/2; жоғарғы биіктік 6, табаннан қашықтық 12−6=6.",
+        "en": "The scale factor is √(1/4)=1/2; upper altitude 6, distance from base 12−6=6."
+      },
+      "family_id": "R25-transfer-10",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-11",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "pythagoras",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Прямоугольник имеет диагональ 13 см и периметр 34 см. Найдите его площадь в см².",
+        "kk": "Тіктөртбұрыштың диагоналі 13 см, периметрі 34 см. Ауданын см²-мен табыңыз.",
+        "en": "A rectangle has diagonal 13 cm and perimeter 34 cm. Find its area in cm²."
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "a+b=17, a²+b²=169. Тогда 2ab=17²−169=120; ab=60.",
+        "kk": "a+b=17, a²+b²=169. Сонда 2ab=17²−169=120; ab=60.",
+        "en": "a+b=17, a²+b²=169. Hence 2ab=17²−169=120; ab=60."
+      },
+      "family_id": "R25-transfer-11",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-12",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "circles",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Две окружности радиусов 5 и 12 см имеют центры на расстоянии 13 см. Найдите площадь треугольника, образованного центрами и любой точкой их пересечения, в см².",
+        "kk": "Радиустары 5 және 12 см екі шеңбер центрлерінің арасы 13 см. Центрлер мен қиылысу нүктелерінің бірі құрайтын үшбұрыштың ауданын см²-мен табыңыз.",
+        "en": "Two circles of radii 5 and 12 cm have centres 13 cm apart. Find the area in cm² of the triangle formed by their centres and either intersection point."
+      },
+      "answer": "30",
+      "explanation": {
+        "ru": "Стороны 5,12,13 образуют прямоугольный треугольник, так как 25+144=169. Площадь 5×12/2=30.",
+        "kk": "5,12,13 қабырғалары тікбұрышты үшбұрыш құрайды, өйткені 25+144=169. Аудан 5×12/2=30.",
+        "en": "Sides 5,12,13 form a right triangle since 25+144=169. Area 5×12/2=30."
+      },
+      "family_id": "R25-transfer-12",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-13",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "function_properties",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Для всех действительных x выполнено f(x)=ax+b. Известно f(f(x))=4x+9 и a>0. Найдите b.",
+        "kk": "Барлық нақты x үшін f(x)=ax+b. f(f(x))=4x+9 және a>0 екені белгілі. b мәнін табыңыз.",
+        "en": "For all real x, f(x)=ax+b. Given f(f(x))=4x+9 and a>0, find b."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
+        "kk": "f(f(x))=a²x+(a+1)b. a²=4, a=2. 3b=9; b=3.",
+        "en": "f(f(x))=a²x+(a+1)b. Thus a=2 and 3b=9, so b=3."
+      },
+      "family_id": "R25-transfer-13",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-14",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "solid_surface",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Куб со стороной 6 см разрезали на 8 одинаковых кубов. На сколько см² увеличилась суммарная площадь их поверхностей?",
+        "kk": "Қыры 6 см текше 8 бірдей текшеге бөлінді. Олардың беттерінің жалпы ауданы неше см²-ге артты?",
+        "en": "A cube of side 6 cm is cut into 8 identical cubes. By how many cm² does the total surface area increase?"
+      },
+      "answer": "216",
+      "explanation": {
+        "ru": "До разрезания 6×36=216. После 8×6×9=432. Прирост 216.",
+        "kk": "Бөлгенге дейін 6×36=216. Кейін 8×6×9=432. Өсімі 216.",
+        "en": "Before cutting: 216. After: 8×6×9=432. Increase 216."
+      },
+      "family_id": "R25-transfer-14",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-15",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "spatial_geometry",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Прямоугольный параллелепипед имеет рёбра a,b,c. Известно a²+b²=25, b²+c²=41, a²+c²=34. Найдите квадрат пространственной диагонали.",
+        "kk": "Тікбұрышты параллелепипедтің қырлары a,b,c. a²+b²=25, b²+c²=41, a²+c²=34. Кеңістік диагоналінің квадратын табыңыз.",
+        "en": "A rectangular prism has edges a,b,c, with a²+b²=25, b²+c²=41, a²+c²=34. Find the square of its space diagonal."
+      },
+      "answer": "50",
+      "explanation": {
+        "ru": "Сложение трёх равенств даёт 2(a²+b²+c²)=100. Искомое значение 50.",
+        "kk": "Үш теңдікті қосқанда 2(a²+b²+c²)=100. Ізделетін мән 50.",
+        "en": "Add the equations: 2(a²+b²+c²)=100. The required value is 50."
+      },
+      "family_id": "R25-transfer-15",
+      "status": "draft",
+      "revision": 1
+    },
+    {
+      "id": "BP-M-R25-TRANSFER-16",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "volume",
+      "difficulty": 5,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Конус и цилиндр имеют одинаковую высоту. Радиус конуса в 3 раза больше радиуса цилиндра. Найдите отношение объёма конуса к объёму цилиндра.",
+        "kk": "Конус пен цилиндрдің биіктіктері бірдей. Конус радиусы цилиндр радиусынан 3 есе үлкен. Конус көлемінің цилиндр көлеміне қатынасын табыңыз.",
+        "en": "A cone and a cylinder have the same height. The cone radius is three times the cylinder radius. Find the ratio of the cone volume to the cylinder volume."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Vконуса/Vцилиндра=(π(3r)²h/3)/(πr²h)=3.",
+        "kk": "Vконус/Vцилиндр=(π(3r)²h/3)/(πr²h)=3.",
+        "en": "Vcone/Vcylinder=(π(3r)²h/3)/(πr²h)=3."
+      },
+      "family_id": "R25-transfer-16",
+      "status": "draft",
+      "revision": 1
+    }
+  ]
+}
