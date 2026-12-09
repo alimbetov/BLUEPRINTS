@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-M-G07-GAP-R1-TEMPERATURE",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "rational_numbers",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G7-temperature",
+      "prompt": {
+        "ru": "Утром было −7°C, днём потеплело на 12°C, вечером похолодало на 4°C. Найди температуру вечером.",
+        "kk": "Таңертең −7°C болды, күндіз 12°C-қа жылынды, кешке 4°C-қа суыды. Кешкі температураны тап.",
+        "en": "Morning temperature was −7°C, rose by 12°C, then fell by 4°C. Find the evening temperature."
+      },
+      "answer": "1",
+      "explanation": {
+        "ru": "Найдём дневную температуру. На числовой прямой двигаемся вправо на 12 единиц. −7+12=5. Вычтем вечернее понижение. Двигаемся влево на четыре единицы. 5−4=1.",
+        "kk": "Күндізгі температураны табамыз. Сан түзуінде оңға 12 бірлік жылжимыз. −7+12=5. Кешкі төмендеуді азайтамыз. Солға төрт бірлік жылжимыз. 5−4=1.",
+        "en": "Find the daytime temperature. Move 12 units right on the number line. −7+12=5. Subtract the evening decrease. Move four units left. 5−4=1."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G07-GAP-R1-EXPONENT-PRODUCT",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "powers_roots",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G7-exponent-product",
+      "prompt": {
+        "ru": "Представь 2³·2⁴ как степень 2. Найди показатель.",
+        "kk": "2³·2⁴ өрнегін 2 дәрежесі түрінде жаз. Көрсеткішін тап.",
+        "en": "Write 2³·2⁴ as a power of 2. Find the exponent."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Раскроем степени. Три двойки умножаются ещё на четыре двойки. (2×2×2)×(2×2×2×2). Посчитаем множители. При одинаковом основании показатели складываются. 2³·2⁴=2⁷.",
+        "kk": "Дәрежелерді ашып жазамыз. Үш екілік тағы төрт екілікке көбейтіледі. (2×2×2)×(2×2×2×2). Көбейткіштерді санаймыз. Негізі бірдей болса, көрсеткіштер қосылады. 2³·2⁴=2⁷.",
+        "en": "Expand both powers. Three factors of two multiply another four. (2×2×2)×(2×2×2×2). Count the factors. With equal bases, exponents add. 2³·2⁴=2⁷."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G07-GAP-R1-MISSING-MEAN",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "descriptive_statistics",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G7-missing-mean",
+      "prompt": {
+        "ru": "Среднее четырёх чисел равно 12. Три из них: 8, 10, 15. Найди четвёртое.",
+        "kk": "Төрт санның арифметикалық ортасы 12. Үшеуі: 8, 10, 15. Төртіншісін тап.",
+        "en": "Four numbers have mean 12. Three are 8, 10, 15. Find the fourth."
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Восстановим сумму четырёх чисел. Четыре числа со средним 12 имеют сумму четырёх двенадцаток. 4×12=48. Вычтем сумму известных чисел. Остаток — неизвестное четвёртое число. 48−(8+10+15)=15.",
+        "kk": "Төрт санның қосындысын қалпына келтіреміз. Орташа мәні 12 төрт санның қосындысы төрт он екіге тең. 4×12=48. Белгілі сандар қосындысын азайтамыз. Қалдық — белгісіз төртінші сан. 48−(8+10+15)=15.",
+        "en": "Recover the total of four numbers. Four numbers of mean 12 total four copies of 12. 4×12=48. Subtract the known values. The remainder is the missing fourth value. 48−(8+10+15)=15."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G08-GAP-R1-SINE",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "trigonometry",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G8-sine",
+      "prompt": {
+        "ru": "В прямоугольном треугольнике катет напротив угла α равен 9, гипотенуза 15. Найди sin α.",
+        "kk": "Тікбұрышты үшбұрышта α бұрышына қарсы катет 9, гипотенуза 15. sin α-ны тап.",
+        "en": "In a right triangle, the leg opposite α is 9 and hypotenuse 15. Find sin α."
+      },
+      "answer": "3/5",
+      "explanation": {
+        "ru": "Запишем нужное отношение. Противолежащий катет находится напротив α, гипотенуза напротив прямого угла. sin α=9/15. Сократим дробь на 3. Одинаковое деление алымa и знаменателя сохраняет отношение. 9/15=3/5.",
+        "kk": "Қажетті қатынасты жазамыз. Қарсы катет α-ға қарсы, гипотенуза тік бұрышқа қарсы жатады. sin α=9/15. Бөлшекті 3-ке қысқартамыз. Алым мен бөлімді бірдей санға бөлу қатынасты сақтайды. 9/15=3/5.",
+        "en": "Write the required ratio. The opposite leg faces α; the hypotenuse faces the right angle. sin α=9/15. Reduce the fraction by 3. Dividing numerator and denominator equally preserves the ratio. 9/15=3/5."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G08-GAP-R1-POINT-DISTANCE",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "coordinates",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G8-point-distance",
+      "prompt": {
+        "ru": "Найди расстояние между A(−2;1) и B(4;9).",
+        "kk": "A(−2;1) және B(4;9) нүктелерінің арақашықтығын тап.",
+        "en": "Find the distance between A(−2,1) and B(4,9)."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Найдём горизонтальное и вертикальное перемещения. Вычитаем соответствующие координаты. Δx=4−(−2)=6; Δy=9−1=8. Применим теорему Пифагора. Горизонтальное и вертикальное направления перпендикулярны. d=√(6²+8²)=10.",
+        "kk": "Көлденең және тік орын ауыстыруларды табамыз. Сәйкес координаталарды азайтамыз. Δx=4−(−2)=6; Δy=9−1=8. Пифагор теоремасын қолданамыз. Көлденең және тік бағыттар перпендикуляр. d=√(6²+8²)=10.",
+        "en": "Find horizontal and vertical displacements. Subtract matching coordinates. Δx=4−(−2)=6; Δy=9−1=8. Apply Pythagoras. Horizontal and vertical directions are perpendicular. d=√(6²+8²)=10."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G08-GAP-R1-TWO-COINS",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "probability",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G8-two-coins",
+      "prompt": {
+        "ru": "Две честные монеты подбрасывают независимо. Найди вероятность ровно одного орла.",
+        "kk": "Екі әділ тиын тәуелсіз лақтырылады. Дәл бір елтаңба түсу ықтималдығын тап.",
+        "en": "Two fair coins are tossed independently. Find the probability of exactly one head."
+      },
+      "answer": "1/2",
+      "explanation": {
+        "ru": "Перечислим исходы: H — орёл, T — решка. Независимость и честность монет дают четыре равновозможные пары. HH, HT, TH, TT. Выберем пары с одной H и разделим на четыре. Подходят HT и TH, то есть две пары. 2/4=1/2.",
+        "kk": "Нәтижелерді жазамыз: H — елтаңба, T — екінші бет. Тәуелсіздік пен тиындардың әділдігі төрт тең мүмкіндікті жұп береді. HH, HT, TH, TT. Бір H бар жұптарды таңдап, төртке бөлеміз. HT және TH сәйкес келеді, яғни екі жұп. 2/4=1/2.",
+        "en": "List outcomes: H=heads, T=tails. Independence and fairness give four equally likely pairs. HH, HT, TH, TT. Select pairs with one H and divide by four. HT and TH qualify, two pairs. 2/4=1/2."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G10-GAP-R1-LOG-DEFINITION",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "logarithms",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G10-log-definition",
+      "prompt": {
+        "ru": "Найди log₃ 81.",
+        "kk": "log₃ 81 мәнін тап.",
+        "en": "Evaluate log₃ 81."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Запишем степенное равенство. Основание 3 положительно и не равно 1; аргумент 81 положителен. 3^x=81. Найдём число множителей 3. Четыре тройки дают 81. 3×3×3×3=81; x=4.",
+        "kk": "Дәрежелік теңдік жазамыз. 3 негізі оң, 1-ге тең емес; 81 аргументі оң. 3^x=81. 3 көбейткіштерінің санын табамыз. Төрт үштік 81 береді. 3×3×3×3=81; x=4.",
+        "en": "Write a power equation. Base 3 is positive and not 1; argument 81 is positive. 3^x=81. Count factors of 3. Four factors of three give 81. 3×3×3×3=81; x=4."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G10-GAP-R1-CONDITIONAL-BAG",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "conditional_probability",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "G10-conditional-bag",
+      "prompt": {
+        "ru": "В мешке 5 красных и 3 синих шара. Первый извлечённый шар красный и не возвращён. Какова вероятность, что второй синий?",
+        "kk": "Қапта 5 қызыл және 3 көк шар бар. Бірінші алынған шар қызыл және қайтарылмады. Екіншісінің көк болу ықтималдығы қандай?",
+        "en": "A bag contains 5 red and 3 blue balls. The first draw is red and not replaced. What is the probability the second is blue?"
+      },
+      "answer": "3/7",
+      "explanation": {
+        "ru": "Обновим состав мешка. Красных осталось четыре, синих три. 4+3=7. Разделим число синих на общее оставшееся количество. Первый красный уже известен, поэтому не умножаем на его вероятность. 3/7.",
+        "kk": "Қап құрамын жаңартамыз. Қызыл төртеу, көк үшеу қалды. 4+3=7. Көк шар санын қалған жалпы санға бөлеміз. Бірінші қызыл екені белгілі, сондықтан оның ықтималдығына көбейтпейміз. 3/7.",
+        "en": "Update the bag contents. Four red and three blue remain. 4+3=7. Divide blue count by remaining total. The first red is given, so do not multiply by its probability. 3/7."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G10-GAP-R1-REMOVABLE-LIMIT",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "limits",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G10-removable-limit",
+      "prompt": {
+        "ru": "Найди предел (x²−9)/(x−3) при x→3.",
+        "kk": "x→3 кезіндегі (x²−9)/(x−3) шегін тап.",
+        "en": "Find the limit of (x²−9)/(x−3) as x approaches 3."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разложим числитель. Используем разность квадратов. x²−9=(x−3)(x+3). Сократим при x≠3 и найдём предел. Вблизи 3 выражение равно x+3, которое стремится к 6. lim(x→3)(x+3)=6.",
+        "kk": "Алымды көбейткіштерге жіктейміз. Квадраттар айырмасын қолданамыз. x²−9=(x−3)(x+3). x≠3 кезінде қысқартып, шекті табамыз. 3-ке жақын өрнек x+3-ке тең, ол 6-ға ұмтылады. lim(x→3)(x+3)=6.",
+        "en": "Factor the numerator. Use the difference of squares. x²−9=(x−3)(x+3). Cancel for x≠3 and find the limit. Near 3 the expression equals x+3, which tends to 6. lim(x→3)(x+3)=6."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G11-GAP-R1-TANGENT-SLOPE",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "derivatives",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G11-tangent-slope",
+      "prompt": {
+        "ru": "Для f(x)=x³−2x найди угловой коэффициент касательной при x=2.",
+        "kk": "f(x)=x³−2x үшін x=2 нүктесіндегі жанаманың бұрыштық коэффициентін тап.",
+        "en": "For f(x)=x³−2x find the tangent slope at x=2."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Найдём производную каждого слагаемого. Производная x³ равна 3x², а −2x равна −2. f′(x)=3x²−2. Подставим x=2 в производную. Нужен наклон, а не ордината функции. f′(2)=3×4−2=10.",
+        "kk": "Әр қосылғыштың туындысын табамыз. x³ туындысы 3x², ал −2x туындысы −2. f′(x)=3x²−2. Туындыға x=2 қоямыз. Функция ординатасы емес, көлбеулік қажет. f′(2)=3×4−2=10.",
+        "en": "Differentiate each term. The derivative of x³ is 3x² and of −2x is −2. f′(x)=3x²−2. Substitute x=2 into the derivative. We need slope, not function output. f′(2)=3×4−2=10."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G11-GAP-R1-CYLINDER-CLOSED",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "solid_surface",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G11-cylinder-closed",
+      "prompt": {
+        "ru": "Закрытый цилиндр имеет радиус 3 см и высоту 7 см. Полная площадь поверхности равна kπ см². Найди k.",
+        "kk": "Жабық цилиндрдің радиусы 3 см, биіктігі 7 см. Толық бет ауданы kπ см². k-ны тап.",
+        "en": "A closed cylinder has radius 3 cm and height 7 cm. Total surface area is kπ cm². Find k."
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "Найдём площадь обоих оснований. Площадь одного круга πr², оснований два. 2π×3²=18π. Вычислим боковую площадь и прибавим основания. Ширина развёртки равна длине окружности 6π, высота 7. 6π×7+18π=60π; k=60.",
+        "kk": "Екі табан ауданын табамыз. Бір дөңгелек ауданы πr², табан екеу. 2π×3²=18π. Бүйір ауданды есептеп, табандарды қосамыз. Жайма ені шеңбер ұзындығына 6π тең, биіктігі 7. 6π×7+18π=60π; k=60.",
+        "en": "Find both base areas. Each disk has area πr²; there are two. 2π×3²=18π. Find lateral area and add the bases. The net width is circumference 6π, height 7. 6π×7+18π=60π; k=60."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G11-GAP-R1-COMMITTEE",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "permutations_combinations",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "G11-committee",
+      "prompt": {
+        "ru": "Из 8 учеников выбери двух представителей без распределения ролей. Сколько способов?",
+        "kk": "8 оқушыдан рөлдерді бөлмей екі өкіл таңдау керек. Неше тәсіл бар?",
+        "en": "Choose two representatives from 8 students without assigning roles. How many ways?"
+      },
+      "answer": "28",
+      "explanation": {
+        "ru": "Посчитаем упорядоченные пары. Первого можно выбрать восемью способами, второго семью. 8×7=56. Разделим результат на два. Каждая пара посчитана дважды. 56÷2=28.",
+        "kk": "Реттелген жұптарды санаймыз. Біріншіні сегіз, екіншіні жеті тәсілмен таңдауға болады. 8×7=56. Нәтижені екіге бөлеміз. Әр жұп екі рет саналды. 56÷2=28.",
+        "en": "Count ordered pairs. Eight first choices and seven second choices. 8×7=56. Divide the result by two. Each unordered pair was counted twice. 56÷2=28."
+      },
+      "status": "draft"
+    }
+  ]
+}
