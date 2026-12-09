@@ -939,6 +939,32 @@
         "en": "Every equality needs a justified property."
       },
       "status": "draft"
+    },
+    {
+      "id": "lateral_strip",
+      "skills": [
+        "solid_surface"
+      ],
+      "prerequisites": [
+        "P53",
+        "P87"
+      ],
+      "title": {
+        "ru": "Боковой пояс развёртки",
+        "kk": "Жайманың бүйір белдеуі",
+        "en": "Lateral strip of net"
+      },
+      "when": {
+        "ru": "Для прямой призмы, когда боковую поверхность удобно представить полосой шириной в периметр основания.",
+        "kk": "Бүйір бетті табан периметріне тең енді жолақ ретінде көрсету ыңғайлы тік призма үшін.",
+        "en": "For a right prism when the lateral surface unfolds to a strip of base-perimeter width."
+      },
+      "caution": {
+        "ru": "Для наклонной призмы нельзя использовать эту формулу без дополнительных условий.",
+        "kk": "Көлбеу призма үшін бұл формуланы қосымша шартсыз қолдануға болмайды.",
+        "en": "Do not apply this formula to an oblique prism without further conditions."
+      },
+      "status": "draft"
     }
   ]
 }
