@@ -84,3 +84,13 @@ New content must follow [EDU-BANK-PEDAGOGY-R1](pedagogy/DEEP_LEARNING_STANDARD.m
 - [Grade 9 sequences](pedagogy/deep_grade9_sequences.json): two existing questions enriched with four methods and 16 steps.
 
 Combined with original pilot: six distinct existing questions (3 per priority grade), 12 worked methods, 50 atomic steps, 14 progressive hints and nine mistake/correction pairs. Source snapshots, registry references, DAG acyclicity, localization field presence and G−1 metadata were mechanically checked (no errors at `6ba245f2e2165abcff4dc7b48f341e45c31b119a`); subsequent method applicability adjustment adds sequences to enumeration and equation. Teacher/native-language review, actual readability, all grade-topic prerequisites and complete deep-explanation coverage remain pending. No new canonical questions: 744 school math, 772 overall. PED-R2–R5 remain partial, not accepted. No simulator changes.
+
+## PED-R2–R5.2 — deep explanation coverage expansion (partial)
+
+- Prerequisite registry expanded to 40 nodes and 71 dependency edges, with 40 diagnostic micro-checks.
+- Method registry expanded to 25 entries.
+- [Grade 6 algebra](pedagogy/deep_grade6_algebra_r23.json): 30 question-specific worked explanations, 90 steps.
+- [Grade 9 algebra](pedagogy/deep_grade9_algebra_r23.json): 30 explanations, 110 steps.
+- [Grades 6 and 9 functions and coordinates](pedagogy/deep_grade6_grade9_functions_r24.json): 40 explanations, 130 steps.
+
+Exact-content audit at `b7c077680208046607e6cb6fd54f0d620f51716f`: 106 distinct canonical question references, 53/103 grade 6 and 53/104 grade 9; 112 worked methods, 380 steps, 174 hints, 109 mistake/correction pairs. Six questions have multiple worked methods; 100 new records have one method and alternative review pending. All are draft. Checked source snapshots, IDs, locale field completeness, taxonomy links, method applicability and prerequisite DAG acyclicity; no mechanical errors or warnings. Numeric final keys of the newly materialized families matched formula outputs during authoring, but this is not independent step-by-step or linguistic qualification. Remaining: 60 prerequisite nodes, five method entries, 50 grade 6 and 51 grade 9 explanations, alternative-method suitability review and native-language/learner review. Do not promote PED-R2–R5.2 to accepted. Canonical question inventory unchanged: 772 total, 744 school math. Simulator remains deferred.
