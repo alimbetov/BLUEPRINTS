@@ -1,0 +1,883 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R2-001",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При каком k система 3x+2y=12 и 6x+ky=30 не имеет решений?",
+        "kk": "Қандай k кезінде 3x+2y=12 және 6x+ky=30 жүйесінің шешімі жоқ?",
+        "en": "For what value of k does the system 3x+2y=12 and 6x+ky=30 have no solution?"
+      },
+      "source_answer": "4",
+      "track": "sat_math",
+      "sat_skill_id": "linear_systems",
+      "prerequisite_school_skills": [
+        "linear_equations",
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "Два линейных уравнения могут задавать пересекающиеся, совпадающие или параллельные прямые. Несовпадающие параллельные прямые не имеют общей точки.",
+        "kk": "Екі сызықтық теңдеу қиылысатын, беттесетін не параллель түзулерді бере алады. Беттеспейтін параллель түзулердің ортақ нүктесі жоқ.",
+        "en": "Two linear equations may represent intersecting, identical, or parallel lines. Distinct parallel lines have no common point."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Умножим первое уравнение на 2.",
+            "kk": "Бірінші теңдеуді 2-ге көбейтеміз.",
+            "en": "Multiply the first equation by 2."
+          },
+          "why": {
+            "ru": "Это равносильное уравнение: обе части умножены на ненулевое число, множество решений сохраняется.",
+            "kk": "Бұл мәндес теңдеу: екі жағы нөлден өзге санға көбейтілді, шешімдер жиыны сақталады.",
+            "en": "This is equivalent because multiplying both sides by a nonzero number preserves solutions."
+          },
+          "result": {
+            "ru": "6x+4y=24",
+            "kk": "6x+4y=24",
+            "en": "6x+4y=24"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем новое первое уравнение из второго.",
+            "kk": "Жаңа бірінші теңдеуді екіншісінен азайтамыз.",
+            "en": "Subtract the scaled first equation from the second."
+          },
+          "why": {
+            "ru": "Члены 6x сокращаются. Теперь видно, при каком параметре возникает противоречие.",
+            "kk": "6x мүшелері қысқарады. Енді қай параметрде қайшылық шығатыны көрінеді.",
+            "en": "The 6x terms cancel, revealing when a contradiction occurs."
+          },
+          "result": {
+            "ru": "(k−4)y=6",
+            "kk": "(k−4)y=6",
+            "en": "(k−4)y=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Потребуем нулевой коэффициент при y.",
+            "kk": "y коэффициентін нөлге теңестіреміз.",
+            "en": "Require the coefficient of y to be zero."
+          },
+          "why": {
+            "ru": "Если k≠4, можно найти y=6/(k−4), затем x. Если k=4, получается невозможное равенство 0=6.",
+            "kk": "k≠4 болса, y=6/(k−4), кейін x табылады. k=4 болса, 0=6 мүмкін емес теңдігі шығады.",
+            "en": "If k≠4, y=6/(k−4) exists and x follows. If k=4, the equation becomes the contradiction 0=6."
+          },
+          "result": {
+            "ru": "k−4=0; k=4",
+            "kk": "k−4=0; k=4",
+            "en": "k−4=0; k=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим обе прямые при найденном k.",
+            "kk": "Табылған k кезінде екі түзуді тексереміз.",
+            "en": "Check the two lines at the resulting k."
+          },
+          "why": {
+            "ru": "После деления второго уравнения на 2 левые части совпадают, а правые различны. Это доказывает отсутствие общего решения.",
+            "kk": "Екінші теңдеуді 2-ге бөлгенде сол жақтар бірдей, оң жақтар әртүрлі. Бұл ортақ шешімнің жоқтығын дәлелдейді.",
+            "en": "Dividing the second equation by 2 gives identical left sides but different right sides, proving inconsistency."
+          },
+          "result": {
+            "ru": "3x+2y=12; 3x+2y=15",
+            "kk": "3x+2y=12; 3x+2y=15",
+            "en": "3x+2y=12; 3x+2y=15"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "После деления второго уравнения на 2 левые части совпадают, а правые различны. Это доказывает отсутствие общего решения.",
+        "kk": "Екінші теңдеуді 2-ге бөлгенде сол жақтар бірдей, оң жақтар әртүрлі. Бұл ортақ шешімнің жоқтығын дәлелдейді.",
+        "en": "Dividing the second equation by 2 gives identical left sides but different right sides, proving inconsistency."
+      },
+      "common_error": {
+        "ru": "Не достаточно увидеть одинаковый наклон: если свободные члены тоже совпадут, решений будет бесконечно много.",
+        "kk": "Бірдей көлбеулікті көру жеткіліксіз: бос мүшелер де тең болса, шешімдер шексіз көп болады.",
+        "en": "Matching slopes alone is insufficient; identical intercepts would give infinitely many solutions."
+      },
+      "correction": {
+        "ru": "Два линейных уравнения могут задавать пересекающиеся, совпадающие или параллельные прямые. Несовпадающие параллельные прямые не имеют общей точки.",
+        "kk": "Екі сызықтық теңдеу қиылысатын, беттесетін не параллель түзулерді бере алады. Беттеспейтін параллель түзулердің ортақ нүктесі жоқ.",
+        "en": "Two linear equations may represent intersecting, identical, or parallel lines. Distinct parallel lines have no common point."
+      },
+      "hint": {
+        "ru": "Умножим первое уравнение на 2.",
+        "kk": "Бірінші теңдеуді 2-ге көбейтеміз.",
+        "en": "Multiply the first equation by 2."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Наклоны и пересечения с осью y",
+            "kk": "Көлбеуліктер және y осімен қиылысу",
+            "en": "Slope-intercept comparison"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Выразим y из первого уравнения.",
+                "kk": "Бірінші теңдеуден y-ті өрнектейміз.",
+                "en": "Isolate y in the first equation."
+              },
+              "why": {
+                "ru": "Коэффициент при x — наклон; постоянный член — пересечение с осью y.",
+                "kk": "x коэффициенті көлбеулік, тұрақты мүше y осімен қиылысу мәні.",
+                "en": "The x coefficient is slope; the constant is the y-intercept."
+              },
+              "result": {
+                "ru": "y=−3x/2+6",
+                "kk": "y=−3x/2+6",
+                "en": "y=−3x/2+6"
+              }
+            },
+            {
+              "action": {
+                "ru": "При k≠0 выразим y из второго и приравняем наклоны.",
+                "kk": "k≠0 кезінде екінші теңдеуден y-ті өрнектеп, көлбеуліктерді теңестіреміз.",
+                "en": "For k≠0, isolate y in the second and equate slopes."
+              },
+              "why": {
+                "ru": "k=0 задаёт вертикальную прямую x=5, которая пересекает первую. Для параллельности при k≠0 наклоны должны совпадать.",
+                "kk": "k=0 тік x=5 түзуін береді, ол біріншісімен қиылысады. k≠0 кезінде параллельдік үшін көлбеуліктер тең болуы керек.",
+                "en": "k=0 gives vertical line x=5, intersecting the first. For k≠0, parallel lines require equal slopes."
+              },
+              "result": {
+                "ru": "y=−6x/k+30/k; −6/k=−3/2; k=4",
+                "kk": "y=−6x/k+30/k; −6/k=−3/2; k=4",
+                "en": "y=−6x/k+30/k; −6/k=−3/2; k=4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сравним свободные члены.",
+                "kk": "Бос мүшелерді салыстырамыз.",
+                "en": "Compare intercepts."
+              },
+              "why": {
+                "ru": "Они различны, следовательно, прямые не совпадают.",
+                "kk": "Олар әртүрлі, демек түзулер беттеспейді.",
+                "en": "They differ, so the lines are distinct."
+              },
+              "result": {
+                "ru": "6≠30/4=7.5",
+                "kk": "6≠30/4=7.5",
+                "en": "6≠30/4=7.5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "После деления второго уравнения на 2 левые части совпадают, а правые различны. Это доказывает отсутствие общего решения.",
+            "kk": "Екінші теңдеуді 2-ге бөлгенде сол жақтар бірдей, оң жақтар әртүрлі. Бұл ортақ шешімнің жоқтығын дәлелдейді.",
+            "en": "Dividing the second equation by 2 gives identical left sides but different right sides, proving inconsistency."
+          }
+        }
+      ],
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    },
+    {
+      "question_id": "BP-SAT-M-R2-002",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В начале наблюдения число бактерий равно 500. Оно удваивается каждые 3 часа. Через сколько часов число впервые достигнет 4000 согласно модели?",
+        "kk": "Бақылау басында бактерия саны 500. Ол әр 3 сағат сайын екі еселенеді. Модель бойынша саны алғаш 4000-ға неше сағатта жетеді?",
+        "en": "A bacterial population starts at 500 and doubles every 3 hours. According to the model, after how many hours does it first reach 4,000?"
+      },
+      "source_answer": "9",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "powers_roots",
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "Экспоненциальный рост означает умножение на один и тот же множитель за одинаковые промежутки времени, а не прибавление одинакового числа.",
+        "kk": "Экспоненциалдық өсу тең уақыт аралығында бірдей санды қосу емес, бірдей көбейткішке көбейтуді білдіреді.",
+        "en": "Exponential growth multiplies by a constant factor over equal time intervals rather than adding a fixed amount."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём множитель общего роста.",
+            "kk": "Жалпы өсу көбейткішін табамыз.",
+            "en": "Find the overall growth factor."
+          },
+          "why": {
+            "ru": "Делим конечное число на начальное, чтобы узнать, во сколько раз оно изменилось.",
+            "kk": "Соңғы санды бастапқыға бөліп, неше есе өзгергенін табамыз.",
+            "en": "Divide final amount by initial amount to find the factor."
+          },
+          "result": {
+            "ru": "4000/500=8",
+            "kk": "4000/500=8",
+            "en": "4000/500=8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Представим 8 как степень двойки.",
+            "kk": "8-ді екінің дәрежесі түрінде жазамыз.",
+            "en": "Express 8 as a power of 2."
+          },
+          "why": {
+            "ru": "Каждое удвоение умножает число на 2, поэтому три удвоения дают множитель 8.",
+            "kk": "Әр екі еселену санды 2-ге көбейтеді, сондықтан үш екі еселену 8 көбейткішін береді.",
+            "en": "Each doubling multiplies by 2, so three doublings give a factor of 8."
+          },
+          "result": {
+            "ru": "8=2³",
+            "kk": "8=2³",
+            "en": "8=2³"
+          }
+        },
+        {
+          "action": {
+            "ru": "Переведём число удвоений в часы.",
+            "kk": "Екі еселену санын сағатқа айналдырамыз.",
+            "en": "Convert the doubling count to hours."
+          },
+          "why": {
+            "ru": "Одно удвоение длится три часа, значит три удвоения занимают девять часов.",
+            "kk": "Бір екі еселену үш сағат, демек үшеуі тоғыз сағат алады.",
+            "en": "Each doubling takes three hours, so three take nine."
+          },
+          "result": {
+            "ru": "3×3=9",
+            "kk": "3×3=9",
+            "en": "3×3=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим модель N(t)=500·2^(t/3).",
+            "kk": "N(t)=500·2^(t/3) моделін тексереміз.",
+            "en": "Check the model N(t)=500·2^(t/3)."
+          },
+          "why": {
+            "ru": "При t=9 показатель равен 3. Модель строго возрастает, поэтому более раннее время не подходит.",
+            "kk": "t=9 кезінде көрсеткіш 3. Модель қатаң өседі, сондықтан ертерек уақыт сәйкес келмейді.",
+            "en": "At t=9 the exponent is 3. The model is strictly increasing, so no earlier time works."
+          },
+          "result": {
+            "ru": "N(9)=500×8=4000",
+            "kk": "N(9)=500×8=4000",
+            "en": "N(9)=500×8=4000"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "При t=9 показатель равен 3. Модель строго возрастает, поэтому более раннее время не подходит.",
+        "kk": "t=9 кезінде көрсеткіш 3. Модель қатаң өседі, сондықтан ертерек уақыт сәйкес келмейді.",
+        "en": "At t=9 the exponent is 3. The model is strictly increasing, so no earlier time works."
+      },
+      "common_error": {
+        "ru": "Не прибавляйте 500 каждые три часа: это линейная модель, а не удвоение.",
+        "kk": "Әр үш сағат сайын 500 қоспаңыз: бұл екі еселену емес, сызықтық модель.",
+        "en": "Do not add 500 every three hours; that would be linear growth."
+      },
+      "correction": {
+        "ru": "Экспоненциальный рост означает умножение на один и тот же множитель за одинаковые промежутки времени, а не прибавление одинакового числа.",
+        "kk": "Экспоненциалдық өсу тең уақыт аралығында бірдей санды қосу емес, бірдей көбейткішке көбейтуді білдіреді.",
+        "en": "Exponential growth multiplies by a constant factor over equal time intervals rather than adding a fixed amount."
+      },
+      "hint": {
+        "ru": "Найдём множитель общего роста.",
+        "kk": "Жалпы өсу көбейткішін табамыз.",
+        "en": "Find the overall growth factor."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Таблица последовательных удвоений",
+            "kk": "Кезекті екі еселену кестесі",
+            "en": "Repeated-doubling table"
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Запишем начало: время 0, количество 500.",
+                "kk": "Бастапқыны жазамыз: уақыт 0, сан 500.",
+                "en": "Record the initial pair: time 0, amount 500."
+              },
+              "why": {
+                "ru": "Начальное значение ещё не удвоилось.",
+                "kk": "Бастапқы мән әлі екі еселенген жоқ.",
+                "en": "The initial value has not yet doubled."
+              },
+              "result": {
+                "ru": "(0,500)",
+                "kk": "(0,500)",
+                "en": "(0,500)"
+              }
+            },
+            {
+              "action": {
+                "ru": "Увеличиваем время на 3 и число в 2 раза до цели.",
+                "kk": "Мақсатқа дейін уақытты 3-ке, санды 2 есе арттырамыз.",
+                "en": "Add 3 hours and double the amount until the target."
+              },
+              "why": {
+                "ru": "На каждом шаге применяется одно и то же правило.",
+                "kk": "Әр қадамда бірдей ереже қолданылады.",
+                "en": "Every step uses the same rule."
+              },
+              "result": {
+                "ru": "(3,1000); (6,2000); (9,4000)",
+                "kk": "(3,1000); (6,2000); (9,4000)",
+                "en": "(3,1000); (6,2000); (9,4000)"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "При t=9 показатель равен 3. Модель строго возрастает, поэтому более раннее время не подходит.",
+            "kk": "t=9 кезінде көрсеткіш 3. Модель қатаң өседі, сондықтан ертерек уақыт сәйкес келмейді.",
+            "en": "At t=9 the exponent is 3. The model is strictly increasing, so no earlier time works."
+          }
+        }
+      ],
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    },
+    {
+      "question_id": "BP-SAT-M-R2-003",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "При x≠3 выражение (x²−9)/(x−3) равно x+c. Найдите c.",
+        "kk": "x≠3 кезінде (x²−9)/(x−3) өрнегі x+c-ға тең. c-ны табыңыз.",
+        "en": "For x≠3, (x²−9)/(x−3) equals x+c. What is c?"
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "polynomials",
+        "fractions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "Сокращать можно общий ненулевой множитель, но не отдельные слагаемые. Исходная область определения сохраняется.",
+        "kk": "Ортақ нөлден өзге көбейткішті қысқартуға болады, жеке қосылғыштарды емес. Бастапқы анықталу облысы сақталады.",
+        "en": "Cancel a common nonzero factor, not individual terms. Preserve the original domain."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Разложим числитель по формуле разности квадратов.",
+            "kk": "Алымды квадраттар айырмасы формуласы бойынша жіктейміз.",
+            "en": "Factor the numerator using difference of squares."
+          },
+          "why": {
+            "ru": "Поскольку 9=3², применяем a²−b²=(a−b)(a+b).",
+            "kk": "9=3² болғандықтан a²−b²=(a−b)(a+b) қолданамыз.",
+            "en": "Since 9=3², use a²−b²=(a−b)(a+b)."
+          },
+          "result": {
+            "ru": "x²−9=(x−3)(x+3)",
+            "kk": "x²−9=(x−3)(x+3)",
+            "en": "x²−9=(x−3)(x+3)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сократим общий множитель x−3.",
+            "kk": "Ортақ x−3 көбейткішін қысқартамыз.",
+            "en": "Cancel the common factor x−3."
+          },
+          "why": {
+            "ru": "Это допустимо только при x≠3, как указано в условии.",
+            "kk": "Бұл шартта көрсетілген x≠3 кезінде ғана рұқсат.",
+            "en": "This is valid only for x≠3, as specified."
+          },
+          "result": {
+            "ru": "(x−3)(x+3)/(x−3)=x+3",
+            "kk": "(x−3)(x+3)/(x−3)=x+3",
+            "en": "(x−3)(x+3)/(x−3)=x+3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним с требуемой формой x+c.",
+            "kk": "x+c қажетті түрімен салыстырамыз.",
+            "en": "Compare with the requested form x+c."
+          },
+          "why": {
+            "ru": "Коэффициент при x уже равен 1, постоянное слагаемое равно 3.",
+            "kk": "x коэффициенті 1, тұрақты қосылғыш 3.",
+            "en": "The x coefficient is already 1, and the constant term is 3."
+          },
+          "result": {
+            "ru": "c=3",
+            "kk": "c=3",
+            "en": "c=3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим на допустимом значении x=5.",
+            "kk": "Жарамды x=5 мәнінде тексереміз.",
+            "en": "Check at permitted value x=5."
+          },
+          "why": {
+            "ru": "Одна подстановка проверяет вычисление, но тождественность доказана разложением выше.",
+            "kk": "Бір қою есептеуді тексереді, ал тепе-теңдік жоғарыдағы жіктеумен дәлелденді.",
+            "en": "One substitution checks arithmetic; the factorization establishes the identity."
+          },
+          "result": {
+            "ru": "(25−9)/(5−3)=8=5+3",
+            "kk": "(25−9)/(5−3)=8=5+3",
+            "en": "(25−9)/(5−3)=8=5+3"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Одна подстановка проверяет вычисление, но тождественность доказана разложением выше.",
+        "kk": "Бір қою есептеуді тексереді, ал тепе-теңдік жоғарыдағы жіктеумен дәлелденді.",
+        "en": "One substitution checks arithmetic; the factorization establishes the identity."
+      },
+      "common_error": {
+        "ru": "Не объявляйте исходную дробь равной 6 при x=3: там знаменатель нулевой.",
+        "kk": "x=3 кезінде бастапқы бөлшек 6-ға тең деп айтпаңыз: бөлім нөл.",
+        "en": "Do not assign the original fraction value 6 at x=3; its denominator is zero."
+      },
+      "correction": {
+        "ru": "Сокращать можно общий ненулевой множитель, но не отдельные слагаемые. Исходная область определения сохраняется.",
+        "kk": "Ортақ нөлден өзге көбейткішті қысқартуға болады, жеке қосылғыштарды емес. Бастапқы анықталу облысы сақталады.",
+        "en": "Cancel a common nonzero factor, not individual terms. Preserve the original domain."
+      },
+      "hint": {
+        "ru": "Разложим числитель по формуле разности квадратов.",
+        "kk": "Алымды квадраттар айырмасы формуласы бойынша жіктейміз.",
+        "en": "Factor the numerator using difference of squares."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    },
+    {
+      "question_id": "BP-SAT-M-R2-004",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Решите 1/(x−1)+1/(x+1)=3/4. Найдите положительный корень.",
+        "kk": "1/(x−1)+1/(x+1)=3/4 теңдеуін шешіңіз. Оң түбірді табыңыз.",
+        "en": "Solve 1/(x−1)+1/(x+1)=3/4. What is the positive solution?"
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "fractions",
+        "quadratics"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "У рационального уравнения знаменатели не могут быть нулевыми. Умножение на общий знаменатель допустимо только в области определения.",
+        "kk": "Рационал теңдеудің бөлімдері нөл бола алмайды. Ортақ бөлімге көбейту анықталу облысында ғана рұқсат.",
+        "en": "A rational equation cannot have zero denominators. Multiplying by a common denominator is valid only on its domain."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем ограничения до любых преобразований.",
+            "kk": "Кез келген түрлендіруден бұрын шектеулерді жазамыз.",
+            "en": "Record restrictions before manipulating."
+          },
+          "why": {
+            "ru": "Знаменатели x−1 и x+1 должны быть ненулевыми.",
+            "kk": "x−1 және x+1 бөлімдері нөл болмауы тиіс.",
+            "en": "Both denominators must be nonzero."
+          },
+          "result": {
+            "ru": "x≠1; x≠−1",
+            "kk": "x≠1; x≠−1",
+            "en": "x≠1; x≠−1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Приведём дроби к общему знаменателю.",
+            "kk": "Бөлшектерді ортақ бөлімге келтіреміз.",
+            "en": "Combine fractions over a common denominator."
+          },
+          "why": {
+            "ru": "Домножаем первый числитель на x+1, второй на x−1; сумма числителей равна 2x.",
+            "kk": "Бірінші алымды x+1-ге, екіншісін x−1-ге көбейтеміз; алымдар қосындысы 2x.",
+            "en": "Multiply the first numerator by x+1 and the second by x−1; their sum is 2x."
+          },
+          "result": {
+            "ru": "2x/(x²−1)=3/4",
+            "kk": "2x/(x²−1)=3/4",
+            "en": "2x/(x²−1)=3/4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим на 4(x²−1) и соберём все члены слева.",
+            "kk": "4(x²−1)-ге көбейтіп, барлық мүшені сол жаққа жинаймыз.",
+            "en": "Multiply by 4(x²−1) and collect terms."
+          },
+          "why": {
+            "ru": "Этот множитель ненулевой в допустимой области, поэтому равносильность сохраняется.",
+            "kk": "Бұл көбейткіш жарамды облыста нөл емес, сондықтан мәндестік сақталады.",
+            "en": "The multiplier is nonzero on the domain, preserving equivalence."
+          },
+          "result": {
+            "ru": "8x=3(x²−1); 3x²−8x−3=0",
+            "kk": "8x=3(x²−1); 3x²−8x−3=0",
+            "en": "8x=3(x²−1); 3x²−8x−3=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разложим квадратный многочлен на множители.",
+            "kk": "Квадрат көпмүшені көбейткіштерге жіктейміз.",
+            "en": "Factor the quadratic."
+          },
+          "why": {
+            "ru": "При раскрытии (3x+1)(x−3) получаем 3x²−9x+x−3, то есть исходный многочлен.",
+            "kk": "(3x+1)(x−3) ашылса 3x²−9x+x−3, яғни бастапқы көпмүше шығады.",
+            "en": "Expanding (3x+1)(x−3) gives 3x²−9x+x−3, the original polynomial."
+          },
+          "result": {
+            "ru": "(3x+1)(x−3)=0",
+            "kk": "(3x+1)(x−3)=0",
+            "en": "(3x+1)(x−3)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём корни, исключим недопустимые и выберем положительный.",
+            "kk": "Түбірлерді тауып, жарамсыздарын алып тастап, оңын таңдаймыз.",
+            "en": "Find the roots, reject forbidden values, and select the positive one."
+          },
+          "why": {
+            "ru": "Оба корня допустимы, но только 3 положителен. Проверяем в исходном уравнении.",
+            "kk": "Екі түбір де жарамды, бірақ тек 3 оң. Бастапқы теңдеуде тексереміз.",
+            "en": "Both roots are in the domain, but only 3 is positive. Verify in the original equation."
+          },
+          "result": {
+            "ru": "x=3; x=−1/3; 1/2+1/4=3/4",
+            "kk": "x=3; x=−1/3; 1/2+1/4=3/4",
+            "en": "x=3; x=−1/3; 1/2+1/4=3/4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Оба корня допустимы, но только 3 положителен. Проверяем в исходном уравнении.",
+        "kk": "Екі түбір де жарамды, бірақ тек 3 оң. Бастапқы теңдеуде тексереміз.",
+        "en": "Both roots are in the domain, but only 3 is positive. Verify in the original equation."
+      },
+      "common_error": {
+        "ru": "Не складывайте знаменатели и не забывайте ограничения x≠±1.",
+        "kk": "Бөлімдерді қоспаңыз және x≠±1 шектеулерін ұмытпаңыз.",
+        "en": "Do not add denominators or forget x≠±1."
+      },
+      "correction": {
+        "ru": "У рационального уравнения знаменатели не могут быть нулевыми. Умножение на общий знаменатель допустимо только в области определения.",
+        "kk": "Рационал теңдеудің бөлімдері нөл бола алмайды. Ортақ бөлімге көбейту анықталу облысында ғана рұқсат.",
+        "en": "A rational equation cannot have zero denominators. Multiplying by a common denominator is valid only on its domain."
+      },
+      "hint": {
+        "ru": "Запишем ограничения до любых преобразований.",
+        "kk": "Кез келген түрлендіруден бұрын шектеулерді жазамыз.",
+        "en": "Record restrictions before manipulating."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    },
+    {
+      "question_id": "BP-SAT-M-R2-005",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Набор данных состоит из 4, 6, 8, 10, 12. К каждому числу прибавляют 7. На сколько увеличивается размах?",
+        "kk": "Деректер жиыны 4, 6, 8, 10, 12 сандарынан тұрады. Әр санға 7 қосады. Құлаш қаншаға артады?",
+        "en": "The data set is 4, 6, 8, 10, 12. Each value is increased by 7. By how much does the range increase?"
+      },
+      "source_answer": "0",
+      "track": "sat_math",
+      "sat_skill_id": "one_variable_data",
+      "prerequisite_school_skills": [
+        "descriptive_statistics"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "Размах — максимальное значение минус минимальное. Одинаковый сдвиг всех значений изменяет их положение, но не расстояния между ними.",
+        "kk": "Құлаш — ең үлкен мән минус ең кіші мән. Барлық мәнді бірдей жылжыту олардың орнын өзгертеді, бірақ арақашықтықтарын өзгертпейді.",
+        "en": "Range is maximum minus minimum. Translating every value shifts its location without changing distances."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём исходные минимум и максимум.",
+            "kk": "Бастапқы минимум мен максимумды табамыз.",
+            "en": "Find the original minimum and maximum."
+          },
+          "why": {
+            "ru": "Размах использует только крайние значения упорядоченного набора.",
+            "kk": "Құлаш реттелген жиынның тек шеткі мәндерін пайдаланады.",
+            "en": "Range uses the two extreme values."
+          },
+          "result": {
+            "ru": "12−4=8",
+            "kk": "12−4=8",
+            "en": "12−4=8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 7 к каждому числу.",
+            "kk": "Әр санға 7 қосамыз.",
+            "en": "Add 7 to every value."
+          },
+          "why": {
+            "ru": "Минимум и максимум тоже возрастают на 7; порядок чисел сохраняется.",
+            "kk": "Минимум мен максимум да 7-ге артады; сандар реті сақталады.",
+            "en": "Both extremes increase by 7; the order stays the same."
+          },
+          "result": {
+            "ru": "11,13,15,17,19",
+            "kk": "11,13,15,17,19",
+            "en": "11,13,15,17,19"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём новый размах и разность размахов.",
+            "kk": "Жаңа құлашты және құлаштар айырмасын табамыз.",
+            "en": "Find the new range and change in range."
+          },
+          "why": {
+            "ru": "Вычитаем старый размах из нового, так как спрашивается изменение.",
+            "kk": "Өзгеріс сұралғандықтан жаңа құлаштан ескісін азайтамыз.",
+            "en": "Subtract old range from new range because the question asks for the change."
+          },
+          "result": {
+            "ru": "19−11=8; 8−8=0",
+            "kk": "19−11=8; 8−8=0",
+            "en": "19−11=8; 8−8=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Обобщим результат для любого постоянного сдвига c.",
+            "kk": "Кез келген тұрақты c жылжуы үшін нәтижені жалпылаймыз.",
+            "en": "Generalize to any constant shift c."
+          },
+          "why": {
+            "ru": "Одинаковые добавки взаимно сокращаются при вычитании.",
+            "kk": "Бірдей қосындылар азайтқанда қысқарады.",
+            "en": "Equal shifts cancel in the difference."
+          },
+          "result": {
+            "ru": "(max+c)−(min+c)=max−min",
+            "kk": "(max+c)−(min+c)=max−min",
+            "en": "(max+c)−(min+c)=max−min"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Одинаковые добавки взаимно сокращаются при вычитании.",
+        "kk": "Бірдей қосындылар азайтқанда қысқарады.",
+        "en": "Equal shifts cancel in the difference."
+      },
+      "common_error": {
+        "ru": "Не отвечайте 7: на 7 меняется среднее, но не размах.",
+        "kk": "7 деп жауап бермеңіз: орташа мән 7-ге өзгереді, құлаш емес.",
+        "en": "Do not answer 7; the mean changes by 7, but the range does not."
+      },
+      "correction": {
+        "ru": "Размах — максимальное значение минус минимальное. Одинаковый сдвиг всех значений изменяет их положение, но не расстояния между ними.",
+        "kk": "Құлаш — ең үлкен мән минус ең кіші мән. Барлық мәнді бірдей жылжыту олардың орнын өзгертеді, бірақ арақашықтықтарын өзгертпейді.",
+        "en": "Range is maximum minus minimum. Translating every value shifts its location without changing distances."
+      },
+      "hint": {
+        "ru": "Найдём исходные минимум и максимум.",
+        "kk": "Бастапқы минимум мен максимумды табамыз.",
+        "en": "Find the original minimum and maximum."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    },
+    {
+      "question_id": "BP-SAT-M-R2-006",
+      "source_path": "education/bank/sat_math_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Круг имеет радиус 12. Центральный угол сектора равен 75°. Площадь сектора равна kπ. Найдите k.",
+        "kk": "Дөңгелектің радиусы 12. Сектордың центрлік бұрышы 75°. Сектор ауданы kπ-ге тең. k-ны табыңыз.",
+        "en": "A circle has radius 12. A sector has central angle 75°. Its area is kπ. Find k."
+      },
+      "source_answer": "30",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles",
+        "proportion",
+        "area"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно. Затем изучите объяснение причин каждого действия и проверьте ответ.",
+        "kk": "Өзіңіз шешіңіз. Кейін әр амалдың себебін оқып, жауапты тексеріңіз.",
+        "en": "Solve independently, then study why each step works and verify the answer."
+      },
+      "concept": {
+        "ru": "Сектор — часть круга между двумя радиусами и дугой. Доля площади сектора равна доле центрального угла от полного оборота 360°.",
+        "kk": "Сектор — екі радиус пен доға арасындағы дөңгелек бөлігі. Сектор ауданының үлесі центрлік бұрыштың 360° толық айналымдағы үлесіне тең.",
+        "en": "A sector is the part of a disk between two radii and an arc. Its area fraction equals its central-angle fraction of 360°."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим площадь всего круга.",
+            "kk": "Бүкіл дөңгелек ауданын есептейміз.",
+            "en": "Compute the entire disk area."
+          },
+          "why": {
+            "ru": "Радиус возводится в квадрат, потому что площадь измеряется в квадратных единицах.",
+            "kk": "Аудан шаршы бірлікпен өлшенетіндіктен радиус квадратталады.",
+            "en": "Square the radius because area is measured in square units."
+          },
+          "result": {
+            "ru": "A=π×12²=144π",
+            "kk": "A=π×12²=144π",
+            "en": "A=π×12²=144π"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём долю полного оборота.",
+            "kk": "Толық айналым үлесін табамыз.",
+            "en": "Find the fraction of a full turn."
+          },
+          "why": {
+            "ru": "Полный круг соответствует 360°, сектор — 75°. Сократим дробь на 15.",
+            "kk": "Толық дөңгелек 360°, сектор 75°-қа сәйкес. Бөлшекті 15-ке қысқартамыз.",
+            "en": "A full turn is 360°, sector is 75°. Reduce by 15."
+          },
+          "result": {
+            "ru": "75/360=5/24",
+            "kk": "75/360=5/24",
+            "en": "75/360=5/24"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим площадь круга на долю сектора.",
+            "kk": "Дөңгелек ауданын сектор үлесіне көбейтеміз.",
+            "en": "Multiply the disk area by the sector fraction."
+          },
+          "why": {
+            "ru": "Сначала 144/24=6, затем умножаем на 5. π оставляем точным.",
+            "kk": "Алдымен 144/24=6, кейін 5-ке көбейтеміз. π-ді дәл қалдырамыз.",
+            "en": "First divide 144 by 24, then multiply by 5. Keep π exact."
+          },
+          "result": {
+            "ru": "144π×5/24=30π",
+            "kk": "144π×5/24=30π",
+            "en": "144π×5/24=30π"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выделим коэффициент k и проверим долю.",
+            "kk": "k коэффициентін бөліп, үлесті тексереміз.",
+            "en": "Read coefficient k and check the fraction."
+          },
+          "why": {
+            "ru": "Сектор меньше четверти круга: 75°<90°, значит его площадь меньше 36π. Полученные 30π согласуются с этим.",
+            "kk": "Сектор дөңгелектің ширегінен кіші: 75°<90°, сондықтан ауданы 36π-ден аз. 30π осыған сәйкес.",
+            "en": "The sector is less than a quarter of the disk, so area must be below 36π; 30π is consistent."
+          },
+          "result": {
+            "ru": "k=30; 30/144=5/24",
+            "kk": "k=30; 30/144=5/24",
+            "en": "k=30; 30/144=5/24"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Сектор меньше четверти круга: 75°<90°, значит его площадь меньше 36π. Полученные 30π согласуются с этим.",
+        "kk": "Сектор дөңгелектің ширегінен кіші: 75°<90°, сондықтан ауданы 36π-ден аз. 30π осыған сәйкес.",
+        "en": "The sector is less than a quarter of the disk, so area must be below 36π; 30π is consistent."
+      },
+      "common_error": {
+        "ru": "Не используйте 2πr: это длина окружности, а не площадь круга.",
+        "kk": "2πr қолданбаңыз: ол дөңгелек ауданы емес, шеңбер ұзындығы.",
+        "en": "Do not use 2πr; that is circumference, not disk area."
+      },
+      "correction": {
+        "ru": "Сектор — часть круга между двумя радиусами и дугой. Доля площади сектора равна доле центрального угла от полного оборота 360°.",
+        "kk": "Сектор — екі радиус пен доға арасындағы дөңгелек бөлігі. Сектор ауданының үлесі центрлік бұрыштың 360° толық айналымдағы үлесіне тең.",
+        "en": "A sector is the part of a disk between two radii and an arc. Its area fraction equals its central-angle fraction of 360°."
+      },
+      "hint": {
+        "ru": "Вычислим площадь всего круга.",
+        "kk": "Бүкіл дөңгелек ауданын есептейміз.",
+        "en": "Compute the entire disk area."
+      },
+      "self_explanation": {
+        "ru": "Объясните каждое преобразование и назовите условие его допустимости.",
+        "kk": "Әр түрлендіруді түсіндіріп, оның жарамдылық шартын атаңыз.",
+        "en": "Explain each transformation and state its validity condition."
+      },
+      "status": "draft",
+      "source_ref": "9ac9bf58ff16aa60cdcdc19426f6f8b714acfaa9"
+    }
+  ]
+}
