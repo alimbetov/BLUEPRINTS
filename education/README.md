@@ -1,0 +1,49 @@
+# BLUEPRINTS Education — trilingual learning bank
+
+Independent web-oriented education project. No Unreal Engine dependency.
+
+## Tracks / Направления / Бағыттар
+
+| Track | Scope | Seed | Target (planning only) |
+|---|---|---:|---:|
+| school_math | Kazakhstan grades 1–11 | 22 | 4000 |
+| sat_math | Four College Board math domains | 8 | 1100 |
+| sat_rw | Four College Board reading/writing domains | 8 | 1100 |
+| general_english | CEFR A1–C2 | 12 | 2700 |
+| Total | | 50 | 8900 |
+
+School math grade placement and CEFR tags are provisional pending independent curriculum and language review. Grade is separate from difficulty and CEFR; English and SAT tasks are not assigned a fixed grade. First expansion prioritizes grades 6 and 9 and prerequisite gaps.
+
+## Files
+
+- [School math](bank/school_math.json)
+- [SAT Math](bank/sat_math.json)
+- [SAT Reading and Writing](bank/sat_rw.json)
+- [English](bank/english.json)
+
+## Data contract v1
+
+Each item has unique id, track, grade (1–11 or null), skill, difficulty (1–5), format, prompt, answer, explanation and status. English additionally has cefr. MCQ has four ordered options and zero-based answer_index; numeric accepts equivalent rational/decimal values, without units unless requested separately. A punctuation choice containing an empty string means no inserted punctuation and must be displayed as such. Numeric equivalence and runtime scoring are not implemented yet.
+
+Difficulty: 1 recall/direct operation, 2 standard application, 3 multi-step or interpretation, 4 complex transfer, 5 unfamiliar synthesis. Difficulty is a proposed editorial rating, not psychometric calibration.
+
+Math prompts and worked solutions are available in kk/ru/en. English and SAT RW retain English questions/options, with kk/ru/en instructions and explanations; do not translate target text during scored assessment. SAT Math examination mode uses English only. A translation does not create a new question ID.
+
+## Learning and assessment
+
+Diagnostic → prerequisite gap → explanation → independent practice → retest on unseen item → spaced review. Training mode reveals explanations after submission; examination mode hides keys until completion. Never expose bank JSON containing keys as a public examination API.
+
+Future formats: diagrams/tables, audio with transcripts, writing and speaking prompts with rubrics; CEFR competence cannot be inferred from grammar MCQ alone. SAT simulator must implement official section timing, adaptive modules and independent reserve forms; raw percent is not an official scaled SAT score.
+
+## Quality gates
+
+All seed items are draft. Before acceptance: independent mathematical verification, trilingual semantic equivalence, correct grade learning-objective mapping, plausible distractors, accessibility, duplicate/family audit, assessment security, teacher review and pilot. Add source references at skill level; original questions are not official SAT exam questions. Avoid personal student information in Git.
+
+## Source blueprint
+
+- Kazakhstan curriculum: https://adilet.zan.kz/rus/docs/V2200029767
+- SAT domains: https://satsuite.collegeboard.org/higher-ed-professionals/sat-validity/content-domains
+- SAT structure: https://satsuite.collegeboard.org/sat/whats-on-the-test/structure
+- CEFR descriptors: https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search
+
+Prior work: https://github.com/alimbetov/SAT/tree/feat/kz-school-bilingual-pilot (reference only; no bulk import in R1). Existing Unreal course remains isolated in its original branch.
