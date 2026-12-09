@@ -1,0 +1,30 @@
+name: Education SAT bank validation
+on:
+  push:
+    branches: [feat/trilingual-education-bank-r1]
+    paths: ['education/**', '.github/workflows/education-sat-validation.yml']
+  pull_request:
+    paths: ['education/**', '.github/workflows/education-sat-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-sat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate SAT bank
+        run: |
+          set -o pipefail
+          node education/tools/validate_sat.mjs | tee sat-validation.json
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sat-validation
+          path: sat-validation.json
+          if-no-files-found: error
