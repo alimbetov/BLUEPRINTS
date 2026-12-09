@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R103-A-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "central_ideas",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-1",
+      "prompt": {
+        "en": "A town installed public benches near several bus stops. Although the number of passengers remained stable, surveys indicated that waiting became more comfortable, especially for older passengers. The planners concluded that the project's value should be assessed through accessibility as well as ridership. Which choice best states the central idea?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "The benches increased bus ridership substantially.",
+        "The project improved reported waiting comfort, suggesting that ridership alone does not capture its value.",
+        "Older passengers stopped using buses.",
+        "Planners concluded that all bus stops should be removed."
+      ],
+      "answer_index": 1,
+      "answer": "The project improved reported waiting comfort, suggesting that ridership alone does not capture its value.",
+      "explanation": {
+        "ru": "Главная мысль включает наблюдение и вывод о критерии оценки. Although сообщает, что число пассажиров не изменилось. Surveys indicated улучшение удобства ожидания, особенно для пожилых. Последнее предложение расширяет критерий успеха: учитывается доступность, а не только число поездок. Объединяет результат и вывод планировщиков.",
+        "kk": "Негізгі ой бақылауды және бағалау өлшемі туралы қорытындыны қамтиды. Although жолаушы саны өзгермегенін көрсетеді. Surveys indicated күту жайлылығы артқанын, әсіресе егде адамдарда, көрсетеді. Соңғы сөйлем табыс өлшемін кеңейтеді: сапар саны ғана емес, қолжетімділік ескеріледі. Нәтиже мен жоспарлаушылар қорытындысын біріктіреді.",
+        "en": "The central idea combines the observation and the conclusion about evaluation. Although introduces stable ridership. Surveys indicate improved waiting comfort, especially for older riders. The final sentence broadens evaluation to accessibility, not just ridership. Combines the result and planners' conclusion."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "inferences",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-2",
+      "prompt": {
+        "en": "A plant on the windowsill grew toward the window. When its pot was turned around, its new growth gradually bent back toward the window. Which inference is best supported?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "The plant responds to the direction of light.",
+        "The pot became heavier.",
+        "The plant needs no light.",
+        "All plants grow at the same rate."
+      ],
+      "answer_index": 0,
+      "answer": "The plant responds to the direction of light.",
+      "explanation": {
+        "ru": "Вывод связывает повторяющееся наблюдение с изменённым условием. Первоначальный рост направлен к окну. Поворот горшка меняет ориентацию, но новый рост снова направлен к окну. Свет из окна — наиболее обоснованный фактор направления, а не скорости роста. Объясняет повторное направление роста.",
+        "kk": "Қорытынды қайталанған бақылауды өзгерген шартпен байланыстырады. Бастапқы өсу терезеге бағытталған. Құмыраны бұру бағытын өзгертеді, бірақ жаңа өсу қайта терезеге бағытталады. Терезе жарығы өсу жылдамдығының емес, бағытының ең негізді факторы. Өсудің қайталанған бағытын түсіндіреді.",
+        "en": "An inference links a repeated observation to the changed condition. Initial growth is toward the window. Turning the pot changes orientation; new growth bends toward the window again. Light direction is the best-supported factor, not growth rate. Explains the repeated growth direction."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "inferences",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-3",
+      "prompt": {
+        "en": "Researchers compared two adhesives on identical surfaces. Adhesive A was stronger than B under dry conditions, but B was stronger after repeated exposure to moisture. A manufacturer plans to use one adhesive in an environment with unpredictable humidity. The study did not examine long-term aging. Which inference is most justified?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "A is preferable in every environment.",
+        "B must remain stronger after years of use.",
+        "Choosing an adhesive requires considering likely moisture exposure, and the study leaves long-term performance uncertain.",
+        "The results establish that humidity is the only factor affecting adhesion."
+      ],
+      "answer_index": 2,
+      "answer": "Choosing an adhesive requires considering likely moisture exposure, and the study leaves long-term performance uncertain.",
+      "explanation": {
+        "ru": "Вывод должен учитывать смену сравнительного преимущества и ограничения опыта. В сухих условиях A сильнее B; после влаги порядок обратный. Непредсказуемая влажность делает выбор зависимым от условий эксплуатации. Долговременное старение не исследовали, поэтому нельзя обещать результат через годы. Сохраняет зависимость от условий и ограничение данных.",
+        "kk": "Қорытынды салыстырмалы артықшылықтың өзгеруін және тәжірибе шектеуін ескеруі керек. Құрғақ жағдайда A B-дан берік; ылғалдан кейін рет кері. Болжанбайтын ылғалдылық таңдауды пайдалану шартына тәуелді етеді. Ұзақ мерзімді ескіру зерттелмеді, сондықтан жылдардан кейінгі нәтижеге кепіл жоқ. Шартқа тәуелділік пен дерек шектеуін сақтайды.",
+        "en": "An inference must preserve the reversal in relative performance and the study's limits. A leads when dry; B leads after moisture exposure. Unpredictable humidity makes selection context-dependent. Long-term aging was untested, so future durability is uncertain. Preserves context dependence and evidence limits."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-4",
+      "prompt": {
+        "en": "A student claims that a classroom received more books in April than in March. Records show March: 12 books; April: 19 books; May: 15 books. Which statement directly supports the claim?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "March had 12 books.",
+        "April had 19 books, seven more than March.",
+        "May had 15 books.",
+        "May had fewer books than April."
+      ],
+      "answer_index": 1,
+      "answer": "April had 19 books, seven more than March.",
+      "explanation": {
+        "ru": "Доказательство сравнения должно включать обе сравниваемые величины. Выделим нужные месяцы: март и апрель. Вычислим 19−12=7, то есть апрель больше марта. Найдём вариант, который сообщает именно эту разность. Оба месяца и верная разность.",
+        "kk": "Салыстыру дәлелі салыстырылатын екі шаманы да қамтуы керек. Қажетті айларды белгілейміз: наурыз және сәуір. 19−12=7 есептейміз, сәуір наурыздан көп. Дәл осы айырманы айтатын нұсқаны табамыз. Екі ай және дұрыс айырма.",
+        "en": "Evidence for a comparison should include both quantities. Identify the required months: March and April. Calculate 19−12=7, so April exceeds March. Find the option reporting this comparison. Both months and the correct difference."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-5",
+      "prompt": {
+        "en": "A student argues that a reusable bottle reduces the number of disposable cups used. Which finding, if true, would most directly support the claim?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "The bottle is available in several colors.",
+        "Participants using the bottle discarded fewer disposable cups than comparable participants not using it.",
+        "Disposable cups are sold in packs of ten.",
+        "Some participants preferred blue bottles."
+      ],
+      "answer_index": 1,
+      "answer": "Participants using the bottle discarded fewer disposable cups than comparable participants not using it.",
+      "explanation": {
+        "ru": "Подтверждение должно измерять эффект, о котором говорится в тезисе. Тезис касается числа выброшенных одноразовых стаканов. Для проверки нужна сопоставимая группа без многоразовой бутылки. Выбираем результат о меньшем числе выброшенных стаканов, а не цвете бутылок. Сравнивает нужный результат у двух групп.",
+        "kk": "Растау тезисте айтылған әсерді өлшеуі керек. Тезис тасталған бір реттік стақан санына қатысты. Тексеру үшін көп рет қолданылатын бөтелкесі жоқ салыстырмалы топ керек. Бөтелке түсі емес, тасталған стақан саны аз болған нәтижені таңдаймыз. Екі топтағы қажетті нәтижені салыстырады.",
+        "en": "Supporting evidence should measure the effect claimed. The claim concerns disposable cup use. A comparable group without the reusable bottle provides a contrast. Choose the finding about fewer discarded cups, not bottle color. Compares the relevant outcome across groups."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "command_evidence",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-6",
+      "prompt": {
+        "en": "A researcher claims that a tutoring program is especially beneficial for students with lower initial scores. Average score gains: lower initial scores, tutoring 14 points, comparison 6 points; higher initial scores, tutoring 9 points, comparison 7 points. Which statement best supports the claim?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "The tutored lower-score group gained 14 points.",
+        "Both comparison groups gained points.",
+        "The tutoring-comparison difference was 8 points for lower-score students and 2 points for higher-score students.",
+        "The higher-score comparison group gained 7 points."
+      ],
+      "answer_index": 2,
+      "answer": "The tutoring-comparison difference was 8 points for lower-score students and 2 points for higher-score students.",
+      "explanation": {
+        "ru": "Для сравнения эффектов между подгруппами сравниваем разности внутри каждой подгруппы. Низкие исходные баллы: 14−6=8, а не просто 14. Высокие исходные баллы: 9−7=2. Сравним 8 и 2: наблюдаемая разность больше в первой подгруппе; причинность зависит от дизайна. Правильно сравнивает разности двух подгрупп.",
+        "kk": "Топшалар әсерін салыстыру үшін әр топша ішіндегі айырмаларды салыстырамыз. Төмен бастапқы балл: 14−6=8, жай 14 емес. Жоғары бастапқы балл: 9−7=2. 8 бен 2-ні салыстырамыз: бірінші топшада айырма үлкен; себептілік дизайнға тәуелді. Екі топша айырмасын дұрыс салыстырады.",
+        "en": "To compare effects across subgroups, compare within-subgroup differences. Lower initial scores: 14−6=8, not simply 14. Higher initial scores: 9−7=2. Compare 8 and 2: the observed difference is larger in the first subgroup; causality depends on design. Correctly compares the two subgroup differences."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-007",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "words_context",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-7",
+      "prompt": {
+        "en": "The report did not establish that the policy was ineffective; rather, its authors qualified their earlier endorsement by specifying the limited circumstances in which the policy had been tested. As used in the text, qualified most nearly means:"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "Earned credentials for",
+        "Restricted the scope of",
+        "Celebrated",
+        "Completely withdrew"
+      ],
+      "answer_index": 1,
+      "answer": "Restricted the scope of",
+      "explanation": {
+        "ru": "У многозначного слова значение определяется грамматической ролью и окружающей логикой. Rather противопоставляет полное отрицание более осторожной позиции. By specifying the limited circumstances объясняет способ уточнения одобрения. Подставьте restricted the scope of: смысл сохраняется без полного отказа от политики. Ограничивает область предыдущего утверждения.",
+        "kk": "Көпмағыналы сөздің мағынасы грамматикалық қызметі мен контекст логикасымен анықталады. Rather толық теріске шығаруды сақ көзқарасқа қарсы қояды. By specifying the limited circumstances қолдауды нақтылау тәсілін түсіндіреді. Restricted the scope of қойыңыз: саясаттан толық бас тартпай мағына сақталады. Бұрынғы тұжырымның аясын шектейді.",
+        "en": "A polysemous word's meaning depends on its grammatical role and surrounding logic. Rather contrasts outright rejection with a more careful position. By specifying the limited circumstances explains how the endorsement was narrowed. Substitute restricted the scope of; it preserves meaning without total withdrawal. Narrows the scope of the earlier claim."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-008",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-8",
+      "prompt": {
+        "en": "The garden's soil dried quickly during summer. To address the problem, volunteers added a layer of mulch around the plants. What is the main function of the second sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "To describe a solution to the problem.",
+        "To introduce a different garden.",
+        "To deny that soil dries.",
+        "To provide the project's budget."
+      ],
+      "answer_index": 0,
+      "answer": "To describe a solution to the problem.",
+      "explanation": {
+        "ru": "Функция предложения зависит от связи с предыдущим предложением. Первое предложение сообщает проблему: почва быстро высыхала. To address the problem явно указывает цель действия. Добавление мульчи — мера решения проблемы. Точно описывает связь причины и меры.",
+        "kk": "Сөйлем қызметі алдыңғы сөйлеммен байланысына тәуелді. Бірінші сөйлем мәселені айтады: топырақ тез кебеді. To address the problem әрекет мақсатын анық көрсетеді. Мульча қосу мәселені шешу шарасы. Себеп пен шара байланысын дәл сипаттайды.",
+        "en": "Sentence function depends on its relation to the previous sentence. The first sentence states the problem: drying soil. To address the problem explicitly signals the action's purpose. Adding mulch is a response to the problem. Accurately describes the problem-response relation."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-A-009",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R103-A-9",
+      "prompt": {
+        "en": "The first prototype operated successfully in laboratory trials. Yet its designers postponed public deployment. The laboratory had provided stable power and carefully controlled temperatures, conditions that could not be assumed outside the laboratory. What is the primary function of the third sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и обоснуйте выбор.",
+        "kk": "Ағылшын мәтінін оқып, таңдауды негіздеңіз.",
+        "en": "Read the English text and justify your choice."
+      },
+      "options": [
+        "To explain the designers' decision despite successful trials.",
+        "To prove that the prototype had failed in the laboratory.",
+        "To describe how the public purchased the prototype.",
+        "To argue that all laboratory trials are useless."
+      ],
+      "answer_index": 0,
+      "answer": "To explain the designers' decision despite successful trials.",
+      "explanation": {
+        "ru": "Поясняющее предложение может раскрывать причину неожиданного решения. Первые две фразы создают контраст: успех, но отсрочка. Третья указывает, что лаборатория обеспечивала особые условия. Эти условия не гарантированы при реальном применении, что объясняет осторожность. Объясняет отсрочку при лабораторном успехе.",
+        "kk": "Түсіндіруші сөйлем күтпеген шешімнің себебін аша алады. Алғашқы екі сөйлем қарама-қарсылық жасайды: табыс, бірақ кейінге қалдыру. Үшінші сөйлем зертхананың ерекше шарттар бергенін көрсетеді. Нақты қолдануда бұл шарттарға кепіл жоқ, бұл сақтықты түсіндіреді. Зертханалық табыс кезіндегі кейінге қалдыруды түсіндіреді.",
+        "en": "An explanatory sentence may supply the reason for an unexpected decision. The first two sentences establish a contrast: success but delay. The third identifies special laboratory conditions. Those conditions may not hold in deployment, explaining caution. Explains delay despite lab success."
+      },
+      "status": "draft"
+    }
+  ]
+}
