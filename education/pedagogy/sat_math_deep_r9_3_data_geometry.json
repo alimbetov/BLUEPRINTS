@@ -1,0 +1,1482 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R93-C-001",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Два насоса вместе наполняют бак за 6 часов. Первый отдельно наполняет его за 10 часов. За сколько часов второй наполнит бак отдельно?",
+        "kk": "Екі сорғы бірге бакты 6 сағатта толтырады. Біріншісі жеке 10 сағатта толтырады. Екіншісі жеке неше сағатта толтырады?",
+        "en": "Two pumps fill a tank together in 6 hours. The first alone takes 10 hours. How many hours does the second alone take?"
+      },
+      "source_answer": "15",
+      "track": "sat_math",
+      "sat_skill_id": "ratios_rates_units",
+      "prerequisite_school_skills": [
+        "rates",
+        "proportion"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Складываются производительности, а не времена выполнения работы.",
+        "kk": "Жұмыс уақыттары емес, өнімділіктер қосылады.",
+        "en": "Rates of work add, not completion times."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Примем объём бака за единицу.",
+            "kk": "Бак көлемін бірлік деп аламыз.",
+            "en": "Treat the tank volume as one unit."
+          },
+          "why": {
+            "ru": "Тогда производительность равна доле бака за час.",
+            "kk": "Сонда өнімділік бір сағаттағы бак үлесіне тең.",
+            "en": "A rate is then the fraction of the tank filled per hour."
+          },
+          "result": {
+            "ru": "r₁=1/10; r₁+r₂=1/6",
+            "kk": "r₁=1/10; r₁+r₂=1/6",
+            "en": "r₁=1/10; r₁+r₂=1/6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем производительность первого насоса.",
+            "kk": "Бірінші сорғы өнімділігін азайтамыз.",
+            "en": "Subtract the first pump's rate."
+          },
+          "why": {
+            "ru": "Приводим дроби к общему знаменателю 30, чтобы получить производительность второго.",
+            "kk": "Екінші сорғы өнімділігін табу үшін бөлшектерді 30 ортақ бөліміне келтіреміз.",
+            "en": "Use common denominator 30 to find the second rate."
+          },
+          "result": {
+            "ru": "r₂=1/6−1/10=5/30−3/30=1/15",
+            "kk": "r₂=1/6−1/10=5/30−3/30=1/15",
+            "en": "r₂=1/6−1/10=5/30−3/30=1/15"
+          }
+        },
+        {
+          "action": {
+            "ru": "Возьмём обратную величину.",
+            "kk": "Кері шаманы табамыз.",
+            "en": "Take the reciprocal."
+          },
+          "why": {
+            "ru": "Если за час заполняется 1/15 бака, на целый бак требуется 15 часов.",
+            "kk": "Бір сағатта бактың 1/15 бөлігі толса, толық бакқа 15 сағат қажет.",
+            "en": "Filling 1/15 per hour means 15 hours for the whole tank."
+          },
+          "result": {
+            "ru": "t₂=15",
+            "kk": "t₂=15",
+            "en": "t₂=15"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 1/10+1/15=1/6",
+        "kk": "Тексеру: 1/10+1/15=1/6",
+        "en": "Check: 1/10+1/15=1/6"
+      },
+      "common_error": {
+        "ru": "Не вычитайте 10 из 6: время не является производительностью.",
+        "kk": "6-дан 10-ды азайтпаңыз: уақыт өнімділік емес.",
+        "en": "Do not subtract 10 from 6; time is not a work rate."
+      },
+      "correction": {
+        "ru": "Складываются производительности, а не времена выполнения работы.",
+        "kk": "Жұмыс уақыттары емес, өнімділіктер қосылады.",
+        "en": "Rates of work add, not completion times."
+      },
+      "hint": {
+        "ru": "Примем объём бака за единицу.",
+        "kk": "Бак көлемін бірлік деп аламыз.",
+        "en": "Treat the tank volume as one unit."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-002",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Цена товара выросла на 20%, затем снизилась на p%. Итоговая цена на 10% ниже первоначальной. Найдите p.",
+        "kk": "Тауар бағасы 20%-ға өсіп, кейін p%-ға төмендеді. Соңғы баға бастапқыдан 10% төмен. p-ны табыңыз.",
+        "en": "A price rises by 20%, then falls by p%. The final price is 10% below the original. Find p."
+      },
+      "source_answer": "25",
+      "track": "sat_math",
+      "sat_skill_id": "percentages",
+      "prerequisite_school_skills": [
+        "percentages",
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база изменяется.",
+        "kk": "Кезекті пайыздық өзгерістерде негіз өзгеретіндіктен коэффициенттер көбейтіледі.",
+        "en": "Successive percentage changes multiply factors because the base changes."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Примем начальную цену за 100.",
+            "kk": "Бастапқы бағаны 100 деп аламыз.",
+            "en": "Set the original price to 100."
+          },
+          "why": {
+            "ru": "Проценты не зависят от масштаба цены; удобно сравнивать со 100.",
+            "kk": "Пайыздар баға масштабына тәуелді емес; 100-бен салыстыру ыңғайлы.",
+            "en": "Percentages are scale invariant; 100 is a convenient reference."
+          },
+          "result": {
+            "ru": "100→120→90",
+            "kk": "100→120→90",
+            "en": "100→120→90"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём величину второго снижения.",
+            "kk": "Екінші төмендеудің шамасын табамыз.",
+            "en": "Find the second decrease."
+          },
+          "why": {
+            "ru": "Снижение происходит от новой цены 120 до 90.",
+            "kk": "Төмендеу жаңа 120 бағасынан 90-ға дейін жүреді.",
+            "en": "The decrease is from the new price 120 to 90."
+          },
+          "result": {
+            "ru": "120−90=30",
+            "kk": "120−90=30",
+            "en": "120−90=30"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим снижение на его базу и умножим на 100.",
+            "kk": "Төмендеуді негізіне бөліп, 100-ге көбейтеміз.",
+            "en": "Divide the decrease by its base and multiply by 100."
+          },
+          "why": {
+            "ru": "База второго процента равна 120, а не 100.",
+            "kk": "Екінші пайыздың негізі 100 емес, 120.",
+            "en": "The second percentage is based on 120, not 100."
+          },
+          "result": {
+            "ru": "p=30/120×100=25",
+            "kk": "p=30/120×100=25",
+            "en": "p=30/120×100=25"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 1.2×0.75=0.9",
+        "kk": "Тексеру: 1.2×0.75=0.9",
+        "en": "Check: 1.2×0.75=0.9"
+      },
+      "common_error": {
+        "ru": "Не складывайте 20 и 10: проценты относятся к разным ценам.",
+        "kk": "20 мен 10-ды қоспаңыз: пайыздар әртүрлі бағаға қатысты.",
+        "en": "Do not add 20 and 10; the percentages use different price bases."
+      },
+      "correction": {
+        "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база изменяется.",
+        "kk": "Кезекті пайыздық өзгерістерде негіз өзгеретіндіктен коэффициенттер көбейтіледі.",
+        "en": "Successive percentage changes multiply factors because the base changes."
+      },
+      "hint": {
+        "ru": "Примем начальную цену за 100.",
+        "kk": "Бастапқы бағаны 100 деп аламыз.",
+        "en": "Set the original price to 100."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-003",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В таблице пары (x,y): (1,4), (2,7), (3,10). Каково y при x=2?",
+        "kk": "Кестедегі (x,y) жұптары: (1,4), (2,7), (3,10). x=2 кезінде y нешеге тең?",
+        "en": "A table contains (x,y) pairs (1,4), (2,7), (3,10). What is y when x=2?"
+      },
+      "source_answer": "7",
+      "track": "sat_math",
+      "sat_skill_id": "two_variable_data",
+      "prerequisite_school_skills": [
+        "coordinates"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "В паре (x,y) первое число — вход, второе — соответствующий выход.",
+        "kk": "(x,y) жұбында бірінші сан — кіріс, екіншісі — сәйкес шығыс.",
+        "en": "In an (x,y) pair, the first number is input and the second is the corresponding output."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём пару с первым числом 2.",
+            "kk": "Бірінші саны 2 болатын жұпты табамыз.",
+            "en": "Find the pair whose first number is 2."
+          },
+          "why": {
+            "ru": "Искомый вход задан как x=2.",
+            "kk": "Ізделетін кіріс x=2 деп берілген.",
+            "en": "The specified input is x=2."
+          },
+          "result": {
+            "ru": "(2,7)",
+            "kk": "(2,7)",
+            "en": "(2,7)"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем второе число.",
+            "kk": "Екінші санды оқимыз.",
+            "en": "Read the second number."
+          },
+          "why": {
+            "ru": "Второе число в паре является y.",
+            "kk": "Жұптағы екінші сан y болады.",
+            "en": "The second coordinate is y."
+          },
+          "result": {
+            "ru": "y=7",
+            "kk": "y=7",
+            "en": "y=7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сверим выбранную пару с таблицей.",
+            "kk": "Таңдалған жұпты кестемен салыстырамыз.",
+            "en": "Check the selected pair against the table."
+          },
+          "why": {
+            "ru": "Нужна запись при x=2, а не соседняя строка.",
+            "kk": "Көрші жол емес, x=2 жолы қажет.",
+            "en": "The required row has x=2, not an adjacent input."
+          },
+          "result": {
+            "ru": "(2,7)",
+            "kk": "(2,7)",
+            "en": "(2,7)"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (2,7)",
+        "kk": "Тексеру: (2,7)",
+        "en": "Check: (2,7)"
+      },
+      "common_error": {
+        "ru": "Не путайте порядок x и y.",
+        "kk": "x пен y ретін шатастырмаңыз.",
+        "en": "Do not reverse x and y."
+      },
+      "correction": {
+        "ru": "В паре (x,y) первое число — вход, второе — соответствующий выход.",
+        "kk": "(x,y) жұбында бірінші сан — кіріс, екіншісі — сәйкес шығыс.",
+        "en": "In an (x,y) pair, the first number is input and the second is the corresponding output."
+      },
+      "hint": {
+        "ru": "Найдём пару с первым числом 2.",
+        "kk": "Бірінші саны 2 болатын жұпты табамыз.",
+        "en": "Find the pair whose first number is 2."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-004",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Модель A: y=2x+5, модель B: y=3x+1. Для наблюдения (6,18) найдите абсолютную разность величин остатков двух моделей.",
+        "kk": "A моделі y=2x+5, B моделі y=3x+1. (6,18) бақылауы үшін екі модель қалдықтарының модульдері айырмасының модулін табыңыз.",
+        "en": "Model A is y=2x+5 and model B is y=3x+1. For observation (6,18), find the absolute difference between the magnitudes of their residuals."
+      },
+      "source_answer": "0",
+      "track": "sat_math",
+      "sat_skill_id": "two_variable_data",
+      "prerequisite_school_skills": [
+        "linear_functions",
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Остаток — наблюдаемое значение минус прогноз. Модуль остатка измеряет величину ошибки без знака.",
+        "kk": "Қалдық — бақылау мәнінен болжамды азайту. Қалдық модулі қатенің таңбасыз шамасын өлшейді.",
+        "en": "A residual is observed minus predicted. Its magnitude measures error without sign."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим прогнозы при x=6.",
+            "kk": "x=6 кезінде болжамдарды есептейміз.",
+            "en": "Calculate predictions at x=6."
+          },
+          "why": {
+            "ru": "Обе модели оценивают одно и то же наблюдение.",
+            "kk": "Екі модель бір бақылауды бағалайды.",
+            "en": "Both models evaluate the same observation."
+          },
+          "result": {
+            "ru": "A=17; B=19",
+            "kk": "A=17; B=19",
+            "en": "A=17; B=19"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем прогнозы из наблюдаемого y=18.",
+            "kk": "Болжамдарды y=18 бақылауынан азайтамыз.",
+            "en": "Subtract predictions from observed y=18."
+          },
+          "why": {
+            "ru": "Знаки показывают недооценку и переоценку.",
+            "kk": "Таңбалар кем және артық бағалауды көрсетеді.",
+            "en": "Signs distinguish underprediction and overprediction."
+          },
+          "result": {
+            "ru": "e_A=1; e_B=−1",
+            "kk": "e_A=1; e_B=−1",
+            "en": "e_A=1; e_B=−1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним модули остатков.",
+            "kk": "Қалдық модульдерін салыстырамыз.",
+            "en": "Compare residual magnitudes."
+          },
+          "why": {
+            "ru": "Обе ошибки имеют величину 1; противоположные знаки не делают одну больше другой.",
+            "kk": "Екі қатенің шамасы 1; қарама-қарсы таңбалар бірін екіншісінен үлкен етпейді.",
+            "en": "Both errors have magnitude 1; opposite signs do not make one larger."
+          },
+          "result": {
+            "ru": "||1|−|−1||=0",
+            "kk": "||1|−|−1||=0",
+            "en": "||1|−|−1||=0"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: |18−17|=|18−19|=1",
+        "kk": "Тексеру: |18−17|=|18−19|=1",
+        "en": "Check: |18−17|=|18−19|=1"
+      },
+      "common_error": {
+        "ru": "Не вычитайте знаковые остатки вместо их модулей.",
+        "kk": "Модульдердің орнына таңбалы қалдықтарды азайтпаңыз.",
+        "en": "Do not subtract signed residuals instead of their magnitudes."
+      },
+      "correction": {
+        "ru": "Остаток — наблюдаемое значение минус прогноз. Модуль остатка измеряет величину ошибки без знака.",
+        "kk": "Қалдық — бақылау мәнінен болжамды азайту. Қалдық модулі қатенің таңбасыз шамасын өлшейді.",
+        "en": "A residual is observed minus predicted. Its magnitude measures error without sign."
+      },
+      "hint": {
+        "ru": "Вычислим прогнозы при x=6.",
+        "kk": "x=6 кезінде болжамдарды есептейміз.",
+        "en": "Calculate predictions at x=6."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-005",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В случайной выборке из 400 учеников 60% поддерживают предложение; погрешность оценки ±5 процентных пунктов. В школе 2400 учеников. Найдите нижнюю границу оценки числа сторонников.",
+        "kk": "400 оқушыдан кездейсоқ алынған іріктеменің 60%-ы ұсынысты қолдайды; қателік ±5 пайыздық тармақ. Мектепте 2400 оқушы бар. Қолдаушылар саны бағасының төменгі шегін табыңыз.",
+        "en": "In a random sample of 400 students, 60% support a proposal, with margin of error ±5 percentage points. The school has 2400 students. Find the lower endpoint of the estimated number of supporters."
+      },
+      "source_answer": "1320",
+      "track": "sat_math",
+      "sat_skill_id": "sample_inference",
+      "prerequisite_school_skills": [
+        "percentages",
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Интервал доли можно масштабировать на размер совокупности. Это оценка, не гарантия точного количества.",
+        "kk": "Үлес аралығын бас жиынтық көлеміне масштабтауға болады. Бұл баға, нақты санға кепілдік емес.",
+        "en": "A proportion interval can be scaled to the population size. It is an estimate, not a guaranteed count."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычислим нижнюю границу доли.",
+            "kk": "Үлестің төменгі шегін есептейміз.",
+            "en": "Find the lower proportion endpoint."
+          },
+          "why": {
+            "ru": "Пять процентных пунктов вычитаются непосредственно из 60%.",
+            "kk": "Бес пайыздық тармақ 60%-дан тікелей азайтылады.",
+            "en": "Subtract five percentage points directly from 60%."
+          },
+          "result": {
+            "ru": "60%−5%=55%",
+            "kk": "60%−5%=55%",
+            "en": "60%−5%=55%"
+          }
+        },
+        {
+          "action": {
+            "ru": "Переведём процент в дробь.",
+            "kk": "Пайызды бөлшекке айналдырамыз.",
+            "en": "Convert the percentage to a fraction."
+          },
+          "why": {
+            "ru": "Деление на 100 позволяет умножать на число учеников.",
+            "kk": "100-ге бөлу оқушы санына көбейтуге мүмкіндік береді.",
+            "en": "Dividing by 100 makes it usable as a multiplier."
+          },
+          "result": {
+            "ru": "55%=0.55",
+            "kk": "55%=0.55",
+            "en": "55%=0.55"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим на 2400.",
+            "kk": "2400-ге көбейтеміз.",
+            "en": "Multiply by 2400."
+          },
+          "why": {
+            "ru": "Нас интересует число во всей школе, не только в выборке.",
+            "kk": "Бізге тек іріктемедегі емес, бүкіл мектептегі сан қажет.",
+            "en": "The target is the whole school, not only the sample."
+          },
+          "result": {
+            "ru": "2400×0.55=1320",
+            "kk": "2400×0.55=1320",
+            "en": "2400×0.55=1320"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 1320/2400=0.55",
+        "kk": "Тексеру: 1320/2400=0.55",
+        "en": "Check: 1320/2400=0.55"
+      },
+      "common_error": {
+        "ru": "Не умножайте на 400: это размер выборки.",
+        "kk": "400-ге көбейтпеңіз: ол іріктеме көлемі.",
+        "en": "Do not multiply by 400; that is the sample size."
+      },
+      "correction": {
+        "ru": "Интервал доли можно масштабировать на размер совокупности. Это оценка, не гарантия точного количества.",
+        "kk": "Үлес аралығын бас жиынтық көлеміне масштабтауға болады. Бұл баға, нақты санға кепілдік емес.",
+        "en": "A proportion interval can be scaled to the population size. It is an estimate, not a guaranteed count."
+      },
+      "hint": {
+        "ru": "Вычислим нижнюю границу доли.",
+        "kk": "Үлестің төменгі шегін есептейміз.",
+        "en": "Find the lower proportion endpoint."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-006",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Исследователь опросил только участников школьного шахматного клуба об интересе к шахматам. Какой вывод о выборке наиболее обоснован?",
+        "kk": "Зерттеуші шахматқа қызығушылық туралы тек мектеп шахмат үйірмесінің мүшелерінен сұрады. Іріктеме туралы қай қорытынды ең негізді?",
+        "en": "A researcher surveys only school chess club members about interest in chess. Which conclusion about the sample is best supported?"
+      },
+      "source_answer": "The sample may be biased.",
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "reasoning"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Выборка из заинтересованной группы может быть смещена относительно всей школы.",
+        "kk": "Қызығушылығы бар топтан алынған іріктеме бүкіл мектепке қатысты ығысқан болуы мүмкін.",
+        "en": "A sample drawn from an interested subgroup may be biased relative to the school."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим исследуемую совокупность.",
+            "kk": "Зерттелетін бас жиынтықты анықтаймыз.",
+            "en": "Identify the target population."
+          },
+          "why": {
+            "ru": "Вопрос относится ко всем ученикам, а не только к клубу.",
+            "kk": "Сұрақ тек үйірмеге емес, барлық оқушыға қатысты.",
+            "en": "The target is all students, not just club members."
+          },
+          "result": {
+            "ru": "N=all students",
+            "kk": "N=all students",
+            "en": "N=all students"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним выборку с совокупностью.",
+            "kk": "Іріктемені бас жиынтықпен салыстырамыз.",
+            "en": "Compare the sample with the population."
+          },
+          "why": {
+            "ru": "Участники клуба могли выбирать клуб именно из интереса к шахматам.",
+            "kk": "Үйірме мүшелері шахматқа қызыққандықтан оны таңдауы мүмкін.",
+            "en": "Members may have joined precisely because they like chess."
+          },
+          "result": {
+            "ru": "sample≠population",
+            "kk": "sample≠population",
+            "en": "sample≠population"
+          }
+        },
+        {
+          "action": {
+            "ru": "Оценим возможность обобщения.",
+            "kk": "Жалпылау мүмкіндігін бағалаймыз.",
+            "en": "Assess generalizability."
+          },
+          "why": {
+            "ru": "Без репрезентативного отбора доля не обосновывает вывод обо всей школе.",
+            "kk": "Репрезентативті іріктеусіз үлес бүкіл мектеп туралы қорытындыны негіздемейді.",
+            "en": "Without representative sampling, the proportion does not justify a school-wide conclusion."
+          },
+          "result": {
+            "ru": "Выборка может быть смещена.",
+            "kk": "Іріктеме ығысқан болуы мүмкін.",
+            "en": "The sample may be biased."
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Интерес к шахматам может влиять на членство.",
+        "kk": "Шахматқа қызығушылық мүшелікке әсер етуі мүмкін.",
+        "en": "Interest in chess may affect membership."
+      },
+      "common_error": {
+        "ru": "Не считайте большой интерес внутри клуба доказательством такого же интереса во всей школе.",
+        "kk": "Үйірмедегі үлкен қызығушылықты бүкіл мектепке дәлел деп санамаңыз.",
+        "en": "Do not treat high interest within the club as evidence for the whole school."
+      },
+      "correction": {
+        "ru": "Выборка из заинтересованной группы может быть смещена относительно всей школы.",
+        "kk": "Қызығушылығы бар топтан алынған іріктеме бүкіл мектепке қатысты ығысқан болуы мүмкін.",
+        "en": "A sample drawn from an interested subgroup may be biased relative to the school."
+      },
+      "hint": {
+        "ru": "Определим исследуемую совокупность.",
+        "kk": "Зерттелетін бас жиынтықты анықтаймыз.",
+        "en": "Identify the target population."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_options": [
+        "The sample is representative.",
+        "The sample may be biased.",
+        "All students like chess.",
+        "Club membership is randomly assigned."
+      ],
+      "source_answer_index": 1,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Отбор ограничен клубом.",
+            "kk": "Іріктеу үйірмемен шектелген.",
+            "en": "Sampling is restricted to the club."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Интерес к шахматам может влиять на членство.",
+            "kk": "Шахматқа қызығушылық мүшелікке әсер етуі мүмкін.",
+            "en": "Interest in chess may affect membership."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Остальные ученики не опрошены.",
+            "kk": "Басқа оқушылар сұралмаған.",
+            "en": "Other students were not surveyed."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Случайное назначение не указано.",
+            "kk": "Кездейсоқ тағайындау көрсетілмеген.",
+            "en": "Random assignment is not stated."
+          }
+        }
+      ],
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-007",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из добровольцев случайно сформировали две группы. Метод A дал средний прирост 12 баллов, метод B — 8. Какой вывод лучше всего обоснован?",
+        "kk": "Еріктілер кездейсоқ екі топқа бөлінді. A әдісі орташа 12 балл, B әдісі 8 балл өсім берді. Қай қорытынды ең негізді?",
+        "en": "Volunteers were randomly assigned to two groups. Method A yielded a mean gain of 12 points, B of 8. Which conclusion is best supported?"
+      },
+      "source_answer": "A well-conducted experiment supports a causal advantage of A for the studied participants.",
+      "track": "sat_math",
+      "sat_skill_id": "statistical_claims",
+      "prerequisite_school_skills": [
+        "reasoning",
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Случайное распределение поддерживает причинное сравнение, но не гарантирует репрезентативность или индивидуальный эффект.",
+        "kk": "Кездейсоқ бөлу себептік салыстыруды қолдайды, бірақ репрезентативтілікке не жеке әсерге кепілдік бермейді.",
+        "en": "Random assignment supports causal comparison, but does not guarantee representativeness or an individual effect."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Найдём разность средних приростов.",
+            "kk": "Орташа өсімдер айырмасын табамыз.",
+            "en": "Compute the difference in mean gains."
+          },
+          "why": {
+            "ru": "Это наблюдаемая средняя разность между группами, не результат каждого человека.",
+            "kk": "Бұл әр адамның нәтижесі емес, топтар арасындағы бақыланған орташа айырма.",
+            "en": "This is the observed group mean difference, not each person's result."
+          },
+          "result": {
+            "ru": "12−8=4",
+            "kk": "12−8=4",
+            "en": "12−8=4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Различим случайный отбор и распределение.",
+            "kk": "Кездейсоқ іріктеу мен бөлуді ажыратамыз.",
+            "en": "Distinguish random sampling from assignment."
+          },
+          "why": {
+            "ru": "Распределение снижает систематические различия групп, но добровольцы могут не представлять всех учеников.",
+            "kk": "Бөлу топтардың жүйелі айырмасын азайтады, бірақ еріктілер барлық оқушыны көрсетпеуі мүмкін.",
+            "en": "Assignment reduces systematic group differences, but volunteers may not represent all students."
+          },
+          "result": {
+            "ru": "assignment≠sampling",
+            "kk": "assignment≠sampling",
+            "en": "assignment≠sampling"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем осторожный причинный вывод.",
+            "kk": "Сақ себептік қорытындыны таңдаймыз.",
+            "en": "Choose the cautious causal conclusion."
+          },
+          "why": {
+            "ru": "Вариант 2 учитывает дизайн эксперимента и ограничивает область вывода.",
+            "kk": "2-нұсқа тәжірибе дизайнын ескеріп, қорытынды аясын шектейді.",
+            "en": "Option 2 respects the experimental design and limits the conclusion."
+          },
+          "result": {
+            "ru": "Причинное преимущество для изученных участников.",
+            "kk": "Зерттелген қатысушылар үшін себептік артықшылық.",
+            "en": "Causal advantage for the studied participants."
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Вывод ограничен участниками и учитывает случайное распределение.",
+        "kk": "Қорытынды қатысушылармен шектеліп, кездейсоқ бөлуді ескереді.",
+        "en": "The conclusion limits scope and respects random assignment."
+      },
+      "common_error": {
+        "ru": "Не превращайте среднюю разность в индивидуальную гарантию или универсальный вывод.",
+        "kk": "Орташа айырманы жеке кепілдікке не әмбебап қорытындыға айналдырмаңыз.",
+        "en": "Do not turn a mean difference into an individual guarantee or universal claim."
+      },
+      "correction": {
+        "ru": "Случайное распределение поддерживает причинное сравнение, но не гарантирует репрезентативность или индивидуальный эффект.",
+        "kk": "Кездейсоқ бөлу себептік салыстыруды қолдайды, бірақ репрезентативтілікке не жеке әсерге кепілдік бермейді.",
+        "en": "Random assignment supports causal comparison, but does not guarantee representativeness or an individual effect."
+      },
+      "hint": {
+        "ru": "Найдём разность средних приростов.",
+        "kk": "Орташа өсімдер айырмасын табамыз.",
+        "en": "Compute the difference in mean gains."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_options": [
+        "A causes larger gains for every student.",
+        "A well-conducted experiment supports a causal advantage of A for the studied participants.",
+        "A guarantees each person a gain of 4.",
+        "Random assignment makes volunteers representative."
+      ],
+      "source_answer_index": 1,
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Средний эффект не равен эффекту у каждого.",
+            "kk": "Орташа әсер әр адамның әсеріне тең емес.",
+            "en": "A mean effect is not each individual's effect."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Вывод ограничен участниками и учитывает случайное распределение.",
+            "kk": "Қорытынды қатысушылармен шектеліп, кездейсоқ бөлуді ескереді.",
+            "en": "The conclusion limits scope and respects random assignment."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Четыре — разность средних, не гарантия.",
+            "kk": "Төрт — орташалар айырмасы, кепілдік емес.",
+            "en": "Four is a mean difference, not a guarantee."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Распределение не заменяет репрезентативный отбор.",
+            "kk": "Бөлу репрезентативті іріктеуді алмастырмайды.",
+            "en": "Assignment does not replace representative sampling."
+          }
+        }
+      ],
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-008",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Основание треугольника равно 12, высота к этому основанию 7. Найдите площадь.",
+        "kk": "Үшбұрыштың табаны 12, оған түсірілген биіктігі 7. Ауданын табыңыз.",
+        "en": "A triangle has base 12 and corresponding height 7. Find its area."
+      },
+      "source_answer": "42",
+      "track": "sat_math",
+      "sat_skill_id": "area_volume",
+      "prerequisite_school_skills": [
+        "area"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Два равных треугольника можно соединить в параллелограмм той же высоты и основания.",
+        "kk": "Екі тең үшбұрышты табаны мен биіктігі бірдей параллелограммға біріктіруге болады.",
+        "en": "Two congruent triangles can form a parallelogram with the same base and height."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Выберем основание и перпендикулярную высоту.",
+            "kk": "Табан мен перпендикуляр биіктікті таңдаймыз.",
+            "en": "Identify the base and perpendicular height."
+          },
+          "why": {
+            "ru": "Высота измеряется перпендикулярно основанию, а не вдоль наклонной стороны.",
+            "kk": "Биіктік көлбеу қабырға бойымен емес, табанға перпендикуляр өлшенеді.",
+            "en": "Height is measured perpendicular to the base, not along a sloping side."
+          },
+          "result": {
+            "ru": "b=12; h=7",
+            "kk": "b=12; h=7",
+            "en": "b=12; h=7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём площадь соответствующего параллелограмма.",
+            "kk": "Сәйкес параллелограмм ауданын табамыз.",
+            "en": "Find the corresponding parallelogram area."
+          },
+          "why": {
+            "ru": "Его площадь равна произведению основания и высоты.",
+            "kk": "Оның ауданы табан мен биіктік көбейтіндісіне тең.",
+            "en": "Its area equals base times height."
+          },
+          "result": {
+            "ru": "12×7=84",
+            "kk": "12×7=84",
+            "en": "12×7=84"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на два.",
+            "kk": "Екіге бөлеміз.",
+            "en": "Divide by two."
+          },
+          "why": {
+            "ru": "Один треугольник составляет половину такого параллелограмма.",
+            "kk": "Бір үшбұрыш осындай параллелограммның жартысын құрайды.",
+            "en": "One triangle occupies half that parallelogram."
+          },
+          "result": {
+            "ru": "A=84/2=42",
+            "kk": "A=84/2=42",
+            "en": "A=84/2=42"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2×42=12×7",
+        "kk": "Тексеру: 2×42=12×7",
+        "en": "Check: 2×42=12×7"
+      },
+      "common_error": {
+        "ru": "Не пропускайте множитель 1/2.",
+        "kk": "1/2 көбейткішін қалдырмаңыз.",
+        "en": "Do not omit the factor 1/2."
+      },
+      "correction": {
+        "ru": "Два равных треугольника можно соединить в параллелограмм той же высоты и основания.",
+        "kk": "Екі тең үшбұрышты табаны мен биіктігі бірдей параллелограммға біріктіруге болады.",
+        "en": "Two congruent triangles can form a parallelogram with the same base and height."
+      },
+      "hint": {
+        "ru": "Выберем основание и перпендикулярную высоту.",
+        "kk": "Табан мен перпендикуляр биіктікті таңдаймыз.",
+        "en": "Identify the base and perpendicular height."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-009",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Объём прямоугольного параллелепипеда 240. Длину увеличили в 1,5 раза, ширину уменьшили вдвое, высоту оставили прежней. Найдите новый объём.",
+        "kk": "Тікбұрышты параллелепипед көлемі 240. Ұзындығы 1,5 есе артты, ені екі есе кеміді, биіктігі өзгермеді. Жаңа көлемді табыңыз.",
+        "en": "A rectangular prism has volume 240. Its length is multiplied by 1.5, width halved, and height unchanged. Find the new volume."
+      },
+      "source_answer": "180",
+      "track": "sat_math",
+      "sat_skill_id": "area_volume",
+      "prerequisite_school_skills": [
+        "volume",
+        "proportion"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Объём — произведение трёх размеров, поэтому масштаб каждого размера умножает объём.",
+        "kk": "Көлем үш өлшемнің көбейтіндісі, сондықтан әр өлшем масштабы көлемді көбейтеді.",
+        "en": "Volume is the product of three dimensions, so each scale factor multiplies volume."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем исходный объём.",
+            "kk": "Бастапқы көлемді жазамыз.",
+            "en": "Write the original volume."
+          },
+          "why": {
+            "ru": "Произведение длины, ширины и высоты равно 240.",
+            "kk": "Ұзындық, ен және биіктік көбейтіндісі 240-қа тең.",
+            "en": "The product of length, width and height is 240."
+          },
+          "result": {
+            "ru": "lwh=240",
+            "kk": "lwh=240",
+            "en": "lwh=240"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перемножим коэффициенты изменения.",
+            "kk": "Өзгеріс коэффициенттерін көбейтеміз.",
+            "en": "Multiply the scale factors."
+          },
+          "why": {
+            "ru": "Неизменная высота имеет коэффициент 1.",
+            "kk": "Өзгермеген биіктіктің коэффициенті 1.",
+            "en": "An unchanged height has factor 1."
+          },
+          "result": {
+            "ru": "1.5×0.5×1=0.75",
+            "kk": "1.5×0.5×1=0.75",
+            "en": "1.5×0.5×1=0.75"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим исходный объём на 0,75.",
+            "kk": "Бастапқы көлемді 0,75-ке көбейтеміз.",
+            "en": "Multiply the original volume by 0.75."
+          },
+          "why": {
+            "ru": "Новый объём составляет три четверти старого.",
+            "kk": "Жаңа көлем ескінің төрттен үшіне тең.",
+            "en": "The new volume is three quarters of the original."
+          },
+          "result": {
+            "ru": "240×0.75=180",
+            "kk": "240×0.75=180",
+            "en": "240×0.75=180"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 180/240=3/4",
+        "kk": "Тексеру: 180/240=3/4",
+        "en": "Check: 180/240=3/4"
+      },
+      "common_error": {
+        "ru": "Не складывайте коэффициенты размеров.",
+        "kk": "Өлшем коэффициенттерін қоспаңыз.",
+        "en": "Do not add dimension scale factors."
+      },
+      "correction": {
+        "ru": "Объём — произведение трёх размеров, поэтому масштаб каждого размера умножает объём.",
+        "kk": "Көлем үш өлшемнің көбейтіндісі, сондықтан әр өлшем масштабы көлемді көбейтеді.",
+        "en": "Volume is the product of three dimensions, so each scale factor multiplies volume."
+      },
+      "hint": {
+        "ru": "Запишем исходный объём.",
+        "kk": "Бастапқы көлемді жазамыз.",
+        "en": "Write the original volume."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-010",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике гипотенуза 10, катет напротив угла θ равен 6. Найдите sin θ.",
+        "kk": "Тікбұрышты үшбұрыштың гипотенузасы 10, θ бұрышына қарсы катеті 6. sin θ-ны табыңыз.",
+        "en": "In a right triangle, the hypotenuse is 10 and the leg opposite angle θ is 6. Find sin θ."
+      },
+      "source_answer": "3/5",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "trigonometry"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+        "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең.",
+        "en": "The sine of an acute angle is opposite leg divided by hypotenuse."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Определим противоположный катет.",
+            "kk": "Қарсы катетті анықтаймыз.",
+            "en": "Identify the opposite leg."
+          },
+          "why": {
+            "ru": "Он не касается вершины угла θ.",
+            "kk": "Ол θ бұрышының төбесіне жанаспайды.",
+            "en": "It does not touch the vertex of angle θ."
+          },
+          "result": {
+            "ru": "o=6",
+            "kk": "o=6",
+            "en": "o=6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Определим гипотенузу.",
+            "kk": "Гипотенузаны анықтаймыз.",
+            "en": "Identify the hypotenuse."
+          },
+          "why": {
+            "ru": "Она лежит напротив прямого угла и имеет длину 10.",
+            "kk": "Ол тік бұрышқа қарсы жатады, ұзындығы 10.",
+            "en": "It is opposite the right angle and has length 10."
+          },
+          "result": {
+            "ru": "h=10",
+            "kk": "h=10",
+            "en": "h=10"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим и сократим дробь.",
+            "kk": "Бөліп, бөлшекті қысқартамыз.",
+            "en": "Divide and reduce."
+          },
+          "why": {
+            "ru": "Синус использует именно эти две стороны.",
+            "kk": "Синус дәл осы екі қабырғаны қолданады.",
+            "en": "Sine uses precisely these two sides."
+          },
+          "result": {
+            "ru": "sin θ=6/10=3/5",
+            "kk": "sin θ=6/10=3/5",
+            "en": "sin θ=6/10=3/5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 3/5×10=6",
+        "kk": "Тексеру: 3/5×10=6",
+        "en": "Check: 3/5×10=6"
+      },
+      "common_error": {
+        "ru": "Не используйте прилежащий катет вместо противолежащего.",
+        "kk": "Қарсы катеттің орнына іргелес катетті қолданбаңыз.",
+        "en": "Do not use the adjacent leg instead of the opposite."
+      },
+      "correction": {
+        "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+        "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең.",
+        "en": "The sine of an acute angle is opposite leg divided by hypotenuse."
+      },
+      "hint": {
+        "ru": "Определим противоположный катет.",
+        "kk": "Қарсы катетті анықтаймыз.",
+        "en": "Identify the opposite leg."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-011",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике для острого угла θ известно cos θ=5/13. Найдите tan θ.",
+        "kk": "Тікбұрышты үшбұрышта сүйір θ бұрышы үшін cos θ=5/13. tan θ-ны табыңыз.",
+        "en": "For acute angle θ in a right triangle, cos θ=5/13. Find tan θ."
+      },
+      "source_answer": "12/5",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "trigonometry",
+        "pythagoras"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Косинус задаёт отношение прилежащего катета к гипотенузе; тангенс требует оба катета.",
+        "kk": "Косинус іргелес катеттің гипотенузаға қатынасын береді; тангенске екі катет керек.",
+        "en": "Cosine gives adjacent over hypotenuse; tangent needs both legs."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Выберем масштаб длин 5 и 13.",
+            "kk": "Ұзындық масштабын 5 және 13 деп таңдаймыз.",
+            "en": "Choose lengths 5 and 13."
+          },
+          "why": {
+            "ru": "Подобные треугольники имеют одинаковые отношения сторон, поэтому можно выбрать удобный масштаб.",
+            "kk": "Ұқсас үшбұрыштардың қабырға қатынастары бірдей, сондықтан ыңғайлы масштаб таңдауға болады.",
+            "en": "Similar triangles have equal side ratios, so choose a convenient scale."
+          },
+          "result": {
+            "ru": "a=5; h=13",
+            "kk": "a=5; h=13",
+            "en": "a=5; h=13"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём противолежащий катет по Пифагору.",
+            "kk": "Қарсы катетті Пифагор бойынша табамыз.",
+            "en": "Find the opposite leg using Pythagoras."
+          },
+          "why": {
+            "ru": "Квадрат гипотенузы равен сумме квадратов катетов.",
+            "kk": "Гипотенуза квадраты катеттер квадраттарының қосындысына тең.",
+            "en": "The hypotenuse squared is the sum of the leg squares."
+          },
+          "result": {
+            "ru": "o=√(169−25)=12",
+            "kk": "o=√(169−25)=12",
+            "en": "o=√(169−25)=12"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим противолежащий катет на прилежащий.",
+            "kk": "Қарсы катетті іргелес катетке бөлеміз.",
+            "en": "Divide opposite by adjacent."
+          },
+          "why": {
+            "ru": "Тангенс не использует гипотенузу непосредственно.",
+            "kk": "Тангенс гипотенузаны тікелей қолданбайды.",
+            "en": "Tangent does not directly use the hypotenuse."
+          },
+          "result": {
+            "ru": "tan θ=12/5",
+            "kk": "tan θ=12/5",
+            "en": "tan θ=12/5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 5²+12²=13²",
+        "kk": "Тексеру: 5²+12²=13²",
+        "en": "Check: 5²+12²=13²"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 12/13: это синус.",
+        "kk": "12/13 деп жауап бермеңіз: ол синус.",
+        "en": "Do not answer 12/13; that is sine."
+      },
+      "correction": {
+        "ru": "Косинус задаёт отношение прилежащего катета к гипотенузе; тангенс требует оба катета.",
+        "kk": "Косинус іргелес катеттің гипотенузаға қатынасын береді; тангенске екі катет керек.",
+        "en": "Cosine gives adjacent over hypotenuse; tangent needs both legs."
+      },
+      "hint": {
+        "ru": "Выберем масштаб длин 5 и 13.",
+        "kk": "Ұзындық масштабын 5 және 13 деп таңдаймыз.",
+        "en": "Choose lengths 5 and 13."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-012",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Длина окружности равна 18π. Найдите радиус.",
+        "kk": "Шеңбер ұзындығы 18π. Радиусты табыңыз.",
+        "en": "A circle has circumference 18π. Find its radius."
+      },
+      "source_answer": "9",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Длина окружности C=2πr; радиус вдвое меньше диаметра.",
+        "kk": "Шеңбер ұзындығы C=2πr; радиус диаметрдің жартысы.",
+        "en": "Circumference C=2πr; radius is half the diameter."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем формулу длины окружности.",
+            "kk": "Шеңбер ұзындығы формуласын жазамыз.",
+            "en": "Write the circumference formula."
+          },
+          "why": {
+            "ru": "Число π связывает длину окружности с диаметром 2r.",
+            "kk": "π саны шеңбер ұзындығын 2r диаметрімен байланыстырады.",
+            "en": "π relates circumference to diameter 2r."
+          },
+          "result": {
+            "ru": "C=2πr",
+            "kk": "C=2πr",
+            "en": "C=2πr"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим 18π.",
+            "kk": "18π мәнін қоямыз.",
+            "en": "Substitute 18π."
+          },
+          "why": {
+            "ru": "Обе части содержат ненулевой множитель π.",
+            "kk": "Екі жақта да нөлден өзге π көбейткіші бар.",
+            "en": "Both sides contain the nonzero factor π."
+          },
+          "result": {
+            "ru": "18π=2πr",
+            "kk": "18π=2πr",
+            "en": "18π=2πr"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на 2π.",
+            "kk": "2π-ге бөлеміз.",
+            "en": "Divide by 2π."
+          },
+          "why": {
+            "ru": "Деление выделяет радиус.",
+            "kk": "Бөлу радиусты жеке қалдырады.",
+            "en": "Division isolates the radius."
+          },
+          "result": {
+            "ru": "r=18/2=9",
+            "kk": "r=18/2=9",
+            "en": "r=18/2=9"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2π×9=18π",
+        "kk": "Тексеру: 2π×9=18π",
+        "en": "Check: 2π×9=18π"
+      },
+      "common_error": {
+        "ru": "Не используйте формулу площади πr².",
+        "kk": "πr² аудан формуласын қолданбаңыз.",
+        "en": "Do not use the area formula πr²."
+      },
+      "correction": {
+        "ru": "Длина окружности C=2πr; радиус вдвое меньше диаметра.",
+        "kk": "Шеңбер ұзындығы C=2πr; радиус диаметрдің жартысы.",
+        "en": "Circumference C=2πr; radius is half the diameter."
+      },
+      "hint": {
+        "ru": "Запишем формулу длины окружности.",
+        "kk": "Шеңбер ұзындығы формуласын жазамыз.",
+        "en": "Write the circumference formula."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-C-013",
+      "source_path": "education/bank/sat_math_r9_3_data_geometry.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Окружность x²+y²−8x+6y=0. Найдите сумму квадрата радиуса и x-координаты центра.",
+        "kk": "x²+y²−8x+6y=0 шеңбері берілген. Радиус квадраты мен центрдің x координатасының қосындысын табыңыз.",
+        "en": "For the circle x²+y²−8x+6y=0, find the sum of the squared radius and the x-coordinate of its center."
+      },
+      "source_answer": "29",
+      "track": "sat_math",
+      "sat_skill_id": "circles",
+      "prerequisite_school_skills": [
+        "circles",
+        "quadratics",
+        "coordinates"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте смысл ответа.",
+        "kk": "Өзіңіз шешіп, жауап мағынасын тексеріңіз.",
+        "en": "Solve independently and check the meaning of the answer."
+      },
+      "concept": {
+        "ru": "Стандартная форма окружности (x−h)²+(y−k)²=r² позволяет прочитать центр и радиус после выделения полных квадратов.",
+        "kk": "Шеңбердің стандарт түрі (x−h)²+(y−k)²=r² толық квадраттарды бөлгеннен кейін центр мен радиусты анықтауға мүмкіндік береді.",
+        "en": "The standard form (x−h)²+(y−k)²=r² reveals the center and radius after completing squares."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Сгруппируем члены по координатам.",
+            "kk": "Мүшелерді координаталар бойынша топтаймыз.",
+            "en": "Group terms by coordinate."
+          },
+          "why": {
+            "ru": "Для каждой переменной отдельно выделяем полный квадрат.",
+            "kk": "Әр айнымалы үшін толық квадратты бөлек бөлеміз.",
+            "en": "Complete a square separately for each variable."
+          },
+          "result": {
+            "ru": "(x²−8x)+(y²+6y)=0",
+            "kk": "(x²−8x)+(y²+6y)=0",
+            "en": "(x²−8x)+(y²+6y)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 16 и 9 к обеим частям.",
+            "kk": "Екі жаққа 16 және 9 қосамыз.",
+            "en": "Add 16 and 9 to both sides."
+          },
+          "why": {
+            "ru": "Квадраты половин линейных коэффициентов создают полные квадраты; одинаковое прибавление сохраняет равенство.",
+            "kk": "Сызықтық коэффициенттер жартысының квадраттары толық квадрат жасайды; бірдей қосу теңдікті сақтайды.",
+            "en": "Squares of half the linear coefficients create perfect squares; equal additions preserve equality."
+          },
+          "result": {
+            "ru": "(x−4)²+(y+3)²=25",
+            "kk": "(x−4)²+(y+3)²=25",
+            "en": "(x−4)²+(y+3)²=25"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем h и r², затем сложим.",
+            "kk": "h пен r²-ты оқып, қосамыз.",
+            "en": "Read h and r², then add."
+          },
+          "why": {
+            "ru": "Центр (4,−3), справа стоит квадрат радиуса, не радиус.",
+            "kk": "Центр (4,−3), оң жақта радиус емес, радиус квадраты тұр.",
+            "en": "The center is (4,−3); the right side is radius squared, not radius."
+          },
+          "result": {
+            "ru": "25+4=29",
+            "kk": "25+4=29",
+            "en": "25+4=29"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (x−4)²+(y+3)²−25=x²+y²−8x+6y",
+        "kk": "Тексеру: (x−4)²+(y+3)²−25=x²+y²−8x+6y",
+        "en": "Check: (x−4)²+(y+3)²−25=x²+y²−8x+6y"
+      },
+      "common_error": {
+        "ru": "Не складывайте 5 и 4: требуется квадрат радиуса.",
+        "kk": "5 пен 4-ті қоспаңыз: радиус квадраты қажет.",
+        "en": "Do not add 5 and 4; the squared radius is requested."
+      },
+      "correction": {
+        "ru": "Стандартная форма окружности (x−h)²+(y−k)²=r² позволяет прочитать центр и радиус после выделения полных квадратов.",
+        "kk": "Шеңбердің стандарт түрі (x−h)²+(y−k)²=r² толық квадраттарды бөлгеннен кейін центр мен радиусты анықтауға мүмкіндік береді.",
+        "en": "The standard form (x−h)²+(y−k)²=r² reveals the center and radius after completing squares."
+      },
+      "hint": {
+        "ru": "Сгруппируем члены по координатам.",
+        "kk": "Мүшелерді координаталар бойынша топтаймыз.",
+        "en": "Group terms by coordinate."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило и границы применимости.",
+        "kk": "Ереже мен қолданылу шектерін түсіндіріңіз.",
+        "en": "Explain the rule and limits of its applicability."
+      },
+      "status": "draft",
+      "source_ref": "a9c70cfe4b304032ac2b434e76afb009bd0e479f"
+    }
+  ]
+}
