@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "notes": "Editorial grade references, not verified curriculum. Diagnostic micro-checks are not canonical bank inventory.",
+  "nodes": [
+    {
+      "id": "P01",
+      "skill": "addition",
+      "intro_grade_editorial": 1,
+      "requires": [],
+      "recap": {
+        "ru": "Сложение объединяет группы: 3+4=7.",
+        "kk": "Қосу топтарды біріктіреді: 3+4=7.",
+        "en": "Addition combines groups: 3+4=7."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько всего: 2+6?",
+          "kk": "Барлығы нешеу: 2+6?",
+          "en": "How many altogether: 2+6?"
+        },
+        "answer": "8",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P02",
+      "skill": "subtraction",
+      "intro_grade_editorial": 1,
+      "requires": [
+        "P01"
+      ],
+      "recap": {
+        "ru": "Вычитание находит остаток или разность: 9−4=5.",
+        "kk": "Азайту қалдықты немесе айырманы табады: 9−4=5.",
+        "en": "Subtraction finds the remainder or difference: 9−4=5."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Было 8, убрали 3. Сколько осталось?",
+          "kk": "8 заттың 3-еуін алдық. Нешеуі қалды?",
+          "en": "Start with 8 and remove 3. How many remain?"
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P03",
+      "skill": "multiplication",
+      "intro_grade_editorial": 2,
+      "requires": [
+        "P01"
+      ],
+      "recap": {
+        "ru": "Умножение целых неотрицательных чисел означает равные группы: 3×4=4+4+4=12.",
+        "kk": "Теріс емес бүтін сандарды көбейту тең топтарды білдіреді: 3×4=4+4+4=12.",
+        "en": "Multiplying nonnegative integers counts equal groups: 3×4=4+4+4=12."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "5 групп по 3 предмета. Сколько всего?",
+          "kk": "Әрқайсысында 3 зат бар 5 топ. Барлығы нешеу?",
+          "en": "Five groups of three objects. How many altogether?"
+        },
+        "answer": "15",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P04",
+      "skill": "division",
+      "intro_grade_editorial": 2,
+      "requires": [
+        "P03"
+      ],
+      "recap": {
+        "ru": "Деление на ненулевое число помогает найти размер равной группы: 12÷3=4, потому что 3×4=12.",
+        "kk": "Нөлден өзге санға бөлу тең топ мөлшерін табуға көмектеседі: 12÷3=4, себебі 3×4=12.",
+        "en": "Division by a nonzero number can find group size: 12÷3=4 because 3×4=12."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "20 предметов разделили на 4 равные группы. Сколько в одной?",
+          "kk": "20 затты 4 тең топқа бөлді. Бір топта нешеу?",
+          "en": "Share 20 objects into 4 equal groups. How many per group?"
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P05",
+      "skill": "order_operations",
+      "intro_grade_editorial": 3,
+      "requires": [
+        "P01",
+        "P03",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Сначала скобки, затем умножение и деление, затем сложение и вычитание. Операции равного приоритета выполняем слева направо: 2+3×4=14.",
+        "kk": "Алдымен жақша, кейін көбейту мен бөлу, соңында қосу мен азайту. Басымдығы бірдей амалдар солдан оңға орындалады: 2+3×4=14.",
+        "en": "Parentheses first, then multiplication/division, then addition/subtraction; equal precedence goes left to right: 2+3×4=14."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "2+6÷3=?",
+          "kk": "2+6÷3=?",
+          "en": "2+6÷3=?"
+        },
+        "answer": "4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P06",
+      "skill": "fractions",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P04"
+      ],
+      "recap": {
+        "ru": "В дроби 3/5 целое разделено на 5 равных частей, взяты 3.",
+        "kk": "3/5 бөлшегінде бүтін 5 тең бөлікке бөлініп, 3 бөлігі алынған.",
+        "en": "In 3/5 the whole is split into 5 equal parts and 3 are taken."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите 1/4 от 20.",
+          "kk": "20-ның 1/4 бөлігін табыңыз.",
+          "en": "Find 1/4 of 20."
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P07",
+      "skill": "fraction_operations",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "recap": {
+        "ru": "Дробь не меняется, если числитель и знаменатель умножить на одно ненулевое число: 1/2=3/6. Для сложения сначала делаем знаменатели одинаковыми.",
+        "kk": "Алым мен бөлімді бірдей нөлден өзге санға көбейтсек, бөлшек өзгермейді: 1/2=3/6. Қосу үшін бөлімдерді теңестіреміз.",
+        "en": "Multiplying numerator and denominator by the same nonzero number preserves the fraction: 1/2=3/6. Use a common denominator to add."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "1/2+1/4=?",
+          "kk": "1/2+1/4=?",
+          "en": "1/2+1/4=?"
+        },
+        "answer": "3/4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P08",
+      "skill": "decimals",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P06"
+      ],
+      "recap": {
+        "ru": "Десятая доля равна 1/10=0,1; сотая — 1/100=0,01.",
+        "kk": "Ондық үлес 1/10=0,1; жүздік үлес 1/100=0,01.",
+        "en": "One tenth is 1/10=0.1; one hundredth is 1/100=0.01."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Запишите 7/10 десятичной дробью.",
+          "kk": "7/10-ды ондық бөлшекпен жазыңыз.",
+          "en": "Write 7/10 as a decimal."
+        },
+        "answer": "0.7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P09",
+      "skill": "percentages",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P06",
+        "P08"
+      ],
+      "recap": {
+        "ru": "Процент — одна сотая целого: 25%=25/100=1/4.",
+        "kk": "Пайыз — бүтіннің жүзден бір үлесі: 25%=25/100=1/4.",
+        "en": "A percent means one hundredth of a whole: 25%=25/100=1/4."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите 10% от 80.",
+          "kk": "80-нің 10%-ын табыңыз.",
+          "en": "Find 10% of 80."
+        },
+        "answer": "8",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P10",
+      "skill": "proportion",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P03",
+        "P04",
+        "P07"
+      ],
+      "recap": {
+        "ru": "Отношение 2:3 сравнивает количества в одинаковых долях. 4:6=2:3, потому что обе части разделены на 2.",
+        "kk": "2:3 қатынасы шамаларды бірдей үлестермен салыстырады. 4:6=2:3, себебі екі мүшесі де 2-ге бөлінген.",
+        "en": "A 2:3 ratio compares quantities in equal-sized parts. 4:6=2:3 because both terms are divided by 2."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сократите 6:9 и запишите дробью.",
+          "kk": "6:9 қатынасын қысқартып, бөлшек түрінде жазыңыз.",
+          "en": "Simplify 6:9 and write as a fraction."
+        },
+        "answer": "2/3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P11",
+      "skill": "rational_numbers",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P02",
+        "P05"
+      ],
+      "recap": {
+        "ru": "Отрицательные числа расположены слева от нуля. Вычитание отрицательного числа равно прибавлению противоположного: 2−(−3)=5.",
+        "kk": "Теріс сандар нөлдің сол жағында орналасады. Теріс санды азайту оның қарама-қарсысын қосуға тең: 2−(−3)=5.",
+        "en": "Negative numbers are left of zero. Subtracting a negative adds its opposite: 2−(−3)=5."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "−4+7=?",
+          "kk": "−4+7=?",
+          "en": "−4+7=?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P12",
+      "skill": "linear_equations",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P02",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Равенство сохраняется, если к обеим частям прибавить одно число или разделить обе части на одно ненулевое число. x+3=8 ⇒ x=5.",
+        "kk": "Екі жаққа бірдей сан қоссақ немесе екі жағын бір нөлден өзге санға бөлсек, теңдік сақталады. x+3=8 ⇒ x=5.",
+        "en": "Equality is preserved by adding the same number or dividing both sides by the same nonzero number. x+3=8 ⇒ x=5."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Решите x+6=14.",
+          "kk": "x+6=14 теңдеуін шешіңіз.",
+          "en": "Solve x+6=14."
+        },
+        "answer": "8",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P13",
+      "skill": "expressions",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P03",
+        "P05"
+      ],
+      "recap": {
+        "ru": "Буква обозначает число. При подстановке заменяем букву данным числом: 2x+1 при x=3 равно 7.",
+        "kk": "Әріп санды белгілейді. Орнына қоюда әріпті берілген санмен ауыстырамыз: x=3 болса, 2x+1=7.",
+        "en": "A letter stands for a number. Substitute its value: 2x+1 at x=3 equals 7."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите 3x−1 при x=4.",
+          "kk": "x=4 болса, 3x−1 мәнін табыңыз.",
+          "en": "Evaluate 3x−1 at x=4."
+        },
+        "answer": "11",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P14",
+      "skill": "polynomials",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P11",
+        "P13"
+      ],
+      "recap": {
+        "ru": "Распределительный закон: a(b+c)=ab+ac. При раскрытии двух скобок умножаем каждый член первой на каждый член второй.",
+        "kk": "Үлестірімділік заңы: a(b+c)=ab+ac. Екі жақшаны ашқанда бірінші жақшаның әр мүшесін екіншінің әр мүшесіне көбейтеміз.",
+        "en": "Distributive law: a(b+c)=ab+ac. Multiply every term of the first bracket by every term of the second."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите коэффициент при x в (x+2)(x+3).",
+          "kk": "(x+2)(x+3) өрнегіндегі x коэффициентін табыңыз.",
+          "en": "Find the coefficient of x in (x+2)(x+3)."
+        },
+        "answer": "5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P15",
+      "skill": "powers_roots",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P03",
+        "P11"
+      ],
+      "recap": {
+        "ru": "Квадрат числа — произведение числа на себя. √25=5 означает неотрицательный корень, хотя (−5)² тоже равно 25.",
+        "kk": "Санның квадраты — өзіне көбейтіндісі. √25=5 — теріс емес түбір, бірақ (−5)² та 25-ке тең.",
+        "en": "Squaring multiplies a number by itself. √25=5 denotes the nonnegative root, although (−5)² also equals 25."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "√81=?",
+          "kk": "√81=?",
+          "en": "√81=?"
+        },
+        "answer": "9",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P16",
+      "skill": "quadratics",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P12",
+        "P14",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Корень уравнения превращает левую часть в ноль. Если (x−2)(x−5)=0, хотя бы один множитель равен нулю.",
+        "kk": "Теңдеу түбірі сол жақты нөлге айналдырады. (x−2)(x−5)=0 болса, кемінде бір көбейткіш нөл.",
+        "en": "A root makes the left-hand side zero. If (x−2)(x−5)=0, at least one factor is zero."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите больший корень (x−3)(x−7)=0.",
+          "kk": "(x−3)(x−7)=0 теңдеуінің үлкен түбірін табыңыз.",
+          "en": "Find the larger root of (x−3)(x−7)=0."
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P17",
+      "skill": "sequences",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P03",
+        "P13"
+      ],
+      "recap": {
+        "ru": "В арифметической прогрессии разность соседних членов постоянна: 4,7,10,… имеет разность 3.",
+        "kk": "Арифметикалық прогрессияда көршілес мүшелердің айырмасы тұрақты: 4,7,10,… айырмасы 3.",
+        "en": "An arithmetic sequence has a constant difference: 4,7,10,… has difference 3."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите следующий член: 5,9,13,…",
+          "kk": "Келесі мүшені табыңыз: 5,9,13,…",
+          "en": "Find the next term: 5,9,13,…"
+        },
+        "answer": "17",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P18",
+      "skill": "area",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P03"
+      ],
+      "recap": {
+        "ru": "Площадь прямоугольника — число единичных квадратов внутри: длина × ширина.",
+        "kk": "Тіктөртбұрыш ауданы — ішіндегі бірлік шаршылар саны: ұзындық × ен.",
+        "en": "Rectangle area counts unit squares: length × width."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Площадь прямоугольника 4×6 см? Ответ в см².",
+          "kk": "4×6 см тіктөртбұрыштың ауданы? Жауап см².",
+          "en": "Area of a 4 by 6 cm rectangle, in cm²?"
+        },
+        "answer": "24",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P19",
+      "skill": "pythagoras",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P15",
+        "P18"
+      ],
+      "recap": {
+        "ru": "Только в прямоугольном треугольнике квадрат гипотенузы равен сумме квадратов катетов: 3²+4²=5².",
+        "kk": "Тек тікбұрышты үшбұрышта гипотенуза квадраты катеттер квадраттарының қосындысына тең: 3²+4²=5².",
+        "en": "In a right triangle only, the hypotenuse squared equals the sum of squared legs: 3²+4²=5²."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Катеты 6 и 8. Найдите гипотенузу.",
+          "kk": "Катеттер 6 және 8. Гипотенузаны табыңыз.",
+          "en": "Legs 6 and 8. Find the hypotenuse."
+        },
+        "answer": "10",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P20",
+      "skill": "probability",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P06",
+        "P07"
+      ],
+      "recap": {
+        "ru": "При равновозможных исходах вероятность — число благоприятных исходов, делённое на число всех исходов.",
+        "kk": "Тең мүмкіндікті нәтижелерде ықтималдық — қолайлы нәтижелер санының барлық нәтижелер санына қатынасы.",
+        "en": "For equally likely outcomes, probability is favourable outcomes divided by all outcomes."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Из 5 одинаковых шаров 2 красные. Вероятность достать красный?",
+          "kk": "5 бірдей шардың 2-еуі қызыл. Қызылды алу ықтималдығы?",
+          "en": "Of 5 equally likely balls, 2 are red. Probability of drawing red?"
+        },
+        "answer": "2/5",
+        "format": "numeric"
+      },
+      "status": "draft"
+    }
+  ]
+}
