@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R93-C-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "ratios_rates_units",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-1",
+      "prompt": {
+        "ru": "Два насоса вместе наполняют бак за 6 часов. Первый отдельно наполняет его за 10 часов. За сколько часов второй наполнит бак отдельно?",
+        "kk": "Екі сорғы бірге бакты 6 сағатта толтырады. Біріншісі жеке 10 сағатта толтырады. Екіншісі жеке неше сағатта толтырады?",
+        "en": "Two pumps fill a tank together in 6 hours. The first alone takes 10 hours. How many hours does the second alone take?"
+      },
+      "answer": "15",
+      "status": "draft",
+      "explanation": {
+        "ru": "Складываются производительности, а не времена выполнения работы. Примем объём бака за единицу. Тогда производительность равна доле бака за час. r₁=1/10; r₁+r₂=1/6 Вычтем производительность первого насоса. Приводим дроби к общему знаменателю 30, чтобы получить производительность второго. r₂=1/6−1/10=5/30−3/30=1/15 Возьмём обратную величину. Если за час заполняется 1/15 бака, на целый бак требуется 15 часов. t₂=15 Проверка: 1/10+1/15=1/6",
+        "kk": "Жұмыс уақыттары емес, өнімділіктер қосылады. Бак көлемін бірлік деп аламыз. Сонда өнімділік бір сағаттағы бак үлесіне тең. r₁=1/10; r₁+r₂=1/6 Бірінші сорғы өнімділігін азайтамыз. Екінші сорғы өнімділігін табу үшін бөлшектерді 30 ортақ бөліміне келтіреміз. r₂=1/6−1/10=5/30−3/30=1/15 Кері шаманы табамыз. Бір сағатта бактың 1/15 бөлігі толса, толық бакқа 15 сағат қажет. t₂=15 Тексеру: 1/10+1/15=1/6",
+        "en": "Rates of work add, not completion times. Treat the tank volume as one unit. A rate is then the fraction of the tank filled per hour. r₁=1/10; r₁+r₂=1/6 Subtract the first pump's rate. Use common denominator 30 to find the second rate. r₂=1/6−1/10=5/30−3/30=1/15 Take the reciprocal. Filling 1/15 per hour means 15 hours for the whole tank. t₂=15 Check: 1/10+1/15=1/6"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "percentages",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-2",
+      "prompt": {
+        "ru": "Цена товара выросла на 20%, затем снизилась на p%. Итоговая цена на 10% ниже первоначальной. Найдите p.",
+        "kk": "Тауар бағасы 20%-ға өсіп, кейін p%-ға төмендеді. Соңғы баға бастапқыдан 10% төмен. p-ны табыңыз.",
+        "en": "A price rises by 20%, then falls by p%. The final price is 10% below the original. Find p."
+      },
+      "answer": "25",
+      "status": "draft",
+      "explanation": {
+        "ru": "Последовательные процентные изменения перемножают коэффициенты, поскольку база изменяется. Примем начальную цену за 100. Проценты не зависят от масштаба цены; удобно сравнивать со 100. 100→120→90 Найдём величину второго снижения. Снижение происходит от новой цены 120 до 90. 120−90=30 Разделим снижение на его базу и умножим на 100. База второго процента равна 120, а не 100. p=30/120×100=25 Проверка: 1.2×0.75=0.9",
+        "kk": "Кезекті пайыздық өзгерістерде негіз өзгеретіндіктен коэффициенттер көбейтіледі. Бастапқы бағаны 100 деп аламыз. Пайыздар баға масштабына тәуелді емес; 100-бен салыстыру ыңғайлы. 100→120→90 Екінші төмендеудің шамасын табамыз. Төмендеу жаңа 120 бағасынан 90-ға дейін жүреді. 120−90=30 Төмендеуді негізіне бөліп, 100-ге көбейтеміз. Екінші пайыздың негізі 100 емес, 120. p=30/120×100=25 Тексеру: 1.2×0.75=0.9",
+        "en": "Successive percentage changes multiply factors because the base changes. Set the original price to 100. Percentages are scale invariant; 100 is a convenient reference. 100→120→90 Find the second decrease. The decrease is from the new price 120 to 90. 120−90=30 Divide the decrease by its base and multiply by 100. The second percentage is based on 120, not 100. p=30/120×100=25 Check: 1.2×0.75=0.9"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "two_variable_data",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-3",
+      "prompt": {
+        "ru": "В таблице пары (x,y): (1,4), (2,7), (3,10). Каково y при x=2?",
+        "kk": "Кестедегі (x,y) жұптары: (1,4), (2,7), (3,10). x=2 кезінде y нешеге тең?",
+        "en": "A table contains (x,y) pairs (1,4), (2,7), (3,10). What is y when x=2?"
+      },
+      "answer": "7",
+      "status": "draft",
+      "explanation": {
+        "ru": "В паре (x,y) первое число — вход, второе — соответствующий выход. Найдём пару с первым числом 2. Искомый вход задан как x=2. (2,7) Прочитаем второе число. Второе число в паре является y. y=7 Сверим выбранную пару с таблицей. Нужна запись при x=2, а не соседняя строка. (2,7) Проверка: (2,7)",
+        "kk": "(x,y) жұбында бірінші сан — кіріс, екіншісі — сәйкес шығыс. Бірінші саны 2 болатын жұпты табамыз. Ізделетін кіріс x=2 деп берілген. (2,7) Екінші санды оқимыз. Жұптағы екінші сан y болады. y=7 Таңдалған жұпты кестемен салыстырамыз. Көрші жол емес, x=2 жолы қажет. (2,7) Тексеру: (2,7)",
+        "en": "In an (x,y) pair, the first number is input and the second is the corresponding output. Find the pair whose first number is 2. The specified input is x=2. (2,7) Read the second number. The second coordinate is y. y=7 Check the selected pair against the table. The required row has x=2, not an adjacent input. (2,7) Check: (2,7)"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "two_variable_data",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-4",
+      "prompt": {
+        "ru": "Модель A: y=2x+5, модель B: y=3x+1. Для наблюдения (6,18) найдите абсолютную разность величин остатков двух моделей.",
+        "kk": "A моделі y=2x+5, B моделі y=3x+1. (6,18) бақылауы үшін екі модель қалдықтарының модульдері айырмасының модулін табыңыз.",
+        "en": "Model A is y=2x+5 and model B is y=3x+1. For observation (6,18), find the absolute difference between the magnitudes of their residuals."
+      },
+      "answer": "0",
+      "status": "draft",
+      "explanation": {
+        "ru": "Остаток — наблюдаемое значение минус прогноз. Модуль остатка измеряет величину ошибки без знака. Вычислим прогнозы при x=6. Обе модели оценивают одно и то же наблюдение. A=17; B=19 Вычтем прогнозы из наблюдаемого y=18. Знаки показывают недооценку и переоценку. e_A=1; e_B=−1 Сравним модули остатков. Обе ошибки имеют величину 1; противоположные знаки не делают одну больше другой. ||1|−|−1||=0 Проверка: |18−17|=|18−19|=1",
+        "kk": "Қалдық — бақылау мәнінен болжамды азайту. Қалдық модулі қатенің таңбасыз шамасын өлшейді. x=6 кезінде болжамдарды есептейміз. Екі модель бір бақылауды бағалайды. A=17; B=19 Болжамдарды y=18 бақылауынан азайтамыз. Таңбалар кем және артық бағалауды көрсетеді. e_A=1; e_B=−1 Қалдық модульдерін салыстырамыз. Екі қатенің шамасы 1; қарама-қарсы таңбалар бірін екіншісінен үлкен етпейді. ||1|−|−1||=0 Тексеру: |18−17|=|18−19|=1",
+        "en": "A residual is observed minus predicted. Its magnitude measures error without sign. Calculate predictions at x=6. Both models evaluate the same observation. A=17; B=19 Subtract predictions from observed y=18. Signs distinguish underprediction and overprediction. e_A=1; e_B=−1 Compare residual magnitudes. Both errors have magnitude 1; opposite signs do not make one larger. ||1|−|−1||=0 Check: |18−17|=|18−19|=1"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-5",
+      "prompt": {
+        "ru": "В случайной выборке из 400 учеников 60% поддерживают предложение; погрешность оценки ±5 процентных пунктов. В школе 2400 учеников. Найдите нижнюю границу оценки числа сторонников.",
+        "kk": "400 оқушыдан кездейсоқ алынған іріктеменің 60%-ы ұсынысты қолдайды; қателік ±5 пайыздық тармақ. Мектепте 2400 оқушы бар. Қолдаушылар саны бағасының төменгі шегін табыңыз.",
+        "en": "In a random sample of 400 students, 60% support a proposal, with margin of error ±5 percentage points. The school has 2400 students. Find the lower endpoint of the estimated number of supporters."
+      },
+      "answer": "1320",
+      "status": "draft",
+      "explanation": {
+        "ru": "Интервал доли можно масштабировать на размер совокупности. Это оценка, не гарантия точного количества. Вычислим нижнюю границу доли. Пять процентных пунктов вычитаются непосредственно из 60%. 60%−5%=55% Переведём процент в дробь. Деление на 100 позволяет умножать на число учеников. 55%=0.55 Умножим на 2400. Нас интересует число во всей школе, не только в выборке. 2400×0.55=1320 Проверка: 1320/2400=0.55",
+        "kk": "Үлес аралығын бас жиынтық көлеміне масштабтауға болады. Бұл баға, нақты санға кепілдік емес. Үлестің төменгі шегін есептейміз. Бес пайыздық тармақ 60%-дан тікелей азайтылады. 60%−5%=55% Пайызды бөлшекке айналдырамыз. 100-ге бөлу оқушы санына көбейтуге мүмкіндік береді. 55%=0.55 2400-ге көбейтеміз. Бізге тек іріктемедегі емес, бүкіл мектептегі сан қажет. 2400×0.55=1320 Тексеру: 1320/2400=0.55",
+        "en": "A proportion interval can be scaled to the population size. It is an estimate, not a guaranteed count. Find the lower proportion endpoint. Subtract five percentage points directly from 60%. 60%−5%=55% Convert the percentage to a fraction. Dividing by 100 makes it usable as a multiplier. 55%=0.55 Multiply by 2400. The target is the whole school, not only the sample. 2400×0.55=1320 Check: 1320/2400=0.55"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R93-C-6",
+      "prompt": {
+        "ru": "Исследователь опросил только участников школьного шахматного клуба об интересе к шахматам. Какой вывод о выборке наиболее обоснован?",
+        "kk": "Зерттеуші шахматқа қызығушылық туралы тек мектеп шахмат үйірмесінің мүшелерінен сұрады. Іріктеме туралы қай қорытынды ең негізді?",
+        "en": "A researcher surveys only school chess club members about interest in chess. Which conclusion about the sample is best supported?"
+      },
+      "answer": "The sample may be biased.",
+      "status": "draft",
+      "options": [
+        "The sample is representative.",
+        "The sample may be biased.",
+        "All students like chess.",
+        "Club membership is randomly assigned."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "ru": "Выборка из заинтересованной группы может быть смещена относительно всей школы. Определим исследуемую совокупность. Вопрос относится ко всем ученикам, а не только к клубу. N=all students Сравним выборку с совокупностью. Участники клуба могли выбирать клуб именно из интереса к шахматам. sample≠population Оценим возможность обобщения. Без репрезентативного отбора доля не обосновывает вывод обо всей школе. Выборка может быть смещена. Интерес к шахматам может влиять на членство.",
+        "kk": "Қызығушылығы бар топтан алынған іріктеме бүкіл мектепке қатысты ығысқан болуы мүмкін. Зерттелетін бас жиынтықты анықтаймыз. Сұрақ тек үйірмеге емес, барлық оқушыға қатысты. N=all students Іріктемені бас жиынтықпен салыстырамыз. Үйірме мүшелері шахматқа қызыққандықтан оны таңдауы мүмкін. sample≠population Жалпылау мүмкіндігін бағалаймыз. Репрезентативті іріктеусіз үлес бүкіл мектеп туралы қорытындыны негіздемейді. Іріктеме ығысқан болуы мүмкін. Шахматқа қызығушылық мүшелікке әсер етуі мүмкін.",
+        "en": "A sample drawn from an interested subgroup may be biased relative to the school. Identify the target population. The target is all students, not just club members. N=all students Compare the sample with the population. Members may have joined precisely because they like chess. sample≠population Assess generalizability. Without representative sampling, the proportion does not justify a school-wide conclusion. The sample may be biased. Interest in chess may affect membership."
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R93-C-7",
+      "prompt": {
+        "ru": "Из добровольцев случайно сформировали две группы. Метод A дал средний прирост 12 баллов, метод B — 8. Какой вывод лучше всего обоснован?",
+        "kk": "Еріктілер кездейсоқ екі топқа бөлінді. A әдісі орташа 12 балл, B әдісі 8 балл өсім берді. Қай қорытынды ең негізді?",
+        "en": "Volunteers were randomly assigned to two groups. Method A yielded a mean gain of 12 points, B of 8. Which conclusion is best supported?"
+      },
+      "answer": "A well-conducted experiment supports a causal advantage of A for the studied participants.",
+      "status": "draft",
+      "options": [
+        "A causes larger gains for every student.",
+        "A well-conducted experiment supports a causal advantage of A for the studied participants.",
+        "A guarantees each person a gain of 4.",
+        "Random assignment makes volunteers representative."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "ru": "Случайное распределение поддерживает причинное сравнение, но не гарантирует репрезентативность или индивидуальный эффект. Найдём разность средних приростов. Это наблюдаемая средняя разность между группами, не результат каждого человека. 12−8=4 Различим случайный отбор и распределение. Распределение снижает систематические различия групп, но добровольцы могут не представлять всех учеников. assignment≠sampling Выберем осторожный причинный вывод. Вариант 2 учитывает дизайн эксперимента и ограничивает область вывода. Причинное преимущество для изученных участников. Вывод ограничен участниками и учитывает случайное распределение.",
+        "kk": "Кездейсоқ бөлу себептік салыстыруды қолдайды, бірақ репрезентативтілікке не жеке әсерге кепілдік бермейді. Орташа өсімдер айырмасын табамыз. Бұл әр адамның нәтижесі емес, топтар арасындағы бақыланған орташа айырма. 12−8=4 Кездейсоқ іріктеу мен бөлуді ажыратамыз. Бөлу топтардың жүйелі айырмасын азайтады, бірақ еріктілер барлық оқушыны көрсетпеуі мүмкін. assignment≠sampling Сақ себептік қорытындыны таңдаймыз. 2-нұсқа тәжірибе дизайнын ескеріп, қорытынды аясын шектейді. Зерттелген қатысушылар үшін себептік артықшылық. Қорытынды қатысушылармен шектеліп, кездейсоқ бөлуді ескереді.",
+        "en": "Random assignment supports causal comparison, but does not guarantee representativeness or an individual effect. Compute the difference in mean gains. This is the observed group mean difference, not each person's result. 12−8=4 Distinguish random sampling from assignment. Assignment reduces systematic group differences, but volunteers may not represent all students. assignment≠sampling Choose the cautious causal conclusion. Option 2 respects the experimental design and limits the conclusion. Causal advantage for the studied participants. The conclusion limits scope and respects random assignment."
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "area_volume",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-8",
+      "prompt": {
+        "ru": "Основание треугольника равно 12, высота к этому основанию 7. Найдите площадь.",
+        "kk": "Үшбұрыштың табаны 12, оған түсірілген биіктігі 7. Ауданын табыңыз.",
+        "en": "A triangle has base 12 and corresponding height 7. Find its area."
+      },
+      "answer": "42",
+      "status": "draft",
+      "explanation": {
+        "ru": "Два равных треугольника можно соединить в параллелограмм той же высоты и основания. Выберем основание и перпендикулярную высоту. Высота измеряется перпендикулярно основанию, а не вдоль наклонной стороны. b=12; h=7 Найдём площадь соответствующего параллелограмма. Его площадь равна произведению основания и высоты. 12×7=84 Разделим на два. Один треугольник составляет половину такого параллелограмма. A=84/2=42 Проверка: 2×42=12×7",
+        "kk": "Екі тең үшбұрышты табаны мен биіктігі бірдей параллелограммға біріктіруге болады. Табан мен перпендикуляр биіктікті таңдаймыз. Биіктік көлбеу қабырға бойымен емес, табанға перпендикуляр өлшенеді. b=12; h=7 Сәйкес параллелограмм ауданын табамыз. Оның ауданы табан мен биіктік көбейтіндісіне тең. 12×7=84 Екіге бөлеміз. Бір үшбұрыш осындай параллелограммның жартысын құрайды. A=84/2=42 Тексеру: 2×42=12×7",
+        "en": "Two congruent triangles can form a parallelogram with the same base and height. Identify the base and perpendicular height. Height is measured perpendicular to the base, not along a sloping side. b=12; h=7 Find the corresponding parallelogram area. Its area equals base times height. 12×7=84 Divide by two. One triangle occupies half that parallelogram. A=84/2=42 Check: 2×42=12×7"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-009",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "area_volume",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-9",
+      "prompt": {
+        "ru": "Объём прямоугольного параллелепипеда 240. Длину увеличили в 1,5 раза, ширину уменьшили вдвое, высоту оставили прежней. Найдите новый объём.",
+        "kk": "Тікбұрышты параллелепипед көлемі 240. Ұзындығы 1,5 есе артты, ені екі есе кеміді, биіктігі өзгермеді. Жаңа көлемді табыңыз.",
+        "en": "A rectangular prism has volume 240. Its length is multiplied by 1.5, width halved, and height unchanged. Find the new volume."
+      },
+      "answer": "180",
+      "status": "draft",
+      "explanation": {
+        "ru": "Объём — произведение трёх размеров, поэтому масштаб каждого размера умножает объём. Запишем исходный объём. Произведение длины, ширины и высоты равно 240. lwh=240 Перемножим коэффициенты изменения. Неизменная высота имеет коэффициент 1. 1.5×0.5×1=0.75 Умножим исходный объём на 0,75. Новый объём составляет три четверти старого. 240×0.75=180 Проверка: 180/240=3/4",
+        "kk": "Көлем үш өлшемнің көбейтіндісі, сондықтан әр өлшем масштабы көлемді көбейтеді. Бастапқы көлемді жазамыз. Ұзындық, ен және биіктік көбейтіндісі 240-қа тең. lwh=240 Өзгеріс коэффициенттерін көбейтеміз. Өзгермеген биіктіктің коэффициенті 1. 1.5×0.5×1=0.75 Бастапқы көлемді 0,75-ке көбейтеміз. Жаңа көлем ескінің төрттен үшіне тең. 240×0.75=180 Тексеру: 180/240=3/4",
+        "en": "Volume is the product of three dimensions, so each scale factor multiplies volume. Write the original volume. The product of length, width and height is 240. lwh=240 Multiply the scale factors. An unchanged height has factor 1. 1.5×0.5×1=0.75 Multiply the original volume by 0.75. The new volume is three quarters of the original. 240×0.75=180 Check: 180/240=3/4"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-010",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "right_triangle_trig",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-10",
+      "prompt": {
+        "ru": "В прямоугольном треугольнике гипотенуза 10, катет напротив угла θ равен 6. Найдите sin θ.",
+        "kk": "Тікбұрышты үшбұрыштың гипотенузасы 10, θ бұрышына қарсы катеті 6. sin θ-ны табыңыз.",
+        "en": "In a right triangle, the hypotenuse is 10 and the leg opposite angle θ is 6. Find sin θ."
+      },
+      "answer": "3/5",
+      "status": "draft",
+      "explanation": {
+        "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе. Определим противоположный катет. Он не касается вершины угла θ. o=6 Определим гипотенузу. Она лежит напротив прямого угла и имеет длину 10. h=10 Разделим и сократим дробь. Синус использует именно эти две стороны. sin θ=6/10=3/5 Проверка: 3/5×10=6",
+        "kk": "Сүйір бұрыштың синусы қарсы катеттің гипотенузаға қатынасына тең. Қарсы катетті анықтаймыз. Ол θ бұрышының төбесіне жанаспайды. o=6 Гипотенузаны анықтаймыз. Ол тік бұрышқа қарсы жатады, ұзындығы 10. h=10 Бөліп, бөлшекті қысқартамыз. Синус дәл осы екі қабырғаны қолданады. sin θ=6/10=3/5 Тексеру: 3/5×10=6",
+        "en": "The sine of an acute angle is opposite leg divided by hypotenuse. Identify the opposite leg. It does not touch the vertex of angle θ. o=6 Identify the hypotenuse. It is opposite the right angle and has length 10. h=10 Divide and reduce. Sine uses precisely these two sides. sin θ=6/10=3/5 Check: 3/5×10=6"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-011",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "right_triangle_trig",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-11",
+      "prompt": {
+        "ru": "В прямоугольном треугольнике для острого угла θ известно cos θ=5/13. Найдите tan θ.",
+        "kk": "Тікбұрышты үшбұрышта сүйір θ бұрышы үшін cos θ=5/13. tan θ-ны табыңыз.",
+        "en": "For acute angle θ in a right triangle, cos θ=5/13. Find tan θ."
+      },
+      "answer": "12/5",
+      "status": "draft",
+      "explanation": {
+        "ru": "Косинус задаёт отношение прилежащего катета к гипотенузе; тангенс требует оба катета. Выберем масштаб длин 5 и 13. Подобные треугольники имеют одинаковые отношения сторон, поэтому можно выбрать удобный масштаб. a=5; h=13 Найдём противолежащий катет по Пифагору. Квадрат гипотенузы равен сумме квадратов катетов. o=√(169−25)=12 Разделим противолежащий катет на прилежащий. Тангенс не использует гипотенузу непосредственно. tan θ=12/5 Проверка: 5²+12²=13²",
+        "kk": "Косинус іргелес катеттің гипотенузаға қатынасын береді; тангенске екі катет керек. Ұзындық масштабын 5 және 13 деп таңдаймыз. Ұқсас үшбұрыштардың қабырға қатынастары бірдей, сондықтан ыңғайлы масштаб таңдауға болады. a=5; h=13 Қарсы катетті Пифагор бойынша табамыз. Гипотенуза квадраты катеттер квадраттарының қосындысына тең. o=√(169−25)=12 Қарсы катетті іргелес катетке бөлеміз. Тангенс гипотенузаны тікелей қолданбайды. tan θ=12/5 Тексеру: 5²+12²=13²",
+        "en": "Cosine gives adjacent over hypotenuse; tangent needs both legs. Choose lengths 5 and 13. Similar triangles have equal side ratios, so choose a convenient scale. a=5; h=13 Find the opposite leg using Pythagoras. The hypotenuse squared is the sum of the leg squares. o=√(169−25)=12 Divide opposite by adjacent. Tangent does not directly use the hypotenuse. tan θ=12/5 Check: 5²+12²=13²"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-012",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "circles",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-12",
+      "prompt": {
+        "ru": "Длина окружности равна 18π. Найдите радиус.",
+        "kk": "Шеңбер ұзындығы 18π. Радиусты табыңыз.",
+        "en": "A circle has circumference 18π. Find its radius."
+      },
+      "answer": "9",
+      "status": "draft",
+      "explanation": {
+        "ru": "Длина окружности C=2πr; радиус вдвое меньше диаметра. Запишем формулу длины окружности. Число π связывает длину окружности с диаметром 2r. C=2πr Подставим 18π. Обе части содержат ненулевой множитель π. 18π=2πr Разделим на 2π. Деление выделяет радиус. r=18/2=9 Проверка: 2π×9=18π",
+        "kk": "Шеңбер ұзындығы C=2πr; радиус диаметрдің жартысы. Шеңбер ұзындығы формуласын жазамыз. π саны шеңбер ұзындығын 2r диаметрімен байланыстырады. C=2πr 18π мәнін қоямыз. Екі жақта да нөлден өзге π көбейткіші бар. 18π=2πr 2π-ге бөлеміз. Бөлу радиусты жеке қалдырады. r=18/2=9 Тексеру: 2π×9=18π",
+        "en": "Circumference C=2πr; radius is half the diameter. Write the circumference formula. π relates circumference to diameter 2r. C=2πr Substitute 18π. Both sides contain the nonzero factor π. 18π=2πr Divide by 2π. Division isolates the radius. r=18/2=9 Check: 2π×9=18π"
+      }
+    },
+    {
+      "id": "BP-SAT-M-R93-C-013",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "circles",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-C-13",
+      "prompt": {
+        "ru": "Окружность x²+y²−8x+6y=0. Найдите сумму квадрата радиуса и x-координаты центра.",
+        "kk": "x²+y²−8x+6y=0 шеңбері берілген. Радиус квадраты мен центрдің x координатасының қосындысын табыңыз.",
+        "en": "For the circle x²+y²−8x+6y=0, find the sum of the squared radius and the x-coordinate of its center."
+      },
+      "answer": "29",
+      "status": "draft",
+      "explanation": {
+        "ru": "Стандартная форма окружности (x−h)²+(y−k)²=r² позволяет прочитать центр и радиус после выделения полных квадратов. Сгруппируем члены по координатам. Для каждой переменной отдельно выделяем полный квадрат. (x²−8x)+(y²+6y)=0 Прибавим 16 и 9 к обеим частям. Квадраты половин линейных коэффициентов создают полные квадраты; одинаковое прибавление сохраняет равенство. (x−4)²+(y+3)²=25 Прочитаем h и r², затем сложим. Центр (4,−3), справа стоит квадрат радиуса, не радиус. 25+4=29 Проверка: (x−4)²+(y+3)²−25=x²+y²−8x+6y",
+        "kk": "Шеңбердің стандарт түрі (x−h)²+(y−k)²=r² толық квадраттарды бөлгеннен кейін центр мен радиусты анықтауға мүмкіндік береді. Мүшелерді координаталар бойынша топтаймыз. Әр айнымалы үшін толық квадратты бөлек бөлеміз. (x²−8x)+(y²+6y)=0 Екі жаққа 16 және 9 қосамыз. Сызықтық коэффициенттер жартысының квадраттары толық квадрат жасайды; бірдей қосу теңдікті сақтайды. (x−4)²+(y+3)²=25 h пен r²-ты оқып, қосамыз. Центр (4,−3), оң жақта радиус емес, радиус квадраты тұр. 25+4=29 Тексеру: (x−4)²+(y+3)²−25=x²+y²−8x+6y",
+        "en": "The standard form (x−h)²+(y−k)²=r² reveals the center and radius after completing squares. Group terms by coordinate. Complete a square separately for each variable. (x²−8x)+(y²+6y)=0 Add 16 and 9 to both sides. Squares of half the linear coefficients create perfect squares; equal additions preserve equality. (x−4)²+(y+3)²=25 Read h and r², then add. The center is (4,−3); the right side is radius squared, not radius. 25+4=29 Check: (x−4)²+(y+3)²−25=x²+y²−8x+6y"
+      }
+    }
+  ]
+}
