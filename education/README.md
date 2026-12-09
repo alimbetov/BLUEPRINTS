@@ -6,11 +6,11 @@ Independent web-oriented education project. No Unreal Engine dependency.
 
 | Track | Scope | Seed | Target (planning only) |
 |---|---|---:|---:|
-| school_math | Kazakhstan grades 1–11 | 62 | 4000 |
+| school_math | Kazakhstan grades 1–11 | 72 | 6275 (provisional matrix) |
 | sat_math | Four College Board math domains | 8 | 1100 |
 | sat_rw | Four College Board reading/writing domains | 8 | 1100 |
 | general_english | CEFR A1–C2 | 12 | 2700 |
-| Total | | 90 | 8900 |
+| Total | | 100 | 11175 (provisional) |
 
 School math grade placement and CEFR tags are provisional pending independent curriculum and language review. Grade is separate from difficulty and CEFR; English and SAT tasks are not assigned a fixed grade. First expansion prioritizes grades 6 and 9 and prerequisite gaps.
 
@@ -50,3 +50,7 @@ All seed items are draft. Before acceptance: independent mathematical verificati
 - CEFR descriptors: https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search
 
 Prior work: https://github.com/alimbetov/SAT/tree/feat/kz-school-bilingual-pilot (reference only; no bulk import in R1). Existing Unreal course remains isolated in its original branch.
+
+## Mathematics taxonomy and levels
+
+[Registry](taxonomy/math_registry.json): 17 domains, 61 topics, 251 proposed grade-topic pairs and 1,255 level cells. Grade eligibility is editorial, not a verified Kazakhstan curriculum mapping. [Level ladders](bank/math_level_ladders.json): ten draft tasks, all five levels for grade 6 proportions and grade 9 sequences. Structural audit: 100 unique IDs total, 72 school math tasks, 34/1,255 occupied cells, no unmapped school math items (legacy `geometry` alias maps to `pythagoras` for the current drills only). Independent review and semantic deduplication pending. Target 3 practice + 2 transfer items per cell = 6,275 public school math items if the entire provisional matrix is retained; private reserve additional. Priority pilot remains 560 tasks. See BANK_FIRST for original decision and prior inventory snapshot.
