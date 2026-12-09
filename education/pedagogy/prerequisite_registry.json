@@ -951,6 +951,481 @@
         "format": "numeric"
       },
       "status": "draft"
+    },
+    {
+      "id": "P41",
+      "skill": "divisibility",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P04"
+      ],
+      "recap": {
+        "ru": "Число a делится на b, если остаток от деления равен нулю.",
+        "kk": "Бөлу қалдығы нөл болса, a саны b-ға бөлінеді.",
+        "en": "a is divisible by b if the remainder is zero."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Каков остаток 24÷6?",
+          "kk": "24÷6 қалдығы қандай?",
+          "en": "Remainder of 24÷6?"
+        },
+        "answer": "0",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P42",
+      "skill": "gcd_lcm",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P41"
+      ],
+      "recap": {
+        "ru": "НОД — самый большой положительный общий делитель двух чисел.",
+        "kk": "ЕҮОБ — екі санның ең үлкен оң ортақ бөлгіші.",
+        "en": "GCD is the greatest positive common divisor of two numbers."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "НОД(12,18)?",
+          "kk": "ЕҮОБ(12,18)?",
+          "en": "GCD(12,18)?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P43",
+      "skill": "fractions",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P06",
+        "P42"
+      ],
+      "recap": {
+        "ru": "Чтобы сократить дробь до несократимой, раздели числитель и знаменатель на их НОД.",
+        "kk": "Бөлшекті толық қысқарту үшін алым мен бөлімді ЕҮОБ-қа бөл.",
+        "en": "Reduce a fraction to lowest terms by dividing numerator and denominator by their GCD."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сократите 12/18.",
+          "kk": "12/18-ді қысқартыңыз.",
+          "en": "Reduce 12/18."
+        },
+        "answer": "2/3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P44",
+      "skill": "percentages",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P09",
+        "P28"
+      ],
+      "recap": {
+        "ru": "При скидке p% новая цена составляет (100−p)% исходной.",
+        "kk": "p% жеңілдікте жаңа баға бастапқының (100−p)%-ына тең.",
+        "en": "After a p% discount, the new price is (100−p)% of the original."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "После скидки 30% сколько процентов цены осталось?",
+          "kk": "30% жеңілдіктен кейін бағаның неше пайызы қалды?",
+          "en": "After a 30% discount, what percent remains?"
+        },
+        "answer": "70",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P45",
+      "skill": "percentages",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P28",
+        "P04"
+      ],
+      "recap": {
+        "ru": "При росте на p% новая цена равна старой, умноженной на (100+p)/100.",
+        "kk": "p% өскенде жаңа баға ескі бағаны (100+p)/100-ге көбейткенге тең.",
+        "en": "After a p% rise, multiply the original price by (100+p)/100."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "100 тенге выросли на 10%. Новая цена?",
+          "kk": "100 теңге 10%-ға өсті. Жаңа баға?",
+          "en": "100 tenge rises 10%. New price?"
+        },
+        "answer": "110",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P46",
+      "skill": "percentages",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P44",
+        "P45"
+      ],
+      "recap": {
+        "ru": "Последовательные изменения относятся к текущей величине; их множители перемножаются.",
+        "kk": "Кезекті өзгерістер ағымдағы шамаға қатысты; көбейткіштері көбейтіледі.",
+        "en": "Successive changes use the current amount; multiply their factors."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "100 увеличили на 10%, затем уменьшили на 10%. Итог?",
+          "kk": "100-ді 10% арттырып, кейін 10% кемітті. Нәтиже?",
+          "en": "100 rises 10% then falls 10%. Result?"
+        },
+        "answer": "99",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P47",
+      "skill": "proportion",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P10",
+        "P29"
+      ],
+      "recap": {
+        "ru": "Масштаб 1 см к 4 км означает, что каждый сантиметр карты соответствует четырём километрам.",
+        "kk": "1 см-ге 4 км масштабы картадағы әр сантиметрге төрт километр сәйкес екенін білдіреді.",
+        "en": "A scale of 1 cm to 4 km means every map centimetre represents four kilometres."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "3 см на такой карте — сколько км?",
+          "kk": "Осы картадағы 3 см неше км?",
+          "en": "3 cm on this map represents how many km?"
+        },
+        "answer": "12",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P48",
+      "skill": "linear_equations",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P25",
+        "P12"
+      ],
+      "recap": {
+        "ru": "В ax+b=c сначала вычитают b из обеих частей, затем делят на a≠0.",
+        "kk": "ax+b=c теңдеуінде екі жақтан b азайтып, кейін a≠0 санына бөледі.",
+        "en": "For ax+b=c, subtract b from both sides then divide by a≠0."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Решите 3x+2=20.",
+          "kk": "3x+2=20 теңдеуін шешіңіз.",
+          "en": "Solve 3x+2=20."
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P49",
+      "skill": "angles",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P02"
+      ],
+      "recap": {
+        "ru": "Прямой угол равен 90°, развёрнутый — 180°. Два смежных угла дают 180°.",
+        "kk": "Тік бұрыш 90°, жазыңқы бұрыш 180°. Екі сыбайлас бұрыш 180° береді.",
+        "en": "A right angle is 90°, a straight angle 180°. Adjacent linear-pair angles sum to 180°."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Один смежный угол 110°. Другой?",
+          "kk": "Бір сыбайлас бұрыш 110°. Екіншісі?",
+          "en": "One linear-pair angle is 110°. Other?"
+        },
+        "answer": "70",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P50",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P49"
+      ],
+      "recap": {
+        "ru": "Если три соответствующие стороны двух треугольников равны, треугольники равны по SSS.",
+        "kk": "Екі үшбұрыштың үш сәйкес қабырғасы тең болса, SSS бойынша үшбұрыштар тең.",
+        "en": "Three equal corresponding side pairs establish congruence by SSS."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сколько пар сторон требуется для SSS?",
+          "kk": "SSS үшін неше қабырға жұбы керек?",
+          "en": "How many side pairs does SSS require?"
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P51",
+      "skill": "circles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P23",
+        "P50"
+      ],
+      "recap": {
+        "ru": "Все точки серединного перпендикуляра к AB равноудалены от A и B; верно и обратное.",
+        "kk": "AB орта перпендикулярының барлық нүктесі A және B-ден тең қашықтықта; кері тұжырым да дұрыс.",
+        "en": "Every point on the perpendicular bisector of AB is equidistant from A and B, and conversely."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "M на серединном перпендикуляре, MA=7. MB?",
+          "kk": "M орта перпендикулярда, MA=7. MB?",
+          "en": "M lies on the perpendicular bisector, MA=7. MB?"
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P52",
+      "skill": "pythagoras",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P19",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Если для существующего треугольника квадрат длиннейшей стороны равен сумме квадратов двух других, угол напротив неё прямой.",
+        "kk": "Бар үшбұрышта ең ұзын қабырға квадраты қалған екеуінің квадраттары қосындысына тең болса, оған қарсы бұрыш тік.",
+        "en": "If the longest side squared equals the sum of the other two squares in a triangle, its opposite angle is right."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "У треугольника 6,8,10 какой угол напротив 10 (в градусах)?",
+          "kk": "6,8,10 үшбұрышында 10-ға қарсы бұрыш неше градус?",
+          "en": "In a 6,8,10 triangle, angle opposite 10 in degrees?"
+        },
+        "answer": "90",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P53",
+      "skill": "perimeter",
+      "intro_grade_editorial": 4,
+      "requires": [
+        "P01",
+        "P03"
+      ],
+      "recap": {
+        "ru": "Периметр прямоугольника — сумма всех четырёх сторон, P=2(a+b).",
+        "kk": "Тіктөртбұрыш периметрі — төрт қабырға қосындысы, P=2(a+b).",
+        "en": "Rectangle perimeter is the sum of four sides, P=2(a+b)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Стороны 3 и 7. Периметр?",
+          "kk": "Қабырғалар 3 және 7. Периметр?",
+          "en": "Sides 3 and 7. Perimeter?"
+        },
+        "answer": "20",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P54",
+      "skill": "polynomials",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P32",
+        "P14"
+      ],
+      "recap": {
+        "ru": "Квадрат разности: (a−b)²=a²−2ab+b².",
+        "kk": "Айырма квадраты: (a−b)²=a²−2ab+b².",
+        "en": "Square of a difference: (a−b)²=a²−2ab+b²."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Коэффициент при x в (x−4)²?",
+          "kk": "(x−4)² өрнегіндегі x коэффициенті?",
+          "en": "Coefficient of x in (x−4)²?"
+        },
+        "answer": "-8",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P55",
+      "skill": "quadratics",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P31",
+        "P30"
+      ],
+      "recap": {
+        "ru": "При D=0 квадратное уравнение имеет один действительный корень, при D>0 — два, при D<0 — ни одного.",
+        "kk": "D=0 кезінде бір нақты түбір, D>0 кезінде екі, D<0 кезінде нақты түбір жоқ.",
+        "en": "D=0 gives one real root, D>0 two, D<0 none."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Если D=9, сколько действительных корней?",
+          "kk": "D=9 болса, неше нақты түбір бар?",
+          "en": "If D=9, how many real roots?"
+        },
+        "answer": "2",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P56",
+      "skill": "sequences",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P39",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Сумма первых n членов арифметической прогрессии равна n(a₁+aₙ)/2.",
+        "kk": "Арифметикалық прогрессияның алғашқы n мүшесінің қосындысы n(a₁+aₙ)/2.",
+        "en": "Sum of the first n arithmetic terms is n(a₁+aₙ)/2."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сумма 2,4,6,8?",
+          "kk": "2,4,6,8 қосындысы?",
+          "en": "Sum of 2,4,6,8?"
+        },
+        "answer": "20",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P57",
+      "skill": "sequences",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P40",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Для трёх положительных геометрических членов a,b,c выполняется b²=ac, поскольку b/a=c/b.",
+        "kk": "Үш оң геометриялық мүше a,b,c үшін b²=ac, себебі b/a=c/b.",
+        "en": "For three positive geometric terms a,b,c, b²=ac because b/a=c/b."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Первый член 2, третий 18. Средний положительный?",
+          "kk": "Бірінші 2, үшінші 18. Оң ортаңғы мүше?",
+          "en": "First 2, third 18. Positive middle term?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P58",
+      "skill": "probability",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P20",
+        "P07"
+      ],
+      "recap": {
+        "ru": "Без возвращения после извлечения одного предмета общее число предметов уменьшается на один.",
+        "kk": "Қайтарусыз бір зат алынғанда жалпы зат саны бірге кемиді.",
+        "en": "Without replacement, drawing one object reduces the total by one."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Из 10 шаров вынули один. Сколько осталось?",
+          "kk": "10 шардан біреуін алды. Нешеуі қалды?",
+          "en": "Draw one from 10 balls. How many remain?"
+        },
+        "answer": "9",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P59",
+      "skill": "probability",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P58",
+        "P07"
+      ],
+      "recap": {
+        "ru": "Вероятность двух последовательных событий A и B равна P(A)×P(B|A). Вторую вероятность считают после первого события.",
+        "kk": "Кезекті A және B оқиғаларының ықтималдығы P(A)×P(B|A). Екінші ықтималдық бірінші оқиғадан кейін есептеледі.",
+        "en": "For successive events A and B, P(A and B)=P(A)×P(B|A). Compute the second probability conditional on the first."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Если P(A)=1/2, P(B|A)=1/3, найдите P(A и B).",
+          "kk": "P(A)=1/2, P(B|A)=1/3 болса, P(A және B) табыңыз.",
+          "en": "If P(A)=1/2 and P(B|A)=1/3, find P(A and B)."
+        },
+        "answer": "1/6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P60",
+      "skill": "reasoning",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P01"
+      ],
+      "recap": {
+        "ru": "Контрпример — один случай, в котором общее утверждение неверно. Он опровергает утверждение обо всех случаях.",
+        "kk": "Қарсы мысал — жалпы тұжырым дұрыс емес бір жағдай. Ол барлық жағдай туралы тұжырымды жоққа шығарады.",
+        "en": "A counterexample is one case where a universal claim fails; it disproves the universal claim."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Найдите чётное простое число, опровергающее «все простые нечётны».",
+          "kk": "«Барлық жай сандар тақ» тұжырымын жоққа шығаратын жұп жай санды табыңыз.",
+          "en": "Find an even prime disproving 'all primes are odd'."
+        },
+        "answer": "2",
+        "format": "numeric"
+      },
+      "status": "draft"
     }
   ]
 }
