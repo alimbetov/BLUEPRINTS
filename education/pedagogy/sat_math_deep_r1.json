@@ -367,7 +367,59 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Подстановка",
+            "kk": "Алмастыру",
+            "en": "Substitution"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Из второго уравнения выразите y через x, сохраняя равенство.",
+                "kk": "Екінші теңдеуден y-ті x арқылы өрнектеңіз, теңдікті сақтаңыз.",
+                "en": "Isolate y in the second equation, preserving equality."
+              },
+              "result": {
+                "ru": "y=x−4",
+                "kk": "y=x−4",
+                "en": "y=x−4"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Подставьте выражение вместо y в первое уравнение. Теперь неизвестна только x.",
+                "kk": "Бірінші теңдеудегі y орнына өрнекті қойыңыз. Енді тек x белгісіз.",
+                "en": "Replace y in the first equation. Only x remains unknown."
+              },
+              "result": {
+                "ru": "2x+(x−4)=17",
+                "kk": "2x+(x−4)=17",
+                "en": "2x+(x−4)=17"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Сложите подобные члены и решите.",
+                "kk": "Ұқсас мүшелерді біріктіріп, шешіңіз.",
+                "en": "Combine like terms and solve."
+              },
+              "result": {
+                "ru": "3x=21; x=7",
+                "kk": "3x=21; x=7",
+                "en": "3x=21; x=7"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2×7+3=17; 7−3=4",
+            "kk": "Тексеру: 2×7+3=17; 7−3=4",
+            "en": "Check: 2×7+3=17; 7−3=4"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-005",
@@ -551,7 +603,59 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Чтение вершины параболы",
+            "kk": "Парабола төбесін оқу",
+            "en": "Read the vertex"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Сравните h(t) с формой a(t−p)²+q: координаты вершины (p,q).",
+                "kk": "h(t)-ні a(t−p)²+q түрімен салыстырыңыз: төбе координаталары (p,q).",
+                "en": "Compare h(t) with vertex form a(t−p)²+q: vertex coordinates (p,q)."
+              },
+              "result": {
+                "ru": "a=−2; p=3; q=18",
+                "kk": "a=−2; p=3; q=18",
+                "en": "a=−2; p=3; q=18"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Отрицательное a означает, что ветви направлены вниз. Поэтому вершина является максимумом.",
+                "kk": "Теріс a тармақтардың төмен бағытталғанын білдіреді. Сондықтан төбе максимум болады.",
+                "en": "A negative a opens the parabola downward, making the vertex a maximum."
+              },
+              "result": {
+                "ru": "(3,18)",
+                "kk": "(3,18)",
+                "en": "(3,18)"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Считываем вертикальную координату, так как спрашивается высота.",
+                "kk": "Биіктік сұралғандықтан тік координатаны аламыз.",
+                "en": "Read the vertical coordinate because height is requested."
+              },
+              "result": {
+                "ru": "18",
+                "kk": "18",
+                "en": "18"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: h(2)=16; h(4)=16; h(t)≤18",
+            "kk": "Тексеру: h(2)=16; h(4)=16; h(t)≤18",
+            "en": "Check: h(2)=16; h(4)=16; h(t)≤18"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-007",
@@ -735,7 +839,59 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Теорема Виета",
+            "kk": "Виет теоремасы",
+            "en": "Vieta’s formulas"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Приравняйте y и получите приведённое квадратное уравнение.",
+                "kk": "y-терді теңестіріп, келтірілген квадрат теңдеу алыңыз.",
+                "en": "Equate y-values to obtain a monic quadratic."
+              },
+              "result": {
+                "ru": "x²−5x+6=0",
+                "kk": "x²−5x+6=0",
+                "en": "x²−5x+6=0"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Проверьте существование двух различных корней: дискриминант положителен.",
+                "kk": "Екі түрлі түбірдің барын тексеріңіз: дискриминант оң.",
+                "en": "Check that two distinct roots exist: discriminant is positive."
+              },
+              "result": {
+                "ru": "D=25−24=1",
+                "kk": "D=25−24=1",
+                "en": "D=25−24=1"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "По Виету сумма корней равна минус коэффициенту при x, поскольку коэффициент при x² равен 1.",
+                "kk": "Виет бойынша x² коэффициенті 1 болғандықтан түбірлер қосындысы x коэффициентінің теріс мәніне тең.",
+                "en": "By Vieta, root sum is the negative linear coefficient because the leading coefficient is 1."
+              },
+              "result": {
+                "ru": "x₁+x₂=5",
+                "kk": "x₁+x₂=5",
+                "en": "x₁+x₂=5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2²=5×2−6=4; 3²=5×3−6=9",
+            "kk": "Тексеру: 2²=5×2−6=4; 3²=5×3−6=9",
+            "en": "Check: 2²=5×2−6=4; 3²=5×3−6=9"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-009",
@@ -919,7 +1075,59 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Расход за секунду",
+            "kk": "Секундтық шығын",
+            "en": "Unit rate per second"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Разделите три литра на двадцать секунд, чтобы найти расход за одну секунду.",
+                "kk": "Бір секундтық шығынды табу үшін үш литрді жиырма секундқа бөліңіз.",
+                "en": "Divide three liters by twenty seconds to get the rate per second."
+              },
+              "result": {
+                "ru": "3/20=0.15",
+                "kk": "3/20=0.15",
+                "en": "3/20=0.15"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Переведите две минуты в секунды.",
+                "kk": "Екі минутты секундқа айналдырыңыз.",
+                "en": "Convert two minutes into seconds."
+              },
+              "result": {
+                "ru": "2×60=120",
+                "kk": "2×60=120",
+                "en": "2×60=120"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Умножьте расход на время; секунды сокращаются, остаются литры.",
+                "kk": "Шығынды уақытқа көбейтіңіз; секундтар қысқарады, литр қалады.",
+                "en": "Multiply rate by time; seconds cancel, leaving liters."
+              },
+              "result": {
+                "ru": "0.15×120=18",
+                "kk": "0.15×120=18",
+                "en": "0.15×120=18"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 18/120=3/20",
+            "kk": "Тексеру: 18/120=3/20",
+            "en": "Check: 18/120=3/20"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-011",
@@ -1011,7 +1219,59 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Единый множитель изменения",
+            "kk": "Өзгерістің біріккен көбейткіші",
+            "en": "Combined multiplier"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Скидка 20% оставляет множитель 1−0,2; рост 10% даёт множитель 1+0,1.",
+                "kk": "20% жеңілдік 1−0,2 көбейткішін қалдырады; 10% өсім 1+0,1 көбейткішін береді.",
+                "en": "A 20% decrease uses 1−0.2; a 10% increase uses 1+0.1."
+              },
+              "result": {
+                "ru": "0.8; 1.1",
+                "kk": "0.8; 1.1",
+                "en": "0.8; 1.1"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Перемножьте множители, так как второе изменение применяется к результату первого.",
+                "kk": "Екінші өзгеріс бірінші нәтижесіне қолданылатындықтан көбейткіштерді көбейтіңіз.",
+                "en": "Multiply factors because the second change applies to the first result."
+              },
+              "result": {
+                "ru": "0.8×1.1=0.88",
+                "kk": "0.8×1.1=0.88",
+                "en": "0.8×1.1=0.88"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Умножьте исходную цену на 0,88; это означает 88% от начальной цены.",
+                "kk": "Бастапқы бағаны 0,88-ге көбейтіңіз; бұл бастапқы бағаның 88%-ы.",
+                "en": "Multiply the original price by 0.88, retaining 88% of the original."
+              },
+              "result": {
+                "ru": "150×0.88=132",
+                "kk": "150×0.88=132",
+                "en": "150×0.88=132"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 150×0.8×1.1=132",
+            "kk": "Тексеру: 150×0.8×1.1=132",
+            "en": "Check: 150×0.8×1.1=132"
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-012",
@@ -1471,7 +1731,45 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": true,
+          "reason": {
+            "ru": "Случайное назначение помогает сделать группы сопоставимыми.",
+            "kk": "Кездейсоқ тағайындау топтарды салыстыруға көмектеседі.",
+            "en": "Random assignment helps make groups comparable."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Размер города не устраняет смешивающие факторы.",
+            "kk": "Қала көлемі аралас факторларды жоймайды.",
+            "en": "City population does not remove confounders."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Добровольность не равна случайному распределению и может ограничить обобщение.",
+            "kk": "Еріктілік кездейсоқ бөлуге тең емес және жалпылауды шектеуі мүмкін.",
+            "en": "Volunteering is not random assignment and may limit generalization."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Однократное измерение само по себе не делает вывод причинным.",
+            "kk": "Бір реттік өлшеу өздігінен себептік қорытынды бермейді.",
+            "en": "A single measurement alone does not establish causality."
+          }
+        }
+      ]
     },
     {
       "question_id": "BP-SAT-M-R1-017",
@@ -1563,7 +1861,23 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "diagram": {
+        "kind": "cylinder",
+        "caption": {
+          "ru": "Высота и радиус основания (схема).",
+          "kk": "Табан радиусы мен биіктік (сызба).",
+          "en": "Base radius and height (schematic)."
+        },
+        "alt": {
+          "ru": "Высота и радиус основания (схема).",
+          "kk": "Табан радиусы мен биіктік (сызба).",
+          "en": "Base radius and height (schematic)."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.7\"><g><ellipse cx=\"145\" cy=\"45\" rx=\"65\" ry=\"22\" fill=\"#dbeafe\"/><path d=\"M80 45V150M210 45V150\" stroke=\"#334155\"/><ellipse cx=\"145\" cy=\"150\" rx=\"65\" ry=\"22\" fill=\"#dbeafe\"/><path d=\"M145 45H210M225 45V150\" stroke=\"#0f766e\"/><text x=\"177\" y=\"38\">4</text><text x=\"235\" y=\"101\">9</text></g><style>text{fill:#172554;stroke:none;font-size:12px}</style></svg>"
+      }
     },
     {
       "question_id": "BP-SAT-M-R1-018",
@@ -1655,7 +1969,23 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "diagram": {
+        "kind": "triangle_ratio",
+        "caption": {
+          "ru": "Три угла в отношении 2:3:4, рисунок не в масштабе.",
+          "kk": "Үш бұрыш 2:3:4 қатынасында, сызба масштабсыз.",
+          "en": "Three angles in ratio 2:3:4, not to scale."
+        },
+        "alt": {
+          "ru": "Три угла в отношении 2:3:4, рисунок не в масштабе.",
+          "kk": "Үш бұрыш 2:3:4 қатынасында, сызба масштабсыз.",
+          "en": "Three angles in ratio 2:3:4, not to scale."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.7\"><g><path d=\"M130 22L45 160H255Z\" fill=\"#dbeafe\"/><text x=\"130\" y=\"52\">2x</text><text x=\"65\" y=\"147\">3x</text><text x=\"210\" y=\"147\">4x</text></g><style>text{fill:#172554;stroke:none;font-size:12px}</style></svg>"
+      }
     },
     {
       "question_id": "BP-SAT-M-R1-019",
@@ -1747,7 +2077,75 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "alternative_methods": [
+        {
+          "title": {
+            "ru": "Подобие и тройка 3–4–5",
+            "kk": "Ұқсастық және 3–4–5 үштігі",
+            "en": "Similarity and the 3–4–5 triple"
+          },
+          "steps": [
+            {
+              "action_reason": {
+                "ru": "Отношение катетов 3:4 задаёт прямоугольный треугольник с гипотенузой 5, поскольку 3²+4²=5².",
+                "kk": "Катеттердің 3:4 қатынасы гипотенузасы 5 тікбұрышты үшбұрышты береді, себебі 3²+4²=5².",
+                "en": "Leg ratio 3:4 defines a right triangle with hypotenuse 5 because 3²+4²=5²."
+              },
+              "result": {
+                "ru": "9+16=25",
+                "kk": "9+16=25",
+                "en": "9+16=25"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Найдите коэффициент увеличения: прилежащий катет 4 стал 20.",
+                "kk": "Үлкейту коэффициентін табыңыз: іргелес 4 катеті 20 болды.",
+                "en": "Find the scale factor: adjacent leg 4 became 20."
+              },
+              "result": {
+                "ru": "20/4=5",
+                "kk": "20/4=5",
+                "en": "20/4=5"
+              }
+            },
+            {
+              "action_reason": {
+                "ru": "Умножьте соответствующую гипотенузу на коэффициент подобия.",
+                "kk": "Сәйкес гипотенузаны ұқсастық коэффициентіне көбейтіңіз.",
+                "en": "Multiply the corresponding hypotenuse by the scale factor."
+              },
+              "result": {
+                "ru": "5×5=25",
+                "kk": "5×5=25",
+                "en": "5×5=25"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 15/20=3/4; 15²+20²=25²",
+            "kk": "Тексеру: 15/20=3/4; 15²+20²=25²",
+            "en": "Check: 15/20=3/4; 15²+20²=25²"
+          }
+        }
+      ],
+      "diagram": {
+        "kind": "right_triangle",
+        "caption": {
+          "ru": "Катет 20 прилежит к A, противоположный катет неизвестен.",
+          "kk": "20 катеті A-ға іргелес, қарсы катет белгісіз.",
+          "en": "Leg 20 is adjacent to A; opposite leg is unknown."
+        },
+        "alt": {
+          "ru": "Катет 20 прилежит к A, противоположный катет неизвестен.",
+          "kk": "20 катеті A-ға іргелес, қарсы катет белгісіз.",
+          "en": "Leg 20 is adjacent to A; opposite leg is unknown."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.7\"><g><path d=\"M40 155H240V5Z\" fill=\"#dbeafe\"/><path d=\"M225 155V140H240\" stroke=\"#0f766e\"/><text x=\"135\" y=\"174\">20</text><text x=\"254\" y=\"80\">b</text><text x=\"125\" y=\"71\">c</text><text x=\"66\" y=\"145\">A</text></g><style>text{fill:#172554;stroke:none;font-size:12px}</style></svg>"
+      }
     },
     {
       "question_id": "BP-SAT-M-R1-020",
@@ -1839,7 +2237,23 @@
         "en": "Explain why the rule applies, then solve a similar problem with different data."
       },
       "status": "draft",
-      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b"
+      "source_ref": "fc7a252f2f39ef515f9e6dd95e0e09d46c59284b",
+      "diagram": {
+        "kind": "circle_standard",
+        "caption": {
+          "ru": "Центр (3,−4), окружность проходит через начало координат; схема решения.",
+          "kk": "Центр (3,−4), шеңбер координата басынан өтеді; шешім сызбасы.",
+          "en": "Center (3,−4), circle through origin; solution diagram."
+        },
+        "alt": {
+          "ru": "Центр (3,−4), окружность проходит через начало координат; схема решения.",
+          "kk": "Центр (3,−4), шеңбер координата басынан өтеді; шешім сызбасы.",
+          "en": "Center (3,−4), circle through origin; solution diagram."
+        },
+        "illustrative": true,
+        "stage": "solution",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.7\"><g><path d=\"M25 65H275M100 10V185\" stroke=\"#64748b\"/><circle cx=\"145\" cy=\"125\" r=\"75\" fill=\"#dbeafe\" fill-opacity=\".4\"/><path d=\"M100 65L145 125\" stroke=\"#0f766e\" stroke-width=\"2\"/><circle cx=\"145\" cy=\"125\" r=\"3\" fill=\"#0f766e\"/><text x=\"150\" y=\"140\">(3,−4)</text><text x=\"72\" y=\"59\">O</text><text x=\"113\" y=\"105\">r</text></g><style>text{fill:#172554;stroke:none;font-size:12px}</style></svg>"
+      }
     }
   ]
 }
