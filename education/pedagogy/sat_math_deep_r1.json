@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "records": [
     {
       "question_id": "BP-SAT-M-R1-001",
@@ -29,10 +29,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Умножьте 3 на оба слагаемых в скобках.",
             "kk": "3-ті жақшадағы екі қосылғышқа да көбейтіңіз.",
             "en": "Multiply 3 by both terms inside the parentheses."
+          },
+          "why": {
+            "ru": "Распределительный закон требует умножить на 3 каждый член, включая −5.",
+            "kk": "Үлестірімділік заңы −5-ті қоса әр мүшені 3-ке көбейтуді талап етеді.",
+            "en": "Distribution multiplies every term, including −5, by 3."
           },
           "result": {
             "ru": "6x−15=4x+9",
@@ -41,10 +46,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычтите 4x из обеих частей, чтобы переменные остались слева.",
             "kk": "Айнымалылар сол жақта қалу үшін екі жақтан 4x-ті азайтыңыз.",
             "en": "Subtract 4x from both sides to collect variables on the left."
+          },
+          "why": {
+            "ru": "Одинаковое вычитание сохраняет равенство и объединяет переменные слева.",
+            "kk": "Бірдей азайту теңдікті сақтап, айнымалыларды сол жаққа жинайды.",
+            "en": "Equal subtraction preserves equality and collects variables on the left."
           },
           "result": {
             "ru": "2x−15=9",
@@ -53,10 +63,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Прибавьте 15 к обеим частям, затем разделите обе части на 2.",
             "kk": "Екі жаққа 15 қосып, кейін екі жағын 2-ге бөліңіз.",
             "en": "Add 15 to both sides, then divide both sides by 2."
+          },
+          "why": {
+            "ru": "Сложение отменяет вычитание 15, деление на ненулевое 2 отменяет умножение.",
+            "kk": "Қосу 15-ті азайтуды, нөлден өзге 2-ге бөлу көбейтуді кері қайтарады.",
+            "en": "Addition reverses subtraction of 15; division by nonzero 2 reverses multiplication."
           },
           "result": {
             "ru": "2x=24; x=12",
@@ -121,10 +136,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Обозначьте число миль x; запишите общую цену как сумму фиксированной и переменной частей.",
             "kk": "Миль санын x деп белгілеп, жалпы құнды тұрақты және айнымалы бөліктердің қосындысы түрінде жазыңыз.",
             "en": "Let x be miles; write total cost as fixed plus variable cost."
+          },
+          "why": {
+            "ru": "Фиксированная плата взимается один раз; стоимость расстояния пропорциональна числу миль.",
+            "kk": "Тұрақты төлем бір рет алынады; жол құны миль санына пропорционал.",
+            "en": "The fixed charge is paid once; distance cost is proportional to miles."
           },
           "result": {
             "ru": "19=4+1.5x",
@@ -133,10 +153,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычтите плату за посадку: она не зависит от расстояния.",
             "kk": "Отыру ақысын азайтыңыз: ол қашықтыққа тәуелді емес.",
             "en": "Subtract the starting fee, which does not depend on distance."
+          },
+          "why": {
+            "ru": "После вычитания фиксированной платы остаётся только стоимость расстояния.",
+            "kk": "Тұрақты төлемді азайтқанда тек жол құны қалады.",
+            "en": "Removing the fixed fee leaves only the distance charge."
           },
           "result": {
             "ru": "15=1.5x",
@@ -145,10 +170,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разделите оставшуюся стоимость на цену одной мили.",
             "kk": "Қалған құнды бір миль бағасына бөліңіз.",
             "en": "Divide the remaining cost by the cost per mile."
+          },
+          "why": {
+            "ru": "Доллары, делённые на доллары за милю, дают мили.",
+            "kk": "Долларды бір мильдің долларлық бағасына бөлсек, миль шығады.",
+            "en": "Dollars divided by dollars per mile gives miles."
           },
           "result": {
             "ru": "x=15/1.5=10",
@@ -213,10 +243,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Подставьте x=k и y=7: порядок координат всегда (x,y).",
             "kk": "x=k және y=7 қойыңыз: координаталар реті (x,y).",
             "en": "Substitute x=k and y=7; coordinates are ordered (x,y)."
+          },
+          "why": {
+            "ru": "Первая координата точки является x, вторая y; обе удовлетворяют уравнению прямой.",
+            "kk": "Нүктенің бірінші координатасы x, екіншісі y; екеуі түзу теңдеуін қанағаттандырады.",
+            "en": "The first coordinate is x, the second y; both satisfy the line equation."
           },
           "result": {
             "ru": "2k+3×7=31",
@@ -225,10 +260,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычислите произведение и вычтите 21 из обеих частей.",
             "kk": "Көбейтіндіні есептеп, екі жақтан 21-ді азайтыңыз.",
             "en": "Evaluate the product and subtract 21 from both sides."
+          },
+          "why": {
+            "ru": "Вычитание 21 из обеих частей выделяет член с неизвестным k.",
+            "kk": "Екі жақтан 21-ді азайту белгісіз k бар мүшені жеке қалдырады.",
+            "en": "Subtracting 21 from both sides isolates the term containing k."
           },
           "result": {
             "ru": "2k=10",
@@ -237,10 +277,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разделите обе части на 2.",
             "kk": "Екі жағын 2-ге бөліңіз.",
             "en": "Divide both sides by 2."
+          },
+          "why": {
+            "ru": "Коэффициент 2 ненулевой, поэтому деление сохраняет решение.",
+            "kk": "2 коэффициенті нөл емес, сондықтан бөлу шешімді сақтайды.",
+            "en": "The coefficient 2 is nonzero, so division preserves the solution."
           },
           "result": {
             "ru": "k=5",
@@ -305,10 +350,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Сложите левые и правые части двух уравнений.",
             "kk": "Екі теңдеудің сол және оң жақтарын қосыңыз.",
             "en": "Add the left sides and the right sides of the equations."
+          },
+          "why": {
+            "ru": "Сумма двух верных равенств тоже верна для любой общей пары решений.",
+            "kk": "Ортақ шешім жұбы үшін екі дұрыс теңдіктің қосындысы да дұрыс.",
+            "en": "The sum of two valid equalities holds for every shared solution."
           },
           "result": {
             "ru": "(2x+y)+(x−y)=17+4",
@@ -317,10 +367,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Члены y и −y взаимно уничтожаются, поэтому остаётся 3x.",
             "kk": "y және −y жойылады, сондықтан 3x қалады.",
             "en": "The y and −y terms cancel, leaving 3x."
+          },
+          "why": {
+            "ru": "Коэффициенты при y противоположны: 1+(−1)=0.",
+            "kk": "y коэффициенттері қарама-қарсы: 1+(−1)=0.",
+            "en": "The y coefficients are opposites: 1+(−1)=0."
           },
           "result": {
             "ru": "3x=21",
@@ -329,10 +384,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разделите на 3; затем найдите y для проверки.",
             "kk": "3-ке бөліңіз; кейін тексеру үшін y-ті табыңыз.",
             "en": "Divide by 3, then find y to verify."
+          },
+          "why": {
+            "ru": "Система требует одновременно найти пару, удовлетворяющую обоим исходным равенствам.",
+            "kk": "Жүйе екі бастапқы теңдікті де қанағаттандыратын жұпты талап етеді.",
+            "en": "The system requires a pair satisfying both original equations."
           },
           "result": {
             "ru": "x=7; y=7−4=3",
@@ -377,10 +437,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Из второго уравнения выразите y через x, сохраняя равенство.",
                 "kk": "Екінші теңдеуден y-ті x арқылы өрнектеңіз, теңдікті сақтаңыз.",
                 "en": "Isolate y in the second equation, preserving equality."
+              },
+              "why": {
+                "ru": "Второе равенство позволяет заменить y равным выражением, не меняя общих решений.",
+                "kk": "Екінші теңдік y-ті тең өрнекпен алмастыруға мүмкіндік береді.",
+                "en": "The second equality lets us substitute an equal expression without changing common solutions."
               },
               "result": {
                 "ru": "y=x−4",
@@ -389,10 +454,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Подставьте выражение вместо y в первое уравнение. Теперь неизвестна только x.",
                 "kk": "Бірінші теңдеудегі y орнына өрнекті қойыңыз. Енді тек x белгісіз.",
                 "en": "Replace y in the first equation. Only x remains unknown."
+              },
+              "why": {
+                "ru": "После подстановки остаётся одна неизвестная.",
+                "kk": "Алмастырудан кейін бір белгісіз қалады.",
+                "en": "Substitution leaves one unknown."
               },
               "result": {
                 "ru": "2x+(x−4)=17",
@@ -401,10 +471,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Сложите подобные члены и решите.",
                 "kk": "Ұқсас мүшелерді біріктіріп, шешіңіз.",
                 "en": "Combine like terms and solve."
+              },
+              "why": {
+                "ru": "Объединение подобных членов и деление на ненулевой коэффициент выделяет x.",
+                "kk": "Ұқсас мүшелерді біріктіру және нөлден өзге коэффициентке бөлу x-ті жеке қалдырады.",
+                "en": "Combining like terms and dividing by a nonzero coefficient isolates x."
               },
               "result": {
                 "ru": "3x=21; x=7",
@@ -449,10 +524,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычтите 2 из обеих частей.",
             "kk": "Екі жақтан 2-ні азайтыңыз.",
             "en": "Subtract 2 from both sides."
+          },
+          "why": {
+            "ru": "Вычитание одного числа из обеих частей сохраняет порядок.",
+            "kk": "Екі жақтан бірдей санды азайту ретті сақтайды.",
+            "en": "Subtracting the same number preserves order."
           },
           "result": {
             "ru": "−3x>−15",
@@ -461,10 +541,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разделите на −3 и обязательно разверните знак.",
             "kk": "−3-ке бөліп, белгінің бағытын міндетті түрде өзгертіңіз.",
             "en": "Divide by −3 and reverse the inequality."
+          },
+          "why": {
+            "ru": "Деление на отрицательное число обращает порядок чисел.",
+            "kk": "Теріс санға бөлу сандар ретін кері өзгертеді.",
+            "en": "Division by a negative reverses order."
           },
           "result": {
             "ru": "x<5",
@@ -473,10 +558,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Число 5 исключено строгим знаком; ближайшее целое снизу равно 4.",
             "kk": "Қатаң белгі 5-ті қамтымайды; одан кіші ең жақын бүтін сан 4.",
             "en": "The strict inequality excludes 5; the largest integer below it is 4."
+          },
+          "why": {
+            "ru": "Граница 5 исключена, а между 4 и 5 других целых нет.",
+            "kk": "5 шегі кірмейді, 4 пен 5 арасында басқа бүтін сан жоқ.",
+            "en": "Five is excluded and no other integer lies between four and five."
           },
           "result": {
             "ru": "x=4",
@@ -541,10 +631,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Определите, когда квадрат становится наименьшим.",
             "kk": "Квадрат қашан ең кіші болатынын анықтаңыз.",
             "en": "Find when the square is smallest."
+          },
+          "why": {
+            "ru": "Квадрат действительного числа всегда неотрицателен.",
+            "kk": "Нақты санның квадраты әрқашан теріс емес.",
+            "en": "A real square is always nonnegative."
           },
           "result": {
             "ru": "(t−3)²≥0",
@@ -553,10 +648,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Минимум квадрата равен нулю при t=3; отрицательное слагаемое тогда не уменьшает высоту.",
             "kk": "t=3 кезінде квадрат минимумы нөл; теріс қосылғыш биіктікті кемітпейді.",
             "en": "The square reaches zero at t=3; the negative term then subtracts nothing."
+          },
+          "why": {
+            "ru": "При t=3 квадрат равен нулю, а при любом другом t отрицательный множитель уменьшает высоту.",
+            "kk": "t=3 кезінде квадрат нөл, басқа t кезінде теріс көбейткіш биіктікті азайтады.",
+            "en": "At t=3 the square is zero; at other inputs the negative factor reduces height."
           },
           "result": {
             "ru": "h(3)=−2×0+18",
@@ -565,10 +665,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Считайте значение высоты, а не время достижения максимума.",
             "kk": "Максимумға жету уақытын емес, биіктік мәнін алыңыз.",
             "en": "Read the height, not the time of the maximum."
+          },
+          "why": {
+            "ru": "Спрашивается значение функции в вершине, а не её аргумент.",
+            "kk": "Төбедегі функция мәні сұралады, аргумент емес.",
+            "en": "The question asks for the vertex output, not its input."
           },
           "result": {
             "ru": "h_max=18",
@@ -613,10 +718,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Сравните h(t) с формой a(t−p)²+q: координаты вершины (p,q).",
                 "kk": "h(t)-ні a(t−p)²+q түрімен салыстырыңыз: төбе координаталары (p,q).",
                 "en": "Compare h(t) with vertex form a(t−p)²+q: vertex coordinates (p,q)."
+              },
+              "why": {
+                "ru": "Форма вершины непосредственно показывает горизонтальную и вертикальную координаты.",
+                "kk": "Төбелік түр көлденең және тік координаталарды тікелей көрсетеді.",
+                "en": "Vertex form directly exposes horizontal and vertical coordinates."
               },
               "result": {
                 "ru": "a=−2; p=3; q=18",
@@ -625,10 +735,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Отрицательное a означает, что ветви направлены вниз. Поэтому вершина является максимумом.",
                 "kk": "Теріс a тармақтардың төмен бағытталғанын білдіреді. Сондықтан төбе максимум болады.",
                 "en": "A negative a opens the parabola downward, making the vertex a maximum."
+              },
+              "why": {
+                "ru": "Отрицательный ведущий коэффициент направляет ветви вниз.",
+                "kk": "Теріс бас коэффициент тармақтарды төмен бағыттайды.",
+                "en": "A negative leading coefficient opens the parabola downward."
               },
               "result": {
                 "ru": "(3,18)",
@@ -637,10 +752,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Считываем вертикальную координату, так как спрашивается высота.",
                 "kk": "Биіктік сұралғандықтан тік координатаны аламыз.",
                 "en": "Read the vertical coordinate because height is requested."
+              },
+              "why": {
+                "ru": "Высота — вертикальная координата вершины.",
+                "kk": "Биіктік — төбенің тік координатасы.",
+                "en": "Height is the vertical vertex coordinate."
               },
               "result": {
                 "ru": "18",
@@ -685,10 +805,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Учитывайте, что правая часть x должна быть неотрицательной.",
             "kk": "Оң жақтағы x теріс болмауы тиіс.",
             "en": "Require x to be nonnegative."
+          },
+          "why": {
+            "ru": "Главный квадратный корень неотрицателен, поэтому равная ему правая часть тоже должна быть неотрицательной.",
+            "kk": "Бас квадрат түбір теріс емес, оған тең оң жақ та теріс емес болуы керек.",
+            "en": "The principal square root is nonnegative, so its equal right side must be nonnegative."
           },
           "result": {
             "ru": "x≥0",
@@ -697,10 +822,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Возведите обе части в квадрат, затем перенесите все члены в одну сторону.",
             "kk": "Екі жағын квадраттап, барлық мүшені бір жаққа жинаңыз.",
             "en": "Square both sides and collect all terms on one side."
+          },
+          "why": {
+            "ru": "Возведение в квадрат устраняет корень, но может породить постороннее решение.",
+            "kk": "Квадраттау түбірді жояды, бірақ бөгде шешім тудыруы мүмкін.",
+            "en": "Squaring removes the radical but may introduce extraneous solutions."
           },
           "result": {
             "ru": "x+6=x²; x²−x−6=0",
@@ -709,10 +839,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разложите на множители и проверьте каждый корень в исходном уравнении.",
             "kk": "Көбейткіштерге жіктеп, әр түбірді бастапқы теңдеуде тексеріңіз.",
             "en": "Factor and test each candidate in the original equation."
+          },
+          "why": {
+            "ru": "Произведение равно нулю при нулевом множителе; проверка исходного уравнения исключает −2.",
+            "kk": "Көбейткіш нөл болса көбейтінді нөл; бастапқы теңдеуді тексеру −2-ні алып тастайды.",
+            "en": "A zero product has a zero factor; the original equation rejects −2."
           },
           "result": {
             "ru": "(x−3)(x+2)=0; x=3 или −2; x=3",
@@ -777,10 +912,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Приравняйте правые части, чтобы исключить y.",
             "kk": "y-ті жою үшін оң жақтарды теңестіріңіз.",
             "en": "Set the right sides equal to eliminate y."
+          },
+          "why": {
+            "ru": "В точке пересечения обе функции дают одно значение y.",
+            "kk": "Қиылысу нүктесінде екі функция бірдей y мәнін береді.",
+            "en": "At an intersection both functions have the same y-value."
           },
           "result": {
             "ru": "x²=5x−6",
@@ -789,10 +929,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Перенесите линейные члены влево; подберите числа с суммой 5 и произведением 6.",
             "kk": "Сызықтық мүшелерді солға өткізіп, қосындысы 5, көбейтіндісі 6 сандарын табыңыз.",
             "en": "Collect terms on the left; find numbers with sum 5 and product 6."
+          },
+          "why": {
+            "ru": "Числа 2 и 3 дают нужную сумму и произведение, поэтому разложение восстанавливает коэффициенты.",
+            "kk": "2 мен 3 қажетті қосынды мен көбейтіндіні береді, сондықтан жіктеу коэффициенттерді қалпына келтіреді.",
+            "en": "Two and three have the required sum and product, so factoring restores the coefficients."
           },
           "result": {
             "ru": "x²−5x+6=(x−2)(x−3)=0",
@@ -801,10 +946,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Найдите оба x и сложите; спрашивают сумму, не координату одной точки.",
             "kk": "Екі x-ті тауып қосыңыз; бір нүкте емес, қосынды сұралған.",
             "en": "Find both x-values and add; the question asks for their sum."
+          },
+          "why": {
+            "ru": "Два корня дают две абсциссы; требуется их сумма.",
+            "kk": "Екі түбір екі абсцисса береді; олардың қосындысы қажет.",
+            "en": "Two roots give two x-coordinates; their sum is requested."
           },
           "result": {
             "ru": "2+3=5",
@@ -849,10 +999,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Приравняйте y и получите приведённое квадратное уравнение.",
                 "kk": "y-терді теңестіріп, келтірілген квадрат теңдеу алыңыз.",
                 "en": "Equate y-values to obtain a monic quadratic."
+              },
+              "why": {
+                "ru": "В общей точке значения y совпадают.",
+                "kk": "Ортақ нүктеде y мәндері тең.",
+                "en": "At a shared point y-values agree."
               },
               "result": {
                 "ru": "x²−5x+6=0",
@@ -861,10 +1016,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Проверьте существование двух различных корней: дискриминант положителен.",
                 "kk": "Екі түрлі түбірдің барын тексеріңіз: дискриминант оң.",
                 "en": "Check that two distinct roots exist: discriminant is positive."
+              },
+              "why": {
+                "ru": "Положительный дискриминант гарантирует два различных действительных корня.",
+                "kk": "Оң дискриминант екі түрлі нақты түбірді қамтамасыз етеді.",
+                "en": "Positive discriminant ensures two distinct real roots."
               },
               "result": {
                 "ru": "D=25−24=1",
@@ -873,10 +1033,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "По Виету сумма корней равна минус коэффициенту при x, поскольку коэффициент при x² равен 1.",
                 "kk": "Виет бойынша x² коэффициенті 1 болғандықтан түбірлер қосындысы x коэффициентінің теріс мәніне тең.",
                 "en": "By Vieta, root sum is the negative linear coefficient because the leading coefficient is 1."
+              },
+              "why": {
+                "ru": "Для приведённого квадратного уравнения сумма корней равна противоположному линейному коэффициенту.",
+                "kk": "Келтірілген квадрат теңдеуде түбірлер қосындысы сызықтық коэффициенттің қарама-қарсы мәніне тең.",
+                "en": "For a monic quadratic, root sum is the negative linear coefficient."
               },
               "result": {
                 "ru": "x₁+x₂=5",
@@ -921,10 +1086,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Умножьте 2x на оба члена второй скобки.",
             "kk": "2x-ті екінші жақшаның екі мүшесіне көбейтіңіз.",
             "en": "Multiply 2x by both terms in the second factor."
+          },
+          "why": {
+            "ru": "Распределительное свойство применяется к каждому слагаемому второй скобки.",
+            "kk": "Үлестірімділік қасиеті екінші жақшаның әр қосылғышына қолданылады.",
+            "en": "Distribution applies to each term of the second factor."
           },
           "result": {
             "ru": "2x²+8x",
@@ -933,10 +1103,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Умножьте −3 на оба члена второй скобки, учитывая знак.",
             "kk": "−3-ті таңбасын ескеріп, екінші жақшаның екі мүшесіне көбейтіңіз.",
             "en": "Multiply −3 by both terms, retaining the negative sign."
+          },
+          "why": {
+            "ru": "Отрицательный множитель меняет знак каждого положительного члена.",
+            "kk": "Теріс көбейткіш әр оң мүшенің таңбасын өзгертеді.",
+            "en": "A negative multiplier changes the sign of each positive term."
           },
           "result": {
             "ru": "−3x−12",
@@ -945,10 +1120,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Соберите подобные линейные члены; число перед x и есть коэффициент.",
             "kk": "Ұқсас сызықтық мүшелерді біріктіріңіз; x алдындағы сан коэффициент.",
             "en": "Combine like linear terms; the number multiplying x is the coefficient."
+          },
+          "why": {
+            "ru": "Складываем только коэффициенты одинаковой буквенной части x.",
+            "kk": "Тек бірдей x әріптік бөлігі бар коэффициенттерді қосамыз.",
+            "en": "Combine coefficients only for the same variable part x."
           },
           "result": {
             "ru": "2x²+5x−12; 5",
@@ -1013,10 +1193,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Переведите минуты в секунды, потому что исходный расход задан за секунды.",
             "kk": "Бастапқы шығын секундпен берілгендіктен минутты секундқа айналдырыңыз.",
             "en": "Convert minutes to seconds because the given rate uses seconds."
+          },
+          "why": {
+            "ru": "Одна минута содержит 60 секунд; единицы времени должны совпадать.",
+            "kk": "Бір минутта 60 секунд бар; уақыт бірліктері сәйкес болуы керек.",
+            "en": "A minute has 60 seconds; time units must agree."
           },
           "result": {
             "ru": "2×60=120",
@@ -1025,10 +1210,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Определите, сколько интервалов по 20 секунд содержится в 120 секундах.",
             "kk": "120 секундта 20 секундтық неше аралық барын табыңыз.",
             "en": "Count 20-second intervals within 120 seconds."
+          },
+          "why": {
+            "ru": "Деление общего времени на длину интервала даёт число полных интервалов.",
+            "kk": "Жалпы уақытты аралық ұзақтығына бөлу аралық санын береді.",
+            "en": "Dividing total time by interval duration gives the number of intervals."
           },
           "result": {
             "ru": "120/20=6",
@@ -1037,10 +1227,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Каждый интервал даёт 3 литра, поэтому умножьте 3 на число интервалов.",
             "kk": "Әр аралық 3 литр береді, сондықтан 3-ті аралық санына көбейтіңіз.",
             "en": "Each interval delivers 3 liters, so multiply by the number of intervals."
+          },
+          "why": {
+            "ru": "Постоянный расход означает одинаковые 3 литра за каждый интервал.",
+            "kk": "Тұрақты шығын әр аралықта бірдей 3 литрді білдіреді.",
+            "en": "Constant flow gives the same three liters per interval."
           },
           "result": {
             "ru": "3×6=18",
@@ -1085,10 +1280,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Разделите три литра на двадцать секунд, чтобы найти расход за одну секунду.",
                 "kk": "Бір секундтық шығынды табу үшін үш литрді жиырма секундқа бөліңіз.",
                 "en": "Divide three liters by twenty seconds to get the rate per second."
+              },
+              "why": {
+                "ru": "Деление объёма на время даёт расход в литрах за секунду.",
+                "kk": "Көлемді уақытқа бөлу секундтағы литр шығынын береді.",
+                "en": "Volume divided by time gives liters per second."
               },
               "result": {
                 "ru": "3/20=0.15",
@@ -1097,10 +1297,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Переведите две минуты в секунды.",
                 "kk": "Екі минутты секундқа айналдырыңыз.",
                 "en": "Convert two minutes into seconds."
+              },
+              "why": {
+                "ru": "Единицы времени должны совпадать с единицами расхода.",
+                "kk": "Уақыт бірлігі шығын бірлігіне сәйкес болуы керек.",
+                "en": "Time units must agree with the rate units."
               },
               "result": {
                 "ru": "2×60=120",
@@ -1109,10 +1314,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Умножьте расход на время; секунды сокращаются, остаются литры.",
                 "kk": "Шығынды уақытқа көбейтіңіз; секундтар қысқарады, литр қалады.",
                 "en": "Multiply rate by time; seconds cancel, leaving liters."
+              },
+              "why": {
+                "ru": "При умножении расхода на время секунды сокращаются, остаётся объём.",
+                "kk": "Шығынды уақытқа көбейткенде секундтар қысқарып, көлем қалады.",
+                "en": "Rate times time cancels seconds and leaves volume."
               },
               "result": {
                 "ru": "0.15×120=18",
@@ -1157,10 +1367,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "После скидки остаётся 80% первоначальной цены.",
             "kk": "Жеңілдіктен кейін бастапқы бағаның 80%-ы қалады.",
             "en": "After the discount, 80% of the initial price remains."
+          },
+          "why": {
+            "ru": "Скидка 20% оставляет 100−20=80% исходной цены.",
+            "kk": "20% жеңілдік бастапқы бағаның 100−20=80%-ын қалдырады.",
+            "en": "A 20% discount leaves 100−20=80% of the original price."
           },
           "result": {
             "ru": "150×0.8=120",
@@ -1169,10 +1384,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Повышение 10% считается от 120, а не от 150.",
             "kk": "10% өсім 150-ден емес, 120-дан есептеледі.",
             "en": "The 10% increase is based on 120, not 150."
+          },
+          "why": {
+            "ru": "Второй процент применяется к изменённой цене, поэтому база равна 120.",
+            "kk": "Екінші пайыз өзгерген бағаға қолданылады, сондықтан негіз 120.",
+            "en": "The second percentage uses the changed price, so its base is 120."
           },
           "result": {
             "ru": "120×0.1=12",
@@ -1181,10 +1401,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Прибавьте повышение к новой цене.",
             "kk": "Өсімді жаңа бағаға қосыңыз.",
             "en": "Add the increase to the discounted price."
+          },
+          "why": {
+            "ru": "Итог включает цену после скидки и сумму повышения.",
+            "kk": "Соңғы баға жеңілдіктен кейінгі баға мен өсім сомасын қамтиды.",
+            "en": "The final price includes the discounted price and the increase."
           },
           "result": {
             "ru": "120+12=132",
@@ -1229,10 +1454,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Скидка 20% оставляет множитель 1−0,2; рост 10% даёт множитель 1+0,1.",
                 "kk": "20% жеңілдік 1−0,2 көбейткішін қалдырады; 10% өсім 1+0,1 көбейткішін береді.",
                 "en": "A 20% decrease uses 1−0.2; a 10% increase uses 1+0.1."
+              },
+              "why": {
+                "ru": "Скидка и рост имеют разные множители относительно текущей цены.",
+                "kk": "Жеңілдік пен өсім ағымдағы бағаға қатысты әртүрлі көбейткіштерге ие.",
+                "en": "Discount and increase have different factors relative to the current price."
               },
               "result": {
                 "ru": "0.8; 1.1",
@@ -1241,10 +1471,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Перемножьте множители, так как второе изменение применяется к результату первого.",
                 "kk": "Екінші өзгеріс бірінші нәтижесіне қолданылатындықтан көбейткіштерді көбейтіңіз.",
                 "en": "Multiply factors because the second change applies to the first result."
+              },
+              "why": {
+                "ru": "Второй множитель действует на результат первого.",
+                "kk": "Екінші көбейткіш бірінші нәтижеге әсер етеді.",
+                "en": "The second factor acts on the first result."
               },
               "result": {
                 "ru": "0.8×1.1=0.88",
@@ -1253,10 +1488,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Умножьте исходную цену на 0,88; это означает 88% от начальной цены.",
                 "kk": "Бастапқы бағаны 0,88-ге көбейтіңіз; бұл бастапқы бағаның 88%-ы.",
                 "en": "Multiply the original price by 0.88, retaining 88% of the original."
+              },
+              "why": {
+                "ru": "Совокупный множитель 0,88 даёт итоговую долю первоначальной цены.",
+                "kk": "Жалпы 0,88 көбейткіші бастапқы бағаның соңғы үлесін береді.",
+                "en": "The combined factor 0.88 gives the final fraction of the original price."
               },
               "result": {
                 "ru": "150×0.88=132",
@@ -1301,10 +1541,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Восстановите сумму всех пяти чисел умножением среднего на количество.",
             "kk": "Орташа мәнді санға көбейтіп, бес санның қосындысын қалпына келтіріңіз.",
             "en": "Recover the total by multiplying mean by count."
+          },
+          "why": {
+            "ru": "Среднее есть сумма, делённая на количество; обратное действие восстанавливает сумму.",
+            "kk": "Орташа қосындыны санға бөлу арқылы табылады; кері амал қосындыны қалпына келтіреді.",
+            "en": "Mean is sum divided by count; the inverse recovers the sum."
           },
           "result": {
             "ru": "18×5=90",
@@ -1313,10 +1558,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Сложите четыре известных числа.",
             "kk": "Төрт белгілі санды қосыңыз.",
             "en": "Add the four known numbers."
+          },
+          "why": {
+            "ru": "Четыре известных значения составляют только часть полной суммы.",
+            "kk": "Төрт белгілі мән толық қосындының бір бөлігі ғана.",
+            "en": "The four known values make up only part of the total."
           },
           "result": {
             "ru": "12+15+19+21=67",
@@ -1325,10 +1575,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычтите известную сумму из общей; остаток равен пятому числу.",
             "kk": "Жалпы қосындыдан белгілі қосындыны азайтыңыз; қалдық бесінші сан.",
             "en": "Subtract the known total from the overall total; the remainder is the fifth number."
+          },
+          "why": {
+            "ru": "Полная сумма минус известная часть даёт единственное неизвестное число.",
+            "kk": "Толық қосындыдан белгілі бөлікті азайтсақ, жалғыз белгісіз сан шығады.",
+            "en": "The total minus the known part gives the sole unknown value."
           },
           "result": {
             "ru": "90−67=23",
@@ -1393,10 +1648,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Подставьте x=8 в модель для вычисления прогноза.",
             "kk": "Болжамды есептеу үшін модельге x=8 қойыңыз.",
             "en": "Substitute x=8 into the model to obtain the prediction."
+          },
+          "why": {
+            "ru": "Модель выдаёт прогноз для заданного входа, а не измеренное наблюдение.",
+            "kk": "Модель берілген кіріс үшін өлшемді емес, болжамды береді.",
+            "en": "The model returns a prediction at the input, not the observation."
           },
           "result": {
             "ru": "ŷ=2.5×8+10",
@@ -1405,10 +1665,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Выполните умножение до сложения.",
             "kk": "Қосудан бұрын көбейтуді орындаңыз.",
             "en": "Multiply before adding."
+          },
+          "why": {
+            "ru": "Порядок действий требует сначала умножить коэффициент на x.",
+            "kk": "Амалдар реті алдымен коэффициентті x-ке көбейтуді талап етеді.",
+            "en": "Order of operations requires multiplying the coefficient by x first."
           },
           "result": {
             "ru": "ŷ=20+10=30",
@@ -1417,10 +1682,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Вычтите прогноз из наблюдаемого значения; положительный остаток означает наблюдение выше модели.",
             "kk": "Бақыланған мәннен болжамды азайтыңыз; оң қалдық бақылаудың модельден жоғары екенін білдіреді.",
             "en": "Subtract prediction from observation; a positive residual is above the model."
+          },
+          "why": {
+            "ru": "Остаток определён как наблюдение минус прогноз, поэтому его знак важен.",
+            "kk": "Қалдық бақылаудан болжамды азайту деп анықталады, сондықтан таңбасы маңызды.",
+            "en": "Residual is observed minus predicted, so its sign matters."
           },
           "result": {
             "ru": "34−30=4",
@@ -1485,10 +1755,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Определите условие: ученик уже относится к изучающим французский.",
             "kk": "Шартты анықтаңыз: оқушы француз тілін оқитын топқа жатады.",
             "en": "Identify the condition: the student is already in the French group."
+          },
+          "why": {
+            "ru": "Условие ограничивает пространство исходов только изучающими французский.",
+            "kk": "Шарт нәтижелер кеңістігін тек француз тілін оқитындармен шектейді.",
+            "en": "The condition restricts outcomes to French learners."
           },
           "result": {
             "ru": "n(F)=30",
@@ -1497,10 +1772,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Выберите подходящие случаи внутри этой группы: 12 изучают оба языка.",
             "kk": "Осы топтағы қолайлы жағдайларды таңдаңыз: 12 оқушы екі тілді де оқиды.",
             "en": "Count favourable cases within that group: 12 study both."
+          },
+          "why": {
+            "ru": "Из ограниченной группы подходят только изучающие оба языка.",
+            "kk": "Шектеулі топтан тек екі тілді оқитындар сәйкес келеді.",
+            "en": "Only those taking both languages qualify within the restricted group."
           },
           "result": {
             "ru": "n(F∩S)=12",
@@ -1509,10 +1789,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Разделите 12 на 30 и сократите дробь на 6.",
             "kk": "12-ні 30-ға бөліп, бөлшекті 6-ға қысқартыңыз.",
             "en": "Divide 12 by 30 and reduce by 6."
+          },
+          "why": {
+            "ru": "Делим благоприятное число на размер ограниченной группы и сокращаем на общий делитель.",
+            "kk": "Қолайлы санды шектеулі топ көлеміне бөліп, ортақ бөлгішке қысқартамыз.",
+            "en": "Divide favourable count by the restricted group size and reduce by a common divisor."
           },
           "result": {
             "ru": "12/30=2/5",
@@ -1577,10 +1862,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Выделите оценку 62 и погрешность 4 именно в процентных пунктах.",
             "kk": "62 бағасын және дәл пайыздық тармақпен берілген 4 қателікті белгілеңіз.",
             "en": "Identify estimate 62 and margin 4 percentage points."
+          },
+          "why": {
+            "ru": "Процентные пункты измеряют абсолютную разность процентных значений.",
+            "kk": "Пайыздық тармақтар пайыз мәндерінің абсолют айырмасын өлшейді.",
+            "en": "Percentage points measure absolute differences between percentages."
           },
           "result": {
             "ru": "62±4",
@@ -1589,10 +1879,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Для нижней границы вычтите погрешность напрямую, а не 4% от 62.",
             "kk": "Төменгі шек үшін 62-нің 4%-ын емес, қателік шегін тікелей азайтыңыз.",
             "en": "For the lower endpoint, subtract the margin directly, not 4% of 62."
+          },
+          "why": {
+            "ru": "Нижняя граница находится прямым вычитанием погрешности.",
+            "kk": "Төменгі шек қателік шегін тікелей азайтумен табылады.",
+            "en": "The lower endpoint subtracts the margin directly."
           },
           "result": {
             "ru": "62−4=58",
@@ -1601,10 +1896,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Для проверки найдите верхнюю границу; интервал симметричен относительно оценки.",
             "kk": "Тексеру үшін жоғарғы шекті табыңыз; интервал бағаға қатысты симметриялы.",
             "en": "For verification, find the upper endpoint; the interval is symmetric around the estimate."
+          },
+          "why": {
+            "ru": "Обе границы одинаково удалены от точечной оценки.",
+            "kk": "Екі шек нүктелік бағадан бірдей қашық.",
+            "en": "Both endpoints are equally distant from the estimate."
           },
           "result": {
             "ru": "62+4=66; [58,66]",
@@ -1669,10 +1969,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Определите, кто назначил режим: исследователи, а не сами участники.",
             "kk": "Режимді кім тағайындағанын анықтаңыз: қатысушылар емес, зерттеушілер.",
             "en": "Identify who assigned the schedule: researchers, not participants."
+          },
+          "why": {
+            "ru": "Случайное назначение режима препятствует самостоятельному выбору участниками условия опыта.",
+            "kk": "Режимді кездейсоқ тағайындау қатысушылардың шартты өздері таңдауына жол бермейді.",
+            "en": "Random assignment prevents participants from selecting their treatment condition."
           },
           "result": {
             "ru": "Случайное распределение",
@@ -1681,10 +1986,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Сравните группы: случайное назначение уменьшает систематическую связь исходных различий с режимом.",
             "kk": "Топтарды салыстырыңыз: кездейсоқ тағайындау бастапқы айырмашылықтардың режиммен жүйелі байланысын азайтады.",
             "en": "Compare groups: random assignment reduces systematic association of baseline differences with treatment."
+          },
+          "why": {
+            "ru": "Случайное распределение уменьшает систематическое смешение факторов в корректно проведённом эксперименте.",
+            "kk": "Кездейсоқ бөлу дұрыс жүргізілген тәжірибеде факторлардың жүйелі араласуын азайтады.",
+            "en": "Random assignment reduces systematic confounding in a well-run experiment."
           },
           "result": {
             "ru": "Экспериментальная и контрольная группы",
@@ -1693,10 +2003,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Не расширяйте вывод на всех людей автоматически: добровольцы не обязательно представляют население.",
             "kk": "Қорытындыны автоматты түрде барлық адамға таратпаңыз: еріктілер халықтың өкілі болмауы мүмкін.",
             "en": "Do not automatically generalize to everyone; volunteers may not represent the population."
+          },
+          "why": {
+            "ru": "Репрезентативность выборки и причинная интерпретация — разные требования.",
+            "kk": "Іріктеме репрезентативтілігі мен себептік түсіндіру — бөлек талаптар.",
+            "en": "Representativeness and causal interpretation are separate requirements."
           },
           "result": {
             "ru": "Причинный вывод не равен обобщению на население",
@@ -1806,10 +2121,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Возведите радиус в квадрат, чтобы вычислить площадь основания.",
             "kk": "Табан ауданын есептеу үшін радиусты квадраттаңыз.",
             "en": "Square the radius to calculate the base area."
+          },
+          "why": {
+            "ru": "Площадь кругового основания равна πr², где r — радиус.",
+            "kk": "Дөңгелек табан ауданы πr², мұндағы r — радиус.",
+            "en": "The circular base area is πr², where r is the radius."
           },
           "result": {
             "ru": "A=π×4²=16π",
@@ -1818,10 +2138,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Умножьте площадь основания на высоту: мысленно складываем слои одинакового сечения.",
             "kk": "Табан ауданын биіктікке көбейтіңіз: бірдей қималы қабаттарды жинаймыз.",
             "en": "Multiply base area by height; imagine stacking equal cross-sectional layers."
+          },
+          "why": {
+            "ru": "Цилиндр имеет постоянное сечение, поэтому объём равен площади основания на высоту.",
+            "kk": "Цилиндрдің қимасы тұрақты, сондықтан көлем табан ауданы мен биіктік көбейтіндісіне тең.",
+            "en": "A cylinder has constant cross-section, so volume is base area times height."
           },
           "result": {
             "ru": "V=16π×9=144π",
@@ -1830,10 +2155,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Из выражения kπ выделите коэффициент k; π вычислять не требуется.",
             "kk": "kπ өрнегінен k коэффициентін бөліңіз; π-ді есептеу қажет емес.",
             "en": "Read coefficient k of kπ; do not approximate π."
+          },
+          "why": {
+            "ru": "Спрашивается только коэффициент k, а не приближённое значение объёма.",
+            "kk": "Көлемнің жуық мәні емес, тек k коэффициенті сұралады.",
+            "en": "Only coefficient k is requested, not an approximate volume."
           },
           "result": {
             "ru": "k=144",
@@ -1914,10 +2244,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Обозначьте размер одной доли x; углы равны 2x, 3x и 4x.",
             "kk": "Бір үлес мөлшерін x деп белгілеңіз; бұрыштар 2x, 3x және 4x.",
             "en": "Let one part be x; the angles are 2x, 3x and 4x."
+          },
+          "why": {
+            "ru": "Отношение 2:3:4 означает одинаковую величину одной доли для трёх углов.",
+            "kk": "2:3:4 қатынасы үш бұрыш үшін бір үлес шамасының бірдей екенін білдіреді.",
+            "en": "The ratio 2:3:4 uses one common part size for all three angles."
           },
           "result": {
             "ru": "2x+3x+4x=180",
@@ -1926,10 +2261,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Сложите коэффициенты и найдите одну долю.",
             "kk": "Коэффициенттерді қосып, бір үлесті табыңыз.",
             "en": "Add the coefficients and find one part."
+          },
+          "why": {
+            "ru": "Сумма внутренних углов треугольника равна 180°, всего девять долей.",
+            "kk": "Үшбұрыш ішкі бұрыштарының қосындысы 180°, барлығы тоғыз үлес.",
+            "en": "A triangle's interior angles sum to 180°, shared by nine parts."
           },
           "result": {
             "ru": "9x=180; x=20",
@@ -1938,10 +2278,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Наибольший угол состоит из четырёх долей.",
             "kk": "Ең үлкен бұрыш төрт үлестен тұрады.",
             "en": "The largest angle contains four parts."
+          },
+          "why": {
+            "ru": "Четыре доли больше двух и трёх, поэтому это наибольший угол.",
+            "kk": "Төрт үлес екі мен үштен үлкен, сондықтан бұл ең үлкен бұрыш.",
+            "en": "Four parts exceed two and three, so this is the largest angle."
           },
           "result": {
             "ru": "4×20=80",
@@ -2022,10 +2367,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Обозначьте противолежащий катет b и составьте отношение.",
             "kk": "Қарсы катетті b деп белгілеп, қатынас құрыңыз.",
             "en": "Call the opposite leg b and write the ratio."
+          },
+          "why": {
+            "ru": "Тангенс острого угла равен противолежащему катету, делённому на прилежащий.",
+            "kk": "Сүйір бұрыштың тангенсі қарсы катеттің іргелес катетке қатынасына тең.",
+            "en": "Tangent is opposite leg divided by adjacent leg."
           },
           "result": {
             "ru": "b/20=3/4",
@@ -2034,10 +2384,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Умножьте обе части на 20, чтобы найти второй катет.",
             "kk": "Екінші катетті табу үшін екі жағын 20-ға көбейтіңіз.",
             "en": "Multiply both sides by 20 to find the other leg."
+          },
+          "why": {
+            "ru": "Умножение обеих частей на 20 устраняет знаменатель и выделяет b.",
+            "kk": "Екі жақты 20-ға көбейту бөлімді жойып, b-ны жеке қалдырады.",
+            "en": "Multiplying both sides by 20 clears the denominator and isolates b."
           },
           "result": {
             "ru": "b=15",
@@ -2046,10 +2401,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Сложите квадраты катетов и извлеките положительный корень.",
             "kk": "Катеттер квадраттарын қосып, оң түбір алыңыз.",
             "en": "Add squared legs and take the positive square root."
+          },
+          "why": {
+            "ru": "Катеты перпендикулярны, поэтому применим Пифагор; длина положительна.",
+            "kk": "Катеттер перпендикуляр, сондықтан Пифагор қолданылады; ұзындық оң.",
+            "en": "The legs are perpendicular, so Pythagoras applies; length is positive."
           },
           "result": {
             "ru": "c=√(15²+20²)=√625=25",
@@ -2094,10 +2454,15 @@
           },
           "steps": [
             {
-              "action_reason": {
+              "action": {
                 "ru": "Отношение катетов 3:4 задаёт прямоугольный треугольник с гипотенузой 5, поскольку 3²+4²=5².",
                 "kk": "Катеттердің 3:4 қатынасы гипотенузасы 5 тікбұрышты үшбұрышты береді, себебі 3²+4²=5².",
                 "en": "Leg ratio 3:4 defines a right triangle with hypotenuse 5 because 3²+4²=5²."
+              },
+              "why": {
+                "ru": "По Пифагору 3²+4²=5²; это базовый треугольник с нужным отношением катетов.",
+                "kk": "Пифагор бойынша 3²+4²=5²; бұл қажетті катет қатынасы бар негізгі үшбұрыш.",
+                "en": "Pythagoras gives 3²+4²=5², the reference triangle with the required leg ratio."
               },
               "result": {
                 "ru": "9+16=25",
@@ -2106,10 +2471,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Найдите коэффициент увеличения: прилежащий катет 4 стал 20.",
                 "kk": "Үлкейту коэффициентін табыңыз: іргелес 4 катеті 20 болды.",
                 "en": "Find the scale factor: adjacent leg 4 became 20."
+              },
+              "why": {
+                "ru": "Подобные треугольники имеют один общий масштаб соответствующих длин.",
+                "kk": "Ұқсас үшбұрыштардың сәйкес ұзындықтарының ортақ масштабы бар.",
+                "en": "Similar triangles have one scale for corresponding lengths."
               },
               "result": {
                 "ru": "20/4=5",
@@ -2118,10 +2488,15 @@
               }
             },
             {
-              "action_reason": {
+              "action": {
                 "ru": "Умножьте соответствующую гипотенузу на коэффициент подобия.",
                 "kk": "Сәйкес гипотенузаны ұқсастық коэффициентіне көбейтіңіз.",
                 "en": "Multiply the corresponding hypotenuse by the scale factor."
+              },
+              "why": {
+                "ru": "Гипотенуза масштабируется так же, как катеты.",
+                "kk": "Гипотенуза катеттер сияқты масштабталады.",
+                "en": "The hypotenuse scales just like the legs."
               },
               "result": {
                 "ru": "5×5=25",
@@ -2182,10 +2557,15 @@
       },
       "steps": [
         {
-          "action_reason": {
+          "action": {
             "ru": "Сгруппируйте члены с x и с y отдельно.",
             "kk": "x және y мүшелерін бөлек топтаңыз.",
             "en": "Group x-terms and y-terms separately."
+          },
+          "why": {
+            "ru": "Отдельное группирование позволяет выделить полный квадрат по каждой координате.",
+            "kk": "Бөлек топтау әр координата бойынша толық квадратты бөлуге мүмкіндік береді.",
+            "en": "Grouping separately lets us complete a square for each coordinate."
           },
           "result": {
             "ru": "(x²−6x)+(y²+8y)=0",
@@ -2194,10 +2574,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Добавьте к каждой группе квадрат половины линейного коэффициента; справа добавьте те же числа.",
             "kk": "Әр топқа сызықтық коэффициент жартысының квадратын қосыңыз; оң жаққа да сол сандарды қосыңыз.",
             "en": "Add the square of half the linear coefficient to each group; add the same amounts on the right."
+          },
+          "why": {
+            "ru": "Добавление одинаковых чисел к обеим частям сохраняет равенство и создаёт полные квадраты.",
+            "kk": "Екі жаққа бірдей сандар қосу теңдікті сақтап, толық квадраттар жасайды.",
+            "en": "Adding equal amounts preserves equality and creates perfect squares."
           },
           "result": {
             "ru": "(x−3)²+(y+4)²=9+16=25",
@@ -2206,10 +2591,15 @@
           }
         },
         {
-          "action_reason": {
+          "action": {
             "ru": "Сравните со стандартной формой и извлеките положительный корень.",
             "kk": "Стандарт түрімен салыстырып, оң түбір алыңыз.",
             "en": "Compare with standard form and take the positive root."
+          },
+          "why": {
+            "ru": "В стандартном уравнении окружности правая часть равна r²; радиус положителен.",
+            "kk": "Шеңбердің стандарт теңдеуінде оң жақ r²-қа тең; радиус оң.",
+            "en": "The right side of the standard circle equation is r²; radius is positive."
           },
           "result": {
             "ru": "r²=25; r=5",
