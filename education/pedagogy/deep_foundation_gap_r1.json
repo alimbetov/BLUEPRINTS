@@ -1,0 +1,1880 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-M-G01-GAP-R1-PLACE-VALUE",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Сколько десятков в числе 34?",
+        "kk": "34 санында неше ондық бар?",
+        "en": "How many tens are in 34?"
+      },
+      "source_answer": "3",
+      "grade": 1,
+      "explanation_grade": 0,
+      "primary_skill": "place_value",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Сколько десятков в числе 34?",
+        "kk": "34 санында неше ондық бар?",
+        "en": "How many tens are in 34?"
+      },
+      "given": {
+        "ru": "Сколько десятков в числе 34?",
+        "kk": "34 санында неше ондық бар?",
+        "en": "How many tens are in 34?"
+      },
+      "prerequisites": [
+        {
+          "skill": "place_value",
+          "recap": {
+            "ru": "Десяток — группа из десяти единиц.",
+            "kk": "Ондық — он бірліктен тұратын топ.",
+            "en": "A ten is a group of ten ones."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "substitution",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Десяток — группа из десяти единиц.",
+            "kk": "Ондық — он бірліктен тұратын топ.",
+            "en": "A ten is a group of ten ones."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Разложим число на десятки и единицы.",
+                "kk": "Санды ондықтар мен бірліктерге жіктейміз.",
+                "en": "Split the number into tens and ones."
+              },
+              "why": {
+                "ru": "Первая цифра двузначного числа показывает число десятков.",
+                "kk": "Екі таңбалы санның бірінші цифры ондық санын көрсетеді.",
+                "en": "The first digit of a two-digit number counts tens."
+              },
+              "result": {
+                "ru": "34=30+4",
+                "kk": "34=30+4",
+                "en": "34=30+4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем группы по десять.",
+                "kk": "Оннан тұратын топтарды санаймыз.",
+                "en": "Count groups of ten."
+              },
+              "why": {
+                "ru": "30 состоит из трёх десятков.",
+                "kk": "30 үш ондықтан тұрады.",
+                "en": "30 consists of three tens."
+              },
+              "result": {
+                "ru": "30÷10=3",
+                "kk": "30÷10=3",
+                "en": "30÷10=3"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Собери три десятка и четыре единицы: получится 34.",
+            "kk": "Үш ондық пен төрт бірлікті қос: 34 шығады.",
+            "en": "Combine three tens and four ones to get 34."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не путай 3 десятка с 4 единицами.",
+            "kk": "3 ондықты 4 бірлікпен шатастырма.",
+            "en": "Do not confuse 3 tens with 4 ones."
+          },
+          "correction": {
+            "ru": "Десяток — группа из десяти единиц.",
+            "kk": "Ондық — он бірліктен тұратын топ.",
+            "en": "A ten is a group of ten ones."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Десяток — группа из десяти единиц.",
+        "kk": "Ондық — он бірліктен тұратын топ.",
+        "en": "A ten is a group of ten ones."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G01-GAP-R1-TRIANGLE-CORNERS",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Сколько вершин у треугольника?",
+        "kk": "Үшбұрыштың неше төбесі бар?",
+        "en": "How many vertices does a triangle have?"
+      },
+      "source_answer": "3",
+      "grade": 1,
+      "explanation_grade": 0,
+      "primary_skill": "shapes",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Сколько вершин у треугольника?",
+        "kk": "Үшбұрыштың неше төбесі бар?",
+        "en": "How many vertices does a triangle have?"
+      },
+      "given": {
+        "ru": "Сколько вершин у треугольника?",
+        "kk": "Үшбұрыштың неше төбесі бар?",
+        "en": "How many vertices does a triangle have?"
+      },
+      "prerequisites": [
+        {
+          "skill": "shapes",
+          "recap": {
+            "ru": "Вершина — место встречи двух сторон фигуры.",
+            "kk": "Төбе — фигураның екі қабырғасы түйісетін жер.",
+            "en": "A vertex is where two sides meet."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Вершина — место встречи двух сторон фигуры.",
+            "kk": "Төбе — фигураның екі қабырғасы түйісетін жер.",
+            "en": "A vertex is where two sides meet."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Представим треугольник с вершинами A, B, C.",
+                "kk": "A, B, C төбелері бар үшбұрышты елестетеміз.",
+                "en": "Picture a triangle with vertices A, B, C."
+              },
+              "why": {
+                "ru": "Каждый угол фигуры находится у одной вершины.",
+                "kk": "Фигураның әр бұрышы бір төбеде орналасады.",
+                "en": "Each corner is at one vertex."
+              },
+              "result": {
+                "ru": "A, B, C",
+                "kk": "A, B, C",
+                "en": "A, B, C"
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем вершины по одной.",
+                "kk": "Төбелерді бір-бірден санаймыз.",
+                "en": "Count the vertices one by one."
+              },
+              "why": {
+                "ru": "Каждую вершину считаем ровно один раз.",
+                "kk": "Әр төбені бір рет қана санаймыз.",
+                "en": "Count each vertex exactly once."
+              },
+              "result": {
+                "ru": "1+1+1=3",
+                "kk": "1+1+1=3",
+                "en": "1+1+1=3"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "У треугольника три стороны и три вершины.",
+            "kk": "Үшбұрыштың үш қабырғасы және үш төбесі бар.",
+            "en": "A triangle has three sides and three vertices."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не считай точку на середине стороны вершиной.",
+            "kk": "Қабырға ортасындағы нүктені төбе деп санама.",
+            "en": "Do not count a point in the middle of a side as a vertex."
+          },
+          "correction": {
+            "ru": "Вершина — место встречи двух сторон фигуры.",
+            "kk": "Төбе — фигураның екі қабырғасы түйісетін жер.",
+            "en": "A vertex is where two sides meet."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Вершина — место встречи двух сторон фигуры.",
+        "kk": "Төбе — фигураның екі қабырғасы түйісетін жер.",
+        "en": "A vertex is where two sides meet."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G01-GAP-R1-SKIP-COUNT",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Продолжи ряд: 2, 4, 6, 8, __.",
+        "kk": "Қатарды жалғастыр: 2, 4, 6, 8, __.",
+        "en": "Continue: 2, 4, 6, 8, __."
+      },
+      "source_answer": "10",
+      "grade": 1,
+      "explanation_grade": 0,
+      "primary_skill": "patterns",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Продолжи ряд: 2, 4, 6, 8, __.",
+        "kk": "Қатарды жалғастыр: 2, 4, 6, 8, __.",
+        "en": "Continue: 2, 4, 6, 8, __."
+      },
+      "given": {
+        "ru": "Продолжи ряд: 2, 4, 6, 8, __.",
+        "kk": "Қатарды жалғастыр: 2, 4, 6, 8, __.",
+        "en": "Continue: 2, 4, 6, 8, __."
+      },
+      "prerequisites": [
+        {
+          "skill": "patterns",
+          "recap": {
+            "ru": "В повторяющемся правиле каждый шаг выполняется одинаково.",
+            "kk": "Қайталанатын ережеде әр қадам бірдей орындалады.",
+            "en": "A repeating rule applies the same operation at each step."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "В повторяющемся правиле каждый шаг выполняется одинаково.",
+            "kk": "Қайталанатын ережеде әр қадам бірдей орындалады.",
+            "en": "A repeating rule applies the same operation at each step."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Сравним соседние числа.",
+                "kk": "Көршілес сандарды салыстырамыз.",
+                "en": "Compare neighbouring numbers."
+              },
+              "why": {
+                "ru": "Каждое следующее число больше на два.",
+                "kk": "Әр келесі сан екіге артық.",
+                "en": "Each next number is two greater."
+              },
+              "result": {
+                "ru": "4−2=6−4=8−6=2",
+                "kk": "4−2=6−4=8−6=2",
+                "en": "4−2=6−4=8−6=2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Прибавим два к последнему числу.",
+                "kk": "Соңғы санға екі қосамыз.",
+                "en": "Add two to the last number."
+              },
+              "why": {
+                "ru": "Продолжаем то же правило.",
+                "kk": "Сол ережені жалғастырамыз.",
+                "en": "Continue the same rule."
+              },
+              "result": {
+                "ru": "8+2=10",
+                "kk": "8+2=10",
+                "en": "8+2=10"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверим: 10−8=2.",
+            "kk": "Тексереміз: 10−8=2.",
+            "en": "Check: 10−8=2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не прибавляй 1: шаг равен 2.",
+            "kk": "1 қоспа: қадам 2-ге тең.",
+            "en": "Do not add 1: the step is 2."
+          },
+          "correction": {
+            "ru": "В повторяющемся правиле каждый шаг выполняется одинаково.",
+            "kk": "Қайталанатын ережеде әр қадам бірдей орындалады.",
+            "en": "A repeating rule applies the same operation at each step."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "В повторяющемся правиле каждый шаг выполняется одинаково.",
+        "kk": "Қайталанатын ережеде әр қадам бірдей орындалады.",
+        "en": "A repeating rule applies the same operation at each step."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G02-GAP-R1-METRE-CONVERSION",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Лента длиной 2 м. Сколько это сантиметров?",
+        "kk": "Таспаның ұзындығы 2 м. Бұл неше сантиметр?",
+        "en": "A ribbon is 2 m long. How many centimetres is that?"
+      },
+      "source_answer": "200",
+      "grade": 2,
+      "explanation_grade": 1,
+      "primary_skill": "measurement",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Лента длиной 2 м. Сколько это сантиметров?",
+        "kk": "Таспаның ұзындығы 2 м. Бұл неше сантиметр?",
+        "en": "A ribbon is 2 m long. How many centimetres is that?"
+      },
+      "given": {
+        "ru": "Лента длиной 2 м. Сколько это сантиметров?",
+        "kk": "Таспаның ұзындығы 2 м. Бұл неше сантиметр?",
+        "en": "A ribbon is 2 m long. How many centimetres is that?"
+      },
+      "prerequisites": [
+        {
+          "skill": "measurement",
+          "recap": {
+            "ru": "Один метр равен ста сантиметрам.",
+            "kk": "Бір метр жүз сантиметрге тең.",
+            "en": "One metre equals one hundred centimetres."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "unit_rate",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Один метр равен ста сантиметрам.",
+            "kk": "Бір метр жүз сантиметрге тең.",
+            "en": "One metre equals one hundred centimetres."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Запишем длину одного метра.",
+                "kk": "Бір метрдің ұзындығын жазамыз.",
+                "en": "Write the length of one metre."
+              },
+              "why": {
+                "ru": "Метр состоит из ста сантиметров.",
+                "kk": "Метр жүз сантиметрден тұрады.",
+                "en": "A metre contains one hundred centimetres."
+              },
+              "result": {
+                "ru": "1 m=100 cm",
+                "kk": "1 m=100 cm",
+                "en": "1 m=100 cm"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим две одинаковые длины.",
+                "kk": "Екі бірдей ұзындықты қосамыз.",
+                "en": "Add the two equal lengths."
+              },
+              "why": {
+                "ru": "У нас два метра, каждый по 100 сантиметров.",
+                "kk": "Бізде екі метр бар, әрқайсысы 100 сантиметр.",
+                "en": "There are two metres, each containing 100 centimetres."
+              },
+              "result": {
+                "ru": "100+100=200",
+                "kk": "100+100=200",
+                "en": "100+100=200"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "200 сантиметров — это две группы по 100.",
+            "kk": "200 сантиметр — 100-ден екі топ.",
+            "en": "200 centimetres is two groups of 100."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не дели на 100 при переходе к меньшей единице.",
+            "kk": "Кіші өлшем бірлігіне өткенде 100-ге бөлме.",
+            "en": "Do not divide by 100 when converting to a smaller unit."
+          },
+          "correction": {
+            "ru": "Один метр равен ста сантиметрам.",
+            "kk": "Бір метр жүз сантиметрге тең.",
+            "en": "One metre equals one hundred centimetres."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Один метр равен ста сантиметрам.",
+        "kk": "Бір метр жүз сантиметрге тең.",
+        "en": "One metre equals one hundred centimetres."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G02-GAP-R1-TABLE-TOTAL",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В таблице: яблок — 5, груш — 7, слив — 4. Сколько фруктов всего?",
+        "kk": "Кестеде алма — 5, алмұрт — 7, алхоры — 4. Барлығы неше жеміс?",
+        "en": "A table shows 5 apples, 7 pears, 4 plums. How many fruits altogether?"
+      },
+      "source_answer": "16",
+      "grade": 2,
+      "explanation_grade": 1,
+      "primary_skill": "data_tables",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "В таблице: яблок — 5, груш — 7, слив — 4. Сколько фруктов всего?",
+        "kk": "Кестеде алма — 5, алмұрт — 7, алхоры — 4. Барлығы неше жеміс?",
+        "en": "A table shows 5 apples, 7 pears, 4 plums. How many fruits altogether?"
+      },
+      "given": {
+        "ru": "В таблице: яблок — 5, груш — 7, слив — 4. Сколько фруктов всего?",
+        "kk": "Кестеде алма — 5, алмұрт — 7, алхоры — 4. Барлығы неше жеміс?",
+        "en": "A table shows 5 apples, 7 pears, 4 plums. How many fruits altogether?"
+      },
+      "prerequisites": [
+        {
+          "skill": "data_tables",
+          "recap": {
+            "ru": "Чтобы найти общее количество, складываем числа всех групп.",
+            "kk": "Жалпы санды табу үшін барлық топтың сандарын қосамыз.",
+            "en": "To find a total, add the counts of all groups."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Чтобы найти общее количество, складываем числа всех групп.",
+            "kk": "Жалпы санды табу үшін барлық топтың сандарын қосамыз.",
+            "en": "To find a total, add the counts of all groups."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Сложим яблоки и груши.",
+                "kk": "Алма мен алмұртты қосамыз.",
+                "en": "Add apples and pears."
+              },
+              "why": {
+                "ru": "Это две разные группы, ни один фрукт не считается дважды.",
+                "kk": "Бұл екі түрлі топ, ешбір жеміс екі рет саналмайды.",
+                "en": "They are distinct groups, so nothing is counted twice."
+              },
+              "result": {
+                "ru": "5+7=12",
+                "kk": "5+7=12",
+                "en": "5+7=12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Прибавим сливы.",
+                "kk": "Алхорыны қосамыз.",
+                "en": "Add the plums."
+              },
+              "why": {
+                "ru": "Теперь учтены все три группы.",
+                "kk": "Енді үш топтың бәрі есептелді.",
+                "en": "Now all three groups are included."
+              },
+              "result": {
+                "ru": "12+4=16",
+                "kk": "12+4=16",
+                "en": "12+4=16"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "4+7+5=16: порядок сложения не изменяет сумму.",
+            "kk": "4+7+5=16: қосу реті қосындыны өзгертпейді.",
+            "en": "4+7+5=16: addition order does not change the total."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не выбирай только самое большое число из таблицы.",
+            "kk": "Кестедегі ең үлкен санды ғана таңдама.",
+            "en": "Do not pick only the largest table entry."
+          },
+          "correction": {
+            "ru": "Чтобы найти общее количество, складываем числа всех групп.",
+            "kk": "Жалпы санды табу үшін барлық топтың сандарын қосамыз.",
+            "en": "To find a total, add the counts of all groups."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Чтобы найти общее количество, складываем числа всех групп.",
+        "kk": "Жалпы санды табу үшін барлық топтың сандарын қосамыз.",
+        "en": "To find a total, add the counts of all groups."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G02-GAP-R1-UNKNOWN-START",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "После того как 8 карандашей раздали, осталось 13. Сколько было сначала?",
+        "kk": "8 қарындашты таратып бергеннен кейін 13 қалды. Бастапқыда нешеу болды?",
+        "en": "After giving away 8 pencils, 13 remained. How many were there initially?"
+      },
+      "source_answer": "21",
+      "grade": 2,
+      "explanation_grade": 1,
+      "primary_skill": "word_problems",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "После того как 8 карандашей раздали, осталось 13. Сколько было сначала?",
+        "kk": "8 қарындашты таратып бергеннен кейін 13 қалды. Бастапқыда нешеу болды?",
+        "en": "After giving away 8 pencils, 13 remained. How many were there initially?"
+      },
+      "given": {
+        "ru": "После того как 8 карандашей раздали, осталось 13. Сколько было сначала?",
+        "kk": "8 қарындашты таратып бергеннен кейін 13 қалды. Бастапқыда нешеу болды?",
+        "en": "After giving away 8 pencils, 13 remained. How many were there initially?"
+      },
+      "prerequisites": [
+        {
+          "skill": "word_problems",
+          "recap": {
+            "ru": "Чтобы восстановить исходное количество, возвращаем убранные предметы.",
+            "kk": "Бастапқы санды қалпына келтіру үшін алынған заттарды қайта қосамыз.",
+            "en": "Recover an initial amount by adding back what was removed."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "reverse_operations",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Чтобы восстановить исходное количество, возвращаем убранные предметы.",
+            "kk": "Бастапқы санды қалпына келтіру үшін алынған заттарды қайта қосамыз.",
+            "en": "Recover an initial amount by adding back what was removed."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Представим две группы: оставшиеся и розданные.",
+                "kk": "Қалған және таратылған екі топты елестетеміз.",
+                "en": "Picture the remaining and given-away groups."
+              },
+              "why": {
+                "ru": "Вместе они составляют исходное количество.",
+                "kk": "Екеуі бірге бастапқы санды құрайды.",
+                "en": "Together they make the original amount."
+              },
+              "result": {
+                "ru": "13, 8",
+                "kk": "13, 8",
+                "en": "13, 8"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим группы.",
+                "kk": "Топтарды қосамыз.",
+                "en": "Add the groups."
+              },
+              "why": {
+                "ru": "Сложение отменяет вычитание.",
+                "kk": "Қосу азайтуға кері амал.",
+                "en": "Addition reverses subtraction."
+              },
+              "result": {
+                "ru": "13+8=21",
+                "kk": "13+8=21",
+                "en": "13+8=21"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "21−8=13: условие выполнено.",
+            "kk": "21−8=13: шарт орындалды.",
+            "en": "21−8=13: the condition holds."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не вычитай 8 из 13: 13 уже остаток.",
+            "kk": "13-тен 8-ді азайтпа: 13 — қалдық.",
+            "en": "Do not subtract 8 from 13; 13 is already the remainder."
+          },
+          "correction": {
+            "ru": "Чтобы восстановить исходное количество, возвращаем убранные предметы.",
+            "kk": "Бастапқы санды қалпына келтіру үшін алынған заттарды қайта қосамыз.",
+            "en": "Recover an initial amount by adding back what was removed."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Чтобы восстановить исходное количество, возвращаем убранные предметы.",
+        "kk": "Бастапқы санды қалпына келтіру үшін алынған заттарды қайта қосамыз.",
+        "en": "Recover an initial amount by adding back what was removed."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G03-GAP-R1-QUARTER-OF-WHOLE",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Четверть от 24 конфет — сколько конфет?",
+        "kk": "24 кәмпиттің төрттен бірі неше кәмпит?",
+        "en": "How many sweets are one quarter of 24?"
+      },
+      "source_answer": "6",
+      "grade": 3,
+      "explanation_grade": 2,
+      "primary_skill": "fractions",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Четверть от 24 конфет — сколько конфет?",
+        "kk": "24 кәмпиттің төрттен бірі неше кәмпит?",
+        "en": "How many sweets are one quarter of 24?"
+      },
+      "given": {
+        "ru": "Четверть от 24 конфет — сколько конфет?",
+        "kk": "24 кәмпиттің төрттен бірі неше кәмпит?",
+        "en": "How many sweets are one quarter of 24?"
+      },
+      "prerequisites": [
+        {
+          "skill": "fractions",
+          "recap": {
+            "ru": "Четверть означает одну из четырёх равных частей.",
+            "kk": "Төрттен бір — төрт тең бөліктің біреуі.",
+            "en": "One quarter means one of four equal parts."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "bar_model",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Четверть означает одну из четырёх равных частей.",
+            "kk": "Төрттен бір — төрт тең бөліктің біреуі.",
+            "en": "One quarter means one of four equal parts."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Разделим все конфеты на четыре равные группы.",
+                "kk": "Барлық кәмпитті төрт тең топқа бөлеміз.",
+                "en": "Split the sweets into four equal groups."
+              },
+              "why": {
+                "ru": "В каждой группе одинаковое количество.",
+                "kk": "Әр топта бірдей сан болады.",
+                "en": "Each group has the same number."
+              },
+              "result": {
+                "ru": "24÷4=6",
+                "kk": "24÷4=6",
+                "en": "24÷4=6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Возьмём одну группу.",
+                "kk": "Бір топты аламыз.",
+                "en": "Take one group."
+              },
+              "why": {
+                "ru": "Числитель дроби 1 означает одну часть.",
+                "kk": "Бөлшектің 1 алымы бір бөлікті білдіреді.",
+                "en": "The numerator 1 means take one part."
+              },
+              "result": {
+                "ru": "1×6=6",
+                "kk": "1×6=6",
+                "en": "1×6=6"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "6+6+6+6=24.",
+            "kk": "6+6+6+6=24.",
+            "en": "6+6+6+6=24."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не вычитай 4 из 24: нужна доля, а не разность.",
+            "kk": "24-тен 4-ті азайтпа: айырма емес, үлес керек.",
+            "en": "Do not subtract 4 from 24; we need a fraction, not a difference."
+          },
+          "correction": {
+            "ru": "Четверть означает одну из четырёх равных частей.",
+            "kk": "Төрттен бір — төрт тең бөліктің біреуі.",
+            "en": "One quarter means one of four equal parts."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Четверть означает одну из четырёх равных частей.",
+        "kk": "Төрттен бір — төрт тең бөліктің біреуі.",
+        "en": "One quarter means one of four equal parts."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G03-GAP-R1-GRID-AREA",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямоугольник состоит из 5 рядов по 4 единичных квадрата. Найди площадь.",
+        "kk": "Тіктөртбұрыш 4 бірлік шаршыдан тұратын 5 қатардан құралған. Ауданын тап.",
+        "en": "A rectangle has 5 rows of 4 unit squares. Find its area."
+      },
+      "source_answer": "20",
+      "grade": 3,
+      "explanation_grade": 2,
+      "primary_skill": "area",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Прямоугольник состоит из 5 рядов по 4 единичных квадрата. Найди площадь.",
+        "kk": "Тіктөртбұрыш 4 бірлік шаршыдан тұратын 5 қатардан құралған. Ауданын тап.",
+        "en": "A rectangle has 5 rows of 4 unit squares. Find its area."
+      },
+      "given": {
+        "ru": "Прямоугольник состоит из 5 рядов по 4 единичных квадрата. Найди площадь.",
+        "kk": "Тіктөртбұрыш 4 бірлік шаршыдан тұратын 5 қатардан құралған. Ауданын тап.",
+        "en": "A rectangle has 5 rows of 4 unit squares. Find its area."
+      },
+      "prerequisites": [
+        {
+          "skill": "area",
+          "recap": {
+            "ru": "Площадь показывает, сколько единичных квадратов покрывает фигуру.",
+            "kk": "Аудан фигураны неше бірлік шаршы жабатынын көрсетеді.",
+            "en": "Area counts unit squares covering a shape."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "area_decomposition",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Площадь показывает, сколько единичных квадратов покрывает фигуру.",
+            "kk": "Аудан фигураны неше бірлік шаршы жабатынын көрсетеді.",
+            "en": "Area counts unit squares covering a shape."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Посчитаем квадраты в одном ряду.",
+                "kk": "Бір қатардағы шаршыларды санаймыз.",
+                "en": "Count squares in one row."
+              },
+              "why": {
+                "ru": "В каждом ряду четыре квадрата.",
+                "kk": "Әр қатарда төрт шаршы бар.",
+                "en": "Each row has four squares."
+              },
+              "result": {
+                "ru": "4",
+                "kk": "4",
+                "en": "4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим пять равных рядов.",
+                "kk": "Бес тең қатарды қосамыз.",
+                "en": "Add five equal rows."
+              },
+              "why": {
+                "ru": "Повторное сложение можно заменить умножением.",
+                "kk": "Қайталанатын қосуды көбейтумен алмастыруға болады.",
+                "en": "Repeated addition can be written as multiplication."
+              },
+              "result": {
+                "ru": "4+4+4+4+4=5×4=20",
+                "kk": "4+4+4+4+4=5×4=20",
+                "en": "4+4+4+4+4=5×4=20"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Пять рядов по четыре дают двадцать квадратных единиц.",
+            "kk": "Төрттен бес қатар жиырма шаршы бірлік береді.",
+            "en": "Five rows of four give twenty square units."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не складывай 5 и 4: это не число всех клеток.",
+            "kk": "5 пен 4-ті қоспа: бұл барлық торкөз саны емес.",
+            "en": "Do not add 5 and 4: that does not count all cells."
+          },
+          "correction": {
+            "ru": "Площадь показывает, сколько единичных квадратов покрывает фигуру.",
+            "kk": "Аудан фигураны неше бірлік шаршы жабатынын көрсетеді.",
+            "en": "Area counts unit squares covering a shape."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Площадь показывает, сколько единичных квадратов покрывает фигуру.",
+        "kk": "Аудан фигураны неше бірлік шаршы жабатынын көрсетеді.",
+        "en": "Area counts unit squares covering a shape."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G03-GAP-R1-OUTFIT-COUNT",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Есть 3 футболки и 2 пары брюк. Сколько разных комплектов из одной футболки и одной пары брюк?",
+        "kk": "3 жейде және 2 шалбар бар. Бір жейде мен бір шалбардан неше түрлі жиынтық құралады?",
+        "en": "There are 3 shirts and 2 pairs of trousers. How many outfits of one shirt and one pair of trousers?"
+      },
+      "source_answer": "6",
+      "grade": 3,
+      "explanation_grade": 2,
+      "primary_skill": "counting",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Есть 3 футболки и 2 пары брюк. Сколько разных комплектов из одной футболки и одной пары брюк?",
+        "kk": "3 жейде және 2 шалбар бар. Бір жейде мен бір шалбардан неше түрлі жиынтық құралады?",
+        "en": "There are 3 shirts and 2 pairs of trousers. How many outfits of one shirt and one pair of trousers?"
+      },
+      "given": {
+        "ru": "Есть 3 футболки и 2 пары брюк. Сколько разных комплектов из одной футболки и одной пары брюк?",
+        "kk": "3 жейде және 2 шалбар бар. Бір жейде мен бір шалбардан неше түрлі жиынтық құралады?",
+        "en": "There are 3 shirts and 2 pairs of trousers. How many outfits of one shirt and one pair of trousers?"
+      },
+      "prerequisites": [
+        {
+          "skill": "counting",
+          "recap": {
+            "ru": "Если с каждым первым предметом можно выбрать любой второй, считаем все пары.",
+            "kk": "Әр бірінші затқа кез келген екінші зат сәйкес келсе, барлық жұпты санаймыз.",
+            "en": "If each first item can be paired with any second item, count all pairs."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Если с каждым первым предметом можно выбрать любой второй, считаем все пары.",
+            "kk": "Әр бірінші затқа кез келген екінші зат сәйкес келсе, барлық жұпты санаймыз.",
+            "en": "If each first item can be paired with any second item, count all pairs."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Для одной футболки посчитаем варианты брюк.",
+                "kk": "Бір жейдеге шалбар нұсқаларын санаймыз.",
+                "en": "Count trouser choices for one shirt."
+              },
+              "why": {
+                "ru": "Для каждой футболки есть два варианта.",
+                "kk": "Әр жейдеге екі нұсқа бар.",
+                "en": "Each shirt has two choices."
+              },
+              "result": {
+                "ru": "2",
+                "kk": "2",
+                "en": "2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Повторим подсчёт для всех трёх футболок.",
+                "kk": "Үш жейденің бәрі үшін санауды қайталаймыз.",
+                "en": "Repeat for all three shirts."
+              },
+              "why": {
+                "ru": "Комплекты отличаются футболкой или брюками.",
+                "kk": "Жиынтықтар жейдемен не шалбармен ерекшеленеді.",
+                "en": "Outfits differ by shirt or trousers."
+              },
+              "result": {
+                "ru": "2+2+2=6",
+                "kk": "2+2+2=6",
+                "en": "2+2+2=6"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Три группы по два разных комплекта дают шесть.",
+            "kk": "Екі түрлі жиынтықтан үш топ алтыны береді.",
+            "en": "Three groups of two distinct outfits give six."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не складывай 3+2: комплект содержит два предмета.",
+            "kk": "3+2 деп қоспа: жиынтық екі заттан тұрады.",
+            "en": "Do not add 3+2: each outfit uses two items."
+          },
+          "correction": {
+            "ru": "Если с каждым первым предметом можно выбрать любой второй, считаем все пары.",
+            "kk": "Әр бірінші затқа кез келген екінші зат сәйкес келсе, барлық жұпты санаймыз.",
+            "en": "If each first item can be paired with any second item, count all pairs."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Если с каждым первым предметом можно выбрать любой второй, считаем все пары.",
+        "kk": "Әр бірінші затқа кез келген екінші зат сәйкес келсе, барлық жұпты санаймыз.",
+        "en": "If each first item can be paired with any second item, count all pairs."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G04-GAP-R1-FRACTION-COMPARISON",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Какая дробь больше: 3/4 или 5/8? Запиши большую дробь.",
+        "kk": "Қай бөлшек үлкен: 3/4 әлде 5/8? Үлкен бөлшекті жаз.",
+        "en": "Which fraction is greater: 3/4 or 5/8? Write the greater fraction."
+      },
+      "source_answer": "3/4",
+      "grade": 4,
+      "explanation_grade": 3,
+      "primary_skill": "fractions",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Какая дробь больше: 3/4 или 5/8? Запиши большую дробь.",
+        "kk": "Қай бөлшек үлкен: 3/4 әлде 5/8? Үлкен бөлшекті жаз.",
+        "en": "Which fraction is greater: 3/4 or 5/8? Write the greater fraction."
+      },
+      "given": {
+        "ru": "Какая дробь больше: 3/4 или 5/8? Запиши большую дробь.",
+        "kk": "Қай бөлшек үлкен: 3/4 әлде 5/8? Үлкен бөлшекті жаз.",
+        "en": "Which fraction is greater: 3/4 or 5/8? Write the greater fraction."
+      },
+      "prerequisites": [
+        {
+          "skill": "fractions",
+          "recap": {
+            "ru": "Дроби с одинаковым знаменателем сравнивают по числителям.",
+            "kk": "Бөлімдері бірдей бөлшектер алымдары бойынша салыстырылады.",
+            "en": "Fractions with the same denominator are compared by numerators."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "common_denominator",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Дроби с одинаковым знаменателем сравнивают по числителям.",
+            "kk": "Бөлімдері бірдей бөлшектер алымдары бойынша салыстырылады.",
+            "en": "Fractions with the same denominator are compared by numerators."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Разделим каждую четверть на две восьмых.",
+                "kk": "Әр ширекті екі сегіздікке бөлеміз.",
+                "en": "Split each quarter into two eighths."
+              },
+              "why": {
+                "ru": "Умножение алымa и знаменателя на одно число не меняет долю.",
+                "kk": "Алым мен бөлімді бір санға көбейту үлесті өзгертпейді.",
+                "en": "Multiplying numerator and denominator by the same number preserves the fraction."
+              },
+              "result": {
+                "ru": "3/4=6/8",
+                "kk": "3/4=6/8",
+                "en": "3/4=6/8"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сравним шесть восьмых и пять восьмых.",
+                "kk": "Алты сегіздік пен бес сегіздікті салыстырамыз.",
+                "en": "Compare six eighths with five eighths."
+              },
+              "why": {
+                "ru": "Размер частей одинаков, поэтому шесть частей больше пяти.",
+                "kk": "Бөліктердің мөлшері бірдей, алты бөлік бестен көп.",
+                "en": "The parts are equal in size, so six parts exceed five."
+              },
+              "result": {
+                "ru": "6/8>5/8",
+                "kk": "6/8>5/8",
+                "en": "6/8>5/8"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "6/8−5/8=1/8, значит 3/4 больше.",
+            "kk": "6/8−5/8=1/8, демек 3/4 үлкен.",
+            "en": "6/8−5/8=1/8, so 3/4 is larger."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не сравнивай только знаменатели.",
+            "kk": "Тек бөлімдерді салыстырма.",
+            "en": "Do not compare denominators alone."
+          },
+          "correction": {
+            "ru": "Дроби с одинаковым знаменателем сравнивают по числителям.",
+            "kk": "Бөлімдері бірдей бөлшектер алымдары бойынша салыстырылады.",
+            "en": "Fractions with the same denominator are compared by numerators."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Дроби с одинаковым знаменателем сравнивают по числителям.",
+        "kk": "Бөлімдері бірдей бөлшектер алымдары бойынша салыстырылады.",
+        "en": "Fractions with the same denominator are compared by numerators."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G04-GAP-R1-CONSTANT-SPEED",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "За 3 часа велосипедист проехал 36 км с постоянной скоростью. Сколько км он проедет за 5 часов?",
+        "kk": "Велосипедші 3 сағатта тұрақты жылдамдықпен 36 км жүрді. 5 сағатта неше км жүреді?",
+        "en": "A cyclist travels 36 km in 3 hours at constant speed. How far in 5 hours, in km?"
+      },
+      "source_answer": "60",
+      "grade": 4,
+      "explanation_grade": 3,
+      "primary_skill": "rates",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "За 3 часа велосипедист проехал 36 км с постоянной скоростью. Сколько км он проедет за 5 часов?",
+        "kk": "Велосипедші 3 сағатта тұрақты жылдамдықпен 36 км жүрді. 5 сағатта неше км жүреді?",
+        "en": "A cyclist travels 36 km in 3 hours at constant speed. How far in 5 hours, in km?"
+      },
+      "given": {
+        "ru": "За 3 часа велосипедист проехал 36 км с постоянной скоростью. Сколько км он проедет за 5 часов?",
+        "kk": "Велосипедші 3 сағатта тұрақты жылдамдықпен 36 км жүрді. 5 сағатта неше км жүреді?",
+        "en": "A cyclist travels 36 km in 3 hours at constant speed. How far in 5 hours, in km?"
+      },
+      "prerequisites": [
+        {
+          "skill": "rates",
+          "recap": {
+            "ru": "При постоянной скорости за равные промежутки времени проходят равные расстояния.",
+            "kk": "Тұрақты жылдамдықта тең уақыт аралығында тең жол жүріледі.",
+            "en": "At constant speed, equal time intervals cover equal distances."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "unit_rate",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "При постоянной скорости за равные промежутки времени проходят равные расстояния.",
+            "kk": "Тұрақты жылдамдықта тең уақыт аралығында тең жол жүріледі.",
+            "en": "At constant speed, equal time intervals cover equal distances."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём расстояние за один час.",
+                "kk": "Бір сағатта жүрілген жолды табамыз.",
+                "en": "Find distance in one hour."
+              },
+              "why": {
+                "ru": "Разделим весь путь на три равных часовых участка.",
+                "kk": "Жалпы жолды үш тең сағаттық бөлікке бөлеміз.",
+                "en": "Divide total distance into three equal hourly parts."
+              },
+              "result": {
+                "ru": "36÷3=12",
+                "kk": "36÷3=12",
+                "en": "36÷3=12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Умножим расстояние за час на пять.",
+                "kk": "Бір сағаттағы жолды беске көбейтеміз.",
+                "en": "Multiply hourly distance by five."
+              },
+              "why": {
+                "ru": "Пять часов содержат пять таких участков.",
+                "kk": "Бес сағат осындай бес бөліктен тұрады.",
+                "en": "Five hours contain five such intervals."
+              },
+              "result": {
+                "ru": "12×5=60",
+                "kk": "12×5=60",
+                "en": "12×5=60"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "60÷5=12; 12×3=36.",
+            "kk": "60÷5=12; 12×3=36.",
+            "en": "60÷5=12; 12×3=36."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не умножай 36 на 5: 36 км — путь за три часа.",
+            "kk": "36-ны 5-ке көбейтпе: 36 км — үш сағаттық жол.",
+            "en": "Do not multiply 36 by 5: 36 km is for three hours."
+          },
+          "correction": {
+            "ru": "При постоянной скорости за равные промежутки времени проходят равные расстояния.",
+            "kk": "Тұрақты жылдамдықта тең уақыт аралығында тең жол жүріледі.",
+            "en": "At constant speed, equal time intervals cover equal distances."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "При постоянной скорости за равные промежутки времени проходят равные расстояния.",
+        "kk": "Тұрақты жылдамдықта тең уақыт аралығында тең жол жүріледі.",
+        "en": "At constant speed, equal time intervals cover equal distances."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G04-GAP-R1-CHANGE",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "У покупателя 1000 тенге. Он купил 3 тетради по 180 тенге. Сколько тенге осталось?",
+        "kk": "Сатып алушыда 1000 теңге бар. Ол 180 теңгеден 3 дәптер алды. Неше теңге қалды?",
+        "en": "A buyer has 1000 tenge and buys 3 notebooks at 180 tenge each. How much remains?"
+      },
+      "source_answer": "460",
+      "grade": 4,
+      "explanation_grade": 3,
+      "primary_skill": "financial_math",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "У покупателя 1000 тенге. Он купил 3 тетради по 180 тенге. Сколько тенге осталось?",
+        "kk": "Сатып алушыда 1000 теңге бар. Ол 180 теңгеден 3 дәптер алды. Неше теңге қалды?",
+        "en": "A buyer has 1000 tenge and buys 3 notebooks at 180 tenge each. How much remains?"
+      },
+      "given": {
+        "ru": "У покупателя 1000 тенге. Он купил 3 тетради по 180 тенге. Сколько тенге осталось?",
+        "kk": "Сатып алушыда 1000 теңге бар. Ол 180 теңгеден 3 дәптер алды. Неше теңге қалды?",
+        "en": "A buyer has 1000 tenge and buys 3 notebooks at 180 tenge each. How much remains?"
+      },
+      "prerequisites": [
+        {
+          "skill": "financial_math",
+          "recap": {
+            "ru": "Стоимость покупки равна цене одной вещи, умноженной на количество.",
+            "kk": "Сатып алу құны бір заттың бағасы мен санының көбейтіндісіне тең.",
+            "en": "Purchase cost equals unit price times quantity."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "reverse_operations",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Стоимость покупки равна цене одной вещи, умноженной на количество.",
+            "kk": "Сатып алу құны бір заттың бағасы мен санының көбейтіндісіне тең.",
+            "en": "Purchase cost equals unit price times quantity."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём стоимость трёх тетрадей.",
+                "kk": "Үш дәптердің құнын табамыз.",
+                "en": "Find the cost of three notebooks."
+              },
+              "why": {
+                "ru": "Каждая стоит 180 тенге.",
+                "kk": "Әрқайсысы 180 теңге тұрады.",
+                "en": "Each costs 180 tenge."
+              },
+              "result": {
+                "ru": "3×180=540",
+                "kk": "3×180=540",
+                "en": "3×180=540"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем стоимость из имеющихся денег.",
+                "kk": "Қолдағы ақшадан құнын азайтамыз.",
+                "en": "Subtract the cost from available money."
+              },
+              "why": {
+                "ru": "Остаток равен исходной сумме минус расходы.",
+                "kk": "Қалдық бастапқы сомадан шығынды азайтқанға тең.",
+                "en": "Remaining money equals starting money minus spending."
+              },
+              "result": {
+                "ru": "1000−540=460",
+                "kk": "1000−540=460",
+                "en": "1000−540=460"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "540+460=1000.",
+            "kk": "540+460=1000.",
+            "en": "540+460=1000."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не вычитай цену только одной тетради.",
+            "kk": "Бір дәптердің бағасын ғана азайтпа.",
+            "en": "Do not subtract only one notebook's price."
+          },
+          "correction": {
+            "ru": "Стоимость покупки равна цене одной вещи, умноженной на количество.",
+            "kk": "Сатып алу құны бір заттың бағасы мен санының көбейтіндісіне тең.",
+            "en": "Purchase cost equals unit price times quantity."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Стоимость покупки равна цене одной вещи, умноженной на количество.",
+        "kk": "Сатып алу құны бір заттың бағасы мен санының көбейтіндісіне тең.",
+        "en": "Purchase cost equals unit price times quantity."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G05-GAP-R1-UNLIKE-DENOMINATOR",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Вычисли 5/6−1/4.",
+        "kk": "5/6−1/4 мәнін есепте.",
+        "en": "Evaluate 5/6−1/4."
+      },
+      "source_answer": "7/12",
+      "grade": 5,
+      "explanation_grade": 4,
+      "primary_skill": "fraction_operations",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Вычисли 5/6−1/4.",
+        "kk": "5/6−1/4 мәнін есепте.",
+        "en": "Evaluate 5/6−1/4."
+      },
+      "given": {
+        "ru": "Вычисли 5/6−1/4.",
+        "kk": "5/6−1/4 мәнін есепте.",
+        "en": "Evaluate 5/6−1/4."
+      },
+      "prerequisites": [
+        {
+          "skill": "fraction_operations",
+          "recap": {
+            "ru": "Для вычитания дробей нужны одинаковые по размеру части.",
+            "kk": "Бөлшектерді азайту үшін бөліктердің мөлшері бірдей болуы керек.",
+            "en": "Subtracting fractions requires equal-sized parts."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "common_denominator",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Для вычитания дробей нужны одинаковые по размеру части.",
+            "kk": "Бөлшектерді азайту үшін бөліктердің мөлшері бірдей болуы керек.",
+            "en": "Subtracting fractions requires equal-sized parts."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Приведём дроби к знаменателю 12.",
+                "kk": "Бөлшектерді 12 ортақ бөліміне келтіреміз.",
+                "en": "Convert both fractions to denominator 12."
+              },
+              "why": {
+                "ru": "12 делится и на 6, и на 4; меняем алым и знаменатель одинаково.",
+                "kk": "12 саны 6-ға да, 4-ке де бөлінеді; алым мен бөлімді бірдей өзгертеміз.",
+                "en": "12 is divisible by both 6 and 4; scale numerator and denominator equally."
+              },
+              "result": {
+                "ru": "5/6=10/12; 1/4=3/12",
+                "kk": "5/6=10/12; 1/4=3/12",
+                "en": "5/6=10/12; 1/4=3/12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем числители.",
+                "kk": "Алымдарды азайтамыз.",
+                "en": "Subtract numerators."
+              },
+              "why": {
+                "ru": "Размер каждой части остаётся одной двенадцатой.",
+                "kk": "Әр бөліктің мөлшері он екіден бір болып қалады.",
+                "en": "Each part remains one twelfth."
+              },
+              "result": {
+                "ru": "(10−3)/12=7/12",
+                "kk": "(10−3)/12=7/12",
+                "en": "(10−3)/12=7/12"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "7/12+3/12=10/12=5/6.",
+            "kk": "7/12+3/12=10/12=5/6.",
+            "en": "7/12+3/12=10/12=5/6."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не вычитай знаменатели друг из друга.",
+            "kk": "Бөлімдерді бір-бірінен азайтпа.",
+            "en": "Do not subtract the denominators."
+          },
+          "correction": {
+            "ru": "Для вычитания дробей нужны одинаковые по размеру части.",
+            "kk": "Бөлшектерді азайту үшін бөліктердің мөлшері бірдей болуы керек.",
+            "en": "Subtracting fractions requires equal-sized parts."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Для вычитания дробей нужны одинаковые по размеру части.",
+        "kk": "Бөлшектерді азайту үшін бөліктердің мөлшері бірдей болуы керек.",
+        "en": "Subtracting fractions requires equal-sized parts."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G05-GAP-R1-PERCENT-PART",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В классе 40 учеников, 35% участвуют в соревновании. Сколько участников?",
+        "kk": "Сыныпта 40 оқушы бар, 35%-ы жарысқа қатысады. Қатысушы нешеу?",
+        "en": "A class has 40 students; 35% participate in a competition. How many participate?"
+      },
+      "source_answer": "14",
+      "grade": 5,
+      "explanation_grade": 4,
+      "primary_skill": "percentages",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "В классе 40 учеников, 35% участвуют в соревновании. Сколько участников?",
+        "kk": "Сыныпта 40 оқушы бар, 35%-ы жарысқа қатысады. Қатысушы нешеу?",
+        "en": "A class has 40 students; 35% participate in a competition. How many participate?"
+      },
+      "given": {
+        "ru": "В классе 40 учеников, 35% участвуют в соревновании. Сколько участников?",
+        "kk": "Сыныпта 40 оқушы бар, 35%-ы жарысқа қатысады. Қатысушы нешеу?",
+        "en": "A class has 40 students; 35% participate in a competition. How many participate?"
+      },
+      "prerequisites": [
+        {
+          "skill": "percentages",
+          "recap": {
+            "ru": "Процент означает одну сотую от целого.",
+            "kk": "Пайыз бүтіннің жүзден бірін білдіреді.",
+            "en": "A percent means one hundredth of a whole."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "unit_rate",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Процент означает одну сотую от целого.",
+            "kk": "Пайыз бүтіннің жүзден бірін білдіреді.",
+            "en": "A percent means one hundredth of a whole."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Запишем 35% дробью.",
+                "kk": "35%-ды бөлшекпен жазамыз.",
+                "en": "Write 35% as a fraction."
+              },
+              "why": {
+                "ru": "Из ста равных долей берём 35; дробь можно сократить на 5.",
+                "kk": "Жүз тең үлестің 35-ін аламыз; бөлшекті 5-ке қысқартуға болады.",
+                "en": "Take 35 of 100 equal parts; reduce by 5."
+              },
+              "result": {
+                "ru": "35/100=7/20",
+                "kk": "35/100=7/20",
+                "en": "35/100=7/20"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём семь двадцатых от 40.",
+                "kk": "40-тың жиырмадан жеті бөлігін табамыз.",
+                "en": "Find seven twentieths of 40."
+              },
+              "why": {
+                "ru": "Разделим 40 на 20 и возьмём семь таких долей.",
+                "kk": "40-ты 20-ға бөліп, осындай жеті үлесті аламыз.",
+                "en": "Divide 40 by 20 and take seven parts."
+              },
+              "result": {
+                "ru": "40÷20×7=14",
+                "kk": "40÷20×7=14",
+                "en": "40÷20×7=14"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "14/40=35/100.",
+            "kk": "14/40=35/100.",
+            "en": "14/40=35/100."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не округляй 1% до целого ученика в промежуточном расчёте.",
+            "kk": "Аралық есепте 1%-ды бүтін оқушыға дейін дөңгелектеме.",
+            "en": "Do not round 1% to a whole student during calculation."
+          },
+          "correction": {
+            "ru": "Процент означает одну сотую от целого.",
+            "kk": "Пайыз бүтіннің жүзден бірін білдіреді.",
+            "en": "A percent means one hundredth of a whole."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Процент означает одну сотую от целого.",
+        "kk": "Пайыз бүтіннің жүзден бірін білдіреді.",
+        "en": "A percent means one hundredth of a whole."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    },
+    {
+      "question_id": "BP-M-G05-GAP-R1-BOX-VOLUME",
+      "source_path": "education/bank/math_foundation_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Коробка имеет длину 8 см, ширину 3 см и высоту 5 см. Найди объём в см³.",
+        "kk": "Қораптың ұзындығы 8 см, ені 3 см, биіктігі 5 см. Көлемін см³-пен тап.",
+        "en": "A box is 8 cm long, 3 cm wide and 5 cm high. Find its volume in cm³."
+      },
+      "source_answer": "120",
+      "grade": 5,
+      "explanation_grade": 4,
+      "primary_skill": "volume",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Коробка имеет длину 8 см, ширину 3 см и высоту 5 см. Найди объём в см³.",
+        "kk": "Қораптың ұзындығы 8 см, ені 3 см, биіктігі 5 см. Көлемін см³-пен тап.",
+        "en": "A box is 8 cm long, 3 cm wide and 5 cm high. Find its volume in cm³."
+      },
+      "given": {
+        "ru": "Коробка имеет длину 8 см, ширину 3 см и высоту 5 см. Найди объём в см³.",
+        "kk": "Қораптың ұзындығы 8 см, ені 3 см, биіктігі 5 см. Көлемін см³-пен тап.",
+        "en": "A box is 8 cm long, 3 cm wide and 5 cm high. Find its volume in cm³."
+      },
+      "prerequisites": [
+        {
+          "skill": "volume",
+          "recap": {
+            "ru": "Объём показывает число единичных кубиков, заполняющих тело.",
+            "kk": "Көлем денені толтыратын бірлік текшелер санын көрсетеді.",
+            "en": "Volume counts unit cubes filling a solid."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "base_height_volume",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Объём показывает число единичных кубиков, заполняющих тело.",
+            "kk": "Көлем денені толтыратын бірлік текшелер санын көрсетеді.",
+            "en": "Volume counts unit cubes filling a solid."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём число кубиков в одном слое.",
+                "kk": "Бір қабаттағы текшелер санын табамыз.",
+                "en": "Find the number of cubes in one layer."
+              },
+              "why": {
+                "ru": "В основании восемь рядов по три кубика.",
+                "kk": "Табанда үш текшеден сегіз қатар бар.",
+                "en": "The base contains eight rows of three cubes."
+              },
+              "result": {
+                "ru": "8×3=24",
+                "kk": "8×3=24",
+                "en": "8×3=24"
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем пять одинаковых слоёв.",
+                "kk": "Бес бірдей қабатты санаймыз.",
+                "en": "Count five equal layers."
+              },
+              "why": {
+                "ru": "Высота 5 см даёт пять слоёв толщиной 1 см.",
+                "kk": "5 см биіктік қалыңдығы 1 см бес қабат береді.",
+                "en": "A height of 5 cm gives five one-centimetre layers."
+              },
+              "result": {
+                "ru": "24×5=120",
+                "kk": "24×5=120",
+                "en": "24×5=120"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "5×3×8=120: порядок умножения не меняет объём.",
+            "kk": "5×3×8=120: көбейту реті көлемді өзгертпейді.",
+            "en": "5×3×8=120: multiplication order preserves volume."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Вспомни правило и определи, что нужно найти.",
+          "kk": "Ережені еске түсіріп, нені табу керегін анықта.",
+          "en": "Recall the rule and identify what you need to find."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не складывай три размера: объём измеряется кубическими единицами.",
+            "kk": "Үш өлшемді қоспа: көлем текше бірлікпен өлшенеді.",
+            "en": "Do not add the three dimensions: volume uses cubic units."
+          },
+          "correction": {
+            "ru": "Объём показывает число единичных кубиков, заполняющих тело.",
+            "kk": "Көлем денені толтыратын бірлік текшелер санын көрсетеді.",
+            "en": "Volume counts unit cubes filling a solid."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Объём показывает число единичных кубиков, заполняющих тело.",
+        "kk": "Көлем денені толтыратын бірлік текшелер санын көрсетеді.",
+        "en": "Volume counts unit cubes filling a solid."
+      },
+      "self_explanation": {
+        "ru": "Объясни своими словами, почему получился такой ответ.",
+        "kk": "Неліктен осындай жауап шыққанын өз сөзіңмен түсіндір.",
+        "en": "Explain in your own words why this answer is correct."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "c1fb0aff515c1c7edc833fbedc4cdb21c0290965"
+    }
+  ]
+}
