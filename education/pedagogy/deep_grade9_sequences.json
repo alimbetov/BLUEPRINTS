@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-M-G09-SEQUENCES-L2-01",
+      "source_ref": "62a3032c9c0406b190bad3651f208b08dca16736",
+      "source_path": "education/bank/math_level_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Первый член арифметической прогрессии равен 6, разность равна 4. Найдите сумму первых 10 членов.",
+        "kk": "Арифметикалық прогрессияның бірінші мүшесі 6, айырмасы 4. Алғашқы 10 мүшесінің қосындысын табыңыз.",
+        "en": "An arithmetic sequence has first term 6 and common difference 4. Find the sum of the first 10 terms."
+      },
+      "source_answer": "240",
+      "grade": 9,
+      "explanation_grade": 8,
+      "primary_skill": "sequences",
+      "secondary_skills": [
+        "addition",
+        "multiplication",
+        "division",
+        "expressions"
+      ],
+      "goal": {
+        "ru": "Найти сумму десяти членов, а не только десятый член.",
+        "kk": "Тек оныншы мүшені емес, он мүшенің қосындысын табу.",
+        "en": "Find the sum of ten terms, not only the tenth term."
+      },
+      "given": {
+        "ru": "Первое число 6. Каждое следующее на 4 больше. Нужно сложить первые 10.",
+        "kk": "Бірінші сан 6. Әр келесісі 4-ке артық. Алғашқы 10 санды қосу керек.",
+        "en": "The first number is 6. Each next number is 4 larger. Add the first 10."
+      },
+      "prerequisites": [
+        {
+          "skill": "sequences",
+          "recap": {
+            "ru": "Арифметическая прогрессия — ряд чисел с одинаковой прибавкой. Разность — эта прибавка.",
+            "kk": "Арифметикалық прогрессия — бірдей санға артып отыратын тізбек. Айырма — сол қосылатын сан.",
+            "en": "An arithmetic sequence has a constant increment, called the common difference."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Выписать числа и сложить парами",
+            "kk": "Сандарды жазып, жұптап қосу",
+            "en": "List and pair"
+          },
+          "when": {
+            "ru": "Когда членов немного и хочется увидеть закономерность.",
+            "kk": "Мүше саны аз болып, заңдылықты көргің келгенде.",
+            "en": "When there are few terms and you want to see the pattern."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Выпишем десять чисел.",
+                "kk": "Он санды жазамыз.",
+                "en": "List ten numbers."
+              },
+              "why": {
+                "ru": "Каждый раз прибавляем 4. Первое число уже считается первым членом.",
+                "kk": "Әр жолы 4 қосамыз. Алғашқы сан бірінші мүше болып есептеледі.",
+                "en": "Add 4 each time. The starting number counts as term one."
+              },
+              "result": {
+                "ru": "6,10,14,18,22,26,30,34,38,42",
+                "kk": "6,10,14,18,22,26,30,34,38,42",
+                "en": "6,10,14,18,22,26,30,34,38,42"
+              }
+            },
+            {
+              "action": {
+                "ru": "Соединим первое и последнее числа, затем второе и предпоследнее.",
+                "kk": "Бірінші мен соңғыны, кейін екінші мен соңғының алдындағыны жұптаймыз.",
+                "en": "Pair first with last, then second with second-last."
+              },
+              "why": {
+                "ru": "У каждого следующего малого числа прибавка 4, у соответствующего большого убавка 4. Поэтому суммы одинаковы.",
+                "kk": "Кіші сан 4-ке артқанда, сәйкес үлкен сан 4-ке кемиді. Сондықтан қосындылар тең.",
+                "en": "As the smaller number rises by 4, its partner falls by 4, keeping the sum fixed."
+              },
+              "result": {
+                "ru": "6+42=10+38=14+34=18+30=22+26=48",
+                "kk": "6+42=10+38=14+34=18+30=22+26=48",
+                "en": "6+42=10+38=14+34=18+30=22+26=48"
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем пары.",
+                "kk": "Жұптарды санаймыз.",
+                "en": "Count the pairs."
+              },
+              "why": {
+                "ru": "Десять чисел образуют пять пар, ни одно не повторяется.",
+                "kk": "Он сан бес жұп құрайды, ешқайсысы қайталанбайды.",
+                "en": "Ten numbers make five pairs without repetition."
+              },
+              "result": {
+                "ru": "10÷2=5",
+                "kk": "10÷2=5",
+                "en": "10÷2=5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим пять одинаковых сумм.",
+                "kk": "Бес бірдей қосындыны қосамыз.",
+                "en": "Add five equal pair sums."
+              },
+              "why": {
+                "ru": "В каждой паре сумма 48.",
+                "kk": "Әр жұптың қосындысы 48.",
+                "en": "Each pair sums to 48."
+              },
+              "result": {
+                "ru": "5×48=240",
+                "kk": "5×48=240",
+                "en": "5×48=240"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Прямое сложение десяти выписанных чисел даёт 240.",
+            "kk": "Жазылған он санды тікелей қоссақ 240 шығады.",
+            "en": "Direct addition of the ten listed terms gives 240."
+          }
+        },
+        {
+          "id": "sequence_steps",
+          "title": {
+            "ru": "Через последний член и сумму",
+            "kk": "Соңғы мүше мен қосынды арқылы",
+            "en": "Last term and sum"
+          },
+          "when": {
+            "ru": "Если членов много, выписывать каждый неудобно.",
+            "kk": "Мүше көп болса, бәрін жазу ыңғайсыз.",
+            "en": "When listing all terms is impractical."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём число промежутков до десятого члена.",
+                "kk": "Оныншы мүшеге дейінгі аралықтар санын табамыз.",
+                "en": "Count the gaps to term ten."
+              },
+              "why": {
+                "ru": "Между первым и вторым один промежуток. Между первым и десятым девять.",
+                "kk": "Бірінші мен екінші арасында бір аралық. Бірінші мен оныншы арасында тоғыз.",
+                "en": "There is one gap from term one to term two, and nine to term ten."
+              },
+              "result": {
+                "ru": "10−1=9",
+                "kk": "10−1=9",
+                "en": "10−1=9"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём десятый член.",
+                "kk": "Оныншы мүшені табамыз.",
+                "en": "Find term ten."
+              },
+              "why": {
+                "ru": "К первому числу добавляем девять прибавок по 4.",
+                "kk": "Бірінші санға 4-тен тоғыз рет қосамыз.",
+                "en": "Add nine increments of 4 to the first number."
+              },
+              "result": {
+                "ru": "a₁₀=6+9×4=42",
+                "kk": "a₁₀=6+9×4=42",
+                "en": "a₁₀=6+9×4=42"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём среднее первого и последнего.",
+                "kk": "Бірінші мен соңғының орташа мәнін табамыз.",
+                "en": "Find the mean of the first and last terms."
+              },
+              "why": {
+                "ru": "В арифметической прогрессии симметричные пары имеют одинаковую сумму. Поэтому среднее всех членов равно среднему крайних.",
+                "kk": "Арифметикалық прогрессияда симметриялы жұптардың қосындысы тең. Сондықтан барлық мүшенің орташа мәні шеткі мүшелердің орташа мәніне тең.",
+                "en": "Symmetric pairs have the same sum, so the overall mean equals the mean of the endpoints."
+              },
+              "result": {
+                "ru": "(6+42)/2=24",
+                "kk": "(6+42)/2=24",
+                "en": "(6+42)/2=24"
+              }
+            },
+            {
+              "action": {
+                "ru": "Умножим среднее на число членов.",
+                "kk": "Орташа мәнді мүшелер санына көбейтеміз.",
+                "en": "Multiply the mean by the number of terms."
+              },
+              "why": {
+                "ru": "Сумма равна среднему значению, умноженному на количество.",
+                "kk": "Қосынды орташа мән мен санның көбейтіндісіне тең.",
+                "en": "Sum equals mean times count."
+              },
+              "result": {
+                "ru": "S₁₀=24×10=240",
+                "kk": "S₁₀=24×10=240",
+                "en": "S₁₀=24×10=240"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Пять пар крайних членов дают 5×48=240.",
+            "kk": "Шеткі мүшелердің бес жұбы 5×48=240 береді.",
+            "en": "Five symmetric pairs give 5×48=240."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Сколько раз прибавляется 4 до десятого члена?",
+          "kk": "Оныншы мүшеге дейін 4 неше рет қосылады?",
+          "en": "How many increments of 4 reach term ten?"
+        },
+        {
+          "ru": "Чему равна сумма первого и последнего?",
+          "kk": "Бірінші мен соңғының қосындысы қандай?",
+          "en": "What is the sum of the first and last terms?"
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Использовать 10 прибавок вместо 9.",
+            "kk": "9 орнына 10 рет қосу.",
+            "en": "Use ten increments instead of nine."
+          },
+          "correction": {
+            "ru": "Первое число уже занимает место номер 1. До десятого девять переходов.",
+            "kk": "Бірінші сан 1-орында тұр. Оныншыға дейін тоғыз ауысу бар.",
+            "en": "The initial term already occupies position one; nine transitions reach ten."
+          }
+        },
+        {
+          "error": {
+            "ru": "Ответить 42.",
+            "kk": "42 деп жауап беру.",
+            "en": "Answer 42."
+          },
+          "correction": {
+            "ru": "42 — десятый член, а не сумма.",
+            "kk": "42 — оныншы мүше, қосынды емес.",
+            "en": "42 is term ten, not the sum."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Для суммы арифметической прогрессии умножаем среднее крайних на число членов.",
+        "kk": "Арифметикалық прогрессия қосындысы үшін шеткі мүшелердің орташа мәнін мүшелер санына көбейтеміз.",
+        "en": "Multiply the mean of the endpoints by the number of terms."
+      },
+      "self_explanation": {
+        "ru": "Почему пары 6+42 и 10+38 имеют одинаковую сумму?",
+        "kk": "Неліктен 6+42 және 10+38 жұптарының қосындысы бірдей?",
+        "en": "Why do 6+42 and 10+38 have equal sums?"
+      },
+      "status": "draft"
+    },
+    {
+      "question_id": "BP-M-G09-SEQUENCES-L3-01",
+      "source_ref": "62a3032c9c0406b190bad3651f208b08dca16736",
+      "source_path": "education/bank/math_level_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В арифметической прогрессии a₃ = 11, a₈ = 31. Найдите a₁.",
+        "kk": "Арифметикалық прогрессияда a₃ = 11, a₈ = 31. a₁ мәнін табыңыз.",
+        "en": "In an arithmetic sequence, a₃ = 11 and a₈ = 31. Find a₁."
+      },
+      "source_answer": "3",
+      "grade": 9,
+      "explanation_grade": 8,
+      "primary_skill": "sequences",
+      "secondary_skills": [
+        "subtraction",
+        "division",
+        "multiplication",
+        "linear_equations"
+      ],
+      "goal": {
+        "ru": "Найти первое число прогрессии.",
+        "kk": "Прогрессияның бірінші санын табу.",
+        "en": "Find the first term."
+      },
+      "given": {
+        "ru": "Третий член 11, восьмой 31. Прибавка между соседями постоянна.",
+        "kk": "Үшінші мүше 11, сегізінші 31. Көршілес мүшелердің айырмасы тұрақты.",
+        "en": "Term three is 11, term eight is 31. Adjacent terms have a constant increment."
+      },
+      "prerequisites": [
+        {
+          "skill": "sequences",
+          "recap": {
+            "ru": "От номера p до номера q имеется q−p одинаковых промежутков.",
+            "kk": "p нөмірінен q нөміріне дейін q−p бірдей аралық бар.",
+            "en": "There are q−p equal gaps from position p to q."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "sequence_steps",
+          "title": {
+            "ru": "Через промежутки",
+            "kk": "Аралықтар арқылы",
+            "en": "Count gaps"
+          },
+          "when": {
+            "ru": "Когда известны два члена и их номера.",
+            "kk": "Екі мүше мен олардың нөмірлері белгілі болса.",
+            "en": "When two terms and their positions are known."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Посчитаем переходы от третьего к восьмому.",
+                "kk": "Үшіншіден сегізіншіге дейінгі ауысуларды санаймыз.",
+                "en": "Count transitions from term three to eight."
+              },
+              "why": {
+                "ru": "Переходы: 3→4→5→6→7→8. Их пять.",
+                "kk": "Ауысулар: 3→4→5→6→7→8. Олар бесеу.",
+                "en": "The transitions are 3→4→5→6→7→8: five."
+              },
+              "result": {
+                "ru": "8−3=5",
+                "kk": "8−3=5",
+                "en": "8−3=5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём общий прирост числа.",
+                "kk": "Санның жалпы өсімін табамыз.",
+                "en": "Find the total increase."
+              },
+              "why": {
+                "ru": "Из конечного значения вычитаем начальное.",
+                "kk": "Соңғы мәннен бастапқы мәнді азайтамыз.",
+                "en": "Subtract the starting value from the ending value."
+              },
+              "result": {
+                "ru": "31−11=20",
+                "kk": "31−11=20",
+                "en": "31−11=20"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим прирост на число шагов.",
+                "kk": "Өсімді қадам санына бөлеміз.",
+                "en": "Divide the increase by the number of steps."
+              },
+              "why": {
+                "ru": "Все пять прибавок одинаковы.",
+                "kk": "Бес қосымшаның бәрі бірдей.",
+                "en": "All five increments are equal."
+              },
+              "result": {
+                "ru": "d=20/5=4",
+                "kk": "d=20/5=4",
+                "en": "d=20/5=4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вернёмся от третьего члена к первому.",
+                "kk": "Үшінші мүшеден біріншіге кері қайтамыз.",
+                "en": "Move backwards from term three to one."
+              },
+              "why": {
+                "ru": "Назад делаем два шага, каждый раз вычитаем 4.",
+                "kk": "Кері екі қадам жасап, әр жолы 4 азайтамыз.",
+                "en": "Two backward steps each subtract 4."
+              },
+              "result": {
+                "ru": "a₁=11−4−4=3",
+                "kk": "a₁=11−4−4=3",
+                "en": "a₁=11−4−4=3"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Члены: 3,7,11,15,19,23,27,31. Третий 11, восьмой 31.",
+            "kk": "Мүшелер: 3,7,11,15,19,23,27,31. Үшінші 11, сегізінші 31.",
+            "en": "Terms: 3,7,11,15,19,23,27,31. Third is 11 and eighth is 31."
+          }
+        },
+        {
+          "id": "equation",
+          "title": {
+            "ru": "Через два равенства",
+            "kk": "Екі теңдік арқылы",
+            "en": "Two equations"
+          },
+          "when": {
+            "ru": "Когда удобно использовать буквы для первого члена и разности.",
+            "kk": "Бірінші мүше мен айырманы әріппен белгілеу ыңғайлы болса.",
+            "en": "When using letters for the first term and difference is convenient."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обозначим первое число a, прибавку d.",
+                "kk": "Бірінші санды a, айырманы d деп белгілейміз.",
+                "en": "Let a be the first term and d the increment."
+              },
+              "why": {
+                "ru": "Третье число получается после двух прибавок, восьмое после семи.",
+                "kk": "Үшінші сан екі, сегізінші жеті қосымшадан кейін шығады.",
+                "en": "The third term follows two increments and the eighth follows seven."
+              },
+              "result": {
+                "ru": "a+2d=11; a+7d=31",
+                "kk": "a+2d=11; a+7d=31",
+                "en": "a+2d=11; a+7d=31"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем первое равенство из второго.",
+                "kk": "Екінші теңдіктен біріншісін азайтамыз.",
+                "en": "Subtract the first equation from the second."
+              },
+              "why": {
+                "ru": "Одинаковые a исчезают. Остаётся пять прибавок.",
+                "kk": "Бірдей a қысқарады. Бес қосымша қалады.",
+                "en": "The equal a terms cancel, leaving five increments."
+              },
+              "result": {
+                "ru": "5d=31−11=20",
+                "kk": "5d=31−11=20",
+                "en": "5d=31−11=20"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим на 5.",
+                "kk": "5-ке бөлеміз.",
+                "en": "Divide by 5."
+              },
+              "why": {
+                "ru": "Находим одну прибавку.",
+                "kk": "Бір қосымшаны табамыз.",
+                "en": "Find one increment."
+              },
+              "result": {
+                "ru": "d=4",
+                "kk": "d=4",
+                "en": "d=4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Подставим d=4 в первое равенство.",
+                "kk": "Бірінші теңдікке d=4 қоямыз.",
+                "en": "Substitute d=4 into the first equation."
+              },
+              "why": {
+                "ru": "Теперь неизвестно только a. Вычтем 8 из обеих частей.",
+                "kk": "Енді тек a белгісіз. Екі жақтан 8 азайтамыз.",
+                "en": "Only a remains unknown. Subtract 8 from both sides."
+              },
+              "result": {
+                "ru": "a+8=11; a=3",
+                "kk": "a+8=11; a=3",
+                "en": "a+8=11; a=3"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "3+2×4=11 и 3+7×4=31.",
+            "kk": "3+2×4=11 және 3+7×4=31.",
+            "en": "3+2×4=11 and 3+7×4=31."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Сколько переходов между номерами 3 и 8?",
+          "kk": "3 пен 8 нөмірлері арасында неше ауысу бар?",
+          "en": "How many gaps separate indices 3 and 8?"
+        },
+        {
+          "ru": "Как из третьего члена вернуться к первому?",
+          "kk": "Үшінші мүшеден біріншіге қалай қайтамыз?",
+          "en": "How can you go backwards from term three to one?"
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Разделить 20 на 6, считая оба конца.",
+            "kk": "Екі шетін де санап, 20-ны 6-ға бөлу.",
+            "en": "Divide 20 by six by counting both endpoints."
+          },
+          "correction": {
+            "ru": "Считаем промежутки, а не числа: 8−3=5.",
+            "kk": "Сандарды емес, аралықтарды санаймыз: 8−3=5.",
+            "en": "Count gaps, not terms: 8−3=5."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Разность равна изменению значения, делённому на изменение номера.",
+        "kk": "Айырма — мән өзгерісінің нөмір өзгерісіне қатынасы.",
+        "en": "Common difference equals change in value divided by change in index."
+      },
+      "self_explanation": {
+        "ru": "Почему в уравнении для восьмого члена стоит 7d, а не 8d?",
+        "kk": "Неліктен сегізінші мүше теңдеуінде 8d емес, 7d тұр?",
+        "en": "Why does the eighth-term equation use 7d rather than 8d?"
+      },
+      "status": "draft"
+    }
+  ]
+}
