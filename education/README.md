@@ -75,3 +75,12 @@ Audit of bank content at `e8e1421532aa5ff071b82843b816cee07f2da732`: 772 unique 
 ## Deep learning authoring standard (G−1)
 
 New content must follow [EDU-BANK-PEDAGOGY-R1](pedagogy/DEEP_LEARNING_STANDARD.md): explain at the preceding grade's language and prerequisite level, show why every step is valid, use alternative strategies where meaningful, include error correction and transfer. The [pilot sidecar](pedagogy/deep_explanations_pilot.json) enriches two existing question IDs (grade 6 ratios and grade 9 quadratics): four worked methods, 21 atomic steps, all with KK/RU/EN fields. Mechanical source snapshot, taxonomy reference and localization-presence audit at `3067599680b03b28eee05badadb62c1bb294a6d6`: zero errors. No independent teacher/native-language review. This is enrichment, not new question inventory: 772 IDs total, 744 school math. The 15,060 public math item estimate is a proposed expanded diversity blueprint, not a replacement for the provisional 6,275 baseline until curriculum and quotas are reviewed. Simulator remains deferred.
+
+## PED-R2–R5 — prerequisite and method registries, deep explanation expansion
+
+- [Prerequisite registry](pedagogy/prerequisite_registry.json): 20 draft nodes, 36 prerequisite edges, 20 localized diagnostic micro-checks (not counted as canonical questions).
+- [Method registry](pedagogy/method_registry.json): 15 methods with applicability, prerequisite references and cautions.
+- [Grade 6 percentages](pedagogy/deep_grade6_percentages.json): two existing questions enriched with four methods and 13 steps.
+- [Grade 9 sequences](pedagogy/deep_grade9_sequences.json): two existing questions enriched with four methods and 16 steps.
+
+Combined with original pilot: six distinct existing questions (3 per priority grade), 12 worked methods, 50 atomic steps, 14 progressive hints and nine mistake/correction pairs. Source snapshots, registry references, DAG acyclicity, localization field presence and G−1 metadata were mechanically checked (no errors at `6ba245f2e2165abcff4dc7b48f341e45c31b119a`); subsequent method applicability adjustment adds sequences to enumeration and equation. Teacher/native-language review, actual readability, all grade-topic prerequisites and complete deep-explanation coverage remain pending. No new canonical questions: 744 school math, 772 overall. PED-R2–R5 remain partial, not accepted. No simulator changes.
