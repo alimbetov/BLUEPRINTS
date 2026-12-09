@@ -136,18 +136,19 @@
       "difficulty": 2,
       "format": "numeric",
       "prompt": {
-        "ru": "Катеты прямоугольного треугольника равны 9 и 12. Найдите гипотенузу.",
-        "kk": "Тікбұрышты үшбұрыштың катеттері 9 және 12. Гипотенузаны табыңыз.",
-        "en": "A right triangle has legs 9 and 12. Find its hypotenuse."
+        "ru": "Катеты прямоугольного треугольника равны 7 и 24. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 7 және 24. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 7 and 24. Find its hypotenuse."
       },
-      "answer": "15",
+      "answer": "25",
       "explanation": {
-        "ru": "Применим теорему Пифагора. √(81 + 144) = 15.",
-        "kk": "Пифагор теоремасын қолданамыз. √(81 + 144) = 15.",
-        "en": "Apply the Pythagorean theorem. √(81 + 144) = 15."
+        "ru": "Применим теорему Пифагора. √(49 + 576) = 25.",
+        "kk": "Пифагор теоремасын қолданамыз. √(49 + 576) = 25.",
+        "en": "Apply the Pythagorean theorem. √(49 + 576) = 25."
       },
       "status": "draft",
-      "family_id": "G9-geometry-pythagorean_triple"
+      "family_id": "G9-geometry-pythagorean_triple",
+      "revision": 2
     },
     {
       "id": "BP-M-G09-SEQUENCES-06",
