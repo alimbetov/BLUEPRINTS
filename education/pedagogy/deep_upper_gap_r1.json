@@ -1,0 +1,1505 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-M-G07-GAP-R1-TEMPERATURE",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Утром было −7°C, днём потеплело на 12°C, вечером похолодало на 4°C. Найди температуру вечером.",
+        "kk": "Таңертең −7°C болды, күндіз 12°C-қа жылынды, кешке 4°C-қа суыды. Кешкі температураны тап.",
+        "en": "Morning temperature was −7°C, rose by 12°C, then fell by 4°C. Find the evening temperature."
+      },
+      "source_answer": "1",
+      "grade": 7,
+      "explanation_grade": 6,
+      "primary_skill": "rational_numbers",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Утром было −7°C, днём потеплело на 12°C, вечером похолодало на 4°C. Найди температуру вечером.",
+        "kk": "Таңертең −7°C болды, күндіз 12°C-қа жылынды, кешке 4°C-қа суыды. Кешкі температураны тап.",
+        "en": "Morning temperature was −7°C, rose by 12°C, then fell by 4°C. Find the evening temperature."
+      },
+      "given": {
+        "ru": "Утром было −7°C, днём потеплело на 12°C, вечером похолодало на 4°C. Найди температуру вечером.",
+        "kk": "Таңертең −7°C болды, күндіз 12°C-қа жылынды, кешке 4°C-қа суыды. Кешкі температураны тап.",
+        "en": "Morning temperature was −7°C, rose by 12°C, then fell by 4°C. Find the evening temperature."
+      },
+      "prerequisites": [
+        {
+          "skill": "rational_numbers",
+          "recap": {
+            "ru": "При потеплении прибавляем, при похолодании вычитаем.",
+            "kk": "Жылынса қосамыз, суыса азайтамыз.",
+            "en": "A rise adds; a fall subtracts."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "number_line",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "При потеплении прибавляем, при похолодании вычитаем.",
+            "kk": "Жылынса қосамыз, суыса азайтамыз.",
+            "en": "A rise adds; a fall subtracts."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём дневную температуру.",
+                "kk": "Күндізгі температураны табамыз.",
+                "en": "Find the daytime temperature."
+              },
+              "why": {
+                "ru": "На числовой прямой двигаемся вправо на 12 единиц.",
+                "kk": "Сан түзуінде оңға 12 бірлік жылжимыз.",
+                "en": "Move 12 units right on the number line."
+              },
+              "result": {
+                "ru": "−7+12=5",
+                "kk": "−7+12=5",
+                "en": "−7+12=5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем вечернее понижение.",
+                "kk": "Кешкі төмендеуді азайтамыз.",
+                "en": "Subtract the evening decrease."
+              },
+              "why": {
+                "ru": "Двигаемся влево на четыре единицы.",
+                "kk": "Солға төрт бірлік жылжимыз.",
+                "en": "Move four units left."
+              },
+              "result": {
+                "ru": "5−4=1",
+                "kk": "5−4=1",
+                "en": "5−4=1"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: −7+(12−4)=1",
+            "kk": "Тексеру: −7+(12−4)=1",
+            "en": "Check: −7+(12−4)=1"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не теряй минус перед 7.",
+            "kk": "7 алдындағы минусты жоғалтпа.",
+            "en": "Do not drop the minus before 7."
+          },
+          "correction": {
+            "ru": "При потеплении прибавляем, при похолодании вычитаем.",
+            "kk": "Жылынса қосамыз, суыса азайтамыз.",
+            "en": "A rise adds; a fall subtracts."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "При потеплении прибавляем, при похолодании вычитаем.",
+        "kk": "Жылынса қосамыз, суыса азайтамыз.",
+        "en": "A rise adds; a fall subtracts."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G07-GAP-R1-EXPONENT-PRODUCT",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Представь 2³·2⁴ как степень 2. Найди показатель.",
+        "kk": "2³·2⁴ өрнегін 2 дәрежесі түрінде жаз. Көрсеткішін тап.",
+        "en": "Write 2³·2⁴ as a power of 2. Find the exponent."
+      },
+      "source_answer": "7",
+      "grade": 7,
+      "explanation_grade": 6,
+      "primary_skill": "powers_roots",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Представь 2³·2⁴ как степень 2. Найди показатель.",
+        "kk": "2³·2⁴ өрнегін 2 дәрежесі түрінде жаз. Көрсеткішін тап.",
+        "en": "Write 2³·2⁴ as a power of 2. Find the exponent."
+      },
+      "given": {
+        "ru": "Представь 2³·2⁴ как степень 2. Найди показатель.",
+        "kk": "2³·2⁴ өрнегін 2 дәрежесі түрінде жаз. Көрсеткішін тап.",
+        "en": "Write 2³·2⁴ as a power of 2. Find the exponent."
+      },
+      "prerequisites": [
+        {
+          "skill": "powers_roots",
+          "recap": {
+            "ru": "Натуральная степень — повторное умножение основания.",
+            "kk": "Натурал дәреже — негізді қайталап көбейту.",
+            "en": "A positive integer power repeats multiplication of its base."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "power_rules",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Натуральная степень — повторное умножение основания.",
+            "kk": "Натурал дәреже — негізді қайталап көбейту.",
+            "en": "A positive integer power repeats multiplication of its base."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Раскроем степени.",
+                "kk": "Дәрежелерді ашып жазамыз.",
+                "en": "Expand both powers."
+              },
+              "why": {
+                "ru": "Три двойки умножаются ещё на четыре двойки.",
+                "kk": "Үш екілік тағы төрт екілікке көбейтіледі.",
+                "en": "Three factors of two multiply another four."
+              },
+              "result": {
+                "ru": "(2×2×2)×(2×2×2×2)",
+                "kk": "(2×2×2)×(2×2×2×2)",
+                "en": "(2×2×2)×(2×2×2×2)"
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем множители.",
+                "kk": "Көбейткіштерді санаймыз.",
+                "en": "Count the factors."
+              },
+              "why": {
+                "ru": "При одинаковом основании показатели складываются.",
+                "kk": "Негізі бірдей болса, көрсеткіштер қосылады.",
+                "en": "With equal bases, exponents add."
+              },
+              "result": {
+                "ru": "2³·2⁴=2⁷",
+                "kk": "2³·2⁴=2⁷",
+                "en": "2³·2⁴=2⁷"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 8×16=128=2⁷",
+            "kk": "Тексеру: 8×16=128=2⁷",
+            "en": "Check: 8×16=128=2⁷"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не умножай показатели вместо сложения.",
+            "kk": "Көрсеткіштерді қосудың орнына көбейтпе.",
+            "en": "Do not multiply exponents instead of adding."
+          },
+          "correction": {
+            "ru": "Натуральная степень — повторное умножение основания.",
+            "kk": "Натурал дәреже — негізді қайталап көбейту.",
+            "en": "A positive integer power repeats multiplication of its base."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Натуральная степень — повторное умножение основания.",
+        "kk": "Натурал дәреже — негізді қайталап көбейту.",
+        "en": "A positive integer power repeats multiplication of its base."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G07-GAP-R1-MISSING-MEAN",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Среднее четырёх чисел равно 12. Три из них: 8, 10, 15. Найди четвёртое.",
+        "kk": "Төрт санның арифметикалық ортасы 12. Үшеуі: 8, 10, 15. Төртіншісін тап.",
+        "en": "Four numbers have mean 12. Three are 8, 10, 15. Find the fourth."
+      },
+      "source_answer": "15",
+      "grade": 7,
+      "explanation_grade": 6,
+      "primary_skill": "descriptive_statistics",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Среднее четырёх чисел равно 12. Три из них: 8, 10, 15. Найди четвёртое.",
+        "kk": "Төрт санның арифметикалық ортасы 12. Үшеуі: 8, 10, 15. Төртіншісін тап.",
+        "en": "Four numbers have mean 12. Three are 8, 10, 15. Find the fourth."
+      },
+      "given": {
+        "ru": "Среднее четырёх чисел равно 12. Три из них: 8, 10, 15. Найди четвёртое.",
+        "kk": "Төрт санның арифметикалық ортасы 12. Үшеуі: 8, 10, 15. Төртіншісін тап.",
+        "en": "Four numbers have mean 12. Three are 8, 10, 15. Find the fourth."
+      },
+      "prerequisites": [
+        {
+          "skill": "descriptive_statistics",
+          "recap": {
+            "ru": "Среднее — сумма, делённая на количество чисел.",
+            "kk": "Орташа мән — қосындының сандар санына қатынасы.",
+            "en": "Mean equals total divided by count."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "mean_balance",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Среднее — сумма, делённая на количество чисел.",
+            "kk": "Орташа мән — қосындының сандар санына қатынасы.",
+            "en": "Mean equals total divided by count."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Восстановим сумму четырёх чисел.",
+                "kk": "Төрт санның қосындысын қалпына келтіреміз.",
+                "en": "Recover the total of four numbers."
+              },
+              "why": {
+                "ru": "Четыре числа со средним 12 имеют сумму четырёх двенадцаток.",
+                "kk": "Орташа мәні 12 төрт санның қосындысы төрт он екіге тең.",
+                "en": "Four numbers of mean 12 total four copies of 12."
+              },
+              "result": {
+                "ru": "4×12=48",
+                "kk": "4×12=48",
+                "en": "4×12=48"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем сумму известных чисел.",
+                "kk": "Белгілі сандар қосындысын азайтамыз.",
+                "en": "Subtract the known values."
+              },
+              "why": {
+                "ru": "Остаток — неизвестное четвёртое число.",
+                "kk": "Қалдық — белгісіз төртінші сан.",
+                "en": "The remainder is the missing fourth value."
+              },
+              "result": {
+                "ru": "48−(8+10+15)=15",
+                "kk": "48−(8+10+15)=15",
+                "en": "48−(8+10+15)=15"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: (8+10+15+15)/4=12",
+            "kk": "Тексеру: (8+10+15+15)/4=12",
+            "en": "Check: (8+10+15+15)/4=12"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не вычисляй среднее только трёх известных чисел.",
+            "kk": "Тек үш белгілі санның ортасын есептеме.",
+            "en": "Do not average only the three known values."
+          },
+          "correction": {
+            "ru": "Среднее — сумма, делённая на количество чисел.",
+            "kk": "Орташа мән — қосындының сандар санына қатынасы.",
+            "en": "Mean equals total divided by count."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Среднее — сумма, делённая на количество чисел.",
+        "kk": "Орташа мән — қосындының сандар санына қатынасы.",
+        "en": "Mean equals total divided by count."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G08-GAP-R1-SINE",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике катет напротив угла α равен 9, гипотенуза 15. Найди sin α.",
+        "kk": "Тікбұрышты үшбұрышта α бұрышына қарсы катет 9, гипотенуза 15. sin α-ны тап.",
+        "en": "In a right triangle, the leg opposite α is 9 and hypotenuse 15. Find sin α."
+      },
+      "source_answer": "3/5",
+      "grade": 8,
+      "explanation_grade": 7,
+      "primary_skill": "trigonometry",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "В прямоугольном треугольнике катет напротив угла α равен 9, гипотенуза 15. Найди sin α.",
+        "kk": "Тікбұрышты үшбұрышта α бұрышына қарсы катет 9, гипотенуза 15. sin α-ны тап.",
+        "en": "In a right triangle, the leg opposite α is 9 and hypotenuse 15. Find sin α."
+      },
+      "given": {
+        "ru": "В прямоугольном треугольнике катет напротив угла α равен 9, гипотенуза 15. Найди sin α.",
+        "kk": "Тікбұрышты үшбұрышта α бұрышына қарсы катет 9, гипотенуза 15. sin α-ны тап.",
+        "en": "In a right triangle, the leg opposite α is 9 and hypotenuse 15. Find sin α."
+      },
+      "prerequisites": [
+        {
+          "skill": "trigonometry",
+          "recap": {
+            "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+            "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы.",
+            "en": "Sine of an acute angle is opposite leg divided by hypotenuse."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "right_triangle_ratio",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+            "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы.",
+            "en": "Sine of an acute angle is opposite leg divided by hypotenuse."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Запишем нужное отношение.",
+                "kk": "Қажетті қатынасты жазамыз.",
+                "en": "Write the required ratio."
+              },
+              "why": {
+                "ru": "Противолежащий катет находится напротив α, гипотенуза напротив прямого угла.",
+                "kk": "Қарсы катет α-ға қарсы, гипотенуза тік бұрышқа қарсы жатады.",
+                "en": "The opposite leg faces α; the hypotenuse faces the right angle."
+              },
+              "result": {
+                "ru": "sin α=9/15",
+                "kk": "sin α=9/15",
+                "en": "sin α=9/15"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сократим дробь на 3.",
+                "kk": "Бөлшекті 3-ке қысқартамыз.",
+                "en": "Reduce the fraction by 3."
+              },
+              "why": {
+                "ru": "Одинаковое деление алымa и знаменателя сохраняет отношение.",
+                "kk": "Алым мен бөлімді бірдей санға бөлу қатынасты сақтайды.",
+                "en": "Dividing numerator and denominator equally preserves the ratio."
+              },
+              "result": {
+                "ru": "9/15=3/5",
+                "kk": "9/15=3/5",
+                "en": "9/15=3/5"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 3×15=5×9",
+            "kk": "Тексеру: 3×15=5×9",
+            "en": "Check: 3×15=5×9"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не дели гипотенузу на катет.",
+            "kk": "Гипотенузаны катетке бөлме.",
+            "en": "Do not divide hypotenuse by leg."
+          },
+          "correction": {
+            "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+            "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы.",
+            "en": "Sine of an acute angle is opposite leg divided by hypotenuse."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Синус острого угла — отношение противолежащего катета к гипотенузе.",
+        "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы.",
+        "en": "Sine of an acute angle is opposite leg divided by hypotenuse."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G08-GAP-R1-POINT-DISTANCE",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найди расстояние между A(−2;1) и B(4;9).",
+        "kk": "A(−2;1) және B(4;9) нүктелерінің арақашықтығын тап.",
+        "en": "Find the distance between A(−2,1) and B(4,9)."
+      },
+      "source_answer": "10",
+      "grade": 8,
+      "explanation_grade": 7,
+      "primary_skill": "coordinates",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Найди расстояние между A(−2;1) и B(4;9).",
+        "kk": "A(−2;1) және B(4;9) нүктелерінің арақашықтығын тап.",
+        "en": "Find the distance between A(−2,1) and B(4,9)."
+      },
+      "given": {
+        "ru": "Найди расстояние между A(−2;1) и B(4;9).",
+        "kk": "A(−2;1) және B(4;9) нүктелерінің арақашықтығын тап.",
+        "en": "Find the distance between A(−2,1) and B(4,9)."
+      },
+      "prerequisites": [
+        {
+          "skill": "coordinates",
+          "recap": {
+            "ru": "Разности координат образуют катеты прямоугольного треугольника.",
+            "kk": "Координаталар айырмалары тікбұрышты үшбұрыш катеттерін құрайды.",
+            "en": "Coordinate differences form the legs of a right triangle."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "pythagoras",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Разности координат образуют катеты прямоугольного треугольника.",
+            "kk": "Координаталар айырмалары тікбұрышты үшбұрыш катеттерін құрайды.",
+            "en": "Coordinate differences form the legs of a right triangle."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём горизонтальное и вертикальное перемещения.",
+                "kk": "Көлденең және тік орын ауыстыруларды табамыз.",
+                "en": "Find horizontal and vertical displacements."
+              },
+              "why": {
+                "ru": "Вычитаем соответствующие координаты.",
+                "kk": "Сәйкес координаталарды азайтамыз.",
+                "en": "Subtract matching coordinates."
+              },
+              "result": {
+                "ru": "Δx=4−(−2)=6; Δy=9−1=8",
+                "kk": "Δx=4−(−2)=6; Δy=9−1=8",
+                "en": "Δx=4−(−2)=6; Δy=9−1=8"
+              }
+            },
+            {
+              "action": {
+                "ru": "Применим теорему Пифагора.",
+                "kk": "Пифагор теоремасын қолданамыз.",
+                "en": "Apply Pythagoras."
+              },
+              "why": {
+                "ru": "Горизонтальное и вертикальное направления перпендикулярны.",
+                "kk": "Көлденең және тік бағыттар перпендикуляр.",
+                "en": "Horizontal and vertical directions are perpendicular."
+              },
+              "result": {
+                "ru": "d=√(6²+8²)=10",
+                "kk": "d=√(6²+8²)=10",
+                "en": "d=√(6²+8²)=10"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 10²=36+64=100",
+            "kk": "Тексеру: 10²=36+64=100",
+            "en": "Check: 10²=36+64=100"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не складывай длины катетов вместо их квадратов.",
+            "kk": "Катеттер квадраттарының орнына ұзындықтарын қоспа.",
+            "en": "Do not add leg lengths instead of squares."
+          },
+          "correction": {
+            "ru": "Разности координат образуют катеты прямоугольного треугольника.",
+            "kk": "Координаталар айырмалары тікбұрышты үшбұрыш катеттерін құрайды.",
+            "en": "Coordinate differences form the legs of a right triangle."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Разности координат образуют катеты прямоугольного треугольника.",
+        "kk": "Координаталар айырмалары тікбұрышты үшбұрыш катеттерін құрайды.",
+        "en": "Coordinate differences form the legs of a right triangle."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G08-GAP-R1-TWO-COINS",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Две честные монеты подбрасывают независимо. Найди вероятность ровно одного орла.",
+        "kk": "Екі әділ тиын тәуелсіз лақтырылады. Дәл бір елтаңба түсу ықтималдығын тап.",
+        "en": "Two fair coins are tossed independently. Find the probability of exactly one head."
+      },
+      "source_answer": "1/2",
+      "grade": 8,
+      "explanation_grade": 7,
+      "primary_skill": "probability",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Две честные монеты подбрасывают независимо. Найди вероятность ровно одного орла.",
+        "kk": "Екі әділ тиын тәуелсіз лақтырылады. Дәл бір елтаңба түсу ықтималдығын тап.",
+        "en": "Two fair coins are tossed independently. Find the probability of exactly one head."
+      },
+      "given": {
+        "ru": "Две честные монеты подбрасывают независимо. Найди вероятность ровно одного орла.",
+        "kk": "Екі әділ тиын тәуелсіз лақтырылады. Дәл бір елтаңба түсу ықтималдығын тап.",
+        "en": "Two fair coins are tossed independently. Find the probability of exactly one head."
+      },
+      "prerequisites": [
+        {
+          "skill": "probability",
+          "recap": {
+            "ru": "Вероятность равновозможных исходов — число подходящих, делённое на общее число.",
+            "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы санға қатынасына тең.",
+            "en": "With equally likely outcomes, probability is favourable count divided by total count."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "probability_tree",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Вероятность равновозможных исходов — число подходящих, делённое на общее число.",
+            "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы санға қатынасына тең.",
+            "en": "With equally likely outcomes, probability is favourable count divided by total count."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Перечислим исходы: H — орёл, T — решка.",
+                "kk": "Нәтижелерді жазамыз: H — елтаңба, T — екінші бет.",
+                "en": "List outcomes: H=heads, T=tails."
+              },
+              "why": {
+                "ru": "Независимость и честность монет дают четыре равновозможные пары.",
+                "kk": "Тәуелсіздік пен тиындардың әділдігі төрт тең мүмкіндікті жұп береді.",
+                "en": "Independence and fairness give four equally likely pairs."
+              },
+              "result": {
+                "ru": "HH, HT, TH, TT",
+                "kk": "HH, HT, TH, TT",
+                "en": "HH, HT, TH, TT"
+              }
+            },
+            {
+              "action": {
+                "ru": "Выберем пары с одной H и разделим на четыре.",
+                "kk": "Бір H бар жұптарды таңдап, төртке бөлеміз.",
+                "en": "Select pairs with one H and divide by four."
+              },
+              "why": {
+                "ru": "Подходят HT и TH, то есть две пары.",
+                "kk": "HT және TH сәйкес келеді, яғни екі жұп.",
+                "en": "HT and TH qualify, two pairs."
+              },
+              "result": {
+                "ru": "2/4=1/2",
+                "kk": "2/4=1/2",
+                "en": "2/4=1/2"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2/4+2/4=1",
+            "kk": "Тексеру: 2/4+2/4=1",
+            "en": "Check: 2/4+2/4=1"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не исключай TH: монеты различимы по порядку.",
+            "kk": "TH-ны алып тастама: тиындар ретімен ажыратылады.",
+            "en": "Do not omit TH; coin order distinguishes outcomes."
+          },
+          "correction": {
+            "ru": "Вероятность равновозможных исходов — число подходящих, делённое на общее число.",
+            "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы санға қатынасына тең.",
+            "en": "With equally likely outcomes, probability is favourable count divided by total count."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Вероятность равновозможных исходов — число подходящих, делённое на общее число.",
+        "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы санға қатынасына тең.",
+        "en": "With equally likely outcomes, probability is favourable count divided by total count."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G10-GAP-R1-LOG-DEFINITION",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найди log₃ 81.",
+        "kk": "log₃ 81 мәнін тап.",
+        "en": "Evaluate log₃ 81."
+      },
+      "source_answer": "4",
+      "grade": 10,
+      "explanation_grade": 9,
+      "primary_skill": "logarithms",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Найди log₃ 81.",
+        "kk": "log₃ 81 мәнін тап.",
+        "en": "Evaluate log₃ 81."
+      },
+      "given": {
+        "ru": "Найди log₃ 81.",
+        "kk": "log₃ 81 мәнін тап.",
+        "en": "Evaluate log₃ 81."
+      },
+      "prerequisites": [
+        {
+          "skill": "logarithms",
+          "recap": {
+            "ru": "Логарифм — показатель степени, дающей заданное число.",
+            "kk": "Логарифм — берілген санды беретін дәреже көрсеткіші.",
+            "en": "A logarithm is the exponent producing a given number."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "power_inverse",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Логарифм — показатель степени, дающей заданное число.",
+            "kk": "Логарифм — берілген санды беретін дәреже көрсеткіші.",
+            "en": "A logarithm is the exponent producing a given number."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Запишем степенное равенство.",
+                "kk": "Дәрежелік теңдік жазамыз.",
+                "en": "Write a power equation."
+              },
+              "why": {
+                "ru": "Основание 3 положительно и не равно 1; аргумент 81 положителен.",
+                "kk": "3 негізі оң, 1-ге тең емес; 81 аргументі оң.",
+                "en": "Base 3 is positive and not 1; argument 81 is positive."
+              },
+              "result": {
+                "ru": "3^x=81",
+                "kk": "3^x=81",
+                "en": "3^x=81"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём число множителей 3.",
+                "kk": "3 көбейткіштерінің санын табамыз.",
+                "en": "Count factors of 3."
+              },
+              "why": {
+                "ru": "Четыре тройки дают 81.",
+                "kk": "Төрт үштік 81 береді.",
+                "en": "Four factors of three give 81."
+              },
+              "result": {
+                "ru": "3×3×3×3=81; x=4",
+                "kk": "3×3×3×3=81; x=4",
+                "en": "3×3×3×3=81; x=4"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 3⁴=81",
+            "kk": "Тексеру: 3⁴=81",
+            "en": "Check: 3⁴=81"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не дели 81 на 3: нужен показатель.",
+            "kk": "81-ді 3-ке бөлме: көрсеткіш керек.",
+            "en": "Do not divide 81 by 3; find the exponent."
+          },
+          "correction": {
+            "ru": "Логарифм — показатель степени, дающей заданное число.",
+            "kk": "Логарифм — берілген санды беретін дәреже көрсеткіші.",
+            "en": "A logarithm is the exponent producing a given number."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Логарифм — показатель степени, дающей заданное число.",
+        "kk": "Логарифм — берілген санды беретін дәреже көрсеткіші.",
+        "en": "A logarithm is the exponent producing a given number."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G10-GAP-R1-CONDITIONAL-BAG",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В мешке 5 красных и 3 синих шара. Первый извлечённый шар красный и не возвращён. Какова вероятность, что второй синий?",
+        "kk": "Қапта 5 қызыл және 3 көк шар бар. Бірінші алынған шар қызыл және қайтарылмады. Екіншісінің көк болу ықтималдығы қандай?",
+        "en": "A bag contains 5 red and 3 blue balls. The first draw is red and not replaced. What is the probability the second is blue?"
+      },
+      "source_answer": "3/7",
+      "grade": 10,
+      "explanation_grade": 9,
+      "primary_skill": "conditional_probability",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "В мешке 5 красных и 3 синих шара. Первый извлечённый шар красный и не возвращён. Какова вероятность, что второй синий?",
+        "kk": "Қапта 5 қызыл және 3 көк шар бар. Бірінші алынған шар қызыл және қайтарылмады. Екіншісінің көк болу ықтималдығы қандай?",
+        "en": "A bag contains 5 red and 3 blue balls. The first draw is red and not replaced. What is the probability the second is blue?"
+      },
+      "given": {
+        "ru": "В мешке 5 красных и 3 синих шара. Первый извлечённый шар красный и не возвращён. Какова вероятность, что второй синий?",
+        "kk": "Қапта 5 қызыл және 3 көк шар бар. Бірінші алынған шар қызыл және қайтарылмады. Екіншісінің көк болу ықтималдығы қандай?",
+        "en": "A bag contains 5 red and 3 blue balls. The first draw is red and not replaced. What is the probability the second is blue?"
+      },
+      "prerequisites": [
+        {
+          "skill": "conditional_probability",
+          "recap": {
+            "ru": "Условная вероятность учитывает уже известное событие.",
+            "kk": "Шартты ықтималдық белгілі оқиғаны ескереді.",
+            "en": "Conditional probability accounts for a known event."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "probability_tree",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Условная вероятность учитывает уже известное событие.",
+            "kk": "Шартты ықтималдық белгілі оқиғаны ескереді.",
+            "en": "Conditional probability accounts for a known event."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обновим состав мешка.",
+                "kk": "Қап құрамын жаңартамыз.",
+                "en": "Update the bag contents."
+              },
+              "why": {
+                "ru": "Красных осталось четыре, синих три.",
+                "kk": "Қызыл төртеу, көк үшеу қалды.",
+                "en": "Four red and three blue remain."
+              },
+              "result": {
+                "ru": "4+3=7",
+                "kk": "4+3=7",
+                "en": "4+3=7"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим число синих на общее оставшееся количество.",
+                "kk": "Көк шар санын қалған жалпы санға бөлеміз.",
+                "en": "Divide blue count by remaining total."
+              },
+              "why": {
+                "ru": "Первый красный уже известен, поэтому не умножаем на его вероятность.",
+                "kk": "Бірінші қызыл екені белгілі, сондықтан оның ықтималдығына көбейтпейміз.",
+                "en": "The first red is given, so do not multiply by its probability."
+              },
+              "result": {
+                "ru": "3/7",
+                "kk": "3/7",
+                "en": "3/7"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 4/7+3/7=1",
+            "kk": "Тексеру: 4/7+3/7=1",
+            "en": "Check: 4/7+3/7=1"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не используй 3/8: один шар извлечён.",
+            "kk": "3/8 қолданба: бір шар алынды.",
+            "en": "Do not use 3/8; one ball is removed."
+          },
+          "correction": {
+            "ru": "Условная вероятность учитывает уже известное событие.",
+            "kk": "Шартты ықтималдық белгілі оқиғаны ескереді.",
+            "en": "Conditional probability accounts for a known event."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Условная вероятность учитывает уже известное событие.",
+        "kk": "Шартты ықтималдық белгілі оқиғаны ескереді.",
+        "en": "Conditional probability accounts for a known event."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G10-GAP-R1-REMOVABLE-LIMIT",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найди предел (x²−9)/(x−3) при x→3.",
+        "kk": "x→3 кезіндегі (x²−9)/(x−3) шегін тап.",
+        "en": "Find the limit of (x²−9)/(x−3) as x approaches 3."
+      },
+      "source_answer": "6",
+      "grade": 10,
+      "explanation_grade": 9,
+      "primary_skill": "limits",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Найди предел (x²−9)/(x−3) при x→3.",
+        "kk": "x→3 кезіндегі (x²−9)/(x−3) шегін тап.",
+        "en": "Find the limit of (x²−9)/(x−3) as x approaches 3."
+      },
+      "given": {
+        "ru": "Найди предел (x²−9)/(x−3) при x→3.",
+        "kk": "x→3 кезіндегі (x²−9)/(x−3) шегін тап.",
+        "en": "Find the limit of (x²−9)/(x−3) as x approaches 3."
+      },
+      "prerequisites": [
+        {
+          "skill": "limits",
+          "recap": {
+            "ru": "Предел описывает приближение значений функции, не обязательно её значение в точке.",
+            "kk": "Шек функция мәндерінің жақындауын сипаттайды, нүктедегі мәнін міндетті түрде емес.",
+            "en": "A limit describes approached values, not necessarily the value at the point."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "factorization",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Предел описывает приближение значений функции, не обязательно её значение в точке.",
+            "kk": "Шек функция мәндерінің жақындауын сипаттайды, нүктедегі мәнін міндетті түрде емес.",
+            "en": "A limit describes approached values, not necessarily the value at the point."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Разложим числитель.",
+                "kk": "Алымды көбейткіштерге жіктейміз.",
+                "en": "Factor the numerator."
+              },
+              "why": {
+                "ru": "Используем разность квадратов.",
+                "kk": "Квадраттар айырмасын қолданамыз.",
+                "en": "Use the difference of squares."
+              },
+              "result": {
+                "ru": "x²−9=(x−3)(x+3)",
+                "kk": "x²−9=(x−3)(x+3)",
+                "en": "x²−9=(x−3)(x+3)"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сократим при x≠3 и найдём предел.",
+                "kk": "x≠3 кезінде қысқартып, шекті табамыз.",
+                "en": "Cancel for x≠3 and find the limit."
+              },
+              "why": {
+                "ru": "Вблизи 3 выражение равно x+3, которое стремится к 6.",
+                "kk": "3-ке жақын өрнек x+3-ке тең, ол 6-ға ұмтылады.",
+                "en": "Near 3 the expression equals x+3, which tends to 6."
+              },
+              "result": {
+                "ru": "lim(x→3)(x+3)=6",
+                "kk": "lim(x→3)(x+3)=6",
+                "en": "lim(x→3)(x+3)=6"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: lim(x→3)(x+3)=3+3=6",
+            "kk": "Тексеру: lim(x→3)(x+3)=3+3=6",
+            "en": "Check: lim(x→3)(x+3)=3+3=6"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не дели 0 на 0: в точке выражение не определено.",
+            "kk": "0-ді 0-ге бөлме: нүктеде өрнек анықталмаған.",
+            "en": "Do not divide 0 by 0; the expression is undefined there."
+          },
+          "correction": {
+            "ru": "Предел описывает приближение значений функции, не обязательно её значение в точке.",
+            "kk": "Шек функция мәндерінің жақындауын сипаттайды, нүктедегі мәнін міндетті түрде емес.",
+            "en": "A limit describes approached values, not necessarily the value at the point."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Предел описывает приближение значений функции, не обязательно её значение в точке.",
+        "kk": "Шек функция мәндерінің жақындауын сипаттайды, нүктедегі мәнін міндетті түрде емес.",
+        "en": "A limit describes approached values, not necessarily the value at the point."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G11-GAP-R1-TANGENT-SLOPE",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Для f(x)=x³−2x найди угловой коэффициент касательной при x=2.",
+        "kk": "f(x)=x³−2x үшін x=2 нүктесіндегі жанаманың бұрыштық коэффициентін тап.",
+        "en": "For f(x)=x³−2x find the tangent slope at x=2."
+      },
+      "source_answer": "10",
+      "grade": 11,
+      "explanation_grade": 10,
+      "primary_skill": "derivatives",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Для f(x)=x³−2x найди угловой коэффициент касательной при x=2.",
+        "kk": "f(x)=x³−2x үшін x=2 нүктесіндегі жанаманың бұрыштық коэффициентін тап.",
+        "en": "For f(x)=x³−2x find the tangent slope at x=2."
+      },
+      "given": {
+        "ru": "Для f(x)=x³−2x найди угловой коэффициент касательной при x=2.",
+        "kk": "f(x)=x³−2x үшін x=2 нүктесіндегі жанаманың бұрыштық коэффициентін тап.",
+        "en": "For f(x)=x³−2x find the tangent slope at x=2."
+      },
+      "prerequisites": [
+        {
+          "skill": "derivatives",
+          "recap": {
+            "ru": "Производная в точке равна угловому коэффициенту касательной, если она существует.",
+            "kk": "Нүктедегі туынды бар болса, ол жанаманың бұрыштық коэффициентіне тең.",
+            "en": "The derivative at a point, when it exists, gives the tangent slope."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "power_derivative",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Производная в точке равна угловому коэффициенту касательной, если она существует.",
+            "kk": "Нүктедегі туынды бар болса, ол жанаманың бұрыштық коэффициентіне тең.",
+            "en": "The derivative at a point, when it exists, gives the tangent slope."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём производную каждого слагаемого.",
+                "kk": "Әр қосылғыштың туындысын табамыз.",
+                "en": "Differentiate each term."
+              },
+              "why": {
+                "ru": "Производная x³ равна 3x², а −2x равна −2.",
+                "kk": "x³ туындысы 3x², ал −2x туындысы −2.",
+                "en": "The derivative of x³ is 3x² and of −2x is −2."
+              },
+              "result": {
+                "ru": "f′(x)=3x²−2",
+                "kk": "f′(x)=3x²−2",
+                "en": "f′(x)=3x²−2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Подставим x=2 в производную.",
+                "kk": "Туындыға x=2 қоямыз.",
+                "en": "Substitute x=2 into the derivative."
+              },
+              "why": {
+                "ru": "Нужен наклон, а не ордината функции.",
+                "kk": "Функция ординатасы емес, көлбеулік қажет.",
+                "en": "We need slope, not function output."
+              },
+              "result": {
+                "ru": "f′(2)=3×4−2=10",
+                "kk": "f′(2)=3×4−2=10",
+                "en": "f′(2)=3×4−2=10"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 3(2²)−2=10",
+            "kk": "Тексеру: 3(2²)−2=10",
+            "en": "Check: 3(2²)−2=10"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не подставляй 2 только в исходную функцию.",
+            "kk": "2-ні тек бастапқы функцияға қойма.",
+            "en": "Do not substitute 2 only in the original function."
+          },
+          "correction": {
+            "ru": "Производная в точке равна угловому коэффициенту касательной, если она существует.",
+            "kk": "Нүктедегі туынды бар болса, ол жанаманың бұрыштық коэффициентіне тең.",
+            "en": "The derivative at a point, when it exists, gives the tangent slope."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Производная в точке равна угловому коэффициенту касательной, если она существует.",
+        "kk": "Нүктедегі туынды бар болса, ол жанаманың бұрыштық коэффициентіне тең.",
+        "en": "The derivative at a point, when it exists, gives the tangent slope."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G11-GAP-R1-CYLINDER-CLOSED",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Закрытый цилиндр имеет радиус 3 см и высоту 7 см. Полная площадь поверхности равна kπ см². Найди k.",
+        "kk": "Жабық цилиндрдің радиусы 3 см, биіктігі 7 см. Толық бет ауданы kπ см². k-ны тап.",
+        "en": "A closed cylinder has radius 3 cm and height 7 cm. Total surface area is kπ cm². Find k."
+      },
+      "source_answer": "60",
+      "grade": 11,
+      "explanation_grade": 10,
+      "primary_skill": "solid_surface",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Закрытый цилиндр имеет радиус 3 см и высоту 7 см. Полная площадь поверхности равна kπ см². Найди k.",
+        "kk": "Жабық цилиндрдің радиусы 3 см, биіктігі 7 см. Толық бет ауданы kπ см². k-ны тап.",
+        "en": "A closed cylinder has radius 3 cm and height 7 cm. Total surface area is kπ cm². Find k."
+      },
+      "given": {
+        "ru": "Закрытый цилиндр имеет радиус 3 см и высоту 7 см. Полная площадь поверхности равна kπ см². Найди k.",
+        "kk": "Жабық цилиндрдің радиусы 3 см, биіктігі 7 см. Толық бет ауданы kπ см². k-ны тап.",
+        "en": "A closed cylinder has radius 3 cm and height 7 cm. Total surface area is kπ cm². Find k."
+      },
+      "prerequisites": [
+        {
+          "skill": "solid_surface",
+          "recap": {
+            "ru": "Развёртка закрытого цилиндра состоит из двух кругов и прямоугольника шириной 2πr и высотой h.",
+            "kk": "Жабық цилиндр жаймасы екі дөңгелек пен ені 2πr, биіктігі h тіктөртбұрыштан тұрады.",
+            "en": "A closed cylinder net has two disks and a rectangle of width 2πr and height h."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "cylinder_surface",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Развёртка закрытого цилиндра состоит из двух кругов и прямоугольника шириной 2πr и высотой h.",
+            "kk": "Жабық цилиндр жаймасы екі дөңгелек пен ені 2πr, биіктігі h тіктөртбұрыштан тұрады.",
+            "en": "A closed cylinder net has two disks and a rectangle of width 2πr and height h."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Найдём площадь обоих оснований.",
+                "kk": "Екі табан ауданын табамыз.",
+                "en": "Find both base areas."
+              },
+              "why": {
+                "ru": "Площадь одного круга πr², оснований два.",
+                "kk": "Бір дөңгелек ауданы πr², табан екеу.",
+                "en": "Each disk has area πr²; there are two."
+              },
+              "result": {
+                "ru": "2π×3²=18π",
+                "kk": "2π×3²=18π",
+                "en": "2π×3²=18π"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычислим боковую площадь и прибавим основания.",
+                "kk": "Бүйір ауданды есептеп, табандарды қосамыз.",
+                "en": "Find lateral area and add the bases."
+              },
+              "why": {
+                "ru": "Ширина развёртки равна длине окружности 6π, высота 7.",
+                "kk": "Жайма ені шеңбер ұзындығына 6π тең, биіктігі 7.",
+                "en": "The net width is circumference 6π, height 7."
+              },
+              "result": {
+                "ru": "6π×7+18π=60π; k=60",
+                "kk": "6π×7+18π=60π; k=60",
+                "en": "6π×7+18π=60π; k=60"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 2π×3×(3+7)=60π",
+            "kk": "Тексеру: 2π×3×(3+7)=60π",
+            "en": "Check: 2π×3×(3+7)=60π"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не забудь оба основания.",
+            "kk": "Екі табанды ұмытпа.",
+            "en": "Do not omit either base."
+          },
+          "correction": {
+            "ru": "Развёртка закрытого цилиндра состоит из двух кругов и прямоугольника шириной 2πr и высотой h.",
+            "kk": "Жабық цилиндр жаймасы екі дөңгелек пен ені 2πr, биіктігі h тіктөртбұрыштан тұрады.",
+            "en": "A closed cylinder net has two disks and a rectangle of width 2πr and height h."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Развёртка закрытого цилиндра состоит из двух кругов и прямоугольника шириной 2πr и высотой h.",
+        "kk": "Жабық цилиндр жаймасы екі дөңгелек пен ені 2πr, биіктігі h тіктөртбұрыштан тұрады.",
+        "en": "A closed cylinder net has two disks and a rectangle of width 2πr and height h."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    },
+    {
+      "question_id": "BP-M-G11-GAP-R1-COMMITTEE",
+      "source_path": "education/bank/math_upper_gap_r1.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из 8 учеников выбери двух представителей без распределения ролей. Сколько способов?",
+        "kk": "8 оқушыдан рөлдерді бөлмей екі өкіл таңдау керек. Неше тәсіл бар?",
+        "en": "Choose two representatives from 8 students without assigning roles. How many ways?"
+      },
+      "source_answer": "28",
+      "grade": 11,
+      "explanation_grade": 10,
+      "primary_skill": "permutations_combinations",
+      "secondary_skills": [],
+      "goal": {
+        "ru": "Из 8 учеников выбери двух представителей без распределения ролей. Сколько способов?",
+        "kk": "8 оқушыдан рөлдерді бөлмей екі өкіл таңдау керек. Неше тәсіл бар?",
+        "en": "Choose two representatives from 8 students without assigning roles. How many ways?"
+      },
+      "given": {
+        "ru": "Из 8 учеников выбери двух представителей без распределения ролей. Сколько способов?",
+        "kk": "8 оқушыдан рөлдерді бөлмей екі өкіл таңдау керек. Неше тәсіл бар?",
+        "en": "Choose two representatives from 8 students without assigning roles. How many ways?"
+      },
+      "prerequisites": [
+        {
+          "skill": "permutations_combinations",
+          "recap": {
+            "ru": "Если порядок не важен, пары A,B и B,A одинаковы.",
+            "kk": "Рет маңызды болмаса, A,B және B,A жұптары бірдей.",
+            "en": "If order does not matter, pairs A,B and B,A are the same."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "enumeration",
+          "title": {
+            "ru": "Пошаговое решение",
+            "kk": "Қадамдық шешім",
+            "en": "Step-by-step solution"
+          },
+          "when": {
+            "ru": "Если порядок не важен, пары A,B и B,A одинаковы.",
+            "kk": "Рет маңызды болмаса, A,B және B,A жұптары бірдей.",
+            "en": "If order does not matter, pairs A,B and B,A are the same."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Посчитаем упорядоченные пары.",
+                "kk": "Реттелген жұптарды санаймыз.",
+                "en": "Count ordered pairs."
+              },
+              "why": {
+                "ru": "Первого можно выбрать восемью способами, второго семью.",
+                "kk": "Біріншіні сегіз, екіншіні жеті тәсілмен таңдауға болады.",
+                "en": "Eight first choices and seven second choices."
+              },
+              "result": {
+                "ru": "8×7=56",
+                "kk": "8×7=56",
+                "en": "8×7=56"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим результат на два.",
+                "kk": "Нәтижені екіге бөлеміз.",
+                "en": "Divide the result by two."
+              },
+              "why": {
+                "ru": "Каждая пара посчитана дважды.",
+                "kk": "Әр жұп екі рет саналды.",
+                "en": "Each unordered pair was counted twice."
+              },
+              "result": {
+                "ru": "56÷2=28",
+                "kk": "56÷2=28",
+                "en": "56÷2=28"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Проверка: 7+6+5+4+3+2+1=28",
+            "kk": "Тексеру: 7+6+5+4+3+2+1=28",
+            "en": "Check: 7+6+5+4+3+2+1=28"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Выпиши известные величины и вспомни связывающее их правило.",
+          "kk": "Белгілі шамаларды және оларды байланыстыратын ережені жаз.",
+          "en": "Write the known quantities and recall the rule connecting them."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Не оставляй 56: роли не различаются.",
+            "kk": "56-ны қалдырма: рөлдер ажыратылмайды.",
+            "en": "Do not leave 56; roles are not distinct."
+          },
+          "correction": {
+            "ru": "Если порядок не важен, пары A,B и B,A одинаковы.",
+            "kk": "Рет маңызды болмаса, A,B және B,A жұптары бірдей.",
+            "en": "If order does not matter, pairs A,B and B,A are the same."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Если порядок не важен, пары A,B и B,A одинаковы.",
+        "kk": "Рет маңызды болмаса, A,B және B,A жұптары бірдей.",
+        "en": "If order does not matter, pairs A,B and B,A are the same."
+      },
+      "self_explanation": {
+        "ru": "Объясни, почему выбранный метод подходит к условию.",
+        "kk": "Таңдалған әдіс шартқа неге сәйкес екенін түсіндір.",
+        "en": "Explain why the chosen method fits the problem."
+      },
+      "status": "draft",
+      "alternative_review": "pending",
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+    }
+  ]
+}
