@@ -1,0 +1,853 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R92-001",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Функция f(x)=3x+2. Найдите f(4).",
+        "kk": "f(x)=3x+2 функциясы берілген. f(4)-ті табыңыз.",
+        "en": "For f(x)=3x+2, find f(4)."
+      },
+      "source_answer": "14",
+      "track": "sat_math",
+      "sat_skill_id": "linear_functions",
+      "prerequisite_school_skills": [
+        "linear_functions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Функция — правило, которое сопоставляет входному числу выходное значение.",
+        "kk": "Функция — кіріс санына шығыс мәнін сәйкестендіретін ереже.",
+        "en": "A function assigns an output to an input."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Заменим x числом 4.",
+            "kk": "x орнына 4 қоямыз.",
+            "en": "Replace x with 4."
+          },
+          "why": {
+            "ru": "Запись f(4) означает значение функции при входе 4.",
+            "kk": "f(4) жазуы 4 кірісіндегі функция мәнін білдіреді.",
+            "en": "f(4) means the output when the input is 4."
+          },
+          "result": {
+            "ru": "f(4)=3×4+2",
+            "kk": "f(4)=3×4+2",
+            "en": "f(4)=3×4+2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выполним умножение.",
+            "kk": "Көбейтуді орындаймыз.",
+            "en": "Multiply."
+          },
+          "why": {
+            "ru": "По порядку действий умножение предшествует сложению.",
+            "kk": "Амалдар реті бойынша көбейту қосудан бұрын орындалады.",
+            "en": "Multiplication precedes addition."
+          },
+          "result": {
+            "ru": "3×4=12",
+            "kk": "3×4=12",
+            "en": "3×4=12"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 2.",
+            "kk": "2 қосамыз.",
+            "en": "Add 2."
+          },
+          "why": {
+            "ru": "Формула включает постоянное слагаемое, его нельзя пропустить.",
+            "kk": "Формулада тұрақты қосылғыш бар, оны қалдырмау керек.",
+            "en": "The formula includes a constant term that must not be omitted."
+          },
+          "result": {
+            "ru": "12+2=14",
+            "kk": "12+2=14",
+            "en": "12+2=14"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 14−2=12=3×4",
+        "kk": "Тексеру: 14−2=12=3×4",
+        "en": "Check: 14−2=12=3×4"
+      },
+      "common_error": {
+        "ru": "Не умножайте 3 на 4+2: скобок нет.",
+        "kk": "3-ті 4+2-ге көбейтпеңіз: жақша жоқ.",
+        "en": "Do not multiply 3 by 4+2; there are no parentheses."
+      },
+      "correction": {
+        "ru": "Функция — правило, которое сопоставляет входному числу выходное значение.",
+        "kk": "Функция — кіріс санына шығыс мәнін сәйкестендіретін ереже.",
+        "en": "A function assigns an output to an input."
+      },
+      "hint": {
+        "ru": "Заменим x числом 4.",
+        "kk": "x орнына 4 қоямыз.",
+        "en": "Replace x with 4."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-002",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В системе x+y=9 и y=4 найдите x.",
+        "kk": "x+y=9 және y=4 жүйесінде x-ті табыңыз.",
+        "en": "In the system x+y=9 and y=4, find x."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "linear_systems",
+      "prerequisite_school_skills": [
+        "linear_equations"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Решение системы удовлетворяет каждому уравнению одновременно.",
+        "kk": "Жүйе шешімі әр теңдеуді бір уақытта қанағаттандырады.",
+        "en": "A system solution satisfies every equation simultaneously."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Подставим y=4 в первое уравнение.",
+            "kk": "Бірінші теңдеуге y=4 қоямыз.",
+            "en": "Substitute y=4 into the first equation."
+          },
+          "why": {
+            "ru": "Второе уравнение уже сообщает значение y.",
+            "kk": "Екінші теңдеу y мәнін береді.",
+            "en": "The second equation already gives y."
+          },
+          "result": {
+            "ru": "x+4=9",
+            "kk": "x+4=9",
+            "en": "x+4=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем 4 из обеих частей.",
+            "kk": "Екі жақтан 4-ті азайтамыз.",
+            "en": "Subtract 4 from both sides."
+          },
+          "why": {
+            "ru": "Обратное действие к сложению выделяет неизвестное.",
+            "kk": "Қосудың кері амалы белгісізді жеке қалдырады.",
+            "en": "The inverse of addition isolates the unknown."
+          },
+          "result": {
+            "ru": "x=9−4=5",
+            "kk": "x=9−4=5",
+            "en": "x=9−4=5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим оба равенства.",
+            "kk": "Екі теңдікті тексереміз.",
+            "en": "Check both equations."
+          },
+          "why": {
+            "ru": "Пара должна удовлетворять не одному, а обоим условиям.",
+            "kk": "Жұп бір емес, екі шартты да қанағаттандыруы тиіс.",
+            "en": "The pair must satisfy both conditions."
+          },
+          "result": {
+            "ru": "5+4=9; y=4",
+            "kk": "5+4=9; y=4",
+            "en": "5+4=9; y=4"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 5+4=9",
+        "kk": "Тексеру: 5+4=9",
+        "en": "Check: 5+4=9"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 4: это уже данное значение y.",
+        "kk": "4 деп жауап бермеңіз: ол берілген y мәні.",
+        "en": "Do not answer 4; it is the given y."
+      },
+      "correction": {
+        "ru": "Решение системы удовлетворяет каждому уравнению одновременно.",
+        "kk": "Жүйе шешімі әр теңдеуді бір уақытта қанағаттандырады.",
+        "en": "A system solution satisfies every equation simultaneously."
+      },
+      "hint": {
+        "ru": "Подставим y=4 в первое уравнение.",
+        "kk": "Бірінші теңдеуге y=4 қоямыз.",
+        "en": "Substitute y=4 into the first equation."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-003",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Из целых чисел 1, 2, 3, 4 найдите наибольшее, удовлетворяющее x+2≤5.",
+        "kk": "1, 2, 3, 4 бүтін сандарынан x+2≤5 шартын қанағаттандыратын ең үлкенін табыңыз.",
+        "en": "Among 1, 2, 3, 4, find the greatest integer satisfying x+2≤5."
+      },
+      "source_answer": "3",
+      "track": "sat_math",
+      "sat_skill_id": "linear_inequalities",
+      "prerequisite_school_skills": [
+        "linear_inequalities"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Знак ≤ разрешает и меньшие значения, и равенство.",
+        "kk": "≤ белгісі кіші мәндерге де, теңдікке де рұқсат береді.",
+        "en": "The ≤ sign includes equality as well as smaller values."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычтем 2 из обеих частей.",
+            "kk": "Екі жақтан 2-ні азайтамыз.",
+            "en": "Subtract 2 from both sides."
+          },
+          "why": {
+            "ru": "Одинаковое вычитание не меняет порядок чисел.",
+            "kk": "Бірдей азайту сандар ретін өзгертпейді.",
+            "en": "Equal subtraction preserves order."
+          },
+          "result": {
+            "ru": "x≤3",
+            "kk": "x≤3",
+            "en": "x≤3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним предложенные числа с границей 3.",
+            "kk": "Берілген сандарды 3 шегімен салыстырамыз.",
+            "en": "Compare the listed values with boundary 3."
+          },
+          "why": {
+            "ru": "Равенство допустимо, поэтому 3 входит в множество решений.",
+            "kk": "Теңдік рұқсат, сондықтан 3 шешімдер жиынына кіреді.",
+            "en": "Equality is allowed, so 3 belongs to the solution set."
+          },
+          "result": {
+            "ru": "1,2,3",
+            "kk": "1,2,3",
+            "en": "1,2,3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем наибольшее и проверим.",
+            "kk": "Ең үлкенін таңдап, тексереміз.",
+            "en": "Choose the greatest and check."
+          },
+          "why": {
+            "ru": "Число 4 нарушает условие, а 3 удовлетворяет ему.",
+            "kk": "4 шартты бұзады, 3 оны қанағаттандырады.",
+            "en": "4 fails while 3 satisfies the condition."
+          },
+          "result": {
+            "ru": "3+2=5; 4+2=6>5",
+            "kk": "3+2=5; 4+2=6>5",
+            "en": "3+2=5; 4+2=6>5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 3+2≤5",
+        "kk": "Тексеру: 3+2≤5",
+        "en": "Check: 3+2≤5"
+      },
+      "common_error": {
+        "ru": "Не исключайте 3: знак не строгий.",
+        "kk": "3-ті алып тастамаңыз: белгі қатаң емес.",
+        "en": "Do not exclude 3; the inequality is inclusive."
+      },
+      "correction": {
+        "ru": "Знак ≤ разрешает и меньшие значения, и равенство.",
+        "kk": "≤ белгісі кіші мәндерге де, теңдікке де рұқсат береді.",
+        "en": "The ≤ sign includes equality as well as smaller values."
+      },
+      "hint": {
+        "ru": "Вычтем 2 из обеих частей.",
+        "kk": "Екі жақтан 2-ні азайтамыз.",
+        "en": "Subtract 2 from both sides."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-004",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Упростите 2x+5x. Найдите коэффициент при x.",
+        "kk": "2x+5x өрнегін ықшамдаңыз. x коэффициентін табыңыз.",
+        "en": "Simplify 2x+5x. Find the coefficient of x."
+      },
+      "source_answer": "7",
+      "track": "sat_math",
+      "sat_skill_id": "equivalent_expressions",
+      "prerequisite_school_skills": [
+        "expressions"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Подобные слагаемые имеют одинаковую буквенную часть; складываются их коэффициенты.",
+        "kk": "Ұқсас қосылғыштардың әріптік бөліктері бірдей; коэффициенттері қосылады.",
+        "en": "Like terms have the same variable part, so add their coefficients."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Выделим общий множитель x.",
+            "kk": "Ортақ x көбейткішін бөліп аламыз.",
+            "en": "Identify the common factor x."
+          },
+          "why": {
+            "ru": "Два x и пять x обозначают группы одинаковой величины.",
+            "kk": "Екі x және бес x бірдей шаманың топтарын білдіреді.",
+            "en": "Two x's and five x's count the same quantity."
+          },
+          "result": {
+            "ru": "2x+5x=(2+5)x",
+            "kk": "2x+5x=(2+5)x",
+            "en": "2x+5x=(2+5)x"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сложим числа перед x.",
+            "kk": "x алдындағы сандарды қосамыз.",
+            "en": "Add the numbers in front of x."
+          },
+          "why": {
+            "ru": "Распределительное свойство позволяет вынести общий множитель.",
+            "kk": "Үлестірімділік қасиеті ортақ көбейткішті шығаруға мүмкіндік береді.",
+            "en": "The distributive property allows factoring out x."
+          },
+          "result": {
+            "ru": "(2+5)x=7x",
+            "kk": "(2+5)x=7x",
+            "en": "(2+5)x=7x"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прочитаем коэффициент.",
+            "kk": "Коэффициентті оқимыз.",
+            "en": "Read the coefficient."
+          },
+          "why": {
+            "ru": "Спрашивается число перед x, а не значение выражения при неизвестном x.",
+            "kk": "Белгісіз x кезіндегі өрнек мәні емес, x алдындағы сан сұралады.",
+            "en": "The question asks for the number multiplying x, not an unknown output."
+          },
+          "result": {
+            "ru": "7",
+            "kk": "7",
+            "en": "7"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: x=3: 2×3+5×3=21=7×3",
+        "kk": "Тексеру: x=3: 2×3+5×3=21=7×3",
+        "en": "Check: x=3: 2×3+5×3=21=7×3"
+      },
+      "common_error": {
+        "ru": "Не умножайте 2 на 5 и не превращайте x+x в x².",
+        "kk": "2-ні 5-ке көбейтпеңіз және x+x-ті x²-қа айналдырмаңыз.",
+        "en": "Do not multiply 2 and 5 or turn x+x into x²."
+      },
+      "correction": {
+        "ru": "Подобные слагаемые имеют одинаковую буквенную часть; складываются их коэффициенты.",
+        "kk": "Ұқсас қосылғыштардың әріптік бөліктері бірдей; коэффициенттері қосылады.",
+        "en": "Like terms have the same variable part, so add their coefficients."
+      },
+      "hint": {
+        "ru": "Выделим общий множитель x.",
+        "kk": "Ортақ x көбейткішін бөліп аламыз.",
+        "en": "Identify the common factor x."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-005",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите 25% от 80.",
+        "kk": "80 санының 25%-ын табыңыз.",
+        "en": "Find 25% of 80."
+      },
+      "source_answer": "20",
+      "track": "sat_math",
+      "sat_skill_id": "percentages",
+      "prerequisite_school_skills": [
+        "percentages"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Процент означает долю от ста; 25% — четверть целого.",
+        "kk": "Пайыз жүзден үлесті білдіреді; 25% — бүтіннің төрттен бірі.",
+        "en": "Percent means per hundred; 25% is one quarter."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем процент дробью.",
+            "kk": "Пайызды бөлшекпен жазамыз.",
+            "en": "Write the percent as a fraction."
+          },
+          "why": {
+            "ru": "Знаменатель 100 соответствует определению процента.",
+            "kk": "100 бөлімі пайыз анықтамасына сәйкес.",
+            "en": "The denominator 100 follows from the definition of percent."
+          },
+          "result": {
+            "ru": "25/100",
+            "kk": "25/100",
+            "en": "25/100"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сократим дробь на 25.",
+            "kk": "Бөлшекті 25-ке қысқартамыз.",
+            "en": "Reduce the fraction by 25."
+          },
+          "why": {
+            "ru": "Деление числителя и знаменателя на одно ненулевое число сохраняет дробь.",
+            "kk": "Алым мен бөлімді бірдей нөлден өзге санға бөлу бөлшекті сақтайды.",
+            "en": "Dividing numerator and denominator by the same nonzero number preserves the fraction."
+          },
+          "result": {
+            "ru": "25/100=1/4",
+            "kk": "25/100=1/4",
+            "en": "25/100=1/4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим 80 на 4.",
+            "kk": "80-ді 4-ке бөлеміз.",
+            "en": "Divide 80 by 4."
+          },
+          "why": {
+            "ru": "Ищем одну из четырёх равных частей.",
+            "kk": "Төрт тең бөліктің бірін іздейміз.",
+            "en": "We need one of four equal parts."
+          },
+          "result": {
+            "ru": "80/4=20",
+            "kk": "80/4=20",
+            "en": "80/4=20"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 20×4=80",
+        "kk": "Тексеру: 20×4=80",
+        "en": "Check: 20×4=80"
+      },
+      "common_error": {
+        "ru": "Не вычитайте 25 из 80: процент не равен абсолютному числу.",
+        "kk": "80-нен 25-ті азайтпаңыз: пайыз абсолют сан емес.",
+        "en": "Do not subtract 25 from 80; a percent is not an absolute amount."
+      },
+      "correction": {
+        "ru": "Процент означает долю от ста; 25% — четверть целого.",
+        "kk": "Пайыз жүзден үлесті білдіреді; 25% — бүтіннің төрттен бірі.",
+        "en": "Percent means per hundred; 25% is one quarter."
+      },
+      "hint": {
+        "ru": "Запишем процент дробью.",
+        "kk": "Пайызды бөлшекпен жазамыз.",
+        "en": "Write the percent as a fraction."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-006",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В коробке 2 красных и 3 синих жетона. Один жетон выбирают случайно. Найдите вероятность красного жетона.",
+        "kk": "Қорапта 2 қызыл және 3 көк жетон бар. Бір жетон кездейсоқ таңдалады. Қызыл жетон ықтималдығын табыңыз.",
+        "en": "A box has 2 red and 3 blue tokens. One token is chosen at random. Find the probability of red."
+      },
+      "source_answer": "2/5",
+      "track": "sat_math",
+      "sat_skill_id": "probability",
+      "prerequisite_school_skills": [
+        "probability"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "При равновозможных исходах вероятность — число благоприятных исходов, делённое на общее число исходов.",
+        "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы нәтижелер санына қатынасына тең.",
+        "en": "For equally likely outcomes, probability is favourable outcomes divided by total outcomes."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Посчитаем все жетоны.",
+            "kk": "Барлық жетонды санаймыз.",
+            "en": "Count all tokens."
+          },
+          "why": {
+            "ru": "Выбран может быть любой жетон, независимо от цвета.",
+            "kk": "Түсіне қарамастан кез келген жетон таңдалуы мүмкін.",
+            "en": "Any token may be drawn, regardless of color."
+          },
+          "result": {
+            "ru": "2+3=5",
+            "kk": "2+3=5",
+            "en": "2+3=5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Посчитаем красные жетоны.",
+            "kk": "Қызыл жетондарды санаймыз.",
+            "en": "Count the red tokens."
+          },
+          "why": {
+            "ru": "Только красные жетоны удовлетворяют вопросу.",
+            "kk": "Тек қызыл жетондар сұрақ шартына сай.",
+            "en": "Only red tokens satisfy the requested event."
+          },
+          "result": {
+            "ru": "2",
+            "kk": "2",
+            "en": "2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим число красных на общее число.",
+            "kk": "Қызылдар санын жалпы санға бөлеміз.",
+            "en": "Divide red count by total count."
+          },
+          "why": {
+            "ru": "В числителе подходящие исходы, в знаменателе все возможные.",
+            "kk": "Алымда қолайлы нәтижелер, бөлімде барлық мүмкін нәтижелер.",
+            "en": "The numerator counts favourable outcomes and the denominator all possible outcomes."
+          },
+          "result": {
+            "ru": "2/5",
+            "kk": "2/5",
+            "en": "2/5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 2/5+3/5=1",
+        "kk": "Тексеру: 2/5+3/5=1",
+        "en": "Check: 2/5+3/5=1"
+      },
+      "common_error": {
+        "ru": "Не делите на число синих жетонов: они лишь часть всех исходов.",
+        "kk": "Көк жетондар санына бөлмеңіз: олар барлық нәтижелердің бір бөлігі ғана.",
+        "en": "Do not divide by blue tokens; they are only part of the outcomes."
+      },
+      "correction": {
+        "ru": "При равновозможных исходах вероятность — число благоприятных исходов, делённое на общее число исходов.",
+        "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы нәтижелер санына қатынасына тең.",
+        "en": "For equally likely outcomes, probability is favourable outcomes divided by total outcomes."
+      },
+      "hint": {
+        "ru": "Посчитаем все жетоны.",
+        "kk": "Барлық жетонды санаймыз.",
+        "en": "Count all tokens."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-007",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Прямоугольник имеет длину 8 и ширину 3. Найдите площадь.",
+        "kk": "Тіктөртбұрыштың ұзындығы 8, ені 3. Ауданын табыңыз.",
+        "en": "A rectangle is 8 units long and 3 units wide. Find its area."
+      },
+      "source_answer": "24",
+      "track": "sat_math",
+      "sat_skill_id": "area_volume",
+      "prerequisite_school_skills": [
+        "area"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Площадь показывает количество единичных квадратов, покрывающих фигуру без наложений и промежутков.",
+        "kk": "Аудан фигураны қабаттаспай және саңылаусыз жабатын бірлік шаршылар санын көрсетеді.",
+        "en": "Area counts unit squares covering a figure without gaps or overlaps."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Представим прямоугольник как 3 ряда.",
+            "kk": "Тіктөртбұрышты 3 қатар түрінде елестетеміз.",
+            "en": "Imagine the rectangle as 3 rows."
+          },
+          "why": {
+            "ru": "Ширина 3 единицы задаёт число рядов единичных квадратов.",
+            "kk": "3 бірлік ен бірлік шаршылар қатарларының санын береді.",
+            "en": "Width 3 gives three rows of unit squares."
+          },
+          "result": {
+            "ru": "3",
+            "kk": "3",
+            "en": "3"
+          }
+        },
+        {
+          "action": {
+            "ru": "В каждом ряду разместим 8 квадратов.",
+            "kk": "Әр қатарға 8 шаршы орналастырамыз.",
+            "en": "Place 8 squares in each row."
+          },
+          "why": {
+            "ru": "Длина 8 единиц задаёт число квадратов в каждом ряду.",
+            "kk": "8 бірлік ұзындық әр қатардағы шаршылар санын береді.",
+            "en": "Length 8 gives eight squares per row."
+          },
+          "result": {
+            "ru": "8+8+8",
+            "kk": "8+8+8",
+            "en": "8+8+8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Заменим повторное сложение умножением.",
+            "kk": "Қайталанатын қосуды көбейтумен алмастырамыз.",
+            "en": "Replace repeated addition with multiplication."
+          },
+          "why": {
+            "ru": "Число квадратов равно длине, умноженной на ширину.",
+            "kk": "Шаршылар саны ұзындық пен еннің көбейтіндісіне тең.",
+            "en": "The square count equals length times width."
+          },
+          "result": {
+            "ru": "8×3=24",
+            "kk": "8×3=24",
+            "en": "8×3=24"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 24/3=8",
+        "kk": "Тексеру: 24/3=8",
+        "en": "Check: 24/3=8"
+      },
+      "common_error": {
+        "ru": "Не складывайте 8 и 3: это не площадь.",
+        "kk": "8 бен 3-ті қоспаңыз: бұл аудан емес.",
+        "en": "Do not add 8 and 3; that does not give area."
+      },
+      "correction": {
+        "ru": "Площадь показывает количество единичных квадратов, покрывающих фигуру без наложений и промежутков.",
+        "kk": "Аудан фигураны қабаттаспай және саңылаусыз жабатын бірлік шаршылар санын көрсетеді.",
+        "en": "Area counts unit squares covering a figure without gaps or overlaps."
+      },
+      "hint": {
+        "ru": "Представим прямоугольник как 3 ряда.",
+        "kk": "Тіктөртбұрышты 3 қатар түрінде елестетеміз.",
+        "en": "Imagine the rectangle as 3 rows."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    },
+    {
+      "question_id": "BP-SAT-M-R92-008",
+      "source_path": "education/bank/sat_math_r9_2_foundation.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В прямоугольном треугольнике катеты равны 3 и 4. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 3 және 4. Гипотенузасын табыңыз.",
+        "en": "A right triangle has legs 3 and 4. Find the hypotenuse."
+      },
+      "source_answer": "5",
+      "track": "sat_math",
+      "sat_skill_id": "right_triangle_trig",
+      "prerequisite_school_skills": [
+        "pythagoras"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно, затем разберите каждый шаг.",
+        "kk": "Өзіңіз шешіп, кейін әр қадамды талдаңыз.",
+        "en": "Solve independently, then review each step."
+      },
+      "concept": {
+        "ru": "Гипотенуза — сторона напротив прямого угла. Теорема Пифагора связывает квадраты трёх сторон.",
+        "kk": "Гипотенуза — тік бұрышқа қарсы қабырға. Пифагор теоремасы үш қабырғаның квадраттарын байланыстырады.",
+        "en": "The hypotenuse is opposite the right angle. Pythagoras relates the squares of the three side lengths."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем теорему Пифагора.",
+            "kk": "Пифагор теоремасын жазамыз.",
+            "en": "Write the Pythagorean theorem."
+          },
+          "why": {
+            "ru": "Угол между катетами прямой, поэтому формула применима.",
+            "kk": "Катеттер арасындағы бұрыш тік, сондықтан формула қолданылады.",
+            "en": "The legs meet at a right angle, so the theorem applies."
+          },
+          "result": {
+            "ru": "c²=3²+4²",
+            "kk": "c²=3²+4²",
+            "en": "c²=3²+4²"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим квадраты и сложим.",
+            "kk": "Квадраттарды есептеп, қосамыз.",
+            "en": "Square the legs and add."
+          },
+          "why": {
+            "ru": "Квадрат числа — произведение числа на себя.",
+            "kk": "Санның квадраты — санның өзіне көбейтіндісі.",
+            "en": "A square is a number multiplied by itself."
+          },
+          "result": {
+            "ru": "c²=9+16=25",
+            "kk": "c²=9+16=25",
+            "en": "c²=9+16=25"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём положительный квадратный корень.",
+            "kk": "Оң квадрат түбірді табамыз.",
+            "en": "Take the positive square root."
+          },
+          "why": {
+            "ru": "Длина положительна, а 5×5=25.",
+            "kk": "Ұзындық оң, 5×5=25.",
+            "en": "Length is positive, and 5×5=25."
+          },
+          "result": {
+            "ru": "c=5",
+            "kk": "c=5",
+            "en": "c=5"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 5²=3²+4²",
+        "kk": "Тексеру: 5²=3²+4²",
+        "en": "Check: 5²=3²+4²"
+      },
+      "common_error": {
+        "ru": "Не складывайте 3+4: гипотенуза не сумма катетов.",
+        "kk": "3+4 қоспаңыз: гипотенуза катеттер қосындысы емес.",
+        "en": "Do not add 3+4; the hypotenuse is not the sum of the legs."
+      },
+      "correction": {
+        "ru": "Гипотенуза — сторона напротив прямого угла. Теорема Пифагора связывает квадраты трёх сторон.",
+        "kk": "Гипотенуза — тік бұрышқа қарсы қабырға. Пифагор теоремасы үш қабырғаның квадраттарын байланыстырады.",
+        "en": "The hypotenuse is opposite the right angle. Pythagoras relates the squares of the three side lengths."
+      },
+      "hint": {
+        "ru": "Запишем теорему Пифагора.",
+        "kk": "Пифагор теоремасын жазамыз.",
+        "en": "Write the Pythagorean theorem."
+      },
+      "self_explanation": {
+        "ru": "Объясните правило своими словами и проверьте ответ.",
+        "kk": "Ережені өз сөзіңізбен түсіндіріп, жауапты тексеріңіз.",
+        "en": "Explain the rule in your own words and verify the answer."
+      },
+      "status": "draft",
+      "source_ref": "db423b7e15e7b50ceb583af77a60345a6403d003"
+    }
+  ]
+}
