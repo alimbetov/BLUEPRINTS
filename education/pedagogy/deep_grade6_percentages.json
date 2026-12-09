@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-M-R22-LADDER-007",
+      "source_ref": "62a3032c9c0406b190bad3651f208b08dca16736",
+      "source_path": "education/bank/math_r22_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Цена товара 3600 тенге. Скидка 15%. Найдите новую цену в тенге.",
+        "kk": "Тауар бағасы 3600 теңге. Жеңілдік 15%. Жаңа бағаны теңгемен табыңыз.",
+        "en": "An item costs 3600 tenge. A 15% discount applies. Find the new price in tenge."
+      },
+      "source_answer": "3060",
+      "grade": 6,
+      "explanation_grade": 5,
+      "primary_skill": "percentages",
+      "secondary_skills": [
+        "multiplication",
+        "division",
+        "fractions"
+      ],
+      "goal": {
+        "ru": "Найти цену после скидки.",
+        "kk": "Жеңілдіктен кейінгі бағаны табу.",
+        "en": "Find the discounted price."
+      },
+      "given": {
+        "ru": "Цена 3600 тенге, скидка 15%.",
+        "kk": "Баға 3600 теңге, жеңілдік 15%.",
+        "en": "Price 3600 tenge, discount 15%."
+      },
+      "prerequisites": [
+        {
+          "skill": "percentages",
+          "recap": {
+            "ru": "100% — вся цена. 1% — одна сотая цены.",
+            "kk": "100% — толық баға. 1% — бағаның жүзден бірі.",
+            "en": "100% is the entire price; 1% is one hundredth."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "unit_rate",
+          "title": {
+            "ru": "Через один процент",
+            "kk": "Бір пайыз арқылы",
+            "en": "Via one percent"
+          },
+          "when": {
+            "ru": "Если удобнее вычислять целыми числами.",
+            "kk": "Бүтін сандармен есептеу ыңғайлы болса.",
+            "en": "When integer arithmetic is convenient."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Разделим цену на 100.",
+                "kk": "Бағаны 100-ге бөлеміз.",
+                "en": "Divide the price by 100."
+              },
+              "why": {
+                "ru": "Чтобы найти одну из ста одинаковых частей.",
+                "kk": "Жүз бірдей бөліктің біреуін табу үшін.",
+                "en": "To find one of a hundred equal parts."
+              },
+              "result": {
+                "ru": "3600÷100=36",
+                "kk": "3600÷100=36",
+                "en": "3600÷100=36"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём стоимость пятнадцати таких частей.",
+                "kk": "Осындай он бес бөліктің құнын табамыз.",
+                "en": "Find the value of fifteen such parts."
+              },
+              "why": {
+                "ru": "Скидка составляет 15 частей по 36 тенге.",
+                "kk": "Жеңілдік 36 теңгеден 15 бөлік.",
+                "en": "The discount is fifteen parts of 36 tenge."
+              },
+              "result": {
+                "ru": "36×15=540",
+                "kk": "36×15=540",
+                "en": "36×15=540"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем скидку из исходной цены.",
+                "kk": "Бастапқы бағадан жеңілдікті азайтамыз.",
+                "en": "Subtract the discount from the original price."
+              },
+              "why": {
+                "ru": "Скидка уменьшает сумму, которую надо заплатить.",
+                "kk": "Жеңілдік төленетін соманы азайтады.",
+                "en": "A discount reduces the amount paid."
+              },
+              "result": {
+                "ru": "3600−540=3060",
+                "kk": "3600−540=3060",
+                "en": "3600−540=3060"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "3060+540=3600; 540/3600=15/100. Оба условия верны.",
+            "kk": "3060+540=3600; 540/3600=15/100. Екі шарт та орындалды.",
+            "en": "3060+540=3600; 540/3600=15/100. Both conditions hold."
+          }
+        },
+        {
+          "id": "bar_model",
+          "title": {
+            "ru": "Через оставшуюся долю",
+            "kk": "Қалған үлес арқылы",
+            "en": "Remaining share"
+          },
+          "when": {
+            "ru": "Если уже понятно, что проценты — доли целого.",
+            "kk": "Пайыз бүтіннің үлесі екені түсінікті болса.",
+            "en": "When percentages as parts of a whole are understood."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Из ста процентов уберём пятнадцать.",
+                "kk": "Жүз пайыздан он бес пайызды аламыз.",
+                "en": "Remove fifteen percent from one hundred percent."
+              },
+              "why": {
+                "ru": "Покупатель платит только оставшуюся долю.",
+                "kk": "Сатып алушы қалған үлесті ғана төлейді.",
+                "en": "The buyer pays only the remaining share."
+              },
+              "result": {
+                "ru": "100−15=85",
+                "kk": "100−15=85",
+                "en": "100−15=85"
+              }
+            },
+            {
+              "action": {
+                "ru": "Запишем оставшуюся долю дробью.",
+                "kk": "Қалған үлесті бөлшекпен жазамыз.",
+                "en": "Write the remaining share as a fraction."
+              },
+              "why": {
+                "ru": "Процент означает деление на сто.",
+                "kk": "Пайыз жүзге бөлуді білдіреді.",
+                "en": "Percent means per hundred."
+              },
+              "result": {
+                "ru": "85%=85/100",
+                "kk": "85%=85/100",
+                "en": "85%=85/100"
+              }
+            },
+            {
+              "action": {
+                "ru": "Умножим цену на эту долю.",
+                "kk": "Бағаны осы үлеске көбейтеміз.",
+                "en": "Multiply the price by this share."
+              },
+              "why": {
+                "ru": "Берём 85 частей из ста.",
+                "kk": "Жүз бөліктің 85-ін аламыз.",
+                "en": "Take 85 of the hundred parts."
+              },
+              "result": {
+                "ru": "3600×85/100=36×85=3060",
+                "kk": "3600×85/100=36×85=3060",
+                "en": "3600×85/100=36×85=3060"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Цена уменьшилась на 540 тенге, то есть на 15%.",
+            "kk": "Баға 540 теңгеге, яғни 15%-ға азайды.",
+            "en": "The price fell by 540 tenge, which is 15%."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Сколько тенге составляет 1%?",
+          "kk": "1% неше теңге?",
+          "en": "How much is 1%?"
+        },
+        {
+          "ru": "Скидку прибавляют или вычитают?",
+          "kk": "Жеңілдікті қосамыз ба, азайтамыз ба?",
+          "en": "Do you add or subtract a discount?"
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Ответить 540.",
+            "kk": "540 деп жауап беру.",
+            "en": "Answer 540."
+          },
+          "correction": {
+            "ru": "540 — скидка, не цена. Вычти её из 3600.",
+            "kk": "540 — жеңілдік, баға емес. Оны 3600-ден азайт.",
+            "en": "540 is the discount, not the price. Subtract it from 3600."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "После скидки платим оставшийся процент цены.",
+        "kk": "Жеңілдіктен кейін бағаның қалған пайызын төлейміз.",
+        "en": "After a discount, pay the remaining percentage."
+      },
+      "self_explanation": {
+        "ru": "Почему оба метода дают одинаковый результат?",
+        "kk": "Неліктен екі әдіс бірдей нәтиже береді?",
+        "en": "Why do both methods agree?"
+      },
+      "status": "draft"
+    },
+    {
+      "question_id": "BP-M-R22-LADDER-009",
+      "source_ref": "62a3032c9c0406b190bad3651f208b08dca16736",
+      "source_path": "education/bank/math_r22_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "После повышения цены на 20% товар стоит 6000 тенге. Найдите прежнюю цену в тенге.",
+        "kk": "Баға 20%-ға өскеннен кейін тауар 6000 теңге тұрады. Алдыңғы бағаны теңгемен табыңыз.",
+        "en": "After a 20% increase, an item costs 6000 tenge. Find its original price in tenge."
+      },
+      "source_answer": "5000",
+      "grade": 6,
+      "explanation_grade": 5,
+      "primary_skill": "percentages",
+      "secondary_skills": [
+        "division",
+        "multiplication",
+        "linear_equations"
+      ],
+      "goal": {
+        "ru": "Восстановить цену до повышения.",
+        "kk": "Өскенге дейінгі бағаны табу.",
+        "en": "Recover the original price."
+      },
+      "given": {
+        "ru": "После роста на 20% цена 6000 тенге.",
+        "kk": "20%-ға өскеннен кейін баға 6000 теңге.",
+        "en": "After a 20% increase the price is 6000 tenge."
+      },
+      "prerequisites": [
+        {
+          "skill": "percentages",
+          "recap": {
+            "ru": "Старая цена принимается за 100%. Рост 20% — ещё 20 частей от старой цены.",
+            "kk": "Ескі баға 100% деп алынады. 20% өсім — ескі бағадан тағы 20 бөлік.",
+            "en": "The old price is 100%. A 20% increase adds 20 parts of that old price."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "unit_rate",
+          "title": {
+            "ru": "Через 1% старой цены",
+            "kk": "Ескі бағаның 1%-ы арқылы",
+            "en": "Via 1% of old price"
+          },
+          "when": {
+            "ru": "Когда неизвестно исходное целое.",
+            "kk": "Бастапқы бүтін белгісіз болса.",
+            "en": "When the original whole is unknown."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Определим, сколько процентов старой цены составляет новая.",
+                "kk": "Жаңа бағаның ескі бағаның неше пайызы екенін табамыз.",
+                "en": "Find the new price as a percentage of the old."
+              },
+              "why": {
+                "ru": "К прежним 100% добавились 20%.",
+                "kk": "Бұрынғы 100%-ға 20% қосылды.",
+                "en": "The original 100% gained 20%."
+              },
+              "result": {
+                "ru": "100+20=120",
+                "kk": "100+20=120",
+                "en": "100+20=120"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём стоимость одного процента старой цены.",
+                "kk": "Ескі бағаның бір пайызының құнын табамыз.",
+                "en": "Find the value of one percent of the old price."
+              },
+              "why": {
+                "ru": "6000 тенге — это 120 одинаковых долей, а не 100.",
+                "kk": "6000 теңге — 100 емес, 120 бірдей үлес.",
+                "en": "6000 tenge represents 120 equal parts, not 100."
+              },
+              "result": {
+                "ru": "6000÷120=50",
+                "kk": "6000÷120=50",
+                "en": "6000÷120=50"
+              }
+            },
+            {
+              "action": {
+                "ru": "Соберём сто долей.",
+                "kk": "Жүз үлесті жинаймыз.",
+                "en": "Collect one hundred parts."
+              },
+              "why": {
+                "ru": "Именно 100% составляет исходная цена.",
+                "kk": "Бастапқы баға дәл 100% болады.",
+                "en": "Exactly 100% is the original price."
+              },
+              "result": {
+                "ru": "50×100=5000",
+                "kk": "50×100=5000",
+                "en": "50×100=5000"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "20% от 5000 = 1000; 5000+1000=6000.",
+            "kk": "5000-ның 20%-ы 1000; 5000+1000=6000.",
+            "en": "20% of 5000 is 1000; 5000+1000=6000."
+          }
+        },
+        {
+          "id": "equation",
+          "title": {
+            "ru": "Через уравнение",
+            "kk": "Теңдеу арқылы",
+            "en": "Using an equation"
+          },
+          "when": {
+            "ru": "Если ученик знаком с неизвестным числом.",
+            "kk": "Оқушы белгісіз санмен таныс болса.",
+            "en": "When the learner knows how to represent an unknown."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обозначим старую цену x.",
+                "kk": "Ескі бағаны x деп белгілейміз.",
+                "en": "Call the old price x."
+              },
+              "why": {
+                "ru": "Рост на 20% равен одной пятой исходной цены.",
+                "kk": "20% өсім бастапқы бағаның бестен біріне тең.",
+                "en": "A 20% rise is one fifth of the old price."
+              },
+              "result": {
+                "ru": "20/100=1/5",
+                "kk": "20/100=1/5",
+                "en": "20/100=1/5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Запишем сумму цены и прибавки.",
+                "kk": "Баға мен өсімнің қосындысын жазамыз.",
+                "en": "Write the price plus its increase."
+              },
+              "why": {
+                "ru": "Новая цена складывается из старой цены и одной её пятой.",
+                "kk": "Жаңа баға ескі баға мен оның бестен бірінен тұрады.",
+                "en": "The new price is the old price plus one fifth of it."
+              },
+              "result": {
+                "ru": "x+x/5=6000",
+                "kk": "x+x/5=6000",
+                "en": "x+x/5=6000"
+              }
+            },
+            {
+              "action": {
+                "ru": "Умножим обе части на 5.",
+                "kk": "Екі жағын 5-ке көбейтеміз.",
+                "en": "Multiply both sides by 5."
+              },
+              "why": {
+                "ru": "Так избавляемся от дроби без изменения равенства.",
+                "kk": "Осылай теңдікті өзгертпей бөлшектен құтыламыз.",
+                "en": "This removes the denominator while preserving equality."
+              },
+              "result": {
+                "ru": "5x+x=30000",
+                "kk": "5x+x=30000",
+                "en": "5x+x=30000"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим на 6.",
+                "kk": "6-ға бөлеміз.",
+                "en": "Divide by 6."
+              },
+              "why": {
+                "ru": "Шесть одинаковых x вместе равны 30000.",
+                "kk": "Алты бірдей x бірге 30000-ға тең.",
+                "en": "Six equal x values total 30000."
+              },
+              "result": {
+                "ru": "x=5000",
+                "kk": "x=5000",
+                "en": "x=5000"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "5000+5000/5=6000.",
+            "kk": "5000+5000/5=6000.",
+            "en": "5000+5000/5=6000."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "К какой цене относятся 20%?",
+          "kk": "20% қай бағаға қатысты?",
+          "en": "Which price is the base for 20%?"
+        },
+        {
+          "ru": "6000 — это 100% или 120%?",
+          "kk": "6000 — 100% ма, 120% ма?",
+          "en": "Is 6000 equal to 100% or 120%?"
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Вычесть 20% от 6000 и получить 4800.",
+            "kk": "6000-ның 20%-ын азайтып 4800 алу.",
+            "en": "Subtract 20% of 6000 to get 4800."
+          },
+          "correction": {
+            "ru": "20% вычисляют от старой цены. 4800×1,2=5760, а не 6000.",
+            "kk": "20% ескі бағадан есептеледі. 4800×1,2=5760, 6000 емес.",
+            "en": "The 20% is based on the old price. 4800×1.2=5760, not 6000."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "При обратной задаче сначала определяем базу процентов.",
+        "kk": "Кері есепте алдымен пайыздың негізін анықтаймыз.",
+        "en": "For reverse percentage problems, identify the base first."
+      },
+      "self_explanation": {
+        "ru": "Почему нельзя просто вычесть 20% от новой цены?",
+        "kk": "Неліктен жаңа бағадан 20%-ды жай азайтуға болмайды?",
+        "en": "Why not just subtract 20% of the new price?"
+      },
+      "status": "draft"
+    }
+  ]
+}
