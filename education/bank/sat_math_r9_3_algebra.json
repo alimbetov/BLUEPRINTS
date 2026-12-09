@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R93-A-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_one",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-1",
+      "prompt": {
+        "ru": "Решите (x−2)/3+(x+1)/2=6.",
+        "kk": "(x−2)/3+(x+1)/2=6 теңдеуін шешіңіз.",
+        "en": "Solve (x−2)/3+(x+1)/2=6."
+      },
+      "answer": "37/5",
+      "explanation": {
+        "ru": "Общий знаменатель позволяет избавиться от дробей без изменения решения. Умножим обе части на 6. 6 делится на 2 и 3; умножаем каждый член, включая правую часть. 2(x−2)+3(x+1)=36 Раскроем скобки и соберём подобные. Распределительное свойство сохраняет значение выражения. 2x−4+3x+3=36; 5x−1=36 Прибавим 1 и разделим на 5. Обратные действия выделяют x; 5 ненулевое. 5x=37; x=37/5 Проверка: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+        "kk": "Ортақ бөлім шешімді өзгертпей бөлшектерден құтылуға мүмкіндік береді. Екі жақты 6-ға көбейтеміз. 6 саны 2 мен 3-ке бөлінеді; оң жақты қоса әр мүшені көбейтеміз. 2(x−2)+3(x+1)=36 Жақшаларды ашып, ұқсас мүшелерді жинаймыз. Үлестірімділік қасиеті өрнек мәнін сақтайды. 2x−4+3x+3=36; 5x−1=36 1 қосып, 5-ке бөлеміз. Кері амалдар x-ті жеке қалдырады; 5 нөл емес. 5x=37; x=37/5 Тексеру: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6",
+        "en": "A common denominator clears fractions without changing solutions. Multiply both sides by 6. 6 is divisible by 2 and 3; multiply every term, including the right side. 2(x−2)+3(x+1)=36 Expand and combine like terms. Distribution preserves the expression's value. 2x−4+3x+3=36; 5x−1=36 Add 1 and divide by 5. Inverse operations isolate x; 5 is nonzero. 5x=37; x=37/5 Check: (37/5−2)/3+(37/5+1)/2=9/5+21/5=6"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_one",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-2",
+      "prompt": {
+        "ru": "После вычитания 12 из числа и увеличения результата на 25% получается 60. Найдите исходное число.",
+        "kk": "Саннан 12-ні азайтып, нәтижені 25%-ға арттырғанда 60 шығады. Бастапқы санды табыңыз.",
+        "en": "Subtracting 12 from a number and then increasing the result by 25% gives 60. Find the original number."
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "Отменяем действия в обратной последовательности. Рост на 25% означает множитель 1,25. Обозначим исходное число x и запишем модель. Процент применяется к разности x−12, а не к x. 1.25(x−12)=60 Разделим на 1,25. Это отменяет последнее действие — умножение на 1,25. x−12=48 Прибавим 12. Это отменяет первоначальное вычитание. x=60 Проверка: 1.25(60−12)=60",
+        "kk": "Амалдарды кері ретпен орындаймыз. 25% өсім 1,25 көбейткішін білдіреді. Бастапқы санды x деп белгілеп, модель жазамыз. Пайыз x-ке емес, x−12 айырмасына қолданылады. 1.25(x−12)=60 1,25-ке бөлеміз. Бұл соңғы амалды — 1,25-ке көбейтуді кері қайтарады. x−12=48 12 қосамыз. Бұл бастапқы азайтуды кері қайтарады. x=60 Тексеру: 1.25(60−12)=60",
+        "en": "Undo operations in reverse order. A 25% increase is a factor of 1.25. Let x be the original number and write the model. The percent applies to x−12, not x. 1.25(x−12)=60 Divide by 1.25. This reverses the last operation, multiplication by 1.25. x−12=48 Add 12. This reverses the original subtraction. x=60 Check: 1.25(60−12)=60"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_one",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-3",
+      "prompt": {
+        "ru": "При каком a уравнение a(x−3)+2x=5x+9 имеет решением x=6?",
+        "kk": "Қандай a кезінде a(x−3)+2x=5x+9 теңдеуінің шешімі x=6 болады?",
+        "en": "For what value of a does a(x−3)+2x=5x+9 have x=6 as a solution?"
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Если задано решение уравнения, подстановка этого значения превращает параметр в единственную неизвестную. Подставим x=6. По условию именно это число должно удовлетворять равенству. a(6−3)+12=30+9 Вычислим известные числа. После упрощения остаётся линейное уравнение по a. 3a+12=39 Вычтем 12 и разделим на 3. Одинаковые обратные действия сохраняют равенство. 3a=27; a=9 Проверка: 9(6−3)+12=39=5×6+9",
+        "kk": "Теңдеу шешімі берілсе, оны қою параметрді жалғыз белгісізге айналдырады. x=6 қоямыз. Шарт бойынша дәл осы сан теңдікті қанағаттандыруы керек. a(6−3)+12=30+9 Белгілі сандарды есептейміз. Ықшамдаудан кейін a бойынша сызықтық теңдеу қалады. 3a+12=39 12-ні азайтып, 3-ке бөлеміз. Бірдей кері амалдар теңдікті сақтайды. 3a=27; a=9 Тексеру: 9(6−3)+12=39=5×6+9",
+        "en": "A specified solution can be substituted to leave the parameter as the sole unknown. Substitute x=6. The given number must satisfy the equation. a(6−3)+12=30+9 Evaluate known quantities. Simplifying leaves a linear equation in a. 3a+12=39 Subtract 12 and divide by 3. Equal inverse operations preserve equality. 3a=27; a=9 Check: 9(6−3)+12=39=5×6+9"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_functions",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-4",
+      "prompt": {
+        "ru": "Линейная функция f удовлетворяет f(−2)=11 и f(4)=−7. Найдите f(0).",
+        "kk": "Сызықтық f функциясы f(−2)=11 және f(4)=−7 шарттарын қанағаттандырады. f(0)-ді табыңыз.",
+        "en": "A linear function f satisfies f(−2)=11 and f(4)=−7. Find f(0)."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "У линейной функции постоянная скорость изменения; f(0) — свободный член. Найдём наклон по двум точкам. Изменение выходов делим на изменение входов в одинаковом порядке. m=(−7−11)/(4−(−2))=−3 Подставим известную точку в f(x)=mx+b. При известном m одна точка определяет b. −7=−3×4+b; b=5 Вычислим f(0). При нулевом аргументе линейное слагаемое исчезает. f(0)=−3×0+5=5 Проверка: f(−2)=6+5=11; f(4)=−12+5=−7",
+        "kk": "Сызықтық функцияның өзгеру жылдамдығы тұрақты; f(0) — бос мүше. Екі нүкте бойынша көлбеулікті табамыз. Шығыс өзгерісін кіріс өзгерісіне бірдей ретпен бөлеміз. m=(−7−11)/(4−(−2))=−3 Белгілі нүктені f(x)=mx+b өрнегіне қоямыз. m белгілі болса бір нүкте b-ны анықтайды. −7=−3×4+b; b=5 f(0)-ді есептейміз. Нөл аргументте сызықтық қосылғыш жойылады. f(0)=−3×0+5=5 Тексеру: f(−2)=6+5=11; f(4)=−12+5=−7",
+        "en": "A linear function has a constant rate of change; f(0) is its intercept. Find the slope from two points. Divide output change by input change in the same order. m=(−7−11)/(4−(−2))=−3 Substitute a known point into f(x)=mx+b. With m known, one point determines b. −7=−3×4+b; b=5 Evaluate f(0). The linear term vanishes at zero. f(0)=−3×0+5=5 Check: f(−2)=6+5=11; f(4)=−12+5=−7"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_functions",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-5",
+      "prompt": {
+        "ru": "Две линейные функции f и g удовлетворяют f(2)=9, f(6)=21, g(2)=17, g(6)=13. Найдите x, при котором f(x)=g(x).",
+        "kk": "Екі сызықтық f және g функциялары f(2)=9, f(6)=21, g(2)=17, g(6)=13 шарттарын қанағаттандырады. f(x)=g(x) болатын x-ті табыңыз.",
+        "en": "Linear functions f and g satisfy f(2)=9, f(6)=21, g(2)=17, g(6)=13. Find x where f(x)=g(x)."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Разность двух линейных функций также линейна. Её нуль соответствует пересечению графиков. Вычислим разность d=f−g в двух точках. Равенство f=g означает d=0. d(2)=9−17=−8; d(6)=21−13=8 Найдём скорость изменения d. Разность меняется на 16 за четыре единицы аргумента. m_d=16/4=4 Найдём аргумент, при котором разность станет нулевой. От −8 до 0 нужно прибавить 8, то есть пройти две единицы по x. x=2+8/4=4 Проверка: f(4)=15; g(4)=15",
+        "kk": "Екі сызықтық функцияның айырмасы да сызықтық. Оның нөлі графиктердің қиылысуына сәйкес. d=f−g айырмасын екі нүктеде есептейміз. f=g теңдігі d=0 дегенді білдіреді. d(2)=9−17=−8; d(6)=21−13=8 d өзгеру жылдамдығын табамыз. Айырма аргументтің төрт бірлігінде 16-ға өзгереді. m_d=16/4=4 Айырма нөл болатын аргументті табамыз. −8-ден 0-ге 8 қосу керек, яғни x бойынша екі бірлік жылжу керек. x=2+8/4=4 Тексеру: f(4)=15; g(4)=15",
+        "en": "The difference of two linear functions is linear. Its zero is their intersection. Compute d=f−g at both inputs. Equality f=g means d=0. d(2)=9−17=−8; d(6)=21−13=8 Find the rate of change of d. The difference changes by 16 over four input units. m_d=16/4=4 Find the input where the difference is zero. From −8 to zero requires an increase of 8, or two input units. x=2+8/4=4 Check: f(4)=15; g(4)=15"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_two",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-6",
+      "prompt": {
+        "ru": "Прямая 2x+by=12 пересекает положительные полуоси координат, образуя с ними треугольник площади 18. Найдите b.",
+        "kk": "2x+by=12 түзуі координаталардың оң жарты осьтерін қиып, олармен ауданы 18 үшбұрыш құрайды. b-ны табыңыз.",
+        "en": "The line 2x+by=12 intersects both positive coordinate axes, forming a triangle of area 18 with them. Find b."
+      },
+      "answer": "2",
+      "explanation": {
+        "ru": "Пересечения с осями дают перпендикулярные катеты треугольника. Площадь связывает неизвестный коэффициент с длиной катета. Найдём пересечение с осью x. На оси x координата y равна нулю. 2x=12; x=6 Найдём второй катет из площади. Площадь прямоугольного треугольника — половина произведения катетов. 18=6h/2; h=6 Подставим точку (0,6) в прямую. Вторая точка лежит на оси y и должна удовлетворять исходному равенству. 6b=12; b=2 Проверка: 2×6=12; 6×6/2=18",
+        "kk": "Осьтермен қиылысу үшбұрыштың перпендикуляр катеттерін береді. Аудан белгісіз коэффициентті катет ұзындығымен байланыстырады. x осімен қиылысуды табамыз. x осінде y координатасы нөлге тең. 2x=12; x=6 Екінші катетті ауданнан табамыз. Тікбұрышты үшбұрыш ауданы катеттер көбейтіндісінің жартысы. 18=6h/2; h=6 (0,6) нүктесін түзу теңдеуіне қоямыз. Екінші нүкте y осінде жатады және бастапқы теңдікті қанағаттандыруы керек. 6b=12; b=2 Тексеру: 2×6=12; 6×6/2=18",
+        "en": "Axis intercepts are perpendicular triangle legs. Area links the unknown coefficient to a leg length. Find the x-intercept. On the x-axis, y is zero. 2x=12; x=6 Find the second leg from the area. A right triangle's area is half the product of its legs. 18=6h/2; h=6 Substitute (0,6) into the line. The second point lies on the y-axis and satisfies the original equation. 6b=12; b=2 Check: 2×6=12; 6×6/2=18"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_systems",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-7",
+      "prompt": {
+        "ru": "Решите систему x+y=11, x−y=3. Найдите y.",
+        "kk": "x+y=11, x−y=3 жүйесін шешіңіз. y-ті табыңыз.",
+        "en": "Solve x+y=11 and x−y=3. Find y."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Вычитание уравнений может исключить переменную с одинаковым коэффициентом. Вычтем второе уравнение из первого. Одинаковые x сокращаются; знак −y меняется при вычитании. (x+y)−(x−y)=11−3 Упростим и разделим на 2. Два одинаковых y дают 2y. 2y=8; y=4 Найдём x для проверки. Оба уравнения должны быть выполнены одной парой. x=11−4=7 Проверка: 7+4=11; 7−4=3",
+        "kk": "Теңдеулерді азайту коэффициенті бірдей айнымалыны жоя алады. Біріншіден екінші теңдеуді азайтамыз. Бірдей x қысқарады; −y таңбасы азайтуда өзгереді. (x+y)−(x−y)=11−3 Ықшамдап, 2-ге бөлеміз. Екі бірдей y 2y береді. 2y=8; y=4 Тексеру үшін x-ті табамыз. Екі теңдеуді бір жұп қанағаттандыруы тиіс. x=11−4=7 Тексеру: 7+4=11; 7−4=3",
+        "en": "Subtracting equations can eliminate a variable with matching coefficients. Subtract the second equation from the first. The x terms cancel; subtracting −y changes its sign. (x+y)−(x−y)=11−3 Simplify and divide by 2. Two copies of y give 2y. 2y=8; y=4 Recover x for verification. A single pair must satisfy both equations. x=11−4=7 Check: 7+4=11; 7−4=3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_systems",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-8",
+      "prompt": {
+        "ru": "Система 3x+2y=8 и ax+6y=25 не имеет решений. Найдите a.",
+        "kk": "3x+2y=8 және ax+6y=25 жүйесінің шешімі жоқ. a-ны табыңыз.",
+        "en": "The system 3x+2y=8 and ax+6y=25 has no solution. Find a."
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Две прямые не пересекаются, когда их коэффициенты пропорциональны, а свободные члены не в той же пропорции. Умножим первое уравнение на 3. Коэффициенты при y станут одинаковыми, что позволяет исключить y. 9x+6y=24 Вычтем полученное уравнение из второго. При любом общем решении разность также должна быть верна. (a−9)x=1 Определим, когда равенство невозможно. Если a≠9, можно найти x и затем y. При a=9 получается 0=1. a=9 Проверка: 9x+6y=24 and 9x+6y=25 cannot both hold",
+        "kk": "Екі түзудің коэффициенттері пропорционал, бос мүшелері сол пропорцияда болмаса, олар қиылыспайды. Бірінші теңдеуді 3-ке көбейтеміз. y коэффициенттері бірдей болып, y-ті жоюға мүмкіндік береді. 9x+6y=24 Алынған теңдеуді екіншіден азайтамыз. Кез келген ортақ шешімде айырма да дұрыс болуы тиіс. (a−9)x=1 Теңдік қашан мүмкін емес екенін анықтаймыз. a≠9 болса x, кейін y табылады. a=9 кезінде 0=1 шығады. a=9 Тексеру: 9x+6y=24 and 9x+6y=25 cannot both hold",
+        "en": "Two lines do not intersect when their variable coefficients are proportional but their constants are not. Multiply the first equation by 3. Matching y coefficients lets us eliminate y. 9x+6y=24 Subtract the scaled equation from the second. The difference must hold for every common solution. (a−9)x=1 Determine when the equality is impossible. If a≠9, solve for x and then y. At a=9 the equation becomes 0=1. a=9 Check: 9x+6y=24 and 9x+6y=25 cannot both hold"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-009",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_inequalities",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-9",
+      "prompt": {
+        "ru": "Найдите наименьшее целое x, удовлетворяющее 4x−1≥10.",
+        "kk": "4x−1≥10 шартын қанағаттандыратын ең кіші бүтін x-ті табыңыз.",
+        "en": "Find the least integer x satisfying 4x−1≥10."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "При делении неравенства на положительное число знак сохраняется. Целое решение должно лежать в допустимой области. Прибавим 1 к обеим частям. Это отменяет вычитание единицы. 4x≥11 Разделим на 4. 4 положительно, поэтому направление знака сохраняется. x≥11/4=2.75 Выберем ближайшее целое сверху. 2 меньше границы, 3 больше и является первым подходящим целым. x=3 Проверка: 4×3−1=11≥10; 4×2−1=7<10",
+        "kk": "Теңсіздікті оң санға бөлгенде белгі сақталады. Бүтін шешім жарамды облыста болуы керек. Екі жаққа 1 қосамыз. Бұл бірді азайтуды кері қайтарады. 4x≥11 4-ке бөлеміз. 4 оң, сондықтан белгі бағыты сақталады. x≥11/4=2.75 Жоғарыдағы ең жақын бүтінді таңдаймыз. 2 шектен кіші, 3 үлкен және бірінші жарамды бүтін. x=3 Тексеру: 4×3−1=11≥10; 4×2−1=7<10",
+        "en": "Dividing by a positive preserves an inequality; the integer must be in the allowed range. Add 1 to both sides. This reverses subtraction of one. 4x≥11 Divide by 4. 4 is positive, so the inequality direction stays unchanged. x≥11/4=2.75 Choose the nearest integer above. 2 falls below the boundary; 3 is the first qualifying integer. x=3 Check: 4×3−1=11≥10; 4×2−1=7<10"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R93-A-010",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_inequalities",
+      "difficulty": 4,
+      "format": "numeric",
+      "family_id": "SAT-R93-A-10",
+      "prompt": {
+        "ru": "Сколько целых чисел x удовлетворяют одновременно −2x+7>1 и 3x+2≥−4?",
+        "kk": "−2x+7>1 және 3x+2≥−4 шарттарын бір уақытта неше бүтін x қанағаттандырады?",
+        "en": "How many integers x satisfy both −2x+7>1 and 3x+2≥−4?"
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "При двух условиях берём пересечение допустимых множеств. Отрицательный делитель меняет направление знака. Решим первое неравенство. После вычитания 7 делим на −2 и меняем знак. −2x>−6; x<3 Решим второе неравенство. После вычитания 2 делим на положительное 3, знак сохраняем. 3x≥−6; x≥−2 Перечислим целые числа в пересечении. Левая граница включена, правая исключена. −2≤x<3; −2,−1,0,1,2; n=5 Проверка: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+        "kk": "Екі шартта жарамды жиындардың қиылысуын аламыз. Теріс бөлгіш белгі бағытын өзгертеді. Бірінші теңсіздікті шешеміз. 7-ні азайтқан соң −2-ге бөліп, белгіні өзгертеміз. −2x>−6; x<3 Екінші теңсіздікті шешеміз. 2-ні азайтқаннан кейін оң 3-ке бөлеміз, белгі сақталады. 3x≥−6; x≥−2 Қиылысудағы бүтін сандарды тіземіз. Сол шек кіреді, оң шек кірмейді. −2≤x<3; −2,−1,0,1,2; n=5 Тексеру: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first",
+        "en": "With two conditions, take their intersection. A negative divisor reverses the inequality. Solve the first inequality. Subtract 7, then divide by −2 and reverse the sign. −2x>−6; x<3 Solve the second inequality. Subtract 2 and divide by positive 3, preserving direction. 3x≥−6; x≥−2 List the integers in the intersection. The left endpoint is included and the right excluded. −2≤x<3; −2,−1,0,1,2; n=5 Check: x=−2 and x=2 satisfy both; x=−3 fails second; x=3 fails first"
+      },
+      "status": "draft"
+    }
+  ]
+}
