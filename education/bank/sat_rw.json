@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-1",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "A community garden added shade cloth to half of its beds. During a heat wave, plants under the cloth retained more moisture than plants in uncovered beds. Which choice best states the main idea?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "All plants need less water in winter.",
+        "Shade cloth helped plants retain moisture during heat.",
+        "Gardeners stopped growing plants.",
+        "The cloth increased soil temperature."
+      ],
+      "answer_index": 1,
+      "answer": "Shade cloth helped plants retain moisture during heat.",
+      "explanation": {
+        "ru": "Главная мысль — удержание влаги благодаря затенению во время жары.",
+        "kk": "Негізгі ой — ыстықта көлеңкелеу өсімдіктердің ылғалды сақтауына көмектесті.",
+        "en": "The passage contrasts moisture retention in shaded and uncovered beds."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-2",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "A researcher surveyed volunteers at a cycling club and found that most cycled daily. The researcher concluded that most residents of the entire city cycle daily. What is the strongest criticism?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "The city has too many roads.",
+        "Daily cycling cannot be measured.",
+        "The sample may not represent city residents.",
+        "The volunteers never cycle."
+      ],
+      "answer_index": 2,
+      "answer": "The sample may not represent city residents.",
+      "explanation": {
+        "ru": "Участники велоклуба не обязательно представляют всё население города.",
+        "kk": "Велоклуб мүшелері бүкіл қала тұрғындарын міндетті түрде сипаттамайды.",
+        "en": "A cycling club is a potentially biased sample for a citywide claim."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-3",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "The engineer sought a 'robust' design that would continue functioning even when several components failed. As used in the text, robust most nearly means:"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "colorful",
+        "temporary",
+        "expensive",
+        "resilient"
+      ],
+      "answer_index": 3,
+      "answer": "resilient",
+      "explanation": {
+        "ru": "Robust здесь означает устойчивый к отказам.",
+        "kk": "Robust бұл жерде ақауларға төзімді дегенді білдіреді.",
+        "en": "Continuing to function after failures indicates resilience."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-4",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "Some historians focus on the invention itself. Others examine how existing roads, markets, and institutions helped the invention spread. What is the main purpose of the second sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "To introduce an alternative analytical focus.",
+        "To prove inventions are unnecessary.",
+        "To provide a chronological list.",
+        "To criticize all historical research."
+      ],
+      "answer_index": 0,
+      "answer": "To introduce an alternative analytical focus.",
+      "explanation": {
+        "ru": "Второе предложение вводит иной предмет анализа — условия распространения.",
+        "kk": "Екінші сөйлем талдаудың басқа бағытын — таралу жағдайларын — ұсынады.",
+        "en": "The sentence contrasts invention-centered history with diffusion-centered history."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-5",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "The new insulation reduced energy use. ___, heating bills fell during the winter. Which transition best completes the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "Nevertheless",
+        "Consequently",
+        "In contrast",
+        "Meanwhile"
+      ],
+      "answer_index": 1,
+      "answer": "Consequently",
+      "explanation": {
+        "ru": "Consequently показывает следствие экономии энергии.",
+        "kk": "Consequently энергияны үнемдеудің салдарын көрсетеді.",
+        "en": "The lower bills are a consequence of reduced energy use."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-6",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "Notes: a trial tested two filters; filter A removed 82% of particles; filter B removed 95%; both operated for 10 hours. The student wants to emphasize the difference in removal performance. Which choice best uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "Both filters were tested for 10 hours.",
+        "The trial involved filters A and B.",
+        "Filter B removed 95% of particles, compared with 82% for filter A.",
+        "The filters operated during the trial."
+      ],
+      "answer_index": 2,
+      "answer": "Filter B removed 95% of particles, compared with 82% for filter A.",
+      "explanation": {
+        "ru": "Только этот вариант явно сопоставляет оба показателя очистки.",
+        "kk": "Тек осы нұсқа екі тазарту көрсеткішін тікелей салыстырады.",
+        "en": "The comparison directly serves the stated rhetorical goal."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-7",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "difficulty": 2,
+      "format": "mcq",
+      "prompt": {
+        "en": "The collection of old maps ___ stored in a climate-controlled room. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answer_index": 3,
+      "answer": "is",
+      "explanation": {
+        "ru": "Главное слово подлежащего collection — единственное число.",
+        "kk": "Бастауыштың негізгі сөзі collection — жекеше түрде.",
+        "en": "The singular head noun collection requires is."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-8",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "difficulty": 3,
+      "format": "mcq",
+      "prompt": {
+        "en": "The team collected samples in June___ it analyzed them in July. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте текст на английском и выберите один ответ.",
+        "kk": "Ағылшын тіліндегі мәтінді оқып, бір жауапты таңдаңыз.",
+        "en": "Read the text and choose one answer."
+      },
+      "options": [
+        ", and",
+        ",",
+        " and,",
+        ""
+      ],
+      "answer_index": 0,
+      "answer": ", and",
+      "explanation": {
+        "ru": "Две независимые части соединяются запятой и союзом and.",
+        "kk": "Екі дербес сөйлем үтір және and жалғаулығы арқылы байланысады.",
+        "en": "A comma plus the coordinating conjunction and correctly joins independent clauses."
+      },
+      "status": "draft"
+    }
+  ]
+}
