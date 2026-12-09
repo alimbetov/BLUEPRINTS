@@ -1,0 +1,538 @@
+{
+  "schema_version": 2,
+  "records": [
+    {
+      "question_id": "BP-SAT-M-R93-B-001",
+      "source_path": "education/bank/sat_math_r9_3_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Если f(x)=x²+1, найдите f(3).",
+        "kk": "f(x)=x²+1 болса, f(3)-ті табыңыз.",
+        "en": "If f(x)=x²+1, find f(3)."
+      },
+      "source_answer": "10",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_functions",
+      "prerequisite_school_skills": [
+        "powers_roots"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте исходное условие.",
+        "kk": "Өзіңіз шешіп, бастапқы шартты тексеріңіз.",
+        "en": "Solve independently and verify the original condition."
+      },
+      "concept": {
+        "ru": "Функция присваивает каждому аргументу значение по правилу. Квадрат означает умножение числа на себя.",
+        "kk": "Функция әр аргументке ереже бойынша мән береді. Квадрат санды өзіне көбейту дегенді білдіреді.",
+        "en": "A function assigns an output by a rule. Squaring means multiplying a number by itself."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Подставим 3 вместо x.",
+            "kk": "x орнына 3 қоямыз.",
+            "en": "Substitute 3 for x."
+          },
+          "why": {
+            "ru": "Запись f(3) задаёт аргумент 3.",
+            "kk": "f(3) жазуы 3 аргументін береді.",
+            "en": "f(3) specifies input 3."
+          },
+          "result": {
+            "ru": "f(3)=3²+1",
+            "kk": "f(3)=3²+1",
+            "en": "f(3)=3²+1"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим квадрат.",
+            "kk": "Квадратты есептейміз.",
+            "en": "Evaluate the square."
+          },
+          "why": {
+            "ru": "Возведение в степень предшествует сложению.",
+            "kk": "Дәрежеге шығару қосудан бұрын орындалады.",
+            "en": "Exponentiation precedes addition."
+          },
+          "result": {
+            "ru": "3²=3×3=9",
+            "kk": "3²=3×3=9",
+            "en": "3²=3×3=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Прибавим 1.",
+            "kk": "1 қосамыз.",
+            "en": "Add 1."
+          },
+          "why": {
+            "ru": "Это последний член правила функции.",
+            "kk": "Бұл функция ережесінің соңғы мүшесі.",
+            "en": "This is the final term of the function rule."
+          },
+          "result": {
+            "ru": "9+1=10",
+            "kk": "9+1=10",
+            "en": "9+1=10"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 10−1=9=3²",
+        "kk": "Тексеру: 10−1=9=3²",
+        "en": "Check: 10−1=9=3²"
+      },
+      "common_error": {
+        "ru": "Не заменяйте квадрат удвоением: 3² не равно 6.",
+        "kk": "Квадратты екі еселеумен алмастырмаңыз: 3² 6-ға тең емес.",
+        "en": "Do not double instead of squaring: 3² is not 6."
+      },
+      "correction": {
+        "ru": "Функция присваивает каждому аргументу значение по правилу. Квадрат означает умножение числа на себя.",
+        "kk": "Функция әр аргументке ереже бойынша мән береді. Квадрат санды өзіне көбейту дегенді білдіреді.",
+        "en": "A function assigns an output by a rule. Squaring means multiplying a number by itself."
+      },
+      "hint": {
+        "ru": "Подставим 3 вместо x.",
+        "kk": "x орнына 3 қоямыз.",
+        "en": "Substitute 3 for x."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему каждый шаг сохраняет решение.",
+        "kk": "Әр қадам шешімді неге сақтайтынын түсіндіріңіз.",
+        "en": "Explain why each step preserves the solution."
+      },
+      "status": "draft",
+      "source_ref": "de542fdf087187ddb5300327f3ee366f33c1c8ec"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-B-002",
+      "source_path": "education/bank/sat_math_r9_3_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите положительное решение x²=49.",
+        "kk": "x²=49 теңдеуінің оң шешімін табыңыз.",
+        "en": "Find the positive solution of x²=49."
+      },
+      "source_answer": "7",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "powers_roots"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте исходное условие.",
+        "kk": "Өзіңіз шешіп, бастапқы шартты тексеріңіз.",
+        "en": "Solve independently and verify the original condition."
+      },
+      "concept": {
+        "ru": "Квадрат числа равен произведению числа на себя. Положительный квадратный корень — неотрицательное число с заданным квадратом.",
+        "kk": "Сан квадраты санның өзіне көбейтіндісіне тең. Оң квадрат түбір — квадраты берілген теріс емес сан.",
+        "en": "A square is a number multiplied by itself. A positive square root is the nonnegative number with the given square."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем 49 как квадрат.",
+            "kk": "49-ды квадрат түрінде жазамыз.",
+            "en": "Express 49 as a square."
+          },
+          "why": {
+            "ru": "Таблица умножения даёт 7×7=49.",
+            "kk": "Көбейту кестесі 7×7=49 береді.",
+            "en": "The multiplication fact is 7×7=49."
+          },
+          "result": {
+            "ru": "49=7²",
+            "kk": "49=7²",
+            "en": "49=7²"
+          }
+        },
+        {
+          "action": {
+            "ru": "Учтём оба знака.",
+            "kk": "Екі таңбаны ескереміз.",
+            "en": "Consider both signs."
+          },
+          "why": {
+            "ru": "Противоположные числа имеют одинаковый квадрат.",
+            "kk": "Қарама-қарсы сандардың квадраттары бірдей.",
+            "en": "Opposite numbers have equal squares."
+          },
+          "result": {
+            "ru": "x=7 or x=−7",
+            "kk": "x=7 or x=−7",
+            "en": "x=7 or x=−7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем положительный корень.",
+            "kk": "Оң түбірді таңдаймыз.",
+            "en": "Choose the positive root."
+          },
+          "why": {
+            "ru": "Условие исключает отрицательный ответ.",
+            "kk": "Шарт теріс жауапты алып тастайды.",
+            "en": "The prompt excludes the negative answer."
+          },
+          "result": {
+            "ru": "x=7",
+            "kk": "x=7",
+            "en": "x=7"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 7×7=49",
+        "kk": "Тексеру: 7×7=49",
+        "en": "Check: 7×7=49"
+      },
+      "common_error": {
+        "ru": "Не отвечайте 49/2: квадрат и удвоение различны.",
+        "kk": "49/2 деп жауап бермеңіз: квадрат пен екі еселеу әртүрлі.",
+        "en": "Do not answer 49/2; squaring differs from doubling."
+      },
+      "correction": {
+        "ru": "Квадрат числа равен произведению числа на себя. Положительный квадратный корень — неотрицательное число с заданным квадратом.",
+        "kk": "Сан квадраты санның өзіне көбейтіндісіне тең. Оң квадрат түбір — квадраты берілген теріс емес сан.",
+        "en": "A square is a number multiplied by itself. A positive square root is the nonnegative number with the given square."
+      },
+      "hint": {
+        "ru": "Запишем 49 как квадрат.",
+        "kk": "49-ды квадрат түрінде жазамыз.",
+        "en": "Express 49 as a square."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему каждый шаг сохраняет решение.",
+        "kk": "Әр қадам шешімді неге сақтайтынын түсіндіріңіз.",
+        "en": "Explain why each step preserves the solution."
+      },
+      "status": "draft",
+      "source_ref": "de542fdf087187ddb5300327f3ee366f33c1c8ec"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-B-003",
+      "source_path": "education/bank/sat_math_r9_3_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Найдите меньший корень (x−2)(x−9)=0.",
+        "kk": "(x−2)(x−9)=0 теңдеуінің кіші түбірін табыңыз.",
+        "en": "Find the smaller root of (x−2)(x−9)=0."
+      },
+      "source_answer": "2",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_one",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "polynomials"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте исходное условие.",
+        "kk": "Өзіңіз шешіп, бастапқы шартты тексеріңіз.",
+        "en": "Solve independently and verify the original condition."
+      },
+      "concept": {
+        "ru": "Произведение действительных чисел равно нулю тогда и только тогда, когда хотя бы один множитель равен нулю.",
+        "kk": "Нақты сандардың көбейтіндісі кемінде бір көбейткіш нөл болғанда ғана нөлге тең.",
+        "en": "A product of real numbers is zero exactly when at least one factor is zero."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Приравняем первый множитель к нулю.",
+            "kk": "Бірінші көбейткішті нөлге теңейміз.",
+            "en": "Set the first factor to zero."
+          },
+          "why": {
+            "ru": "Нулевой первый множитель делает всё произведение нулём.",
+            "kk": "Бірінші көбейткіш нөл болса бүкіл көбейтінді нөл болады.",
+            "en": "A zero first factor makes the product zero."
+          },
+          "result": {
+            "ru": "x−2=0; x=2",
+            "kk": "x−2=0; x=2",
+            "en": "x−2=0; x=2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Приравняем второй множитель к нулю.",
+            "kk": "Екінші көбейткішті нөлге теңейміз.",
+            "en": "Set the second factor to zero."
+          },
+          "why": {
+            "ru": "Второй множитель тоже может быть нулём независимо от первого.",
+            "kk": "Екінші көбейткіш те біріншісінен тәуелсіз нөл болуы мүмкін.",
+            "en": "The second factor can also vanish independently."
+          },
+          "result": {
+            "ru": "x−9=0; x=9",
+            "kk": "x−9=0; x=9",
+            "en": "x−9=0; x=9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Сравним корни.",
+            "kk": "Түбірлерді салыстырамыз.",
+            "en": "Compare roots."
+          },
+          "why": {
+            "ru": "Оба допустимы, но требуется меньший.",
+            "kk": "Екеуі де жарамды, бірақ кішісі қажет.",
+            "en": "Both are valid, but the smaller is requested."
+          },
+          "result": {
+            "ru": "2<9",
+            "kk": "2<9",
+            "en": "2<9"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (2−2)(2−9)=0",
+        "kk": "Тексеру: (2−2)(2−9)=0",
+        "en": "Check: (2−2)(2−9)=0"
+      },
+      "common_error": {
+        "ru": "Не складывайте корни: требуется один из них.",
+        "kk": "Түбірлерді қоспаңыз: олардың бірі қажет.",
+        "en": "Do not add roots; one is requested."
+      },
+      "correction": {
+        "ru": "Произведение действительных чисел равно нулю тогда и только тогда, когда хотя бы один множитель равен нулю.",
+        "kk": "Нақты сандардың көбейтіндісі кемінде бір көбейткіш нөл болғанда ғана нөлге тең.",
+        "en": "A product of real numbers is zero exactly when at least one factor is zero."
+      },
+      "hint": {
+        "ru": "Приравняем первый множитель к нулю.",
+        "kk": "Бірінші көбейткішті нөлге теңейміз.",
+        "en": "Set the first factor to zero."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему каждый шаг сохраняет решение.",
+        "kk": "Әр қадам шешімді неге сақтайтынын түсіндіріңіз.",
+        "en": "Explain why each step preserves the solution."
+      },
+      "status": "draft",
+      "source_ref": "de542fdf087187ddb5300327f3ee366f33c1c8ec"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-B-004",
+      "source_path": "education/bank/sat_math_r9_3_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В системе y=x² и x=5 найдите y.",
+        "kk": "y=x² және x=5 жүйесінде y-ті табыңыз.",
+        "en": "In the system y=x² and x=5, find y."
+      },
+      "source_answer": "25",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "quadratic_functions",
+        "coordinates"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте исходное условие.",
+        "kk": "Өзіңіз шешіп, бастапқы шартты тексеріңіз.",
+        "en": "Solve independently and verify the original condition."
+      },
+      "concept": {
+        "ru": "Решение системы удовлетворяет всем уравнениям, даже если одно из них нелинейное.",
+        "kk": "Жүйе шешімі бір теңдеуі сызықтық емес болса да барлық теңдеуді қанағаттандырады.",
+        "en": "A system solution satisfies every equation, even if one is nonlinear."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Возьмём заданное значение x.",
+            "kk": "Берілген x мәнін аламыз.",
+            "en": "Use the given x-value."
+          },
+          "why": {
+            "ru": "Второе уравнение уже фиксирует вход.",
+            "kk": "Екінші теңдеу кірісті анықтайды.",
+            "en": "The second equation fixes the input."
+          },
+          "result": {
+            "ru": "x=5",
+            "kk": "x=5",
+            "en": "x=5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим его в первое уравнение.",
+            "kk": "Оны бірінші теңдеуге қоямыз.",
+            "en": "Substitute into the first equation."
+          },
+          "why": {
+            "ru": "В общей точке y должно равняться квадрату x.",
+            "kk": "Ортақ нүктеде y x квадратына тең болуы тиіс.",
+            "en": "At the shared point y must equal x squared."
+          },
+          "result": {
+            "ru": "y=5²",
+            "kk": "y=5²",
+            "en": "y=5²"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычислим квадрат и запишем пару.",
+            "kk": "Квадратты есептеп, жұпты жазамыз.",
+            "en": "Evaluate and write the pair."
+          },
+          "why": {
+            "ru": "Пара должна удовлетворять обоим условиям.",
+            "kk": "Жұп екі шартты да қанағаттандыруы тиіс.",
+            "en": "The pair must satisfy both conditions."
+          },
+          "result": {
+            "ru": "(x,y)=(5,25)",
+            "kk": "(x,y)=(5,25)",
+            "en": "(x,y)=(5,25)"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: 25=5×5; x=5",
+        "kk": "Тексеру: 25=5×5; x=5",
+        "en": "Check: 25=5×5; x=5"
+      },
+      "common_error": {
+        "ru": "Не подменяйте y числом 5: это x.",
+        "kk": "y-ті 5-пен алмастырмаңыз: ол x.",
+        "en": "Do not replace y with 5; that is x."
+      },
+      "correction": {
+        "ru": "Решение системы удовлетворяет всем уравнениям, даже если одно из них нелинейное.",
+        "kk": "Жүйе шешімі бір теңдеуі сызықтық емес болса да барлық теңдеуді қанағаттандырады.",
+        "en": "A system solution satisfies every equation, even if one is nonlinear."
+      },
+      "hint": {
+        "ru": "Возьмём заданное значение x.",
+        "kk": "Берілген x мәнін аламыз.",
+        "en": "Use the given x-value."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему каждый шаг сохраняет решение.",
+        "kk": "Әр қадам шешімді неге сақтайтынын түсіндіріңіз.",
+        "en": "Explain why each step preserves the solution."
+      },
+      "status": "draft",
+      "source_ref": "de542fdf087187ddb5300327f3ee366f33c1c8ec"
+    },
+    {
+      "question_id": "BP-SAT-M-R93-B-005",
+      "source_path": "education/bank/sat_math_r9_3_advanced.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Графики y=x² и y=x+6 пересекаются. Найдите меньшую x-координату пересечения.",
+        "kk": "y=x² және y=x+6 графиктері қиылысады. Қиылысудың кіші x координатасын табыңыз.",
+        "en": "The graphs y=x² and y=x+6 intersect. Find the smaller x-coordinate of intersection."
+      },
+      "source_answer": "-2",
+      "track": "sat_math",
+      "sat_skill_id": "nonlinear_systems",
+      "prerequisite_school_skills": [
+        "quadratics",
+        "systems"
+      ],
+      "instruction": {
+        "ru": "Решите самостоятельно и проверьте исходное условие.",
+        "kk": "Өзіңіз шешіп, бастапқы шартты тексеріңіз.",
+        "en": "Solve independently and verify the original condition."
+      },
+      "concept": {
+        "ru": "При пересечении две функции имеют одинаковое значение y; приравнивание даёт уравнение по x.",
+        "kk": "Қиылысуда екі функцияның y мәні бірдей; теңестіру x бойынша теңдеу береді.",
+        "en": "At an intersection the outputs agree; equating them gives an equation in x."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Приравняем функции.",
+            "kk": "Функцияларды теңестіреміз.",
+            "en": "Equate the functions."
+          },
+          "why": {
+            "ru": "Обе формулы описывают одну ординату в точке пересечения.",
+            "kk": "Екі формула қиылысуда бір ординатаны сипаттайды.",
+            "en": "Both formulas describe the same y-coordinate at intersection."
+          },
+          "result": {
+            "ru": "x²=x+6",
+            "kk": "x²=x+6",
+            "en": "x²=x+6"
+          }
+        },
+        {
+          "action": {
+            "ru": "Перенесём члены и разложим на множители.",
+            "kk": "Мүшелерді өткізіп, көбейткіштерге жіктейміз.",
+            "en": "Rearrange and factor."
+          },
+          "why": {
+            "ru": "Числа −3 и 2 имеют сумму −1 и произведение −6.",
+            "kk": "−3 пен 2 қосындысы −1, көбейтіндісі −6.",
+            "en": "Negative three and two sum to −1 and multiply to −6."
+          },
+          "result": {
+            "ru": "x²−x−6=(x−3)(x+2)=0",
+            "kk": "x²−x−6=(x−3)(x+2)=0",
+            "en": "x²−x−6=(x−3)(x+2)=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём оба корня и выберем меньший.",
+            "kk": "Екі түбірді тауып, кішісін таңдаймыз.",
+            "en": "Find both roots and choose the smaller."
+          },
+          "why": {
+            "ru": "Нулевое произведение даёт x=3 или x=−2; отрицательное число меньше положительного.",
+            "kk": "Нөлдік көбейтінді x=3 не x=−2 береді; теріс сан оң саннан кіші.",
+            "en": "The zero product gives 3 or −2; the negative value is smaller."
+          },
+          "result": {
+            "ru": "x=−2",
+            "kk": "x=−2",
+            "en": "x=−2"
+          }
+        }
+      ],
+      "verification": {
+        "ru": "Проверка: (-2)²=4=−2+6; 3²=9=3+6",
+        "kk": "Тексеру: (-2)²=4=−2+6; 3²=9=3+6",
+        "en": "Check: (-2)²=4=−2+6; 3²=9=3+6"
+      },
+      "common_error": {
+        "ru": "Не исключайте отрицательный x: условие не требует положительных координат.",
+        "kk": "Теріс x-ті алып тастамаңыз: шарт оң координатаны талап етпейді.",
+        "en": "Do not reject negative x; positive coordinates are not required."
+      },
+      "correction": {
+        "ru": "При пересечении две функции имеют одинаковое значение y; приравнивание даёт уравнение по x.",
+        "kk": "Қиылысуда екі функцияның y мәні бірдей; теңестіру x бойынша теңдеу береді.",
+        "en": "At an intersection the outputs agree; equating them gives an equation in x."
+      },
+      "hint": {
+        "ru": "Приравняем функции.",
+        "kk": "Функцияларды теңестіреміз.",
+        "en": "Equate the functions."
+      },
+      "self_explanation": {
+        "ru": "Объясните, почему каждый шаг сохраняет решение.",
+        "kk": "Әр қадам шешімді неге сақтайтынын түсіндіріңіз.",
+        "en": "Explain why each step preserves the solution."
+      },
+      "status": "draft",
+      "source_ref": "de542fdf087187ddb5300327f3ee366f33c1c8ec"
+    }
+  ]
+}
