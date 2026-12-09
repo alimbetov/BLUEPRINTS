@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-SAT-RW-R2-001",
+      "source_path": "education/bank/sat_rw_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "A researcher hypothesizes that access to written instructions, rather than familiarity with a task, explains why some volunteers assemble a model more quickly. Volunteers with and without prior experience are randomly assigned within each experience group to receive instructions or no instructions. Which finding would most directly support the hypothesis?"
+      },
+      "source_answer": "Volunteers who receive instructions assemble the model faster than those without instructions within both experience groups, while assembly times are similar across experience groups receiving the same instruction condition.",
+      "source_options": [
+        "Experienced volunteers without instructions assemble the model faster than inexperienced volunteers without instructions.",
+        "Volunteers who receive instructions assemble the model faster than those without instructions within both experience groups, while assembly times are similar across experience groups receiving the same instruction condition.",
+        "Experienced volunteers report greater confidence before assembly.",
+        "All volunteers complete the model eventually."
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "command_evidence",
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "concept": {
+        "ru": "Для проверки гипотезы сравниваем результаты при изменении предполагаемой причины, удерживая другой фактор постоянным.",
+        "kk": "Гипотезаны тексеру үшін басқа факторды тұрақты ұстап, болжанған себеп өзгергендегі нәтижелерді салыстырамыз.",
+        "en": "To test a hypothesis, compare outcomes when the proposed cause changes while another factor is held constant."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Выделите две конкурирующие причины: доступ к инструкции и предыдущий опыт. Исследование позволяет сравнивать участников с одинаковым опытом.",
+          "kk": "Екі бәсекелес себепті белгілеңіз: нұсқаулыққа қолжетімділік және алдыңғы тәжірибе. Зерттеу тәжірибесі бірдей қатысушыларды салыстыруға мүмкіндік береді.",
+          "en": "Identify two competing explanations: access to instructions and prior experience. The design permits comparisons within experience groups."
+        },
+        {
+          "ru": "Предскажите картину данных, если гипотеза верна: инструкция ускоряет работу и у опытных, и у новичков; при одинаковой инструкции опыт сам по себе мало различает время.",
+          "kk": "Гипотеза дұрыс болса, деректерді болжаңыз: нұсқаулық тәжірибелілерді де, жаңаларды да жылдамдатады; бірдей нұсқаулық кезінде тәжірибенің өзі уақытты аз өзгертеді.",
+          "en": "Predict the pattern if the hypothesis holds: instructions speed assembly in both experience groups; experience makes little difference under the same instruction condition."
+        },
+        {
+          "ru": "Проверьте, есть ли в варианте оба сравнения. Не заменяйте измеренное время субъективной уверенностью.",
+          "kk": "Нұсқада екі салыстыру да барын тексеріңіз. Өлшенген уақытты субъективті сенімділікпен алмастырмаңыз.",
+          "en": "Check for both comparisons. Do not substitute subjective confidence for measured assembly time."
+        },
+        {
+          "ru": "Выберите B: он прямо поддерживает различие между влиянием инструкции и опыта. Это свидетельство в рамках опыта, а не доказательство универсальной причинности.",
+          "kk": "B нұсқасын таңдаңыз: ол нұсқаулық пен тәжірибе әсерінің айырмасын тікелей қолдайды. Бұл тәжірибе шегіндегі дәлел, әмбебап себептіліктің дәлелі емес.",
+          "en": "Choose B: it directly supports the distinction between instruction access and experience. It is evidence within the experiment, not proof of universal causality."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Сравнивается опыт при отсутствии инструкций: это скорее свидетельство влияния опыта.",
+            "kk": "Нұсқаулық жоқ кезде тәжірибе салыстырылады: бұл тәжірибе әсерінің дәлелі болуы мүмкін.",
+            "en": "It compares experience without instructions, which instead suggests an experience effect."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Указаны оба нужных сравнения, соответствующие предсказанию гипотезы.",
+            "kk": "Гипотеза болжамына сай екі қажетті салыстыру да көрсетілген.",
+            "en": "It provides both comparisons predicted by the hypothesis."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Уверенность не является измеренным временем сборки.",
+            "kk": "Сенімділік өлшенген жинау уақыты емес.",
+            "en": "Confidence is not the measured assembly time."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Завершение всеми участниками ничего не говорит о различиях во времени.",
+            "kk": "Барлығының аяқтауы уақыт айырмасы туралы айтпайды.",
+            "en": "Universal completion tells us nothing about time differences."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "hypothesis = гипотеза; prior experience = предыдущий опыт; within = внутри группы",
+        "kk": "hypothesis = гипотеза; prior experience = алдыңғы тәжірибе; within = топ ішінде",
+        "en": "hypothesis = testable explanation; prior experience = earlier familiarity; within = inside a group"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо анализа логической структуры.",
+        "kk": "Логикалық құрылымды талдаудың орнына таныс сөздерге қарап таңдау.",
+        "en": "Choosing by familiar words rather than logical structure."
+      },
+      "correction": {
+        "ru": "Для проверки гипотезы сравниваем результаты при изменении предполагаемой причины, удерживая другой фактор постоянным.",
+        "kk": "Гипотезаны тексеру үшін басқа факторды тұрақты ұстап, болжанған себеп өзгергендегі нәтижелерді салыстырамыз.",
+        "en": "To test a hypothesis, compare outcomes when the proposed cause changes while another factor is held constant."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный вариант цитатой или грамматическим правилом и объясните каждый отвлекающий вариант.",
+        "kk": "Дұрыс нұсқаны дәйексөз не грамматикалық ережемен негіздеп, әр қате нұсқаны түсіндіріңіз.",
+        "en": "Justify the correct choice with textual evidence or grammar and explain every distractor."
+      },
+      "status": "draft",
+      "source_ref": "13f36964effc13cbef3d96089c23dc8b9e251901"
+    },
+    {
+      "question_id": "BP-SAT-RW-R2-002",
+      "source_path": "education/bank/sat_rw_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "Text 1: A historian argues that printed maps standardized the way merchants described distant ports, making trade negotiations easier. Text 2: A historian notes that merchants continued to annotate printed maps with locally acquired information about changing coastlines and harbor conditions. How would the author of Text 2 most likely qualify the claim in Text 1?"
+      },
+      "source_answer": "Although printed maps may have provided shared reference points, merchants still relied on updated local knowledge.",
+      "source_options": [
+        "Printed maps never played a role in trade negotiations.",
+        "Merchants preferred illustrations to geographic information.",
+        "Although printed maps may have provided shared reference points, merchants still relied on updated local knowledge.",
+        "The coastline of every port remained unchanged after maps were printed."
+      ],
+      "source_answer_index": 2,
+      "track": "sat_rw",
+      "sat_skill_id": "cross_text",
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "concept": {
+        "ru": "Оговорка ограничивает исходный тезис, не обязательно отвергая его. Нужно отделить общее основание от нового уточнения.",
+        "kk": "Ескерту бастапқы тезисті міндетті түрде терістемей шектейді. Ортақ негізді жаңа нақтылаудан ажырату керек.",
+        "en": "A qualification narrows a claim without necessarily rejecting it. Separate the shared premise from the added limitation."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Сформулируйте тезис первого текста: печатные карты создали общую основу для описания портов.",
+          "kk": "Бірінші мәтіннің тезисін тұжырымдаңыз: баспа карталар порттарды сипаттаудың ортақ негізін жасады.",
+          "en": "State Text 1's claim: printed maps provided a shared basis for describing ports."
+        },
+        {
+          "ru": "Выделите факт второго текста: карты дополнялись местной информацией, поскольку условия могли меняться.",
+          "kk": "Екінші мәтіннің дерегін белгілеңіз: жағдайлар өзгеруі мүмкін болғандықтан карталар жергілікті ақпаратпен толықтырылған.",
+          "en": "Extract Text 2's fact: merchants annotated maps with local information because conditions could change."
+        },
+        {
+          "ru": "Установите отношение: дополнительная информация не опровергает стандартизацию, но показывает её пределы.",
+          "kk": "Қатынасты анықтаңыз: қосымша ақпарат стандарттауды жоққа шығармайды, бірақ оның шегін көрсетеді.",
+          "en": "Determine the relation: extra information does not refute standardization but reveals its limits."
+        },
+        {
+          "ru": "Выберите вариант, содержащий обе идеи без абсолютных обобщений.",
+          "kk": "Екі ойды абсолют жалпылаусыз қамтитын нұсқаны таңдаңыз.",
+          "en": "Select the choice containing both ideas without absolute generalizations."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Never слишком категорично: роль карт не отрицается.",
+            "kk": "Never тым қатаң: карталардың рөлі жоққа шығарылмайды.",
+            "en": "Never is too strong; the role of maps is not denied."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": false,
+          "reason": {
+            "ru": "Предпочтение иллюстраций не обсуждается.",
+            "kk": "Суреттерге артықшылық беру талқыланбайды.",
+            "en": "A preference for illustrations is not discussed."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": true,
+          "reason": {
+            "ru": "Although допускает общую основу, а still подчёркивает необходимость актуальных местных сведений.",
+            "kk": "Although ортақ негізді мойындайды, still өзекті жергілікті мәліметтің қажеттігін көрсетеді.",
+            "en": "Although accepts a shared reference, while still signals reliance on current local information."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Противоречит changing coastlines: условия береговой линии могли меняться.",
+            "kk": "Changing coastlines тіркесіне қайшы: жағалау жағдайлары өзгеруі мүмкін.",
+            "en": "It contradicts changing coastlines."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "annotate = делать пометки; qualify = уточнять с оговоркой",
+        "kk": "annotate = белгі қосу; qualify = ескертпемен нақтылау",
+        "en": "annotate = add notes; qualify = limit a statement"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо анализа логической структуры.",
+        "kk": "Логикалық құрылымды талдаудың орнына таныс сөздерге қарап таңдау.",
+        "en": "Choosing by familiar words rather than logical structure."
+      },
+      "correction": {
+        "ru": "Оговорка ограничивает исходный тезис, не обязательно отвергая его. Нужно отделить общее основание от нового уточнения.",
+        "kk": "Ескерту бастапқы тезисті міндетті түрде терістемей шектейді. Ортақ негізді жаңа нақтылаудан ажырату керек.",
+        "en": "A qualification narrows a claim without necessarily rejecting it. Separate the shared premise from the added limitation."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный вариант цитатой или грамматическим правилом и объясните каждый отвлекающий вариант.",
+        "kk": "Дұрыс нұсқаны дәйексөз не грамматикалық ережемен негіздеп, әр қате нұсқаны түсіндіріңіз.",
+        "en": "Justify the correct choice with textual evidence or grammar and explain every distractor."
+      },
+      "status": "draft",
+      "source_ref": "13f36964effc13cbef3d96089c23dc8b9e251901"
+    },
+    {
+      "question_id": "BP-SAT-RW-R2-003",
+      "source_path": "education/bank/sat_rw_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "After comparing soil samples from six sites, ___ that the areas closest to the river contained more organic matter. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "source_answer": "the researchers concluded",
+      "source_options": [
+        "the conclusion of the researchers was",
+        "the researchers concluded",
+        "more organic matter was found by the researchers",
+        "the areas closest to the river suggested"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "form_structure_sense",
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "concept": {
+        "ru": "Вводный причастный оборот должен логически относиться к подлежащему следующей основной части. Здесь сравнивали образцы исследователи.",
+        "kk": "Бастапқы есімшелік оралым келесі негізгі бөліктің бастауышына логикалық қатысты болуы керек. Мұнда үлгілерді зерттеушілер салыстырды.",
+        "en": "An introductory participial phrase must logically modify the subject of the following main clause. Here the researchers compared the samples."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Найдите действие во вводном обороте: comparing soil samples. Задайте вопрос: кто сравнивал образцы?",
+          "kk": "Кіріспе оралымдағы әрекетті табыңыз: comparing soil samples. Сұрақ қойыңыз: үлгілерді кім салыстырды?",
+          "en": "Identify the introductory action: comparing soil samples. Ask who did the comparing."
+        },
+        {
+          "ru": "Подлежащее после запятой должно называть действующего человека или группу, а не вывод, вещество или участок.",
+          "kk": "Үтірден кейінгі бастауыш қорытындыны, затты не аумақты емес, әрекет иесін атауы керек.",
+          "en": "The subject after the comma must name the actor, not the conclusion, substance, or location."
+        },
+        {
+          "ru": "Подставьте B. Получится After comparing..., the researchers concluded that...: оборот связан с researchers, а concluded вводит придаточное с that.",
+          "kk": "B-ны қойыңыз. After comparing..., the researchers concluded that... шығады: оралым researchers-пен байланысады, concluded that бағыныңқы бөлігін енгізеді.",
+          "en": "Insert B: After comparing..., the researchers concluded that... links the modifier to researchers and introduces a that-clause."
+        },
+        {
+          "ru": "Прочитайте целое предложение и проверьте грамматику и смысл, а не только отдельное слово.",
+          "kk": "Толық сөйлемді оқып, жеке сөзді ғана емес, грамматика мен мағынаны тексеріңіз.",
+          "en": "Read the full sentence to check both grammar and meaning, not just an isolated word."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Главное подлежащее conclusion не может сравнивать образцы; возникает dangling modifier.",
+            "kk": "Негізгі бастауыш conclusion үлгілерді салыстыра алмайды; dangling modifier қатесі шығады.",
+            "en": "Conclusion cannot compare samples; the modifier dangles."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Researchers — правильный исполнитель действия, concluded that — грамматически связное сказуемое с дополнением.",
+            "kk": "Researchers дұрыс әрекет иесі, concluded that толықтауышпен грамматикалық байланысқан баяндауыш.",
+            "en": "Researchers is the proper actor; concluded that introduces a grammatical complement."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Organic matter не сравнивает образцы; кроме того, found by the researchers that... не связывает продолжение правильно.",
+            "kk": "Organic matter үлгілерді салыстырмайды; found by the researchers that... жалғасын да дұрыс байланыстырмайды.",
+            "en": "Organic matter cannot compare samples; the continuation also does not connect properly."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Участки реки не выполняли сравнение образцов. Возникает нелогичное подлежащее.",
+            "kk": "Өзен маңындағы аумақтар үлгілерді салыстырған жоқ. Логикасыз бастауыш шығады.",
+            "en": "Areas near the river did not perform the comparison."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "dangling modifier = оборот без логической связи с подлежащим",
+        "kk": "dangling modifier = бастауышпен логикалық байланысы жоқ оралым",
+        "en": "dangling modifier = modifier lacking its intended subject"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо анализа логической структуры.",
+        "kk": "Логикалық құрылымды талдаудың орнына таныс сөздерге қарап таңдау.",
+        "en": "Choosing by familiar words rather than logical structure."
+      },
+      "correction": {
+        "ru": "Вводный причастный оборот должен логически относиться к подлежащему следующей основной части. Здесь сравнивали образцы исследователи.",
+        "kk": "Бастапқы есімшелік оралым келесі негізгі бөліктің бастауышына логикалық қатысты болуы керек. Мұнда үлгілерді зерттеушілер салыстырды.",
+        "en": "An introductory participial phrase must logically modify the subject of the following main clause. Here the researchers compared the samples."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный вариант цитатой или грамматическим правилом и объясните каждый отвлекающий вариант.",
+        "kk": "Дұрыс нұсқаны дәйексөз не грамматикалық ережемен негіздеп, әр қате нұсқаны түсіндіріңіз.",
+        "en": "Justify the correct choice with textual evidence or grammar and explain every distractor."
+      },
+      "status": "draft",
+      "source_ref": "13f36964effc13cbef3d96089c23dc8b9e251901"
+    },
+    {
+      "question_id": "BP-SAT-RW-R2-004",
+      "source_path": "education/bank/sat_rw_r2.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "en": "The observatory records light from several stars___ because the instrument is highly sensitive, even small variations in brightness can be detected. Which choice completes the text so that it conforms to Standard English conventions?"
+      },
+      "source_answer": ";",
+      "source_options": [
+        ",",
+        ";",
+        "",
+        "; and,"
+      ],
+      "source_answer_index": 1,
+      "track": "sat_rw",
+      "sat_skill_id": "boundaries",
+      "instruction": {
+        "ru": "Прочитайте английское условие и выберите один ответ. После ответа изучите разбор каждого варианта.",
+        "kk": "Ағылшын шартын оқып, бір жауап таңдаңыз. Жауаптан кейін әр нұсқаның талдауын оқыңыз.",
+        "en": "Read the English prompt and select one answer. After answering, study the review of each option."
+      },
+      "concept": {
+        "ru": "Точка с запятой разделяет самостоятельные предложения. Придаточная часть с because может находиться в начале второго самостоятельного предложения, если за ней есть главная часть.",
+        "kk": "Нүктелі үтір дербес сөйлемдерді бөледі. Because бағыныңқы бөлігі екінші дербес сөйлемнің басында тұра алады, егер одан кейін негізгі бөлік болса.",
+        "en": "A semicolon separates independent clauses. A because-clause may introduce the second independent clause if followed by its main clause."
+      },
+      "analysis_steps": [
+        {
+          "ru": "Разделите текст на смысловые блоки: The observatory records light from several stars — законченная мысль. Because the instrument is highly sensitive — зависимая причина.",
+          "kk": "Мәтінді мағыналық блоктарға бөліңіз: The observatory records light from several stars аяқталған ой. Because the instrument is highly sensitive тәуелді себеп.",
+          "en": "Divide into units: The observatory records light from several stars is complete. Because the instrument is highly sensitive is dependent."
+        },
+        {
+          "ru": "После because-части найдите главную часть: even small variations in brightness can be detected. Вместе они образуют второе полноценное предложение.",
+          "kk": "Because бөлігінен кейін негізгі бөлікті табыңыз: even small variations in brightness can be detected. Екеуі екінші толық сөйлем құрайды.",
+          "en": "Locate the main clause after because: even small variations in brightness can be detected. Together they form a complete second sentence."
+        },
+        {
+          "ru": "Следовательно, нужна граница между первым завершённым предложением и вторым, которое начинается с вводной придаточной части.",
+          "kk": "Демек бірінші аяқталған сөйлем мен кіріспе бағыныңқы бөліктен басталатын екінші сөйлем арасында шекара керек.",
+          "en": "Therefore a boundary is needed between the first complete sentence and the second beginning with a dependent introductory clause."
+        },
+        {
+          "ru": "Подставьте точку с запятой и сохраните внутреннюю запятую после sensitive. Проверьте обе самостоятельные части.",
+          "kk": "Нүктелі үтірді қойып, sensitive кейінгі ішкі үтірді сақтаңыз. Екі дербес бөлікті тексеріңіз.",
+          "en": "Insert the semicolon and retain the internal comma after sensitive. Verify both independent clauses."
+        }
+      ],
+      "option_reviews": [
+        {
+          "option_index": 0,
+          "correct": false,
+          "reason": {
+            "ru": "Запятая одна не может отделить первое самостоятельное предложение от всей второй конструкции.",
+            "kk": "Бір үтір бірінші дербес сөйлемді бүкіл екінші құрылымнан бөле алмайды.",
+            "en": "A comma alone cannot separate the first independent clause from the entire second construction."
+          }
+        },
+        {
+          "option_index": 1,
+          "correct": true,
+          "reason": {
+            "ru": "Точка с запятой создаёт корректную границу; вторая часть содержит причину и главную мысль.",
+            "kk": "Нүктелі үтір дұрыс шекара жасайды; екінші бөлікте себеп пен негізгі ой бар.",
+            "en": "A semicolon provides a valid boundary; the second sentence contains a cause and a main clause."
+          }
+        },
+        {
+          "option_index": 2,
+          "correct": false,
+          "reason": {
+            "ru": "Без границы две главные мысли неправильно объединяются.",
+            "kk": "Шекарасыз екі негізгі ой қате біріктіріледі.",
+            "en": "Without a boundary the two main ideas are incorrectly joined."
+          }
+        },
+        {
+          "option_index": 3,
+          "correct": false,
+          "reason": {
+            "ru": "Последовательность ; and, содержит лишнюю запятую после союза и не является подходящей конструкцией здесь.",
+            "kk": "; and, тізбегінде жалғаулықтан кейін артық үтір бар, мұнда сәйкес құрылым емес.",
+            "en": "The sequence ; and, has an unnecessary comma after the conjunction and is unsuitable here."
+          }
+        }
+      ],
+      "vocabulary": {
+        "ru": "observatory = обсерватория; sensitive = чувствительный; variation = изменение",
+        "kk": "observatory = обсерватория; sensitive = сезімтал; variation = өзгеріс",
+        "en": "observatory = facility for observing; sensitive = responsive to small changes; variation = change"
+      },
+      "common_error": {
+        "ru": "Выбирать по знакомым словам вместо анализа логической структуры.",
+        "kk": "Логикалық құрылымды талдаудың орнына таныс сөздерге қарап таңдау.",
+        "en": "Choosing by familiar words rather than logical structure."
+      },
+      "correction": {
+        "ru": "Точка с запятой разделяет самостоятельные предложения. Придаточная часть с because может находиться в начале второго самостоятельного предложения, если за ней есть главная часть.",
+        "kk": "Нүктелі үтір дербес сөйлемдерді бөледі. Because бағыныңқы бөлігі екінші дербес сөйлемнің басында тұра алады, егер одан кейін негізгі бөлік болса.",
+        "en": "A semicolon separates independent clauses. A because-clause may introduce the second independent clause if followed by its main clause."
+      },
+      "self_explanation": {
+        "ru": "Обоснуйте правильный вариант цитатой или грамматическим правилом и объясните каждый отвлекающий вариант.",
+        "kk": "Дұрыс нұсқаны дәйексөз не грамматикалық ережемен негіздеп, әр қате нұсқаны түсіндіріңіз.",
+        "en": "Justify the correct choice with textual evidence or grammar and explain every distractor."
+      },
+      "status": "draft",
+      "source_ref": "13f36964effc13cbef3d96089c23dc8b9e251901"
+    }
+  ]
+}
