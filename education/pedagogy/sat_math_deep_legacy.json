@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "records": [
     {
       "question_id": "BP-SAT-M-1",
@@ -29,10 +29,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Прибавьте 9 к обеим частям: −9 исчезает.",
-            "kk": "Екі жаққа 9 қосыңыз: −9 жойылады.",
-            "en": "Add 9 to both sides to cancel −9."
+          "action": {
+            "ru": "Прибавим 9 к обеим частям.",
+            "kk": "Екі жаққа 9 қосамыз.",
+            "en": "Add 9 to both sides."
+          },
+          "why": {
+            "ru": "Сложение отменяет вычитание 9; одинаковое действие сохраняет равенство.",
+            "kk": "Қосу 9-ды азайтуды кері қайтарады; бірдей амал теңдікті сақтайды.",
+            "en": "Addition reverses subtraction of 9; the same operation preserves equality."
           },
           "result": {
             "ru": "4x=23+9=32",
@@ -41,15 +46,37 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Разделите обе части на 4: x умножен на 4.",
-            "kk": "Екі жағын 4-ке бөліңіз: x 4-ке көбейтілген.",
-            "en": "Divide both sides by 4 because x is multiplied by 4."
+          "action": {
+            "ru": "Разделим обе части на 4.",
+            "kk": "Екі жақты 4-ке бөлеміз.",
+            "en": "Divide both sides by 4."
+          },
+          "why": {
+            "ru": "4 не равно нулю, а деление отменяет умножение x на 4.",
+            "kk": "4 нөл емес, бөлу x-ті 4-ке көбейтуді кері қайтарады.",
+            "en": "4 is nonzero, and division reverses multiplication by 4."
           },
           "result": {
             "ru": "x=32/4=8",
             "kk": "x=32/4=8",
             "en": "x=32/4=8"
+          }
+        },
+        {
+          "action": {
+            "ru": "Подставим x=8 в исходное уравнение.",
+            "kk": "Бастапқы теңдеуге x=8 қоямыз.",
+            "en": "Substitute x=8 into the original equation."
+          },
+          "why": {
+            "ru": "Проверяем не только преобразования, но и исходное равенство.",
+            "kk": "Тек түрлендіруді емес, бастапқы теңдікті тексереміз.",
+            "en": "Check the original equality, not just the transformed equation."
+          },
+          "result": {
+            "ru": "4×8−9=23",
+            "kk": "4×8−9=23",
+            "en": "4×8−9=23"
           }
         }
       ],
@@ -154,10 +181,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Вычтите ординаты в порядке вторая минус первая.",
-            "kk": "Ординаталарды екінші минус бірінші ретімен азайтыңыз.",
-            "en": "Subtract y-coordinates in second-minus-first order."
+          "action": {
+            "ru": "Вычтем первую ординату из второй.",
+            "kk": "Екінші ординатадан біріншісін азайтамыз.",
+            "en": "Subtract the first y-coordinate from the second."
+          },
+          "why": {
+            "ru": "Разность показывает вертикальное перемещение между точками.",
+            "kk": "Айырма нүктелердің тік ығысуын көрсетеді.",
+            "en": "The difference measures vertical displacement."
           },
           "result": {
             "ru": "Δy=16−7=9",
@@ -166,10 +198,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "В том же порядке вычтите абсциссы; порядок должен совпадать.",
-            "kk": "Сол ретпен абсциссаларды азайтыңыз; реті бірдей болуы керек.",
-            "en": "Subtract x-coordinates in the same order."
+          "action": {
+            "ru": "Вычтем первую абсциссу из второй.",
+            "kk": "Екінші абсциссадан біріншісін азайтамыз.",
+            "en": "Subtract the first x-coordinate from the second."
+          },
+          "why": {
+            "ru": "Одинаковый порядок вычитания сохраняет направление движения между точками.",
+            "kk": "Бірдей азайту реті нүктелер арасындағы қозғалыс бағытын сақтайды.",
+            "en": "Using the same subtraction order preserves the direction of travel."
           },
           "result": {
             "ru": "Δx=5−2=3",
@@ -178,10 +215,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Разделите вертикальное изменение на горизонтальное.",
-            "kk": "Тік өзгерісті көлденең өзгеріске бөліңіз.",
-            "en": "Divide vertical change by horizontal change."
+          "action": {
+            "ru": "Разделим Δy на Δx.",
+            "kk": "Δy-ті Δx-ке бөлеміз.",
+            "en": "Divide Δy by Δx."
+          },
+          "why": {
+            "ru": "Наклон — изменение высоты на единицу горизонтального перемещения; Δx=3 ненулевое.",
+            "kk": "Көлбеулік — бір көлденең бірлікке биіктік өзгерісі; Δx=3 нөл емес.",
+            "en": "Slope is rise per unit run; Δx=3 is nonzero."
           },
           "result": {
             "ru": "m=9/3=3",
@@ -291,10 +333,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Определите нижнюю границу квадрата.",
-            "kk": "Квадраттың төменгі шегін анықтаңыз.",
-            "en": "Identify the lower bound of the squared term."
+          "action": {
+            "ru": "Установим нижнюю границу квадрата.",
+            "kk": "Квадраттың төменгі шегін анықтаймыз.",
+            "en": "Find the lower bound of the square."
+          },
+          "why": {
+            "ru": "Произведение числа на само себя неотрицательно.",
+            "kk": "Санның өзіне көбейтіндісі теріс емес.",
+            "en": "A real number multiplied by itself is nonnegative."
           },
           "result": {
             "ru": "(x−4)²≥0",
@@ -303,10 +350,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Квадрат равен нулю именно при x=4.",
-            "kk": "Квадрат дәл x=4 кезінде нөл.",
-            "en": "The square is zero exactly when x=4."
+          "action": {
+            "ru": "Найдём x, при котором квадрат равен нулю.",
+            "kk": "Квадрат нөл болатын x-ті табамыз.",
+            "en": "Find the x making the square zero."
+          },
+          "why": {
+            "ru": "Только x−4=0 даёт нулевой квадрат.",
+            "kk": "Тек x−4=0 нөлдік квадрат береді.",
+            "en": "Only x−4=0 makes the square zero."
           },
           "result": {
             "ru": "(4−4)²=0",
@@ -315,10 +367,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Прибавьте постоянное слагаемое 7; это значение функции, а не x.",
-            "kk": "7 тұрақты қосылғышын қосыңыз; бұл x емес, функция мәні.",
-            "en": "Add the constant 7; this is the function value, not x."
+          "action": {
+            "ru": "Подставим x=4 в функцию.",
+            "kk": "Функцияға x=4 қоямыз.",
+            "en": "Evaluate the function at x=4."
+          },
+          "why": {
+            "ru": "Нижняя граница достигается, поэтому 7 является минимумом, а не просто оценкой.",
+            "kk": "Төменгі шекке жетеді, сондықтан 7 жай баға емес, минимум.",
+            "en": "The lower bound is attained, so 7 is a minimum rather than just a bound."
           },
           "result": {
             "ru": "f(4)=7",
@@ -428,10 +485,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Выделите коэффициенты, включая знак −8.",
-            "kk": "−8 таңбасын қоса коэффициенттерді белгілеңіз.",
-            "en": "Identify coefficients, including the sign of −8."
+          "action": {
+            "ru": "Выпишем коэффициенты a,b,c.",
+            "kk": "a,b,c коэффициенттерін жазамыз.",
+            "en": "Identify a,b,c."
+          },
+          "why": {
+            "ru": "Формула дискриминанта использует коэффициенты вместе с их знаками.",
+            "kk": "Дискриминант формуласы коэффициенттерді таңбаларымен қолданады.",
+            "en": "The discriminant uses signed coefficients."
           },
           "result": {
             "ru": "a=1; b=−8; c=k",
@@ -440,10 +502,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Вычислите дискриминант и приравняйте к нулю.",
-            "kk": "Дискриминантты есептеп, нөлге теңестіріңіз.",
-            "en": "Calculate the discriminant and set it to zero."
+          "action": {
+            "ru": "Положим D=0.",
+            "kk": "D=0 деп аламыз.",
+            "en": "Set D=0."
+          },
+          "why": {
+            "ru": "При ненулевом a нулевой дискриминант даёт ровно один различный действительный корень.",
+            "kk": "a нөл емес кезде нөлдік дискриминант бір ғана әртүрлі нақты түбір береді.",
+            "en": "With nonzero a, zero discriminant gives exactly one distinct real root."
           },
           "result": {
             "ru": "D=64−4k=0",
@@ -452,10 +519,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Перенесите 4k вправо и разделите на 4.",
-            "kk": "4k-ны оң жаққа өткізіп, 4-ке бөліңіз.",
-            "en": "Isolate 4k and divide by 4."
+          "action": {
+            "ru": "Решим уравнение относительно k.",
+            "kk": "k бойынша теңдеуді шешеміз.",
+            "en": "Solve for k."
+          },
+          "why": {
+            "ru": "Из 64−4k=0 следует 4k=64; деление на 4 допустимо.",
+            "kk": "64−4k=0 теңдігінен 4k=64 шығады; 4-ке бөлуге болады.",
+            "en": "64−4k=0 implies 4k=64; division by 4 is valid."
           },
           "result": {
             "ru": "k=64/4=16",
@@ -520,10 +592,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Вычтите первоначальную цену из новой.",
-            "kk": "Жаңа бағадан бастапқы бағаны азайтыңыз.",
-            "en": "Subtract the initial price from the new price."
+          "action": {
+            "ru": "Найдём разность цен.",
+            "kk": "Бағалар айырмасын табамыз.",
+            "en": "Find the price difference."
+          },
+          "why": {
+            "ru": "Разность показывает абсолютное увеличение в долларах.",
+            "kk": "Айырма доллардағы абсолют өсімді көрсетеді.",
+            "en": "The difference measures the absolute dollar increase."
           },
           "result": {
             "ru": "92−80=12",
@@ -532,10 +609,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Разделите рост на исходную цену, потому что она является базой сравнения.",
-            "kk": "Өсімді бастапқы бағаға бөліңіз, себебі ол салыстыру негізі.",
-            "en": "Divide the increase by the original price, the comparison base."
+          "action": {
+            "ru": "Разделим разность на первоначальную цену.",
+            "kk": "Айырманы бастапқы бағаға бөлеміз.",
+            "en": "Divide the difference by the original price."
+          },
+          "why": {
+            "ru": "Процент роста сравнивается с исходной базой, а не с итогом.",
+            "kk": "Өсу пайызы соңғы мәнмен емес, бастапқы негізбен салыстырылады.",
+            "en": "Percent increase uses the initial base, not the final value."
           },
           "result": {
             "ru": "12/80=0.15",
@@ -544,10 +626,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Умножьте долю на 100, чтобы выразить её в процентах.",
-            "kk": "Үлесті пайызбен көрсету үшін 100-ге көбейтіңіз.",
-            "en": "Multiply the proportion by 100 to express it as a percentage."
+          "action": {
+            "ru": "Умножим долю на 100.",
+            "kk": "Үлесті 100-ге көбейтеміз.",
+            "en": "Multiply the fraction by 100."
+          },
+          "why": {
+            "ru": "Процент означает число частей на сто.",
+            "kk": "Пайыз жүзге шаққандағы үлес санын білдіреді.",
+            "en": "A percentage expresses parts per hundred."
           },
           "result": {
             "ru": "0.15×100=15",
@@ -657,10 +744,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Найдите долю пешеходов в выборке.",
-            "kk": "Іріктемедегі жаяу жүретіндер үлесін табыңыз.",
-            "en": "Find the sample proportion walking."
+          "action": {
+            "ru": "Вычислим выборочную долю.",
+            "kk": "Іріктеме үлесін есептейміз.",
+            "en": "Calculate the sample proportion."
+          },
+          "why": {
+            "ru": "58 наблюдений из 200 дают относительную частоту.",
+            "kk": "200 бақылаудың 58-і салыстырмалы жиілікті береді.",
+            "en": "58 out of 200 gives a relative frequency."
           },
           "result": {
             "ru": "58/200=0.29",
@@ -669,10 +761,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Умножьте долю на размер всей группы.",
-            "kk": "Үлесті барлық топ санына көбейтіңіз.",
-            "en": "Multiply the proportion by the population size."
+          "action": {
+            "ru": "Умножим долю на 1500.",
+            "kk": "Үлесті 1500-ге көбейтеміз.",
+            "en": "Multiply the proportion by 1500."
+          },
+          "why": {
+            "ru": "Используем выборочную долю как оценку доли всего населения.",
+            "kk": "Іріктеме үлесін бүкіл халық үлесінің бағасы ретінде қолданамыз.",
+            "en": "Use the sample proportion as an estimate of the population proportion."
           },
           "result": {
             "ru": "0.29×1500=435",
@@ -681,10 +778,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Уточните смысл: это оценка, а не гарантированное число.",
-            "kk": "Мағынасын нақтылаңыз: бұл кепілді сан емес, бағалау.",
-            "en": "Interpret the result as an estimate, not a guaranteed count."
+          "action": {
+            "ru": "Интерпретируем 435 как оценку.",
+            "kk": "435-ті бағалау ретінде түсіндіреміз.",
+            "en": "Interpret 435 as an estimate."
+          },
+          "why": {
+            "ru": "Случайная выборка может отличаться от совокупности, поэтому точное число неизвестно.",
+            "kk": "Кездейсоқ іріктеме бас жиынтықтан ерекшеленуі мүмкін, нақты сан белгісіз.",
+            "en": "Sampling variability means the exact count is unknown."
           },
           "result": {
             "ru": "435",
@@ -749,10 +851,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Подставьте радиус 6 в формулу площади.",
-            "kk": "Аудан формуласына 6 радиусын қойыңыз.",
-            "en": "Substitute radius 6 into the area formula."
+          "action": {
+            "ru": "Запишем формулу A=πr² и подставим 6.",
+            "kk": "A=πr² формуласын жазып, 6 қоямыз.",
+            "en": "Write A=πr² and substitute 6."
+          },
+          "why": {
+            "ru": "Дана длина радиуса, а не диаметр; формула требует радиус.",
+            "kk": "Диаметр емес, радиус берілген; формула радиусты қажет етеді.",
+            "en": "The given length is the radius, which the formula requires."
           },
           "result": {
             "ru": "A=π×6²",
@@ -761,10 +868,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Возведите радиус в квадрат: умножьте его на себя.",
-            "kk": "Радиусты квадраттаңыз: өзіне көбейтіңіз.",
-            "en": "Square the radius: multiply it by itself."
+          "action": {
+            "ru": "Вычислим 6².",
+            "kk": "6² мәнін есептейміз.",
+            "en": "Evaluate 6²."
+          },
+          "why": {
+            "ru": "Квадрат означает умножение числа на себя, не удвоение.",
+            "kk": "Квадрат санды екі еселеу емес, өзіне көбейту.",
+            "en": "Squaring means multiplying by itself, not doubling."
           },
           "result": {
             "ru": "6²=36",
@@ -773,10 +885,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Прочитайте коэффициент перед π; его и просят.",
-            "kk": "π алдындағы коэффициентті оқыңыз; сол сұралған.",
-            "en": "Read the coefficient of π; that is what is requested."
+          "action": {
+            "ru": "Выделим коэффициент перед π.",
+            "kk": "π алдындағы коэффициентті бөліп аламыз.",
+            "en": "Read the coefficient of π."
+          },
+          "why": {
+            "ru": "В условии спрашивается n из A=nπ, поэтому π вычислять не нужно.",
+            "kk": "Шартта A=nπ түріндегі n сұралады, π-ді есептеу қажет емес.",
+            "en": "The requested n is the coefficient in A=nπ, so no approximation of π is needed."
           },
           "result": {
             "ru": "A=36π; n=36",
@@ -886,10 +1003,15 @@
       },
       "steps": [
         {
-          "action_reason": {
-            "ru": "Определите гипотенузу AB, так как она напротив прямого угла C.",
-            "kk": "AB гипотенузасын анықтаңыз, ол C тік бұрышына қарсы.",
-            "en": "Identify AB as the hypotenuse opposite right angle C."
+          "action": {
+            "ru": "Определим гипотенузу AB.",
+            "kk": "AB гипотенузасын анықтаймыз.",
+            "en": "Identify AB as hypotenuse."
+          },
+          "why": {
+            "ru": "Гипотенуза находится напротив прямого угла C и является самой длинной стороной.",
+            "kk": "Гипотенуза C тік бұрышына қарсы және ең ұзын қабырға.",
+            "en": "The hypotenuse is opposite right angle C and is the longest side."
           },
           "result": {
             "ru": "AB=13; AC=12",
@@ -898,10 +1020,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Найдите катет BC, вычитая квадрат AC из квадрата AB.",
-            "kk": "AB квадратынан AC квадратын азайтып, BC катетін табыңыз.",
-            "en": "Find BC by subtracting AC squared from AB squared."
+          "action": {
+            "ru": "Вычислим неизвестный катет BC.",
+            "kk": "Белгісіз BC катетін есептейміз.",
+            "en": "Calculate the unknown leg BC."
+          },
+          "why": {
+            "ru": "По Пифагору BC²=AB²−AC²; длина положительна.",
+            "kk": "Пифагор бойынша BC²=AB²−AC²; ұзындық оң.",
+            "en": "Pythagoras gives BC²=AB²−AC²; length is positive."
           },
           "result": {
             "ru": "BC²=169−144=25; BC=5",
@@ -910,10 +1037,15 @@
           }
         },
         {
-          "action_reason": {
-            "ru": "Для угла A противоположная сторона BC, поэтому делим BC на AB.",
-            "kk": "A бұрышына қарсы BC қабырғасы, сондықтан BC-ны AB-ға бөлеміз.",
-            "en": "BC is opposite angle A, so divide BC by AB."
+          "action": {
+            "ru": "Запишем sin A=BC/AB.",
+            "kk": "sin A=BC/AB деп жазамыз.",
+            "en": "Write sin A=BC/AB."
+          },
+          "why": {
+            "ru": "Синус — отношение противолежащего катета к гипотенузе, а не к прилежащему катету.",
+            "kk": "Синус — қарсы катеттің гипотенузаға қатынасы, іргелес катетке емес.",
+            "en": "Sine is opposite over hypotenuse, not opposite over adjacent."
           },
           "result": {
             "ru": "sin A=5/13",
