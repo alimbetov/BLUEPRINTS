@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R92-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_functions",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-1",
+      "prompt": {
+        "ru": "Функция f(x)=3x+2. Найдите f(4).",
+        "kk": "f(x)=3x+2 функциясы берілген. f(4)-ті табыңыз.",
+        "en": "For f(x)=3x+2, find f(4)."
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "Функция — правило, которое сопоставляет входному числу выходное значение. Заменим x числом 4. Запись f(4) означает значение функции при входе 4. f(4)=3×4+2 Выполним умножение. По порядку действий умножение предшествует сложению. 3×4=12 Прибавим 2. Формула включает постоянное слагаемое, его нельзя пропустить. 12+2=14 Проверка: 14−2=12=3×4",
+        "kk": "Функция — кіріс санына шығыс мәнін сәйкестендіретін ереже. x орнына 4 қоямыз. f(4) жазуы 4 кірісіндегі функция мәнін білдіреді. f(4)=3×4+2 Көбейтуді орындаймыз. Амалдар реті бойынша көбейту қосудан бұрын орындалады. 3×4=12 2 қосамыз. Формулада тұрақты қосылғыш бар, оны қалдырмау керек. 12+2=14 Тексеру: 14−2=12=3×4",
+        "en": "A function assigns an output to an input. Replace x with 4. f(4) means the output when the input is 4. f(4)=3×4+2 Multiply. Multiplication precedes addition. 3×4=12 Add 2. The formula includes a constant term that must not be omitted. 12+2=14 Check: 14−2=12=3×4"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_systems",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-2",
+      "prompt": {
+        "ru": "В системе x+y=9 и y=4 найдите x.",
+        "kk": "x+y=9 және y=4 жүйесінде x-ті табыңыз.",
+        "en": "In the system x+y=9 and y=4, find x."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Решение системы удовлетворяет каждому уравнению одновременно. Подставим y=4 в первое уравнение. Второе уравнение уже сообщает значение y. x+4=9 Вычтем 4 из обеих частей. Обратное действие к сложению выделяет неизвестное. x=9−4=5 Проверим оба равенства. Пара должна удовлетворять не одному, а обоим условиям. 5+4=9; y=4 Проверка: 5+4=9",
+        "kk": "Жүйе шешімі әр теңдеуді бір уақытта қанағаттандырады. Бірінші теңдеуге y=4 қоямыз. Екінші теңдеу y мәнін береді. x+4=9 Екі жақтан 4-ті азайтамыз. Қосудың кері амалы белгісізді жеке қалдырады. x=9−4=5 Екі теңдікті тексереміз. Жұп бір емес, екі шартты да қанағаттандыруы тиіс. 5+4=9; y=4 Тексеру: 5+4=9",
+        "en": "A system solution satisfies every equation simultaneously. Substitute y=4 into the first equation. The second equation already gives y. x+4=9 Subtract 4 from both sides. The inverse of addition isolates the unknown. x=9−4=5 Check both equations. The pair must satisfy both conditions. 5+4=9; y=4 Check: 5+4=9"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "algebra",
+      "sat_skill_id": "linear_inequalities",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-3",
+      "prompt": {
+        "ru": "Из целых чисел 1, 2, 3, 4 найдите наибольшее, удовлетворяющее x+2≤5.",
+        "kk": "1, 2, 3, 4 бүтін сандарынан x+2≤5 шартын қанағаттандыратын ең үлкенін табыңыз.",
+        "en": "Among 1, 2, 3, 4, find the greatest integer satisfying x+2≤5."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Знак ≤ разрешает и меньшие значения, и равенство. Вычтем 2 из обеих частей. Одинаковое вычитание не меняет порядок чисел. x≤3 Сравним предложенные числа с границей 3. Равенство допустимо, поэтому 3 входит в множество решений. 1,2,3 Выберем наибольшее и проверим. Число 4 нарушает условие, а 3 удовлетворяет ему. 3+2=5; 4+2=6>5 Проверка: 3+2≤5",
+        "kk": "≤ белгісі кіші мәндерге де, теңдікке де рұқсат береді. Екі жақтан 2-ні азайтамыз. Бірдей азайту сандар ретін өзгертпейді. x≤3 Берілген сандарды 3 шегімен салыстырамыз. Теңдік рұқсат, сондықтан 3 шешімдер жиынына кіреді. 1,2,3 Ең үлкенін таңдап, тексереміз. 4 шартты бұзады, 3 оны қанағаттандырады. 3+2=5; 4+2=6>5 Тексеру: 3+2≤5",
+        "en": "The ≤ sign includes equality as well as smaller values. Subtract 2 from both sides. Equal subtraction preserves order. x≤3 Compare the listed values with boundary 3. Equality is allowed, so 3 belongs to the solution set. 1,2,3 Choose the greatest and check. 4 fails while 3 satisfies the condition. 3+2=5; 4+2=6>5 Check: 3+2≤5"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "advanced_math",
+      "sat_skill_id": "equivalent_expressions",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-4",
+      "prompt": {
+        "ru": "Упростите 2x+5x. Найдите коэффициент при x.",
+        "kk": "2x+5x өрнегін ықшамдаңыз. x коэффициентін табыңыз.",
+        "en": "Simplify 2x+5x. Find the coefficient of x."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Подобные слагаемые имеют одинаковую буквенную часть; складываются их коэффициенты. Выделим общий множитель x. Два x и пять x обозначают группы одинаковой величины. 2x+5x=(2+5)x Сложим числа перед x. Распределительное свойство позволяет вынести общий множитель. (2+5)x=7x Прочитаем коэффициент. Спрашивается число перед x, а не значение выражения при неизвестном x. 7 Проверка: x=3: 2×3+5×3=21=7×3",
+        "kk": "Ұқсас қосылғыштардың әріптік бөліктері бірдей; коэффициенттері қосылады. Ортақ x көбейткішін бөліп аламыз. Екі x және бес x бірдей шаманың топтарын білдіреді. 2x+5x=(2+5)x x алдындағы сандарды қосамыз. Үлестірімділік қасиеті ортақ көбейткішті шығаруға мүмкіндік береді. (2+5)x=7x Коэффициентті оқимыз. Белгісіз x кезіндегі өрнек мәні емес, x алдындағы сан сұралады. 7 Тексеру: x=3: 2×3+5×3=21=7×3",
+        "en": "Like terms have the same variable part, so add their coefficients. Identify the common factor x. Two x's and five x's count the same quantity. 2x+5x=(2+5)x Add the numbers in front of x. The distributive property allows factoring out x. (2+5)x=7x Read the coefficient. The question asks for the number multiplying x, not an unknown output. 7 Check: x=3: 2×3+5×3=21=7×3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "percentages",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-5",
+      "prompt": {
+        "ru": "Найдите 25% от 80.",
+        "kk": "80 санының 25%-ын табыңыз.",
+        "en": "Find 25% of 80."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Процент означает долю от ста; 25% — четверть целого. Запишем процент дробью. Знаменатель 100 соответствует определению процента. 25/100 Сократим дробь на 25. Деление числителя и знаменателя на одно ненулевое число сохраняет дробь. 25/100=1/4 Разделим 80 на 4. Ищем одну из четырёх равных частей. 80/4=20 Проверка: 20×4=80",
+        "kk": "Пайыз жүзден үлесті білдіреді; 25% — бүтіннің төрттен бірі. Пайызды бөлшекпен жазамыз. 100 бөлімі пайыз анықтамасына сәйкес. 25/100 Бөлшекті 25-ке қысқартамыз. Алым мен бөлімді бірдей нөлден өзге санға бөлу бөлшекті сақтайды. 25/100=1/4 80-ді 4-ке бөлеміз. Төрт тең бөліктің бірін іздейміз. 80/4=20 Тексеру: 20×4=80",
+        "en": "Percent means per hundred; 25% is one quarter. Write the percent as a fraction. The denominator 100 follows from the definition of percent. 25/100 Reduce the fraction by 25. Dividing numerator and denominator by the same nonzero number preserves the fraction. 25/100=1/4 Divide 80 by 4. We need one of four equal parts. 80/4=20 Check: 20×4=80"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "probability",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-6",
+      "prompt": {
+        "ru": "В коробке 2 красных и 3 синих жетона. Один жетон выбирают случайно. Найдите вероятность красного жетона.",
+        "kk": "Қорапта 2 қызыл және 3 көк жетон бар. Бір жетон кездейсоқ таңдалады. Қызыл жетон ықтималдығын табыңыз.",
+        "en": "A box has 2 red and 3 blue tokens. One token is chosen at random. Find the probability of red."
+      },
+      "answer": "2/5",
+      "explanation": {
+        "ru": "При равновозможных исходах вероятность — число благоприятных исходов, делённое на общее число исходов. Посчитаем все жетоны. Выбран может быть любой жетон, независимо от цвета. 2+3=5 Посчитаем красные жетоны. Только красные жетоны удовлетворяют вопросу. 2 Разделим число красных на общее число. В числителе подходящие исходы, в знаменателе все возможные. 2/5 Проверка: 2/5+3/5=1",
+        "kk": "Тең мүмкіндікті нәтижелерде ықтималдық қолайлы нәтижелер санының жалпы нәтижелер санына қатынасына тең. Барлық жетонды санаймыз. Түсіне қарамастан кез келген жетон таңдалуы мүмкін. 2+3=5 Қызыл жетондарды санаймыз. Тек қызыл жетондар сұрақ шартына сай. 2 Қызылдар санын жалпы санға бөлеміз. Алымда қолайлы нәтижелер, бөлімде барлық мүмкін нәтижелер. 2/5 Тексеру: 2/5+3/5=1",
+        "en": "For equally likely outcomes, probability is favourable outcomes divided by total outcomes. Count all tokens. Any token may be drawn, regardless of color. 2+3=5 Count the red tokens. Only red tokens satisfy the requested event. 2 Divide red count by total count. The numerator counts favourable outcomes and the denominator all possible outcomes. 2/5 Check: 2/5+3/5=1"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "area_volume",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-7",
+      "prompt": {
+        "ru": "Прямоугольник имеет длину 8 и ширину 3. Найдите площадь.",
+        "kk": "Тіктөртбұрыштың ұзындығы 8, ені 3. Ауданын табыңыз.",
+        "en": "A rectangle is 8 units long and 3 units wide. Find its area."
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "Площадь показывает количество единичных квадратов, покрывающих фигуру без наложений и промежутков. Представим прямоугольник как 3 ряда. Ширина 3 единицы задаёт число рядов единичных квадратов. 3 В каждом ряду разместим 8 квадратов. Длина 8 единиц задаёт число квадратов в каждом ряду. 8+8+8 Заменим повторное сложение умножением. Число квадратов равно длине, умноженной на ширину. 8×3=24 Проверка: 24/3=8",
+        "kk": "Аудан фигураны қабаттаспай және саңылаусыз жабатын бірлік шаршылар санын көрсетеді. Тіктөртбұрышты 3 қатар түрінде елестетеміз. 3 бірлік ен бірлік шаршылар қатарларының санын береді. 3 Әр қатарға 8 шаршы орналастырамыз. 8 бірлік ұзындық әр қатардағы шаршылар санын береді. 8+8+8 Қайталанатын қосуды көбейтумен алмастырамыз. Шаршылар саны ұзындық пен еннің көбейтіндісіне тең. 8×3=24 Тексеру: 24/3=8",
+        "en": "Area counts unit squares covering a figure without gaps or overlaps. Imagine the rectangle as 3 rows. Width 3 gives three rows of unit squares. 3 Place 8 squares in each row. Length 8 gives eight squares per row. 8+8+8 Replace repeated addition with multiplication. The square count equals length times width. 8×3=24 Check: 24/3=8"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R92-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "geometry_trigonometry",
+      "sat_skill_id": "right_triangle_trig",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R92-8",
+      "prompt": {
+        "ru": "В прямоугольном треугольнике катеты равны 3 и 4. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 3 және 4. Гипотенузасын табыңыз.",
+        "en": "A right triangle has legs 3 and 4. Find the hypotenuse."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Гипотенуза — сторона напротив прямого угла. Теорема Пифагора связывает квадраты трёх сторон. Запишем теорему Пифагора. Угол между катетами прямой, поэтому формула применима. c²=3²+4² Вычислим квадраты и сложим. Квадрат числа — произведение числа на себя. c²=9+16=25 Найдём положительный квадратный корень. Длина положительна, а 5×5=25. c=5 Проверка: 5²=3²+4²",
+        "kk": "Гипотенуза — тік бұрышқа қарсы қабырға. Пифагор теоремасы үш қабырғаның квадраттарын байланыстырады. Пифагор теоремасын жазамыз. Катеттер арасындағы бұрыш тік, сондықтан формула қолданылады. c²=3²+4² Квадраттарды есептеп, қосамыз. Санның квадраты — санның өзіне көбейтіндісі. c²=9+16=25 Оң квадрат түбірді табамыз. Ұзындық оң, 5×5=25. c=5 Тексеру: 5²=3²+4²",
+        "en": "The hypotenuse is opposite the right angle. Pythagoras relates the squares of the three side lengths. Write the Pythagorean theorem. The legs meet at a right angle, so the theorem applies. c²=3²+4² Square the legs and add. A square is a number multiplied by itself. c²=9+16=25 Take the positive square root. Length is positive, and 5×5=25. c=5 Check: 5²=3²+4²"
+      },
+      "status": "draft"
+    }
+  ]
+}
