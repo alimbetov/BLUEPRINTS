@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "notes": "Parameterized practice families; never split variants between practice and unseen reserve. Draft, not independently reviewed.",
+  "items": [
+    {
+      "id": "BP-M-G06-RATIONAL_NUMBERS-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: −8 + 3 − (−2).",
+        "kk": "Есептеңіз: −8 + 3 − (−2).",
+        "en": "Evaluate: −8 + 3 − (−2)."
+      },
+      "answer": "-3",
+      "explanation": {
+        "ru": "Вычитание отрицательного числа заменяем сложением. −8 + 3 + 2 = -3.",
+        "kk": "Теріс санды азайтуды қосумен алмастырамыз. −8 + 3 + 2 = -3.",
+        "en": "Subtracting a negative is addition. −8 + 3 + 2 = -3."
+      },
+      "status": "draft",
+      "family_id": "G6-rational_numbers-signed"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "3 одинаковых тетрадей стоят 360 тенге. Сколько стоят 7 таких тетрадей (в тенге)?",
+        "kk": "3 бірдей дәптер 360 теңге тұрады. Осындай 7 дәптер қанша тұрады (теңгемен)?",
+        "en": "3 identical notebooks cost 360 tenge. What do 7 cost in tenge?"
+      },
+      "answer": "840",
+      "explanation": {
+        "ru": "Сначала найдём цену одной тетради. 360 ÷ 3 = 120; 120 × 7 = 840.",
+        "kk": "Алдымен бір дәптердің бағасын табамыз. 360 ÷ 3 = 120; 120 × 7 = 840.",
+        "en": "First find the unit price. 360 ÷ 3 = 120; 120 × 7 = 840."
+      },
+      "status": "draft",
+      "family_id": "G6-proportion-unit_price"
+    },
+    {
+      "id": "BP-M-G06-PERCENTAGES-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите 10% от 200.",
+        "kk": "200 санының 10%-ын табыңыз.",
+        "en": "Find 10% of 200."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Процент — одна сотая. 200 × 10/100 = 20.",
+        "kk": "Пайыз — жүзден бір бөлік. 200 × 10/100 = 20.",
+        "en": "A percent is one hundredth. 200 × 10/100 = 20."
+      },
+      "status": "draft",
+      "family_id": "G6-percentages-percent_of"
+    },
+    {
+      "id": "BP-M-G06-LINEAR_EQUATIONS-01",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите уравнение: 2x + 5 = 13.",
+        "kk": "Теңдеуді шешіңіз: 2x + 5 = 13.",
+        "en": "Solve: 2x + 5 = 13."
+      },
+      "answer": "4",
+      "explanation": {
+        "ru": "Вычтем свободный член и разделим на коэффициент. 2x = 8; x = 4.",
+        "kk": "Бос мүшені азайтып, коэффициентке бөлеміз. 2x = 8; x = 4.",
+        "en": "Subtract the constant and divide by the coefficient. 2x = 8; x = 4."
+      },
+      "status": "draft",
+      "family_id": "G6-linear_equations-two_step"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 3, d = 2. Найдите член с номером 8.",
+        "kk": "Арифметикалық прогрессияда a₁ = 3, d = 2. 8-мүшесін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 3 and d = 2. Find term 8."
+      },
+      "answer": "17",
+      "explanation": {
+        "ru": "Используем формулу n-го члена. 3 + (8 − 1) × 2 = 17.",
+        "kk": "n-ші мүшенің формуласын қолданамыз. 3 + (8 − 1) × 2 = 17.",
+        "en": "Use the nth-term formula. 3 + (8 − 1) × 2 = 17."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-arithmetic_nth"
+    },
+    {
+      "id": "BP-M-G09-QUADRATICS-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень уравнения x² − 7x + 10 = 0.",
+        "kk": "x² − 7x + 10 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 7x + 10 = 0."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Разложим на множители и сравним корни. (x − 2)(x − 5) = 0; max(2, 5) = 5.",
+        "kk": "Көбейткіштерге жіктеп, түбірлерді салыстырамыз. (x − 2)(x − 5) = 0; max(2, 5) = 5.",
+        "en": "Factor and compare the roots. (x − 2)(x − 5) = 0; max(2, 5) = 5."
+      },
+      "status": "draft",
+      "family_id": "G9-quadratics-factor_roots"
+    },
+    {
+      "id": "BP-M-G09-GEOMETRY-01",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "geometry",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 9 и 12. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 9 және 12. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 9 and 12. Find its hypotenuse."
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Применим теорему Пифагора. √(81 + 144) = 15.",
+        "kk": "Пифагор теоремасын қолданамыз. √(81 + 144) = 15.",
+        "en": "Apply the Pythagorean theorem. √(81 + 144) = 15."
+      },
+      "status": "draft",
+      "family_id": "G9-geometry-pythagorean_triple"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-06",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В геометрической прогрессии b₁ = 10, q = 2. Найдите b₃.",
+        "kk": "Геометриялық прогрессияда b₁ = 10, q = 2. b₃ мәнін табыңыз.",
+        "en": "A geometric sequence has b₁ = 10 and ratio 2. Find b₃."
+      },
+      "answer": "40",
+      "explanation": {
+        "ru": "Первый член умножаем на знаменатель прогрессии в степени 2. 10 × 2² = 40.",
+        "kk": "Бірінші мүшені прогрессия еселігінің квадратына көбейтеміз. 10 × 2² = 40.",
+        "en": "Multiply the first term by the square of the common ratio. 10 × 2² = 40."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-geometric_nth"
+    },
+    {
+      "id": "BP-M-G06-RATIONAL_NUMBERS-02",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: −11 + 4 − (−3).",
+        "kk": "Есептеңіз: −11 + 4 − (−3).",
+        "en": "Evaluate: −11 + 4 − (−3)."
+      },
+      "answer": "-4",
+      "explanation": {
+        "ru": "Вычитание отрицательного числа заменяем сложением. −11 + 4 + 3 = -4.",
+        "kk": "Теріс санды азайтуды қосумен алмастырамыз. −11 + 4 + 3 = -4.",
+        "en": "Subtracting a negative is addition. −11 + 4 + 3 = -4."
+      },
+      "status": "draft",
+      "family_id": "G6-rational_numbers-signed"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-02",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "4 одинаковых тетрадей стоят 600 тенге. Сколько стоят 8 таких тетрадей (в тенге)?",
+        "kk": "4 бірдей дәптер 600 теңге тұрады. Осындай 8 дәптер қанша тұрады (теңгемен)?",
+        "en": "4 identical notebooks cost 600 tenge. What do 8 cost in tenge?"
+      },
+      "answer": "1200",
+      "explanation": {
+        "ru": "Сначала найдём цену одной тетради. 600 ÷ 4 = 150; 150 × 8 = 1200.",
+        "kk": "Алдымен бір дәптердің бағасын табамыз. 600 ÷ 4 = 150; 150 × 8 = 1200.",
+        "en": "First find the unit price. 600 ÷ 4 = 150; 150 × 8 = 1200."
+      },
+      "status": "draft",
+      "family_id": "G6-proportion-unit_price"
+    },
+    {
+      "id": "BP-M-G06-PERCENTAGES-02",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите 15% от 300.",
+        "kk": "300 санының 15%-ын табыңыз.",
+        "en": "Find 15% of 300."
+      },
+      "answer": "45",
+      "explanation": {
+        "ru": "Процент — одна сотая. 300 × 15/100 = 45.",
+        "kk": "Пайыз — жүзден бір бөлік. 300 × 15/100 = 45.",
+        "en": "A percent is one hundredth. 300 × 15/100 = 45."
+      },
+      "status": "draft",
+      "family_id": "G6-percentages-percent_of"
+    },
+    {
+      "id": "BP-M-G06-LINEAR_EQUATIONS-02",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите уравнение: 3x + 6 = 21.",
+        "kk": "Теңдеуді шешіңіз: 3x + 6 = 21.",
+        "en": "Solve: 3x + 6 = 21."
+      },
+      "answer": "5",
+      "explanation": {
+        "ru": "Вычтем свободный член и разделим на коэффициент. 3x = 15; x = 5.",
+        "kk": "Бос мүшені азайтып, коэффициентке бөлеміз. 3x = 15; x = 5.",
+        "en": "Subtract the constant and divide by the coefficient. 3x = 15; x = 5."
+      },
+      "status": "draft",
+      "family_id": "G6-linear_equations-two_step"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-02",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 4, d = 3. Найдите член с номером 9.",
+        "kk": "Арифметикалық прогрессияда a₁ = 4, d = 3. 9-мүшесін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 4 and d = 3. Find term 9."
+      },
+      "answer": "28",
+      "explanation": {
+        "ru": "Используем формулу n-го члена. 4 + (9 − 1) × 3 = 28.",
+        "kk": "n-ші мүшенің формуласын қолданамыз. 4 + (9 − 1) × 3 = 28.",
+        "en": "Use the nth-term formula. 4 + (9 − 1) × 3 = 28."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-arithmetic_nth"
+    },
+    {
+      "id": "BP-M-G09-QUADRATICS-02",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень уравнения x² − 9x + 18 = 0.",
+        "kk": "x² − 9x + 18 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 9x + 18 = 0."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разложим на множители и сравним корни. (x − 3)(x − 6) = 0; max(3, 6) = 6.",
+        "kk": "Көбейткіштерге жіктеп, түбірлерді салыстырамыз. (x − 3)(x − 6) = 0; max(3, 6) = 6.",
+        "en": "Factor and compare the roots. (x − 3)(x − 6) = 0; max(3, 6) = 6."
+      },
+      "status": "draft",
+      "family_id": "G9-quadratics-factor_roots"
+    },
+    {
+      "id": "BP-M-G09-GEOMETRY-02",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "geometry",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 12 и 16. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 12 және 16. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 12 and 16. Find its hypotenuse."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Применим теорему Пифагора. √(144 + 256) = 20.",
+        "kk": "Пифагор теоремасын қолданамыз. √(144 + 256) = 20.",
+        "en": "Apply the Pythagorean theorem. √(144 + 256) = 20."
+      },
+      "status": "draft",
+      "family_id": "G9-geometry-pythagorean_triple"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-07",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В геометрической прогрессии b₁ = 15, q = 3. Найдите b₃.",
+        "kk": "Геометриялық прогрессияда b₁ = 15, q = 3. b₃ мәнін табыңыз.",
+        "en": "A geometric sequence has b₁ = 15 and ratio 3. Find b₃."
+      },
+      "answer": "135",
+      "explanation": {
+        "ru": "Первый член умножаем на знаменатель прогрессии в степени 2. 15 × 3² = 135.",
+        "kk": "Бірінші мүшені прогрессия еселігінің квадратына көбейтеміз. 15 × 3² = 135.",
+        "en": "Multiply the first term by the square of the common ratio. 15 × 3² = 135."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-geometric_nth"
+    },
+    {
+      "id": "BP-M-G06-RATIONAL_NUMBERS-03",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: −14 + 5 − (−4).",
+        "kk": "Есептеңіз: −14 + 5 − (−4).",
+        "en": "Evaluate: −14 + 5 − (−4)."
+      },
+      "answer": "-5",
+      "explanation": {
+        "ru": "Вычитание отрицательного числа заменяем сложением. −14 + 5 + 4 = -5.",
+        "kk": "Теріс санды азайтуды қосумен алмастырамыз. −14 + 5 + 4 = -5.",
+        "en": "Subtracting a negative is addition. −14 + 5 + 4 = -5."
+      },
+      "status": "draft",
+      "family_id": "G6-rational_numbers-signed"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-03",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "5 одинаковых тетрадей стоят 900 тенге. Сколько стоят 9 таких тетрадей (в тенге)?",
+        "kk": "5 бірдей дәптер 900 теңге тұрады. Осындай 9 дәптер қанша тұрады (теңгемен)?",
+        "en": "5 identical notebooks cost 900 tenge. What do 9 cost in tenge?"
+      },
+      "answer": "1620",
+      "explanation": {
+        "ru": "Сначала найдём цену одной тетради. 900 ÷ 5 = 180; 180 × 9 = 1620.",
+        "kk": "Алдымен бір дәптердің бағасын табамыз. 900 ÷ 5 = 180; 180 × 9 = 1620.",
+        "en": "First find the unit price. 900 ÷ 5 = 180; 180 × 9 = 1620."
+      },
+      "status": "draft",
+      "family_id": "G6-proportion-unit_price"
+    },
+    {
+      "id": "BP-M-G06-PERCENTAGES-03",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите 20% от 400.",
+        "kk": "400 санының 20%-ын табыңыз.",
+        "en": "Find 20% of 400."
+      },
+      "answer": "80",
+      "explanation": {
+        "ru": "Процент — одна сотая. 400 × 20/100 = 80.",
+        "kk": "Пайыз — жүзден бір бөлік. 400 × 20/100 = 80.",
+        "en": "A percent is one hundredth. 400 × 20/100 = 80."
+      },
+      "status": "draft",
+      "family_id": "G6-percentages-percent_of"
+    },
+    {
+      "id": "BP-M-G06-LINEAR_EQUATIONS-03",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите уравнение: 4x + 7 = 31.",
+        "kk": "Теңдеуді шешіңіз: 4x + 7 = 31.",
+        "en": "Solve: 4x + 7 = 31."
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Вычтем свободный член и разделим на коэффициент. 4x = 24; x = 6.",
+        "kk": "Бос мүшені азайтып, коэффициентке бөлеміз. 4x = 24; x = 6.",
+        "en": "Subtract the constant and divide by the coefficient. 4x = 24; x = 6."
+      },
+      "status": "draft",
+      "family_id": "G6-linear_equations-two_step"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-03",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 5, d = 4. Найдите член с номером 10.",
+        "kk": "Арифметикалық прогрессияда a₁ = 5, d = 4. 10-мүшесін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 5 and d = 4. Find term 10."
+      },
+      "answer": "41",
+      "explanation": {
+        "ru": "Используем формулу n-го члена. 5 + (10 − 1) × 4 = 41.",
+        "kk": "n-ші мүшенің формуласын қолданамыз. 5 + (10 − 1) × 4 = 41.",
+        "en": "Use the nth-term formula. 5 + (10 − 1) × 4 = 41."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-arithmetic_nth"
+    },
+    {
+      "id": "BP-M-G09-QUADRATICS-03",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень уравнения x² − 11x + 28 = 0.",
+        "kk": "x² − 11x + 28 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 11x + 28 = 0."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Разложим на множители и сравним корни. (x − 4)(x − 7) = 0; max(4, 7) = 7.",
+        "kk": "Көбейткіштерге жіктеп, түбірлерді салыстырамыз. (x − 4)(x − 7) = 0; max(4, 7) = 7.",
+        "en": "Factor and compare the roots. (x − 4)(x − 7) = 0; max(4, 7) = 7."
+      },
+      "status": "draft",
+      "family_id": "G9-quadratics-factor_roots"
+    },
+    {
+      "id": "BP-M-G09-GEOMETRY-03",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "geometry",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 15 и 20. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 15 және 20. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 15 and 20. Find its hypotenuse."
+      },
+      "answer": "25",
+      "explanation": {
+        "ru": "Применим теорему Пифагора. √(225 + 400) = 25.",
+        "kk": "Пифагор теоремасын қолданамыз. √(225 + 400) = 25.",
+        "en": "Apply the Pythagorean theorem. √(225 + 400) = 25."
+      },
+      "status": "draft",
+      "family_id": "G9-geometry-pythagorean_triple"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-08",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В геометрической прогрессии b₁ = 20, q = 4. Найдите b₃.",
+        "kk": "Геометриялық прогрессияда b₁ = 20, q = 4. b₃ мәнін табыңыз.",
+        "en": "A geometric sequence has b₁ = 20 and ratio 4. Find b₃."
+      },
+      "answer": "320",
+      "explanation": {
+        "ru": "Первый член умножаем на знаменатель прогрессии в степени 2. 20 × 4² = 320.",
+        "kk": "Бірінші мүшені прогрессия еселігінің квадратына көбейтеміз. 20 × 4² = 320.",
+        "en": "Multiply the first term by the square of the common ratio. 20 × 4² = 320."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-geometric_nth"
+    },
+    {
+      "id": "BP-M-G06-RATIONAL_NUMBERS-04",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: −17 + 6 − (−5).",
+        "kk": "Есептеңіз: −17 + 6 − (−5).",
+        "en": "Evaluate: −17 + 6 − (−5)."
+      },
+      "answer": "-6",
+      "explanation": {
+        "ru": "Вычитание отрицательного числа заменяем сложением. −17 + 6 + 5 = -6.",
+        "kk": "Теріс санды азайтуды қосумен алмастырамыз. −17 + 6 + 5 = -6.",
+        "en": "Subtracting a negative is addition. −17 + 6 + 5 = -6."
+      },
+      "status": "draft",
+      "family_id": "G6-rational_numbers-signed"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-04",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "6 одинаковых тетрадей стоят 1260 тенге. Сколько стоят 10 таких тетрадей (в тенге)?",
+        "kk": "6 бірдей дәптер 1260 теңге тұрады. Осындай 10 дәптер қанша тұрады (теңгемен)?",
+        "en": "6 identical notebooks cost 1260 tenge. What do 10 cost in tenge?"
+      },
+      "answer": "2100",
+      "explanation": {
+        "ru": "Сначала найдём цену одной тетради. 1260 ÷ 6 = 210; 210 × 10 = 2100.",
+        "kk": "Алдымен бір дәптердің бағасын табамыз. 1260 ÷ 6 = 210; 210 × 10 = 2100.",
+        "en": "First find the unit price. 1260 ÷ 6 = 210; 210 × 10 = 2100."
+      },
+      "status": "draft",
+      "family_id": "G6-proportion-unit_price"
+    },
+    {
+      "id": "BP-M-G06-PERCENTAGES-04",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите 25% от 500.",
+        "kk": "500 санының 25%-ын табыңыз.",
+        "en": "Find 25% of 500."
+      },
+      "answer": "125",
+      "explanation": {
+        "ru": "Процент — одна сотая. 500 × 25/100 = 125.",
+        "kk": "Пайыз — жүзден бір бөлік. 500 × 25/100 = 125.",
+        "en": "A percent is one hundredth. 500 × 25/100 = 125."
+      },
+      "status": "draft",
+      "family_id": "G6-percentages-percent_of"
+    },
+    {
+      "id": "BP-M-G06-LINEAR_EQUATIONS-04",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите уравнение: 5x + 8 = 43.",
+        "kk": "Теңдеуді шешіңіз: 5x + 8 = 43.",
+        "en": "Solve: 5x + 8 = 43."
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Вычтем свободный член и разделим на коэффициент. 5x = 35; x = 7.",
+        "kk": "Бос мүшені азайтып, коэффициентке бөлеміз. 5x = 35; x = 7.",
+        "en": "Subtract the constant and divide by the coefficient. 5x = 35; x = 7."
+      },
+      "status": "draft",
+      "family_id": "G6-linear_equations-two_step"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-04",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 6, d = 5. Найдите член с номером 11.",
+        "kk": "Арифметикалық прогрессияда a₁ = 6, d = 5. 11-мүшесін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 6 and d = 5. Find term 11."
+      },
+      "answer": "56",
+      "explanation": {
+        "ru": "Используем формулу n-го члена. 6 + (11 − 1) × 5 = 56.",
+        "kk": "n-ші мүшенің формуласын қолданамыз. 6 + (11 − 1) × 5 = 56.",
+        "en": "Use the nth-term formula. 6 + (11 − 1) × 5 = 56."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-arithmetic_nth"
+    },
+    {
+      "id": "BP-M-G09-QUADRATICS-04",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень уравнения x² − 13x + 40 = 0.",
+        "kk": "x² − 13x + 40 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 13x + 40 = 0."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Разложим на множители и сравним корни. (x − 5)(x − 8) = 0; max(5, 8) = 8.",
+        "kk": "Көбейткіштерге жіктеп, түбірлерді салыстырамыз. (x − 5)(x − 8) = 0; max(5, 8) = 8.",
+        "en": "Factor and compare the roots. (x − 5)(x − 8) = 0; max(5, 8) = 8."
+      },
+      "status": "draft",
+      "family_id": "G9-quadratics-factor_roots"
+    },
+    {
+      "id": "BP-M-G09-GEOMETRY-04",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "geometry",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 18 и 24. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 18 және 24. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 18 and 24. Find its hypotenuse."
+      },
+      "answer": "30",
+      "explanation": {
+        "ru": "Применим теорему Пифагора. √(324 + 576) = 30.",
+        "kk": "Пифагор теоремасын қолданамыз. √(324 + 576) = 30.",
+        "en": "Apply the Pythagorean theorem. √(324 + 576) = 30."
+      },
+      "status": "draft",
+      "family_id": "G9-geometry-pythagorean_triple"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-09",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В геометрической прогрессии b₁ = 25, q = 5. Найдите b₃.",
+        "kk": "Геометриялық прогрессияда b₁ = 25, q = 5. b₃ мәнін табыңыз.",
+        "en": "A geometric sequence has b₁ = 25 and ratio 5. Find b₃."
+      },
+      "answer": "625",
+      "explanation": {
+        "ru": "Первый член умножаем на знаменатель прогрессии в степени 2. 25 × 5² = 625.",
+        "kk": "Бірінші мүшені прогрессия еселігінің квадратына көбейтеміз. 25 × 5² = 625.",
+        "en": "Multiply the first term by the square of the common ratio. 25 × 5² = 625."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-geometric_nth"
+    },
+    {
+      "id": "BP-M-G06-RATIONAL_NUMBERS-05",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите: −20 + 7 − (−6).",
+        "kk": "Есептеңіз: −20 + 7 − (−6).",
+        "en": "Evaluate: −20 + 7 − (−6)."
+      },
+      "answer": "-7",
+      "explanation": {
+        "ru": "Вычитание отрицательного числа заменяем сложением. −20 + 7 + 6 = -7.",
+        "kk": "Теріс санды азайтуды қосумен алмастырамыз. −20 + 7 + 6 = -7.",
+        "en": "Subtracting a negative is addition. −20 + 7 + 6 = -7."
+      },
+      "status": "draft",
+      "family_id": "G6-rational_numbers-signed"
+    },
+    {
+      "id": "BP-M-G06-PROPORTION-05",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "7 одинаковых тетрадей стоят 1680 тенге. Сколько стоят 11 таких тетрадей (в тенге)?",
+        "kk": "7 бірдей дәптер 1680 теңге тұрады. Осындай 11 дәптер қанша тұрады (теңгемен)?",
+        "en": "7 identical notebooks cost 1680 tenge. What do 11 cost in tenge?"
+      },
+      "answer": "2640",
+      "explanation": {
+        "ru": "Сначала найдём цену одной тетради. 1680 ÷ 7 = 240; 240 × 11 = 2640.",
+        "kk": "Алдымен бір дәптердің бағасын табамыз. 1680 ÷ 7 = 240; 240 × 11 = 2640.",
+        "en": "First find the unit price. 1680 ÷ 7 = 240; 240 × 11 = 2640."
+      },
+      "status": "draft",
+      "family_id": "G6-proportion-unit_price"
+    },
+    {
+      "id": "BP-M-G06-PERCENTAGES-05",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "percentages",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите 30% от 600.",
+        "kk": "600 санының 30%-ын табыңыз.",
+        "en": "Find 30% of 600."
+      },
+      "answer": "180",
+      "explanation": {
+        "ru": "Процент — одна сотая. 600 × 30/100 = 180.",
+        "kk": "Пайыз — жүзден бір бөлік. 600 × 30/100 = 180.",
+        "en": "A percent is one hundredth. 600 × 30/100 = 180."
+      },
+      "status": "draft",
+      "family_id": "G6-percentages-percent_of"
+    },
+    {
+      "id": "BP-M-G06-LINEAR_EQUATIONS-05",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "linear_equations",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите уравнение: 6x + 9 = 57.",
+        "kk": "Теңдеуді шешіңіз: 6x + 9 = 57.",
+        "en": "Solve: 6x + 9 = 57."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Вычтем свободный член и разделим на коэффициент. 6x = 48; x = 8.",
+        "kk": "Бос мүшені азайтып, коэффициентке бөлеміз. 6x = 48; x = 8.",
+        "en": "Subtract the constant and divide by the coefficient. 6x = 48; x = 8."
+      },
+      "status": "draft",
+      "family_id": "G6-linear_equations-two_step"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-05",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 7, d = 6. Найдите член с номером 12.",
+        "kk": "Арифметикалық прогрессияда a₁ = 7, d = 6. 12-мүшесін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 7 and d = 6. Find term 12."
+      },
+      "answer": "73",
+      "explanation": {
+        "ru": "Используем формулу n-го члена. 7 + (12 − 1) × 6 = 73.",
+        "kk": "n-ші мүшенің формуласын қолданамыз. 7 + (12 − 1) × 6 = 73.",
+        "en": "Use the nth-term formula. 7 + (12 − 1) × 6 = 73."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-arithmetic_nth"
+    },
+    {
+      "id": "BP-M-G09-QUADRATICS-05",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "quadratics",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень уравнения x² − 15x + 54 = 0.",
+        "kk": "x² − 15x + 54 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 15x + 54 = 0."
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Разложим на множители и сравним корни. (x − 6)(x − 9) = 0; max(6, 9) = 9.",
+        "kk": "Көбейткіштерге жіктеп, түбірлерді салыстырамыз. (x − 6)(x − 9) = 0; max(6, 9) = 9.",
+        "en": "Factor and compare the roots. (x − 6)(x − 9) = 0; max(6, 9) = 9."
+      },
+      "status": "draft",
+      "family_id": "G9-quadratics-factor_roots"
+    },
+    {
+      "id": "BP-M-G09-GEOMETRY-05",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "geometry",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты прямоугольного треугольника равны 21 и 28. Найдите гипотенузу.",
+        "kk": "Тікбұрышты үшбұрыштың катеттері 21 және 28. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 21 and 28. Find its hypotenuse."
+      },
+      "answer": "35",
+      "explanation": {
+        "ru": "Применим теорему Пифагора. √(441 + 784) = 35.",
+        "kk": "Пифагор теоремасын қолданамыз. √(441 + 784) = 35.",
+        "en": "Apply the Pythagorean theorem. √(441 + 784) = 35."
+      },
+      "status": "draft",
+      "family_id": "G9-geometry-pythagorean_triple"
+    },
+    {
+      "id": "BP-M-G09-SEQUENCES-10",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В геометрической прогрессии b₁ = 30, q = 6. Найдите b₃.",
+        "kk": "Геометриялық прогрессияда b₁ = 30, q = 6. b₃ мәнін табыңыз.",
+        "en": "A geometric sequence has b₁ = 30 and ratio 6. Find b₃."
+      },
+      "answer": "1080",
+      "explanation": {
+        "ru": "Первый член умножаем на знаменатель прогрессии в степени 2. 30 × 6² = 1080.",
+        "kk": "Бірінші мүшені прогрессия еселігінің квадратына көбейтеміз. 30 × 6² = 1080.",
+        "en": "Multiply the first term by the square of the common ratio. 30 × 6² = 1080."
+      },
+      "status": "draft",
+      "family_id": "G9-sequences-geometric_nth"
+    }
+  ]
+}
