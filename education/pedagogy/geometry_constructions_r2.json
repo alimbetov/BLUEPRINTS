@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "notes": "Five distinct compass-straightedge constructions; diagrams are teaching-stage schematic assets. Staged, manual assessment.",
+  "items": [
+    {
+      "id": "GEO-CONSTRUCT-002",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Дан угол AOB меньше 180°. Постройте его биссектрису циркулем и линейкой.",
+        "kk": "180°-тан кіші AOB бұрышы берілген. Биссектрисасын циркуль және сызғышпен салыңыз.",
+        "en": "Given angle AOB less than 180°, construct its bisector with compass and straightedge."
+      },
+      "given": {
+        "ru": "Два различных луча OA, OB, ненулевой угол.",
+        "kk": "OA, OB екі түрлі сәуле, нөлден өзге бұрыш.",
+        "en": "Two distinct rays OA, OB, nonzero angle."
+      },
+      "goal": {
+        "ru": "Построить луч OP, делящий угол пополам.",
+        "kk": "Бұрышты тең екіге бөлетін OP сәулесін салу.",
+        "en": "Construct ray OP dividing the angle into equal halves."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Из O проведём дугу, пересекающую лучи в C и D.",
+            "kk": "O-дан сәулелерді C және D-де қиып өтетін доға жүргіземіз.",
+            "en": "Draw an arc centred at O meeting rays at C,D."
+          },
+          "why": {
+            "ru": "Одинаковый радиус даёт OC=OD.",
+            "kk": "Бірдей радиус OC=OD береді.",
+            "en": "The same radius gives OC=OD."
+          }
+        },
+        {
+          "action": {
+            "ru": "Из C и D тем же раствором OC проведём дуги; выберем пересечение P, отличное от O.",
+            "kk": "C мен D-ден OC ашасымен доғалар жүргізіп, O-дан өзге P қиылысуын таңдаймыз.",
+            "en": "Draw arcs centred at C,D with radius OC; choose their intersection P distinct from O."
+          },
+          "why": {
+            "ru": "CP=DP. При угле строго между 0° и 180° второе пересечение лежит внутри угла.",
+            "kk": "CP=DP. 0° пен 180° арасындағы бұрышта екінші қиылысу бұрыш ішінде жатады.",
+            "en": "CP=DP. For an angle strictly between 0° and 180°, the second intersection lies inside the angle."
+          }
+        },
+        {
+          "action": {
+            "ru": "Проведём луч OP.",
+            "kk": "OP сәулесін жүргіземіз.",
+            "en": "Draw ray OP."
+          },
+          "why": {
+            "ru": "OCP и ODP равны по трём сторонам: OC=OD, CP=DP, OP общая. Поэтому ∠COP=∠POD.",
+            "kk": "OCP және ODP үш қабырға бойынша тең: OC=OD, CP=DP, OP ортақ. Сондықтан ∠COP=∠POD.",
+            "en": "OCP and ODP are congruent by SSS: OC=OD, CP=DP, shared OP. Hence ∠COP=∠POD."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "OP — биссектриса AOB.",
+        "kk": "OP — AOB биссектрисасы.",
+        "en": "OP bisects AOB."
+      },
+      "rubric": [
+        {
+          "ru": "Равные расстояния OC и OD.",
+          "kk": "OC және OD тең қашықтықтары.",
+          "en": "Equal OC and OD."
+        },
+        {
+          "ru": "Равные растворы и второе пересечение.",
+          "kk": "Бірдей ашалар және екінші қиылысу.",
+          "en": "Equal compass widths and second intersection."
+        },
+        {
+          "ru": "Обоснование SSS.",
+          "kk": "SSS негіздемесі.",
+          "en": "SSS justification."
+        }
+      ],
+      "mistake": {
+        "ru": "Делить угол пополам на глаз.",
+        "kk": "Бұрышты көзбен тең бөлу.",
+        "en": "Bisect by eye."
+      },
+      "diagram": {
+        "kind": "angle_bisector",
+        "caption": {
+          "ru": "Схема равных дуг, точка P внутри угла.",
+          "kk": "Тең доғалар сызбасы, P бұрыш ішінде.",
+          "en": "Equal-arc scheme; P lies inside the angle."
+        },
+        "alt": {
+          "ru": "Схема равных дуг, точка P внутри угла.",
+          "kk": "Тең доғалар сызбасы, P бұрыш ішінде.",
+          "en": "Equal-arc scheme; P lies inside the angle."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M35 100L265 30 M35 100L265 170 M35 100H260\" stroke=\"#334155\"/><circle cx=\"112\" cy=\"76.565\" r=\"80.49\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\"/><circle cx=\"112\" cy=\"123.435\" r=\"80.49\" stroke=\"#0f766e\" stroke-dasharray=\"4 3\"/><text x=\"20\" y=\"100\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">O</text><text x=\"270\" y=\"30\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">A</text><text x=\"270\" y=\"175\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">B</text><text x=\"110\" y=\"68\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">C</text><text x=\"110\" y=\"139\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">D</text><text x=\"193\" y=\"94\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">P</text></svg>"
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-CONSTRUCT-003",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 3,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Дана прямая l и точка P на ней. Постройте перпендикуляр к l через P.",
+        "kk": "l түзуі және оның бойындағы P нүктесі берілген. P арқылы l-ге перпендикуляр салыңыз.",
+        "en": "Given line l and point P on it, construct a perpendicular through P."
+      },
+      "given": {
+        "ru": "P∈l; циркуль и линейка.",
+        "kk": "P∈l; циркуль және сызғыш.",
+        "en": "P∈l; compass and straightedge."
+      },
+      "goal": {
+        "ru": "Построить прямую через P под углом 90° к l.",
+        "kk": "P арқылы l-ге 90° бұрыш жасайтын түзу салу.",
+        "en": "Construct a line through P at 90° to l."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Отложим из P одинаковые расстояния в обе стороны по l, получив A и B.",
+            "kk": "P-дан l бойымен екі жаққа тең қашықтық белгілеп, A және B аламыз.",
+            "en": "Mark equal distances from P on either side of l to obtain A,B."
+          },
+          "why": {
+            "ru": "PA=PB, значит P — середина AB.",
+            "kk": "PA=PB, демек P — AB ортасы.",
+            "en": "PA=PB, so P is the midpoint of AB."
+          }
+        },
+        {
+          "action": {
+            "ru": "Из A и B проведём дуги радиуса AB, отметим пересечения Q и R.",
+            "kk": "A және B-ден AB радиусты доға жүргізіп, Q және R қиылысуларын белгілейміз.",
+            "en": "Draw arcs centred at A,B with radius AB; mark Q,R."
+          },
+          "why": {
+            "ru": "Q и R равноудалены от A и B.",
+            "kk": "Q және R A мен B-ден тең қашықтықта.",
+            "en": "Q and R are equidistant from A and B."
+          }
+        },
+        {
+          "action": {
+            "ru": "Соединим Q и R.",
+            "kk": "Q және R-ді қосамыз.",
+            "en": "Join Q and R."
+          },
+          "why": {
+            "ru": "QR — серединный перпендикуляр AB, поэтому проходит через P.",
+            "kk": "QR — AB орта перпендикуляры, сондықтан P арқылы өтеді.",
+            "en": "QR is the perpendicular bisector of AB and passes through P."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "QR⊥l и P∈QR.",
+        "kk": "QR⊥l және P∈QR.",
+        "en": "QR⊥l and P∈QR."
+      },
+      "rubric": [
+        {
+          "ru": "PA=PB.",
+          "kk": "PA=PB.",
+          "en": "PA=PB."
+        },
+        {
+          "ru": "Две точки пересечения равных дуг.",
+          "kk": "Тең доғалардың екі қиылысуы.",
+          "en": "Two equal-arc intersections."
+        },
+        {
+          "ru": "Обоснован серединный перпендикуляр.",
+          "kk": "Орта перпендикуляр негізделген.",
+          "en": "Perpendicular bisector justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Использовать только одну дугу и угадывать направление.",
+        "kk": "Бір доғамен бағытты болжау.",
+        "en": "Use one arc and guess direction."
+      },
+      "diagram": {
+        "kind": "perpendicular_on_line",
+        "caption": {
+          "ru": "P — середина вспомогательного отрезка AB.",
+          "kk": "P — көмекші AB кесіндісінің ортасы.",
+          "en": "P is the midpoint of auxiliary segment AB."
+        },
+        "alt": {
+          "ru": "P — середина вспомогательного отрезка AB.",
+          "kk": "P — көмекші AB кесіндісінің ортасы.",
+          "en": "P is the midpoint of auxiliary segment AB."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M15 100H285 M150 10V190\"/><circle cx=\"105\" cy=\"100\" r=\"90\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\"/><circle cx=\"195\" cy=\"100\" r=\"90\" stroke=\"#0f766e\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"115\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">A</text><text x=\"195\" y=\"115\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">B</text><text x=\"154\" y=\"115\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">P</text><text x=\"155\" y=\"20\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">Q</text><text x=\"155\" y=\"185\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">R</text><text x=\"280\" y=\"94\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">l</text></svg>"
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-CONSTRUCT-004",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "angles",
+      "difficulty": 4,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Дана прямая l и точка P вне неё. Опустите перпендикуляр из P на l.",
+        "kk": "l түзуі және одан тыс P нүктесі берілген. P-дан l-ге перпендикуляр түсіріңіз.",
+        "en": "Given line l and point P outside it, construct a perpendicular from P to l."
+      },
+      "given": {
+        "ru": "P∉l; разрешены циркуль и линейка без делений.",
+        "kk": "P∉l; циркуль мен бөліксіз сызғыш рұқсат.",
+        "en": "P∉l; compass and unmarked straightedge allowed."
+      },
+      "goal": {
+        "ru": "Найти основание H перпендикуляра на l.",
+        "kk": "l бойындағы перпендикуляр табаны H-ты табу.",
+        "en": "Find foot H of the perpendicular on l."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Выберем точку на l и увеличим раствор, пока окружность с центром P не пересечёт l в двух точках A и B.",
+            "kk": "l бойынан нүкте таңдап, P центрлі шеңбер l-ді A және B-де қиғанша ашаны үлкейтеміз.",
+            "en": "Choose a point on l and increase the compass width until the circle centred at P cuts l at A,B."
+          },
+          "why": {
+            "ru": "Радиус больше расстояния от P до прямой; PA=PB.",
+            "kk": "Радиус P-дан түзуге дейінгі қашықтықтан үлкен; PA=PB.",
+            "en": "Radius exceeds the distance to the line; PA=PB."
+          }
+        },
+        {
+          "action": {
+            "ru": "Построим середину H отрезка AB способом равных дуг.",
+            "kk": "AB кесіндісінің H ортасын тең доғалар әдісімен саламыз.",
+            "en": "Construct midpoint H of AB using equal arcs."
+          },
+          "why": {
+            "ru": "PH лежит на серединном перпендикуляре, так как P равноудалена от A и B.",
+            "kk": "P A мен B-ден тең қашықтықта болғандықтан PH орта перпендикулярда жатады.",
+            "en": "PH is on the perpendicular bisector because P is equidistant from A and B."
+          }
+        },
+        {
+          "action": {
+            "ru": "Проведём PH.",
+            "kk": "PH жүргіземіз.",
+            "en": "Draw PH."
+          },
+          "why": {
+            "ru": "Серединный перпендикуляр перпендикулярен AB, а AB лежит на l.",
+            "kk": "Орта перпендикуляр AB-ға перпендикуляр, AB l бойында жатыр.",
+            "en": "The perpendicular bisector is perpendicular to AB, which lies on l."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "PH⊥l; H∈l.",
+        "kk": "PH⊥l; H∈l.",
+        "en": "PH⊥l; H∈l."
+      },
+      "rubric": [
+        {
+          "ru": "Получены две различные точки A,B.",
+          "kk": "Екі түрлі A,B нүктесі алынған.",
+          "en": "Two distinct A,B obtained."
+        },
+        {
+          "ru": "Построена середина AB.",
+          "kk": "AB ортасы салынған.",
+          "en": "Midpoint of AB constructed."
+        },
+        {
+          "ru": "Обоснована перпендикулярность.",
+          "kk": "Перпендикулярлық негізделген.",
+          "en": "Perpendicularity justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Взять касательную окружность с единственной точкой пересечения вместо двух.",
+        "kk": "Екі қиылысу орнына бір жанасу нүктелі шеңбер алу.",
+        "en": "Use a tangent circle giving only one intersection."
+      },
+      "diagram": {
+        "kind": "perpendicular_outside",
+        "caption": {
+          "ru": "A и B — пересечения окружности с прямой.",
+          "kk": "A және B — шеңбер мен түзудің қиылысулары.",
+          "en": "A and B are the circle-line intersections."
+        },
+        "alt": {
+          "ru": "A и B — пересечения окружности с прямой.",
+          "kk": "A және B — шеңбер мен түзудің қиылысулары.",
+          "en": "A and B are the circle-line intersections."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M10 135H290 M150 55V135\"/><circle cx=\"150\" cy=\"55\" r=\"100\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\"/><text x=\"154\" y=\"48\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">P</text><text x=\"84\" y=\"151\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">A</text><text x=\"207\" y=\"151\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">B</text><text x=\"154\" y=\"150\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">H</text><text x=\"280\" y=\"128\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">l</text></svg>"
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-CONSTRUCT-005",
+      "grade": 7,
+      "explanation_grade": 6,
+      "skill": "circles",
+      "difficulty": 3,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Даны отрезки длиной 4, 5 и 6 условных единиц. Постройте треугольник с такими сторонами циркулем и линейкой.",
+        "kk": "Ұзындықтары 4, 5 және 6 шартты бірлік кесінділер берілген. Осындай қабырғалы үшбұрышты циркуль және сызғышпен салыңыз.",
+        "en": "Given segments of lengths 4, 5 and 6 units, construct a triangle with those side lengths using compass and straightedge."
+      },
+      "given": {
+        "ru": "Три заданных отрезка; 4+5>6.",
+        "kk": "Үш берілген кесінді; 4+5>6.",
+        "en": "Three given segments; 4+5>6."
+      },
+      "goal": {
+        "ru": "Построить ABC: AB=6, AC=4, BC=5.",
+        "kk": "ABC салу: AB=6, AC=4, BC=5.",
+        "en": "Construct ABC with AB=6, AC=4, BC=5."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Перенесём циркулем отрезок 6 на прямую, получив A и B.",
+            "kk": "6 кесіндісін циркульмен түзуге көшіріп, A және B аламыз.",
+            "en": "Transfer the length-6 segment onto a line to obtain A,B."
+          },
+          "why": {
+            "ru": "Это будет основание AB.",
+            "kk": "Бұл AB табаны болады.",
+            "en": "This is base AB."
+          }
+        },
+        {
+          "action": {
+            "ru": "Из A проведём дугу радиуса 4, из B — радиуса 5.",
+            "kk": "A-дан 4 радиусты, B-ден 5 радиусты доға жүргіземіз.",
+            "en": "Draw an arc of radius 4 from A and radius 5 from B."
+          },
+          "why": {
+            "ru": "Разность радиусов 1<6, сумма 9>6: окружности имеют два пересечения.",
+            "kk": "Радиустар айырмасы 1<6, қосындысы 9>6: шеңберлер екі нүктеде қиылысады.",
+            "en": "Radius difference 1<6 and sum 9>6: circles intersect twice."
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем одно пересечение C и соединим его с A и B.",
+            "kk": "Бір C қиылысуын таңдап, A және B-мен қосамыз.",
+            "en": "Choose one intersection C and join to A,B."
+          },
+          "why": {
+            "ru": "По определению окружностей AC=4 и BC=5; AB уже равно 6.",
+            "kk": "Шеңбер анықтамасы бойынша AC=4 және BC=5; AB бұрыннан 6.",
+            "en": "By the circle definitions AC=4 and BC=5; AB already equals 6."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "Построен треугольник со сторонами 4,5,6.",
+        "kk": "Қабырғалары 4,5,6 үшбұрышы салынды.",
+        "en": "Triangle with sides 4,5,6 constructed."
+      },
+      "rubric": [
+        {
+          "ru": "Проверена возможность треугольника.",
+          "kk": "Үшбұрыштың мүмкіндігі тексерілген.",
+          "en": "Triangle feasibility checked."
+        },
+        {
+          "ru": "Использованы два правильных радиуса.",
+          "kk": "Екі дұрыс радиус қолданылған.",
+          "en": "Correct two radii used."
+        },
+        {
+          "ru": "Обоснованы все стороны.",
+          "kk": "Барлық қабырға негізделген.",
+          "en": "All side lengths justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Измерять неизвестную вершину линейкой или игнорировать неравенство треугольника.",
+        "kk": "Белгісіз төбені сызғышпен өлшеу не үшбұрыш теңсіздігін елемеу.",
+        "en": "Measure the unknown vertex with a ruler or ignore triangle inequality."
+      },
+      "diagram": {
+        "kind": "sss_triangle",
+        "caption": {
+          "ru": "Пересечение двух окружностей задаёт третью вершину.",
+          "kk": "Екі шеңбер қиылысуы үшінші төбені анықтайды.",
+          "en": "Two circles intersect at the third vertex."
+        },
+        "alt": {
+          "ru": "Пересечение двух окружностей задаёт третью вершину.",
+          "kk": "Екі шеңбер қиылысуы үшінші төбені анықтайды.",
+          "en": "Two circles intersect at the third vertex."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><circle cx=\"75\" cy=\"135\" r=\"100\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\"/><circle cx=\"225\" cy=\"135\" r=\"125\" stroke=\"#0f766e\" stroke-dasharray=\"4 3\"/><path d=\"M75 135H225L131.25 52.32Z\" stroke=\"#334155\"/><text x=\"65\" y=\"150\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">A</text><text x=\"230\" y=\"150\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">B</text><text x=\"130\" y=\"43\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">C</text><text x=\"146\" y=\"153\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">6</text><text x=\"92\" y=\"85\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">4</text><text x=\"185\" y=\"85\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">5</text></svg>"
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    },
+    {
+      "id": "GEO-CONSTRUCT-006",
+      "grade": 8,
+      "explanation_grade": 7,
+      "skill": "circles",
+      "difficulty": 4,
+      "format": "construction",
+      "method_id": "compass_construction",
+      "prompt": {
+        "ru": "Дан невырожденный треугольник ABC. Постройте центр описанной окружности и саму окружность.",
+        "kk": "Азғындалмаған ABC үшбұрышы берілген. Сырттай сызылған шеңбер центрін және шеңберді салыңыз.",
+        "en": "Given nondegenerate triangle ABC, construct its circumcentre and circumcircle."
+      },
+      "given": {
+        "ru": "A,B,C не лежат на одной прямой.",
+        "kk": "A,B,C бір түзуде жатпайды.",
+        "en": "A,B,C are noncollinear."
+      },
+      "goal": {
+        "ru": "Найти O с OA=OB=OC.",
+        "kk": "OA=OB=OC болатын O-ны табу.",
+        "en": "Find O such that OA=OB=OC."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Построим серединный перпендикуляр к AB.",
+            "kk": "AB-ға орта перпендикуляр саламыз.",
+            "en": "Construct the perpendicular bisector of AB."
+          },
+          "why": {
+            "ru": "Все его точки равноудалены от A и B.",
+            "kk": "Оның барлық нүктелері A мен B-ден тең қашықтықта.",
+            "en": "All its points are equidistant from A and B."
+          }
+        },
+        {
+          "action": {
+            "ru": "Построим серединный перпендикуляр к AC и отметим пересечение O.",
+            "kk": "AC-ға орта перпендикуляр салып, O қиылысуын белгілейміз.",
+            "en": "Construct perpendicular bisector of AC and mark intersection O."
+          },
+          "why": {
+            "ru": "AB и AC не параллельны, поэтому их серединные перпендикуляры пересекаются в одной точке. OA=OB и OA=OC.",
+            "kk": "AB және AC параллель емес, сондықтан олардың орта перпендикулярлары бір нүктеде қиылысады. OA=OB және OA=OC.",
+            "en": "AB and AC are nonparallel, so their perpendicular bisectors meet once. OA=OB and OA=OC."
+          }
+        },
+        {
+          "action": {
+            "ru": "Проведём окружность с центром O и радиусом OA.",
+            "kk": "O центрлі, OA радиусты шеңбер жүргіземіз.",
+            "en": "Draw the circle centred at O with radius OA."
+          },
+          "why": {
+            "ru": "Три вершины находятся на одинаковом расстоянии от O, поэтому лежат на этой окружности.",
+            "kk": "Үш төбе O-дан тең қашықтықта, сондықтан осы шеңберде жатады.",
+            "en": "All three vertices have the same distance from O and lie on this circle."
+          }
+        }
+      ],
+      "conclusion": {
+        "ru": "Окружность проходит через A,B,C; O — её центр.",
+        "kk": "Шеңбер A,B,C арқылы өтеді; O — центрі.",
+        "en": "The circle passes through A,B,C; O is its centre."
+      },
+      "rubric": [
+        {
+          "ru": "Построены два серединных перпендикуляра.",
+          "kk": "Екі орта перпендикуляр салынған.",
+          "en": "Two perpendicular bisectors constructed."
+        },
+        {
+          "ru": "Найдено их пересечение.",
+          "kk": "Олардың қиылысуы табылған.",
+          "en": "Intersection found."
+        },
+        {
+          "ru": "Доказано OA=OB=OC.",
+          "kk": "OA=OB=OC дәлелденген.",
+          "en": "OA=OB=OC justified."
+        }
+      ],
+      "mistake": {
+        "ru": "Всегда помещать центр внутрь треугольника; у тупоугольного он снаружи.",
+        "kk": "Центрді әрқашан үшбұрыш ішіне салу; доғал үшбұрышта ол сыртта.",
+        "en": "Always place the centre inside; an obtuse triangle's circumcentre is outside."
+      },
+      "diagram": {
+        "kind": "circumcircle",
+        "caption": {
+          "ru": "Схема острого треугольника; в других случаях O может быть на стороне или вне треугольника.",
+          "kk": "Сүйір үшбұрыш сызбасы; басқа жағдайда O қабырғада не сыртта болуы мүмкін.",
+          "en": "Acute triangle example; in other cases O can be on a side or outside."
+        },
+        "alt": {
+          "ru": "Схема острого треугольника; в других случаях O может быть на стороне или вне треугольника.",
+          "kk": "Сүйір үшбұрыш сызбасы; басқа жағдайда O қабырғада не сыртта болуы мүмкін.",
+          "en": "Acute triangle example; in other cases O can be on a side or outside."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><circle cx=\"150\" cy=\"100\" r=\"80\" stroke=\"#2563eb\"/><path d=\"M150 20L80.718 140H219.282Z M65 51L235 149 M65 149L235 51\" stroke=\"#334155\"/><circle cx=\"150\" cy=\"100\" r=\"3\" fill=\"#0f766e\"/><text x=\"154\" y=\"17\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">A</text><text x=\"69\" y=\"154\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">B</text><text x=\"225\" y=\"154\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">C</text><text x=\"157\" y=\"98\" fill=\"#172554\" stroke=\"none\" font-size=\"12\">O</text></svg>"
+      },
+      "rubric_type": "manual_review",
+      "format_version": 1,
+      "status": "draft"
+    }
+  ]
+}
