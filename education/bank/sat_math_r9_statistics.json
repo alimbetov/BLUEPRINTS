@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-M-R9-001",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R9-1",
+      "prompt": {
+        "ru": "Из 300 учеников случайно выбрали 30 для опроса. Как называется группа из 30 учеников?",
+        "kk": "300 оқушыдан сауалнама үшін 30 оқушы кездейсоқ таңдалды. 30 оқушы тобы қалай аталады?",
+        "en": "From 300 students, 30 are randomly selected for a survey. What is the group of 30 called?"
+      },
+      "answer": "Sample",
+      "explanation": {
+        "ru": "Выборка — часть совокупности, которую непосредственно исследуют. Определим всю группу, о которой хотят узнать. Все 300 учеников образуют генеральную совокупность. N=300 Найдём группу, которую фактически опрашивают. Исследователь выбрал только 30 человек, то есть часть совокупности. n=30 Сопоставим описание с определением. Исследуемая часть называется выборкой. 30/300=0.1",
+        "kk": "Іріктеме — тікелей зерттелетін бас жиынтықтың бөлігі. Зерттелетін толық топты анықтаймыз. Барлық 300 оқушы бас жиынтықты құрайды. N=300 Нақты сауалнамаға қатысатын топты табамыз. Зерттеуші тек 30 адамды, яғни бас жиынтықтың бөлігін таңдады. n=30 Сипаттаманы анықтамамен салыстырамыз. Зерттелетін бөлік іріктеме деп аталады. 30/300=0.1",
+        "en": "A sample is the subset of the population that is directly studied. Identify the full group of interest. All 300 students form the population. N=300 Identify the group actually surveyed. The researcher selected only 30 people, a subset of the population. n=30 Match the description to the definition. The studied subset is a sample. 30/300=0.1"
+      },
+      "status": "draft",
+      "options": [
+        "Sample",
+        "Population",
+        "Mean",
+        "Variable"
+      ],
+      "answer_index": 0
+    },
+    {
+      "id": "BP-SAT-M-R9-002",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "statistical_claims",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-R9-2",
+      "prompt": {
+        "ru": "Из двух случайно сформированных групп добровольцев одна получает новую методику обучения, другая — прежнюю. Что позволяет лучше оценить причинное влияние методики?",
+        "kk": "Еріктілердің кездейсоқ бөлінген екі тобының бірі жаңа оқыту әдісін, екіншісі бұрынғысын алады. Әдістің себептік әсерін бағалауға не көбірек көмектеседі?",
+        "en": "Volunteers are randomly assigned to a new teaching method or the existing method. Which feature best supports estimating a causal effect?"
+      },
+      "answer": "Random assignment to the two methods",
+      "explanation": {
+        "ru": "Случайное распределение по условиям эксперимента уменьшает систематическое смешение факторов. Случайный отбор из населения решает другую задачу — репрезентативность. Определим, кто участвует в исследовании. Добровольцы не обязательно представляют всех учеников. n= n₁+n₂ Определим, как назначают методику. Случайное распределение не позволяет участникам самостоятельно выбирать методику по своему уровню знаний. A/B Разделим причинный вывод и обобщение. При корректном эксперименте сравнение групп поддерживает причинный вывод; для обобщения нужна подходящая выборка. Δ = mean(A)−mean(B)",
+        "kk": "Тәжірибе шарттарына кездейсоқ бөлу факторлардың жүйелі араласуын азайтады. Халықтан кездейсоқ іріктеу басқа міндетті — репрезентативтілікті шешеді. Зерттеуге кім қатысатынын анықтаймыз. Еріктілер барлық оқушыны міндетті түрде сипаттамайды. n= n₁+n₂ Әдіс қалай тағайындалатынын анықтаймыз. Кездейсоқ бөлу қатысушыларға білім деңгейіне қарай әдісті өздері таңдауға мүмкіндік бермейді. A/B Себептік қорытындыны жалпылаудан ажыратамыз. Дұрыс тәжірибеде топтарды салыстыру себептік қорытындыны қолдайды; жалпылауға лайық іріктеме қажет. Δ = mean(A)−mean(B)",
+        "en": "Random assignment reduces systematic confounding. Random sampling addresses a different issue: representativeness. Identify the study participants. Volunteers need not represent every student. n= n₁+n₂ Identify how treatment is assigned. Random assignment prevents participants from selecting treatment based on their own ability. A/B Separate causal inference from generalization. A well-run experiment supports causal inference; generalization needs an appropriate sample. Δ = mean(A)−mean(B)"
+      },
+      "status": "draft",
+      "options": [
+        "Every student in the population participated",
+        "Random assignment to the two methods",
+        "The volunteers chose to participate",
+        "Both methods have names"
+      ],
+      "answer_index": 1
+    },
+    {
+      "id": "BP-SAT-M-R9-003",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "sample_inference",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "SAT-R9-3",
+      "prompt": {
+        "ru": "Опрос оценивает поддержку в 40% с погрешностью 3 процентных пункта. Найдите верхнюю границу в процентах.",
+        "kk": "Сауалнама қолдауды 40% деп, қателік шегін 3 пайыздық тармақ деп бағалайды. Жоғарғы шекті пайызбен табыңыз.",
+        "en": "A survey estimates support at 40% with a margin of error of 3 percentage points. Find the upper endpoint as a percent."
+      },
+      "answer": "43",
+      "explanation": {
+        "ru": "Погрешность в процентных пунктах прибавляется к оценке напрямую. Запишем оценку и погрешность. Обе величины выражены в совместимых единицах. 40±3 Прибавим 3 для верхней границы. Верхняя граница должна быть больше точечной оценки. 40+3=43 Проверим симметрию интервала. Нижняя граница на столько же меньше оценки. [37,43]; 43−40=40−37=3",
+        "kk": "Пайыздық тармақпен берілген қателік шегі бағаға тікелей қосылады. Баға мен қателік шегін жазамыз. Екі шама үйлесімді бірлікте берілген. 40±3 Жоғарғы шек үшін 3 қосамыз. Жоғарғы шек нүктелік бағадан үлкен болуы керек. 40+3=43 Интервал симметриясын тексереміз. Төменгі шек бағадан соншаға кіші. [37,43]; 43−40=40−37=3",
+        "en": "A margin in percentage points is added directly to the estimate. Write the estimate and margin. Both quantities use compatible units. 40±3 Add 3 for the upper endpoint. The upper endpoint exceeds the point estimate. 40+3=43 Check interval symmetry. The lower endpoint is equally far below the estimate. [37,43]; 43−40=40−37=3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R9-004",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "one_variable_data",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R9-4",
+      "prompt": {
+        "ru": "Четыре наблюдения равны 2, 4, 7 и 11. Найдите медиану.",
+        "kk": "Төрт бақылау 2, 4, 7 және 11-ге тең. Медиананы табыңыз.",
+        "en": "Four observations are 2, 4, 7, and 11. Find the median."
+      },
+      "answer": "5.5",
+      "explanation": {
+        "ru": "При чётном числе наблюдений медиана — среднее двух центральных значений упорядоченного набора. Проверим порядок значений. Медиана определяется расположением в отсортированном наборе. 2<4<7<11 Выберем второе и третье значения. В четырёхэлементном наборе нет единственного центрального элемента. 4; 7 Найдём среднее двух центральных чисел. Так получаем точку посередине между ними. (4+7)/2=5.5",
+        "kk": "Бақылау саны жұп болса, медиана — реттелген жиынның екі ортаңғы мәнінің арифметикалық ортасы. Мәндердің ретін тексереміз. Медиана сұрыпталған жиындағы орынға тәуелді. 2<4<7<11 Екінші және үшінші мәндерді таңдаймыз. Төрт элементті жиында жалғыз ортаңғы элемент жоқ. 4; 7 Екі ортаңғы санның ортасын табамыз. Осылай олардың дәл ортасындағы мәнді аламыз. (4+7)/2=5.5",
+        "en": "For an even-sized ordered data set, the median is the mean of its two central values. Check the ordering. The median depends on sorted positions. 2<4<7<11 Select the second and third values. A four-value set has no single central observation. 4; 7 Average the two central values. This gives the midpoint between them. (4+7)/2=5.5"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R9-005",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "one_variable_data",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R9-5",
+      "prompt": {
+        "ru": "Список A содержит 4 числа со средним 12, список B — 6 чисел со средним 17. После объединения удаляют одно наблюдение 21. Найдите среднее оставшихся чисел в виде точной дроби.",
+        "kk": "A тізімінде ортасы 12 болатын 4 сан, B тізімінде ортасы 17 болатын 6 сан бар. Біріктіргеннен кейін 21 мәнді бір бақылау алынады. Қалған сандардың ортасын дәл бөлшекпен табыңыз.",
+        "en": "List A has 4 values with mean 12; list B has 6 values with mean 17. After merging the lists, one observation of 21 is removed. Find the mean of the remaining values as an exact fraction."
+      },
+      "answer": "43/3",
+      "explanation": {
+        "ru": "Среднее рассчитывается из общей суммы и общего числа наблюдений. Средние групп нельзя просто усреднять, если размеры различны. Восстановим суммы обеих групп. Среднее умножаем на число наблюдений, отменяя исходное деление. 4×12=48; 6×17=102 Сложим суммы и размеры групп. Объединённый список содержит все наблюдения, включая одинаковые значения. 48+102=150; 4+6=10 Удалим одно наблюдение 21. Уменьшаются и сумма, и число наблюдений. 150−21=129; 10−1=9 Разделим обновлённую сумму на новый размер. Старый знаменатель 10 больше не применим. 129/9=43/3",
+        "kk": "Орташа жалпы қосынды мен бақылаулар санынан есептеледі. Топ көлемдері әртүрлі болса, олардың орташаларын жай орташалауға болмайды. Екі топтың қосындыларын қалпына келтіреміз. Бастапқы бөлуді кері қайтару үшін орташаны бақылау санына көбейтеміз. 4×12=48; 6×17=102 Топтардың қосындылары мен көлемдерін қосамыз. Біріккен тізім бірдей мәндерді қоса барлық бақылауды қамтиды. 48+102=150; 4+6=10 21 мәнді бір бақылауды алып тастаймыз. Қосынды да, бақылау саны да азаяды. 150−21=129; 10−1=9 Жаңартылған қосындыны жаңа көлемге бөлеміз. Ескі 10 бөлімі енді қолданылмайды. 129/9=43/3",
+        "en": "A mean uses total sum and count. Do not simply average group means when group sizes differ. Recover both group totals. Multiply mean by count to reverse division. 4×12=48; 6×17=102 Combine totals and counts. The combined list retains all observations, including repeated values. 48+102=150; 4+6=10 Remove one observation of 21. Both total and count decrease. 150−21=129; 10−1=9 Divide the updated total by the new count. The old denominator 10 no longer applies. 129/9=43/3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R9-006",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "two_variable_data",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R9-6",
+      "prompt": {
+        "ru": "Модель стоимости y=8x+15, где x — количество изделий, y — цена в долларах. Что означает 8?",
+        "kk": "Құн моделі y=8x+15, x — бұйым саны, y — доллардағы баға. 8 нені білдіреді?",
+        "en": "A cost model is y=8x+15, where x is the number of items and y is dollars. What does 8 represent?"
+      },
+      "answer": "The cost increases by $8 per additional item.",
+      "explanation": {
+        "ru": "В линейной модели y=mx+b коэффициент m показывает изменение y на одну единицу x. Вычислим стоимость при нуле изделий. Это выделяет фиксированную часть модели. y(0)=15 Вычислим стоимость одного изделия с фиксированной платой. Изменяем x ровно на единицу. y(1)=23 Вычтем первоначальное значение. Разность показывает добавочную цену за одну единицу. 23−15=8",
+        "kk": "y=mx+b сызықтық моделінде m коэффициенті x бірлікке өзгергендегі y өзгерісін көрсетеді. Нөл бұйым кезіндегі құнды есептейміз. Бұл модельдің тұрақты бөлігін көрсетеді. y(0)=15 Тұрақты төлеммен бір бұйымның құнын есептейміз. x-ті дәл бір бірлікке өзгертеміз. y(1)=23 Бастапқы мәнді азайтамыз. Айырма бір бірлікке қосымша құнды көрсетеді. 23−15=8",
+        "en": "In y=mx+b, m is the change in y for one additional unit of x. Evaluate cost at zero items. This identifies the fixed component. y(0)=15 Evaluate one item including the fixed charge. Change x by exactly one unit. y(1)=23 Subtract the initial value. The difference gives the incremental price per item. 23−15=8"
+      },
+      "status": "draft",
+      "options": [
+        "The price decreases by $8 per item.",
+        "The cost increases by $8 per additional item.",
+        "The fixed fee is $8.",
+        "Eight items cost $15."
+      ],
+      "answer_index": 1
+    },
+    {
+      "id": "BP-SAT-M-R9-007",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "probability",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "SAT-R9-7",
+      "prompt": {
+        "ru": "В коробке 3 красных и 7 синих жетонов. Найдите вероятность того, что случайный жетон не красный.",
+        "kk": "Қорапта 3 қызыл және 7 көк жетон бар. Кездейсоқ жетонның қызыл емес болу ықтималдығын табыңыз.",
+        "en": "A box contains 3 red and 7 blue tokens. Find the probability a randomly drawn token is not red."
+      },
+      "answer": "7/10",
+      "explanation": {
+        "ru": "Вероятность противоположного события равна единице минус вероятность исходного события. Найдём общее количество жетонов. Каждый жетон считается одним равновозможным исходом. 3+7=10 Найдём вероятность красного жетона. Три благоприятных исхода из десяти. P(R)=3/10 Вычтем эту вероятность из единицы. Красный и не красный образуют все возможные исходы без пересечения. 1−3/10=7/10",
+        "kk": "Қарама-қарсы оқиғаның ықтималдығы бірден бастапқы оқиға ықтималдығын азайтқанға тең. Жетондардың жалпы санын табамыз. Әр жетон тең мүмкіндікті бір нәтиже болып саналады. 3+7=10 Қызыл жетон ықтималдығын табамыз. Оннан үш қолайлы нәтиже. P(R)=3/10 Бұл ықтималдықты бірден азайтамыз. Қызыл және қызыл емес оқиғалар қиылыспай барлық нәтижені қамтиды. 1−3/10=7/10",
+        "en": "The probability of a complement equals one minus the probability of the original event. Count all tokens. Each token is an equally likely outcome. 3+7=10 Find the probability of red. Three favourable outcomes out of ten. P(R)=3/10 Subtract from one. Red and not red partition all outcomes. 1−3/10=7/10"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-M-R9-008",
+      "track": "sat_math",
+      "grade": null,
+      "skill": "problem_solving_data_analysis",
+      "sat_skill_id": "two_variable_data",
+      "difficulty": 5,
+      "format": "numeric",
+      "family_id": "SAT-R9-8",
+      "prompt": {
+        "ru": "Модель A предсказывает y=2x+3, модель B — y=3x−1. При x=6 наблюдаемое y=16. Найдите абсолютный остаток B минус абсолютный остаток A.",
+        "kk": "A моделі y=2x+3, B моделі y=3x−1 деп болжайды. x=6 кезінде бақыланған y=16. B абсолют қалдығынан A абсолют қалдығын азайтыңыз.",
+        "en": "Model A predicts y=2x+3, model B predicts y=3x−1. At x=6, observed y=16. Find the absolute residual of B minus the absolute residual of A."
+      },
+      "answer": "0",
+      "explanation": {
+        "ru": "Остаток — наблюдение минус прогноз, а абсолютный остаток измеряет величину ошибки без её знака. Рассчитаем оба прогноза. Обе модели оцениваем на одном и том же входе, чтобы сравнение было сопоставимым. A(6)=15; B(6)=17 Найдём остатки со знаками. Вычитаем прогноз из наблюдения, а не наоборот. e_A=16−15=1; e_B=16−17=−1 Сравним модули остатков. Модуль устраняет знак, поэтому одинаковые отклонения в противоположных направлениях равны по величине. |e_A|=1; |e_B|=1 Вычтем первый модуль из второго. Ошибки одинаковы по величине, поэтому преимущества по этому наблюдению нет. 1−1=0",
+        "kk": "Қалдық — бақылау минус болжам; абсолют қалдық қате шамасын таңбасыз өлшейді. Екі болжамды есептейміз. Салыстыру үшін екі модельді бірдей кіріс мәнінде бағалаймыз. A(6)=15; B(6)=17 Таңбалы қалдықтарды табамыз. Бақылаудан болжамды азайтамыз, керісінше емес. e_A=16−15=1; e_B=16−17=−1 Қалдықтардың модульдерін салыстырамыз. Модуль таңбаны жояды, сондықтан қарама-қарсы бағыттағы бірдей ауытқулардың шамасы тең. |e_A|=1; |e_B|=1 Екінші модульден біріншісін азайтамыз. Қателердің шамасы тең, сондықтан осы бақылауда артықшылық жоқ. 1−1=0",
+        "en": "A residual is observed minus predicted; its absolute value measures error magnitude without direction. Compute both predictions. Evaluate both models at the same input for a fair comparison. A(6)=15; B(6)=17 Find signed residuals. Subtract predicted from observed, not the reverse. e_A=16−15=1; e_B=16−17=−1 Compare absolute residuals. Absolute value removes sign, so equal opposite deviations have equal magnitude. |e_A|=1; |e_B|=1 Subtract the first magnitude from the second. The errors have equal magnitude, so neither has an advantage on this observation. 1−1=0"
+      },
+      "status": "draft"
+    }
+  ]
+}
