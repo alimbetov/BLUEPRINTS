@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "source": "https://satsuite.collegeboard.org/practice/content-domains",
+  "source_type": "public taxonomy, checked 2026-12-09",
+  "difficulty_policy": "L1–L5 editorial teaching ladder, not College Board calibrated difficulty or scaled score",
+  "domains": [
+    {
+      "track": "sat_math",
+      "id": "algebra",
+      "title": {
+        "ru": "Алгебра",
+        "kk": "Алгебра",
+        "en": "Algebra"
+      },
+      "skills": [
+        {
+          "id": "linear_one",
+          "title": {
+            "ru": "Линейные уравнения с одной переменной",
+            "kk": "Бір айнымалысы бар сызықтық теңдеулер",
+            "en": "Linear equations in one variable"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "linear_functions",
+          "title": {
+            "ru": "Линейные функции",
+            "kk": "Сызықтық функциялар",
+            "en": "Linear functions"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "linear_two",
+          "title": {
+            "ru": "Линейные уравнения с двумя переменными",
+            "kk": "Екі айнымалысы бар сызықтық теңдеулер",
+            "en": "Linear equations in two variables"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "linear_systems",
+          "title": {
+            "ru": "Системы линейных уравнений",
+            "kk": "Сызықтық теңдеулер жүйелері",
+            "en": "Systems of two linear equations in two variables"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "linear_inequalities",
+          "title": {
+            "ru": "Линейные неравенства",
+            "kk": "Сызықтық теңсіздіктер",
+            "en": "Linear inequalities in one or two variables"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_math",
+      "id": "advanced_math",
+      "title": {
+        "ru": "Продвинутая математика",
+        "kk": "Күрделі математика",
+        "en": "Advanced Math"
+      },
+      "skills": [
+        {
+          "id": "nonlinear_functions",
+          "title": {
+            "ru": "Нелинейные функции",
+            "kk": "Сызықтық емес функциялар",
+            "en": "Nonlinear functions"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "nonlinear_one",
+          "title": {
+            "ru": "Нелинейные уравнения с одной переменной",
+            "kk": "Бір айнымалысы бар сызықтық емес теңдеулер",
+            "en": "Nonlinear equations in one variable"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "nonlinear_systems",
+          "title": {
+            "ru": "Системы с нелинейными уравнениями",
+            "kk": "Сызықтық емес теңдеулері бар жүйелер",
+            "en": "Systems of equations in two variables"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "equivalent_expressions",
+          "title": {
+            "ru": "Равносильные выражения",
+            "kk": "Мәндері тең өрнектер",
+            "en": "Equivalent expressions"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_math",
+      "id": "problem_solving_data_analysis",
+      "title": {
+        "ru": "Анализ данных и прикладные задачи",
+        "kk": "Деректерді талдау және қолданбалы есептер",
+        "en": "Problem-Solving and Data Analysis"
+      },
+      "skills": [
+        {
+          "id": "ratios_rates_units",
+          "title": {
+            "ru": "Отношения, скорости и единицы",
+            "kk": "Қатынастар, жылдамдықтар және өлшем бірліктері",
+            "en": "Ratios, rates, proportional relationships, and units"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "percentages",
+          "title": {
+            "ru": "Проценты",
+            "kk": "Пайыздар",
+            "en": "Percentages"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "one_variable_data",
+          "title": {
+            "ru": "Одномерные данные",
+            "kk": "Бір айнымалының деректері",
+            "en": "One-variable data: distributions, center and spread"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "two_variable_data",
+          "title": {
+            "ru": "Двумерные данные",
+            "kk": "Екі айнымалының деректері",
+            "en": "Two-variable data: models and scatterplots"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "probability",
+          "title": {
+            "ru": "Вероятность",
+            "kk": "Ықтималдық",
+            "en": "Probability and conditional probability"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "sample_inference",
+          "title": {
+            "ru": "Выводы по выборке и погрешность",
+            "kk": "Іріктеме бойынша қорытынды және қателік шегі",
+            "en": "Inference from sample statistics and margin of error"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "statistical_claims",
+          "title": {
+            "ru": "Оценка статистических утверждений",
+            "kk": "Статистикалық тұжырымдарды бағалау",
+            "en": "Evaluating statistical claims: observational studies and experiments"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_math",
+      "id": "geometry_trigonometry",
+      "title": {
+        "ru": "Геометрия и тригонометрия",
+        "kk": "Геометрия және тригонометрия",
+        "en": "Geometry and Trigonometry"
+      },
+      "skills": [
+        {
+          "id": "area_volume",
+          "title": {
+            "ru": "Площадь и объём",
+            "kk": "Аудан және көлем",
+            "en": "Area and volume"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "lines_angles_triangles",
+          "title": {
+            "ru": "Прямые, углы и треугольники",
+            "kk": "Түзулер, бұрыштар және үшбұрыштар",
+            "en": "Lines, angles, and triangles"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "right_triangle_trig",
+          "title": {
+            "ru": "Прямоугольные треугольники и тригонометрия",
+            "kk": "Тікбұрышты үшбұрыштар және тригонометрия",
+            "en": "Right triangles and trigonometry"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "circles",
+          "title": {
+            "ru": "Окружности",
+            "kk": "Шеңберлер",
+            "en": "Circles"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_rw",
+      "id": "information_ideas",
+      "title": {
+        "ru": "Информация и идеи",
+        "kk": "Ақпарат және идеялар",
+        "en": "Information and Ideas"
+      },
+      "skills": [
+        {
+          "id": "central_ideas",
+          "title": {
+            "ru": "Главная мысль и детали",
+            "kk": "Негізгі ой және егжей-тегжей",
+            "en": "Central Ideas and Details"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "inferences",
+          "title": {
+            "ru": "Логические выводы",
+            "kk": "Логикалық қорытындылар",
+            "en": "Inferences"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "command_evidence",
+          "title": {
+            "ru": "Подтверждение доказательствами",
+            "kk": "Дәлелдермен негіздеу",
+            "en": "Command of Evidence"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_rw",
+      "id": "craft_structure",
+      "title": {
+        "ru": "Структура и язык текста",
+        "kk": "Мәтін құрылымы және тілі",
+        "en": "Craft and Structure"
+      },
+      "skills": [
+        {
+          "id": "words_context",
+          "title": {
+            "ru": "Слова в контексте",
+            "kk": "Контекстегі сөздер",
+            "en": "Words in Context"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "text_purpose",
+          "title": {
+            "ru": "Структура и цель текста",
+            "kk": "Мәтін құрылымы және мақсаты",
+            "en": "Text Structure and Purpose"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "cross_text",
+          "title": {
+            "ru": "Сопоставление текстов",
+            "kk": "Мәтіндерді салыстыру",
+            "en": "Cross-Text Connection"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_rw",
+      "id": "expression_ideas",
+      "title": {
+        "ru": "Выражение идей",
+        "kk": "Идеяларды жеткізу",
+        "en": "Expression of Ideas"
+      },
+      "skills": [
+        {
+          "id": "rhetorical_synthesis",
+          "title": {
+            "ru": "Синтез по заданной цели",
+            "kk": "Берілген мақсатқа сай жинақтау",
+            "en": "Rhetorical Synthesis"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "transitions",
+          "title": {
+            "ru": "Связующие слова",
+            "kk": "Байланыстырушы сөздер",
+            "en": "Transitions"
+          },
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "track": "sat_rw",
+      "id": "standard_english_conventions",
+      "title": {
+        "ru": "Нормы английского языка",
+        "kk": "Ағылшын тілі нормалары",
+        "en": "Standard English Conventions"
+      },
+      "skills": [
+        {
+          "id": "boundaries",
+          "title": {
+            "ru": "Границы предложений",
+            "kk": "Сөйлем шекаралары",
+            "en": "Boundaries"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "form_structure_sense",
+          "title": {
+            "ru": "Форма, структура и смысл",
+            "kk": "Форма, құрылым және мағына",
+            "en": "Form, Structure, and Sense"
+          },
+          "status": "draft"
+        }
+      ]
+    }
+  ],
+  "language_policy": "English assessment text; math also KK/RU study prompts. All explanations KK/RU/EN. Original authored items only.",
+  "status": "draft"
+}
