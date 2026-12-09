@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-M-G01-GAP-R1-PLACE-VALUE",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "place_value",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "G1-place-value",
+      "prompt": {
+        "ru": "Сколько десятков в числе 34?",
+        "kk": "34 санында неше ондық бар?",
+        "en": "How many tens are in 34?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Разложим число на десятки и единицы. Первая цифра двузначного числа показывает число десятков. 34=30+4. Посчитаем группы по десять. 30 состоит из трёх десятков. 30÷10=3.",
+        "kk": "Санды ондықтар мен бірліктерге жіктейміз. Екі таңбалы санның бірінші цифры ондық санын көрсетеді. 34=30+4. Оннан тұратын топтарды санаймыз. 30 үш ондықтан тұрады. 30÷10=3.",
+        "en": "Split the number into tens and ones. The first digit of a two-digit number counts tens. 34=30+4. Count groups of ten. 30 consists of three tens. 30÷10=3."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G01-GAP-R1-TRIANGLE-CORNERS",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "shapes",
+      "difficulty": 1,
+      "format": "numeric",
+      "family_id": "G1-triangle-corners",
+      "prompt": {
+        "ru": "Сколько вершин у треугольника?",
+        "kk": "Үшбұрыштың неше төбесі бар?",
+        "en": "How many vertices does a triangle have?"
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Представим треугольник с вершинами A, B, C. Каждый угол фигуры находится у одной вершины. A, B, C. Посчитаем вершины по одной. Каждую вершину считаем ровно один раз. 1+1+1=3.",
+        "kk": "A, B, C төбелері бар үшбұрышты елестетеміз. Фигураның әр бұрышы бір төбеде орналасады. A, B, C. Төбелерді бір-бірден санаймыз. Әр төбені бір рет қана санаймыз. 1+1+1=3.",
+        "en": "Picture a triangle with vertices A, B, C. Each corner is at one vertex. A, B, C. Count the vertices one by one. Count each vertex exactly once. 1+1+1=3."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G01-GAP-R1-SKIP-COUNT",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "patterns",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G1-skip-count",
+      "prompt": {
+        "ru": "Продолжи ряд: 2, 4, 6, 8, __.",
+        "kk": "Қатарды жалғастыр: 2, 4, 6, 8, __.",
+        "en": "Continue: 2, 4, 6, 8, __."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Сравним соседние числа. Каждое следующее число больше на два. 4−2=6−4=8−6=2. Прибавим два к последнему числу. Продолжаем то же правило. 8+2=10.",
+        "kk": "Көршілес сандарды салыстырамыз. Әр келесі сан екіге артық. 4−2=6−4=8−6=2. Соңғы санға екі қосамыз. Сол ережені жалғастырамыз. 8+2=10.",
+        "en": "Compare neighbouring numbers. Each next number is two greater. 4−2=6−4=8−6=2. Add two to the last number. Continue the same rule. 8+2=10."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G02-GAP-R1-METRE-CONVERSION",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "measurement",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G2-metre-conversion",
+      "prompt": {
+        "ru": "Лента длиной 2 м. Сколько это сантиметров?",
+        "kk": "Таспаның ұзындығы 2 м. Бұл неше сантиметр?",
+        "en": "A ribbon is 2 m long. How many centimetres is that?"
+      },
+      "answer": "200",
+      "explanation": {
+        "ru": "Запишем длину одного метра. Метр состоит из ста сантиметров. 1 m=100 cm. Сложим две одинаковые длины. У нас два метра, каждый по 100 сантиметров. 100+100=200.",
+        "kk": "Бір метрдің ұзындығын жазамыз. Метр жүз сантиметрден тұрады. 1 m=100 cm. Екі бірдей ұзындықты қосамыз. Бізде екі метр бар, әрқайсысы 100 сантиметр. 100+100=200.",
+        "en": "Write the length of one metre. A metre contains one hundred centimetres. 1 m=100 cm. Add the two equal lengths. There are two metres, each containing 100 centimetres. 100+100=200."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G02-GAP-R1-TABLE-TOTAL",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "data_tables",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G2-table-total",
+      "prompt": {
+        "ru": "В таблице: яблок — 5, груш — 7, слив — 4. Сколько фруктов всего?",
+        "kk": "Кестеде алма — 5, алмұрт — 7, алхоры — 4. Барлығы неше жеміс?",
+        "en": "A table shows 5 apples, 7 pears, 4 plums. How many fruits altogether?"
+      },
+      "answer": "16",
+      "explanation": {
+        "ru": "Сложим яблоки и груши. Это две разные группы, ни один фрукт не считается дважды. 5+7=12. Прибавим сливы. Теперь учтены все три группы. 12+4=16.",
+        "kk": "Алма мен алмұртты қосамыз. Бұл екі түрлі топ, ешбір жеміс екі рет саналмайды. 5+7=12. Алхорыны қосамыз. Енді үш топтың бәрі есептелді. 12+4=16.",
+        "en": "Add apples and pears. They are distinct groups, so nothing is counted twice. 5+7=12. Add the plums. Now all three groups are included. 12+4=16."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G02-GAP-R1-UNKNOWN-START",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "word_problems",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G2-unknown-start",
+      "prompt": {
+        "ru": "После того как 8 карандашей раздали, осталось 13. Сколько было сначала?",
+        "kk": "8 қарындашты таратып бергеннен кейін 13 қалды. Бастапқыда нешеу болды?",
+        "en": "After giving away 8 pencils, 13 remained. How many were there initially?"
+      },
+      "answer": "21",
+      "explanation": {
+        "ru": "Представим две группы: оставшиеся и розданные. Вместе они составляют исходное количество. 13, 8. Сложим группы. Сложение отменяет вычитание. 13+8=21.",
+        "kk": "Қалған және таратылған екі топты елестетеміз. Екеуі бірге бастапқы санды құрайды. 13, 8. Топтарды қосамыз. Қосу азайтуға кері амал. 13+8=21.",
+        "en": "Picture the remaining and given-away groups. Together they make the original amount. 13, 8. Add the groups. Addition reverses subtraction. 13+8=21."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G03-GAP-R1-QUARTER-OF-WHOLE",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "fractions",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G3-quarter-of-whole",
+      "prompt": {
+        "ru": "Четверть от 24 конфет — сколько конфет?",
+        "kk": "24 кәмпиттің төрттен бірі неше кәмпит?",
+        "en": "How many sweets are one quarter of 24?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Разделим все конфеты на четыре равные группы. В каждой группе одинаковое количество. 24÷4=6. Возьмём одну группу. Числитель дроби 1 означает одну часть. 1×6=6.",
+        "kk": "Барлық кәмпитті төрт тең топқа бөлеміз. Әр топта бірдей сан болады. 24÷4=6. Бір топты аламыз. Бөлшектің 1 алымы бір бөлікті білдіреді. 1×6=6.",
+        "en": "Split the sweets into four equal groups. Each group has the same number. 24÷4=6. Take one group. The numerator 1 means take one part. 1×6=6."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G03-GAP-R1-GRID-AREA",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "area",
+      "difficulty": 2,
+      "format": "numeric",
+      "family_id": "G3-grid-area",
+      "prompt": {
+        "ru": "Прямоугольник состоит из 5 рядов по 4 единичных квадрата. Найди площадь.",
+        "kk": "Тіктөртбұрыш 4 бірлік шаршыдан тұратын 5 қатардан құралған. Ауданын тап.",
+        "en": "A rectangle has 5 rows of 4 unit squares. Find its area."
+      },
+      "answer": "20",
+      "explanation": {
+        "ru": "Посчитаем квадраты в одном ряду. В каждом ряду четыре квадрата. 4. Сложим пять равных рядов. Повторное сложение можно заменить умножением. 4+4+4+4+4=5×4=20.",
+        "kk": "Бір қатардағы шаршыларды санаймыз. Әр қатарда төрт шаршы бар. 4. Бес тең қатарды қосамыз. Қайталанатын қосуды көбейтумен алмастыруға болады. 4+4+4+4+4=5×4=20.",
+        "en": "Count squares in one row. Each row has four squares. 4. Add five equal rows. Repeated addition can be written as multiplication. 4+4+4+4+4=5×4=20."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G03-GAP-R1-OUTFIT-COUNT",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "counting",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G3-outfit-count",
+      "prompt": {
+        "ru": "Есть 3 футболки и 2 пары брюк. Сколько разных комплектов из одной футболки и одной пары брюк?",
+        "kk": "3 жейде және 2 шалбар бар. Бір жейде мен бір шалбардан неше түрлі жиынтық құралады?",
+        "en": "There are 3 shirts and 2 pairs of trousers. How many outfits of one shirt and one pair of trousers?"
+      },
+      "answer": "6",
+      "explanation": {
+        "ru": "Для одной футболки посчитаем варианты брюк. Для каждой футболки есть два варианта. 2. Повторим подсчёт для всех трёх футболок. Комплекты отличаются футболкой или брюками. 2+2+2=6.",
+        "kk": "Бір жейдеге шалбар нұсқаларын санаймыз. Әр жейдеге екі нұсқа бар. 2. Үш жейденің бәрі үшін санауды қайталаймыз. Жиынтықтар жейдемен не шалбармен ерекшеленеді. 2+2+2=6.",
+        "en": "Count trouser choices for one shirt. Each shirt has two choices. 2. Repeat for all three shirts. Outfits differ by shirt or trousers. 2+2+2=6."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G04-GAP-R1-FRACTION-COMPARISON",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "fractions",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G4-fraction-comparison",
+      "prompt": {
+        "ru": "Какая дробь больше: 3/4 или 5/8? Запиши большую дробь.",
+        "kk": "Қай бөлшек үлкен: 3/4 әлде 5/8? Үлкен бөлшекті жаз.",
+        "en": "Which fraction is greater: 3/4 or 5/8? Write the greater fraction."
+      },
+      "answer": "3/4",
+      "explanation": {
+        "ru": "Разделим каждую четверть на две восьмых. Умножение алымa и знаменателя на одно число не меняет долю. 3/4=6/8. Сравним шесть восьмых и пять восьмых. Размер частей одинаков, поэтому шесть частей больше пяти. 6/8>5/8.",
+        "kk": "Әр ширекті екі сегіздікке бөлеміз. Алым мен бөлімді бір санға көбейту үлесті өзгертпейді. 3/4=6/8. Алты сегіздік пен бес сегіздікті салыстырамыз. Бөліктердің мөлшері бірдей, алты бөлік бестен көп. 6/8>5/8.",
+        "en": "Split each quarter into two eighths. Multiplying numerator and denominator by the same number preserves the fraction. 3/4=6/8. Compare six eighths with five eighths. The parts are equal in size, so six parts exceed five. 6/8>5/8."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G04-GAP-R1-CONSTANT-SPEED",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "rates",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G4-constant-speed",
+      "prompt": {
+        "ru": "За 3 часа велосипедист проехал 36 км с постоянной скоростью. Сколько км он проедет за 5 часов?",
+        "kk": "Велосипедші 3 сағатта тұрақты жылдамдықпен 36 км жүрді. 5 сағатта неше км жүреді?",
+        "en": "A cyclist travels 36 km in 3 hours at constant speed. How far in 5 hours, in km?"
+      },
+      "answer": "60",
+      "explanation": {
+        "ru": "Найдём расстояние за один час. Разделим весь путь на три равных часовых участка. 36÷3=12. Умножим расстояние за час на пять. Пять часов содержат пять таких участков. 12×5=60.",
+        "kk": "Бір сағатта жүрілген жолды табамыз. Жалпы жолды үш тең сағаттық бөлікке бөлеміз. 36÷3=12. Бір сағаттағы жолды беске көбейтеміз. Бес сағат осындай бес бөліктен тұрады. 12×5=60.",
+        "en": "Find distance in one hour. Divide total distance into three equal hourly parts. 36÷3=12. Multiply hourly distance by five. Five hours contain five such intervals. 12×5=60."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G04-GAP-R1-CHANGE",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "financial_math",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G4-change",
+      "prompt": {
+        "ru": "У покупателя 1000 тенге. Он купил 3 тетради по 180 тенге. Сколько тенге осталось?",
+        "kk": "Сатып алушыда 1000 теңге бар. Ол 180 теңгеден 3 дәптер алды. Неше теңге қалды?",
+        "en": "A buyer has 1000 tenge and buys 3 notebooks at 180 tenge each. How much remains?"
+      },
+      "answer": "460",
+      "explanation": {
+        "ru": "Найдём стоимость трёх тетрадей. Каждая стоит 180 тенге. 3×180=540. Вычтем стоимость из имеющихся денег. Остаток равен исходной сумме минус расходы. 1000−540=460.",
+        "kk": "Үш дәптердің құнын табамыз. Әрқайсысы 180 теңге тұрады. 3×180=540. Қолдағы ақшадан құнын азайтамыз. Қалдық бастапқы сомадан шығынды азайтқанға тең. 1000−540=460.",
+        "en": "Find the cost of three notebooks. Each costs 180 tenge. 3×180=540. Subtract the cost from available money. Remaining money equals starting money minus spending. 1000−540=460."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G05-GAP-R1-UNLIKE-DENOMINATOR",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fraction_operations",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G5-unlike-denominator",
+      "prompt": {
+        "ru": "Вычисли 5/6−1/4.",
+        "kk": "5/6−1/4 мәнін есепте.",
+        "en": "Evaluate 5/6−1/4."
+      },
+      "answer": "7/12",
+      "explanation": {
+        "ru": "Приведём дроби к знаменателю 12. 12 делится и на 6, и на 4; меняем алым и знаменатель одинаково. 5/6=10/12; 1/4=3/12. Вычтем числители. Размер каждой части остаётся одной двенадцатой. (10−3)/12=7/12.",
+        "kk": "Бөлшектерді 12 ортақ бөліміне келтіреміз. 12 саны 6-ға да, 4-ке де бөлінеді; алым мен бөлімді бірдей өзгертеміз. 5/6=10/12; 1/4=3/12. Алымдарды азайтамыз. Әр бөліктің мөлшері он екіден бір болып қалады. (10−3)/12=7/12.",
+        "en": "Convert both fractions to denominator 12. 12 is divisible by both 6 and 4; scale numerator and denominator equally. 5/6=10/12; 1/4=3/12. Subtract numerators. Each part remains one twelfth. (10−3)/12=7/12."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G05-GAP-R1-PERCENT-PART",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "percentages",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G5-percent-part",
+      "prompt": {
+        "ru": "В классе 40 учеников, 35% участвуют в соревновании. Сколько участников?",
+        "kk": "Сыныпта 40 оқушы бар, 35%-ы жарысқа қатысады. Қатысушы нешеу?",
+        "en": "A class has 40 students; 35% participate in a competition. How many participate?"
+      },
+      "answer": "14",
+      "explanation": {
+        "ru": "Запишем 35% дробью. Из ста равных долей берём 35; дробь можно сократить на 5. 35/100=7/20. Найдём семь двадцатых от 40. Разделим 40 на 20 и возьмём семь таких долей. 40÷20×7=14.",
+        "kk": "35%-ды бөлшекпен жазамыз. Жүз тең үлестің 35-ін аламыз; бөлшекті 5-ке қысқартуға болады. 35/100=7/20. 40-тың жиырмадан жеті бөлігін табамыз. 40-ты 20-ға бөліп, осындай жеті үлесті аламыз. 40÷20×7=14.",
+        "en": "Write 35% as a fraction. Take 35 of 100 equal parts; reduce by 5. 35/100=7/20. Find seven twentieths of 40. Divide 40 by 20 and take seven parts. 40÷20×7=14."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G05-GAP-R1-BOX-VOLUME",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "volume",
+      "difficulty": 3,
+      "format": "numeric",
+      "family_id": "G5-box-volume",
+      "prompt": {
+        "ru": "Коробка имеет длину 8 см, ширину 3 см и высоту 5 см. Найди объём в см³.",
+        "kk": "Қораптың ұзындығы 8 см, ені 3 см, биіктігі 5 см. Көлемін см³-пен тап.",
+        "en": "A box is 8 cm long, 3 cm wide and 5 cm high. Find its volume in cm³."
+      },
+      "answer": "120",
+      "explanation": {
+        "ru": "Найдём число кубиков в одном слое. В основании восемь рядов по три кубика. 8×3=24. Посчитаем пять одинаковых слоёв. Высота 5 см даёт пять слоёв толщиной 1 см. 24×5=120.",
+        "kk": "Бір қабаттағы текшелер санын табамыз. Табанда үш текшеден сегіз қатар бар. 8×3=24. Бес бірдей қабатты санаймыз. 5 см биіктік қалыңдығы 1 см бес қабат береді. 24×5=120.",
+        "en": "Find the number of cubes in one layer. The base contains eight rows of three cubes. 8×3=24. Count five equal layers. A height of 5 cm gives five one-centimetre layers. 24×5=120."
+      },
+      "status": "draft"
+    }
+  ]
+}
