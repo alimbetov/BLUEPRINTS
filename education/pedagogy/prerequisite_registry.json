@@ -476,6 +476,481 @@
         "format": "numeric"
       },
       "status": "draft"
+    },
+    {
+      "id": "P21",
+      "skill": "coordinates",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P02"
+      ],
+      "recap": {
+        "ru": "Первая координата x показывает положение по горизонтали, вторая y — по вертикали.",
+        "kk": "Бірінші x координатасы көлденең, екінші y координатасы тік орынды көрсетеді.",
+        "en": "The first coordinate x gives horizontal position; y gives vertical position."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Назовите x точки (4;−2).",
+          "kk": "(4;−2) нүктесінің x координатасын атаңыз.",
+          "en": "Give x of (4,−2)."
+        },
+        "answer": "4",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P22",
+      "skill": "coordinates",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P21",
+        "P11"
+      ],
+      "recap": {
+        "ru": "Расстояние по горизонтали — модуль разности абсцисс.",
+        "kk": "Көлденең қашықтық — абсциссалар айырмасының модулі.",
+        "en": "Horizontal distance is the absolute difference of x-coordinates."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Расстояние от (−2;3) до (4;3)?",
+          "kk": "(−2;3) пен (4;3) арақашықтығы?",
+          "en": "Distance from (−2,3) to (4,3)?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P23",
+      "skill": "circles",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P03"
+      ],
+      "recap": {
+        "ru": "Радиус соединяет центр и точку окружности; диаметр проходит через центр и равен двум радиусам.",
+        "kk": "Радиус центр мен шеңбер нүктесін қосады; диаметр центр арқылы өтіп, екі радиусқа тең.",
+        "en": "A radius joins the centre to the circle; a diameter passes through the centre and equals two radii."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Радиус 7 см. Диаметр в см?",
+          "kk": "Радиус 7 см. Диаметрі см-мен?",
+          "en": "Radius 7 cm. Diameter in cm?"
+        },
+        "answer": "14",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P24",
+      "skill": "area",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P18",
+        "P02"
+      ],
+      "recap": {
+        "ru": "Если из фигуры вырезали часть, площадь остатка равна исходной площади минус площадь части.",
+        "kk": "Фигурадан бөлік қиылса, қалған аудан бастапқы ауданнан бөліктің ауданын азайтуға тең.",
+        "en": "Remaining area equals original area minus removed area."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Из площади 40 вырезали 9. Остаток?",
+          "kk": "40 ауданнан 9 қиылды. Қалғаны?",
+          "en": "Remove area 9 from area 40. Remainder?"
+        },
+        "answer": "31",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P25",
+      "skill": "linear_equations",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P12",
+        "P03"
+      ],
+      "recap": {
+        "ru": "Если ax=b и a≠0, разделите обе части на a.",
+        "kk": "ax=b және a≠0 болса, екі жағын a-ға бөліңіз.",
+        "en": "For ax=b with a≠0, divide both sides by a."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Решите 4x=28.",
+          "kk": "4x=28 теңдеуін шешіңіз.",
+          "en": "Solve 4x=28."
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P26",
+      "skill": "linear_equations",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P25",
+        "P02"
+      ],
+      "recap": {
+        "ru": "Чтобы решить a(x+b)=c, сначала разделите на a≠0, затем вычтите b.",
+        "kk": "a(x+b)=c теңдеуінде алдымен a≠0 санына бөліп, кейін b-ны азайтыңыз.",
+        "en": "For a(x+b)=c, divide by a≠0 first, then subtract b."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Решите 3(x+2)=15.",
+          "kk": "3(x+2)=15 теңдеуін шешіңіз.",
+          "en": "Solve 3(x+2)=15."
+        },
+        "answer": "3",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P27",
+      "skill": "rational_numbers",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P11"
+      ],
+      "recap": {
+        "ru": "Знак минус перед отрицательным числом меняет знак: −(−5)=5.",
+        "kk": "Теріс сан алдындағы минус таңбаны өзгертеді: −(−5)=5.",
+        "en": "A minus before a negative reverses its sign: −(−5)=5."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "−6+2−(−3)=?",
+          "kk": "−6+2−(−3)=?",
+          "en": "−6+2−(−3)=?"
+        },
+        "answer": "-1",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P28",
+      "skill": "percentages",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P09",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Чтобы найти p% числа N, вычислите N÷100×p.",
+        "kk": "N санының p%-ын табу үшін N÷100×p есептеңіз.",
+        "en": "To find p% of N, compute N÷100×p."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "15% от 200?",
+          "kk": "200-дің 15%-ы?",
+          "en": "15% of 200?"
+        },
+        "answer": "30",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P29",
+      "skill": "proportion",
+      "intro_grade_editorial": 6,
+      "requires": [
+        "P10"
+      ],
+      "recap": {
+        "ru": "При постоянной цене за единицу общая стоимость равна цене единицы, умноженной на количество.",
+        "kk": "Бірлік бағасы тұрақты болса, жалпы құн бірлік баға мен санның көбейтіндісі.",
+        "en": "At constant unit price, total cost equals unit price times quantity."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "4 книги стоят 800. Сколько стоит одна?",
+          "kk": "4 кітап 800 тұрады. Біреуі қанша?",
+          "en": "4 books cost 800. Cost of one?"
+        },
+        "answer": "200",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P30",
+      "skill": "quadratics",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P16",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Дискриминант D=b²−4ac определяет число действительных корней при a≠0.",
+        "kk": "a≠0 кезінде D=b²−4ac дискриминанты нақты түбір санын анықтайды.",
+        "en": "For a≠0, discriminant D=b²−4ac determines the number of real roots."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "D для x²−4x+4=0?",
+          "kk": "x²−4x+4=0 үшін D?",
+          "en": "D for x²−4x+4=0?"
+        },
+        "answer": "0",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P31",
+      "skill": "quadratics",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P16",
+        "P14"
+      ],
+      "recap": {
+        "ru": "Для x²−sx+p=0 сумма корней s, произведение p, если корни существуют.",
+        "kk": "x²−sx+p=0 үшін түбірлер бар болса, қосындысы s, көбейтіндісі p.",
+        "en": "For x²−sx+p=0, existing roots have sum s and product p."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Сумма корней x²−7x+10=0?",
+          "kk": "x²−7x+10=0 түбірлерінің қосындысы?",
+          "en": "Sum of roots of x²−7x+10=0?"
+        },
+        "answer": "7",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P32",
+      "skill": "polynomials",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P14"
+      ],
+      "recap": {
+        "ru": "Квадрат суммы: (a+b)²=a²+2ab+b².",
+        "kk": "Қосынды квадраты: (a+b)²=a²+2ab+b².",
+        "en": "Square of a sum: (a+b)²=a²+2ab+b²."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Если a+b=7 и ab=10, найдите a²+b².",
+          "kk": "a+b=7, ab=10 болса, a²+b² табыңыз.",
+          "en": "If a+b=7 and ab=10, find a²+b²."
+        },
+        "answer": "29",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P33",
+      "skill": "quadratic_functions",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P15",
+        "P13"
+      ],
+      "recap": {
+        "ru": "Квадрат действительного числа неотрицателен. Минимум (x−h)²+k равен k при x=h.",
+        "kk": "Нақты санның квадраты теріс емес. (x−h)²+k минимумы x=h кезінде k.",
+        "en": "A real square is nonnegative. (x−h)²+k has minimum k at x=h."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Минимум (x−3)²+2?",
+          "kk": "(x−3)²+2 минимумы?",
+          "en": "Minimum of (x−3)²+2?"
+        },
+        "answer": "2",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P34",
+      "skill": "quadratic_functions",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P33",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Если (x−h)²=m² и m>0, то x=h−m или x=h+m.",
+        "kk": "(x−h)²=m² және m>0 болса, x=h−m немесе x=h+m.",
+        "en": "If (x−h)²=m² with m>0, x=h−m or h+m."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Больший корень (x−2)²=16?",
+          "kk": "(x−2)²=16 теңдеуінің үлкен түбірі?",
+          "en": "Larger root of (x−2)²=16?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P35",
+      "skill": "similarity",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P18",
+        "P15",
+        "P10"
+      ],
+      "recap": {
+        "ru": "При увеличении всех длин в k раз площадь подобной фигуры увеличивается в k² раз.",
+        "kk": "Барлық ұзындық k есе артса, ұқсас фигура ауданы k² есе артады.",
+        "en": "Scaling all lengths by k scales area by k²."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "k=3, исходная площадь 4. Новая площадь?",
+          "kk": "k=3, бастапқы аудан 4. Жаңа аудан?",
+          "en": "k=3, original area 4. New area?"
+        },
+        "answer": "36",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P36",
+      "skill": "area",
+      "intro_grade_editorial": 5,
+      "requires": [
+        "P18",
+        "P04"
+      ],
+      "recap": {
+        "ru": "Площадь треугольника равна половине произведения основания на соответствующую высоту.",
+        "kk": "Үшбұрыш ауданы табан мен сәйкес биіктік көбейтіндісінің жартысына тең.",
+        "en": "Triangle area is half the product of base and corresponding height."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Основание 8, высота 5. Площадь?",
+          "kk": "Табан 8, биіктік 5. Аудан?",
+          "en": "Base 8, height 5. Area?"
+        },
+        "answer": "20",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P37",
+      "skill": "angles",
+      "intro_grade_editorial": 7,
+      "requires": [
+        "P02"
+      ],
+      "recap": {
+        "ru": "Высота из вершины равнобедренного треугольника к основанию делит основание пополам.",
+        "kk": "Теңбүйірлі үшбұрыштың төбесінен табанына түсірілген биіктік табанды тең екіге бөледі.",
+        "en": "The altitude from the apex of an isosceles triangle bisects its base."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Основание 18. Половина основания?",
+          "kk": "Табан 18. Жартысы?",
+          "en": "Base 18. Half the base?"
+        },
+        "answer": "9",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P38",
+      "skill": "pythagoras",
+      "intro_grade_editorial": 8,
+      "requires": [
+        "P19",
+        "P15"
+      ],
+      "recap": {
+        "ru": "Если известна гипотенуза c и катет a, другой катет равен √(c²−a²).",
+        "kk": "Гипотенуза c және катет a белгілі болса, екінші катет √(c²−a²).",
+        "en": "With hypotenuse c and leg a, the other leg is √(c²−a²)."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "Гипотенуза 10, катет 8. Другой катет?",
+          "kk": "Гипотенуза 10, катет 8. Екінші катет?",
+          "en": "Hypotenuse 10, leg 8. Other leg?"
+        },
+        "answer": "6",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P39",
+      "skill": "sequences",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P17",
+        "P02"
+      ],
+      "recap": {
+        "ru": "От первого до n-го члена арифметической прогрессии n−1 прибавок: aₙ=a₁+(n−1)d.",
+        "kk": "Арифметикалық прогрессияда біріншіден n-ші мүшеге дейін n−1 қосымша: aₙ=a₁+(n−1)d.",
+        "en": "An arithmetic sequence has n−1 increments: aₙ=a₁+(n−1)d."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "a₁=2,d=3. a₅?",
+          "kk": "a₁=2,d=3. a₅?",
+          "en": "a₁=2,d=3. a₅?"
+        },
+        "answer": "14",
+        "format": "numeric"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "P40",
+      "skill": "sequences",
+      "intro_grade_editorial": 9,
+      "requires": [
+        "P15",
+        "P03"
+      ],
+      "recap": {
+        "ru": "В геометрической прогрессии каждый следующий член равен предыдущему, умноженному на q.",
+        "kk": "Геометриялық прогрессияда әр келесі мүше алдыңғысын q-ға көбейтуге тең.",
+        "en": "In a geometric sequence each next term is the previous term times q."
+      },
+      "quick_check": {
+        "prompt": {
+          "ru": "b₁=3,q=2. b₃?",
+          "kk": "b₁=3,q=2. b₃?",
+          "en": "b₁=3,q=2. b₃?"
+        },
+        "answer": "12",
+        "format": "numeric"
+      },
+      "status": "draft"
     }
   ]
 }
