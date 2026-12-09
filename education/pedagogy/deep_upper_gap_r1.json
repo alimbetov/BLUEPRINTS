@@ -448,7 +448,7 @@
                 "en": "Reduce the fraction by 3."
               },
               "why": {
-                "ru": "Одинаковое деление алымa и знаменателя сохраняет отношение.",
+                "ru": "Одинаковое деление числителя и знаменателя сохраняет отношение.",
                 "kk": "Алым мен бөлімді бірдей санға бөлу қатынасты сақтайды.",
                 "en": "Dividing numerator and denominator equally preserves the ratio."
               },
@@ -499,7 +499,22 @@
       },
       "status": "draft",
       "alternative_review": "pending",
-      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657",
+      "diagram": {
+        "kind": "right_triangle",
+        "illustrative": true,
+        "caption": {
+          "ru": "Катет напротив α равен 9, гипотенуза 15.",
+          "kk": "α-ға қарсы катет 9, гипотенуза 15.",
+          "en": "Leg opposite α is 9; hypotenuse is 15."
+        },
+        "alt": {
+          "ru": "Катет напротив α равен 9, гипотенуза 15.",
+          "kk": "α-ға қарсы катет 9, гипотенуза 15.",
+          "en": "Leg opposite α is 9; hypotenuse is 15."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M50 160V52H194Z\" fill=\"#dbeafe\"/><path d=\"M50 148H62V160\"/><text x=\"33\" y=\"106\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">9</text><text x=\"122\" y=\"96\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">15</text><text x=\"164\" y=\"153\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">α</text></svg>"
+      }
     },
     {
       "question_id": "BP-M-G08-GAP-R1-POINT-DISTANCE",
@@ -624,7 +639,22 @@
       },
       "status": "draft",
       "alternative_review": "pending",
-      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657",
+      "diagram": {
+        "kind": "coordinate_distance",
+        "illustrative": true,
+        "caption": {
+          "ru": "От A до B: 6 единиц вправо и 8 вверх.",
+          "kk": "A-дан B-ға: оңға 6, жоғары 8 бірлік.",
+          "en": "From A to B: 6 units right and 8 up."
+        },
+        "alt": {
+          "ru": "От A до B: 6 единиц вправо и 8 вверх.",
+          "kk": "A-дан B-ға: оңға 6, жоғары 8 бірлік.",
+          "en": "From A to B: 6 units right and 8 up."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M20 170H300M100 185V10\" stroke=\"#64748b\"/><path d=\"M60 150H180V30Z\" fill=\"#dbeafe\"/><path d=\"M168 150V138H180\"/><text x=\"48\" y=\"165\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">A</text><text x=\"193\" y=\"25\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">B</text><text x=\"120\" y=\"145\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">6</text><text x=\"195\" y=\"90\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">8</text><text x=\"111\" y=\"78\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">d=?</text></svg>"
+      }
     },
     {
       "question_id": "BP-M-G08-GAP-R1-TWO-COINS",
@@ -1374,7 +1404,22 @@
       },
       "status": "draft",
       "alternative_review": "pending",
-      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657"
+      "source_ref": "6ca8d057bd9ba5feda811161fc264dfeb4a46657",
+      "diagram": {
+        "kind": "cylinder_net",
+        "illustrative": true,
+        "caption": {
+          "ru": "Два основания и боковой прямоугольник развёртки (схематично).",
+          "kk": "Екі табан және жайманың бүйір тіктөртбұрышы (сызбалық).",
+          "en": "Two bases and the lateral rectangle of the net (schematic)."
+        },
+        "alt": {
+          "ru": "Два основания и боковой прямоугольник развёртки (схематично).",
+          "kk": "Екі табан және жайманың бүйір тіктөртбұрышы (сызбалық).",
+          "en": "Two bases and the lateral rectangle of the net (schematic)."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><circle cx=\"160\" cy=\"35\" r=\"25\" fill=\"#99f6e4\"/><rect x=\"60\" y=\"60\" width=\"200\" height=\"80\" fill=\"#dbeafe\"/><circle cx=\"160\" cy=\"165\" r=\"25\" fill=\"#99f6e4\"/><text x=\"160\" y=\"102\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">6π × 7</text><text x=\"160\" y=\"39\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">r=3</text><text x=\"160\" y=\"169\" text-anchor=\"middle\" fill=\"#172554\" stroke=\"none\" font-size=\"13\">r=3</text></svg>"
+      }
     },
     {
       "question_id": "BP-M-G11-GAP-R1-COMMITTEE",
