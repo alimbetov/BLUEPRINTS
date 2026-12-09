@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "source_ref": "ceeebca57357900494deed950fffc1b0bd4d3671",
+  "records": [
+    {
+      "id": "BP-SAT-M-R122-TRANSFER-003",
+      "parent_question_id": "BP-SAT-M-R92-003",
+      "sat_skill_id": "linear_inequalities",
+      "prompt": {
+        "ru": "Из чисел 1, 2, 3, 4 выберите наибольшее, удовлетворяющее x+2<5.",
+        "kk": "1, 2, 3, 4 сандарынан x+2<5 шартын қанағаттандыратын ең үлкенін таңдаңыз.",
+        "en": "Among 1, 2, 3, 4, choose the greatest number satisfying x+2<5."
+      },
+      "answer": "2",
+      "transfer_reason": {
+        "ru": "В исходной задаче граница включалась. Теперь знак строгий и граница исключается.",
+        "kk": "Бастапқы есепте шек кіретін. Енді белгі қатаң, шек кірмейді.",
+        "en": "The original boundary was included; the strict sign now excludes it."
+      },
+      "hint": {
+        "ru": "Сравните знак < со знаком ≤.",
+        "kk": "< белгісін ≤ белгісімен салыстырыңыз.",
+        "en": "Compare the strict and inclusive inequality signs."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Вычтем 2 из обеих частей.",
+            "kk": "Екі жақтан 2-ні азайтамыз.",
+            "en": "Subtract 2 from both sides."
+          },
+          "why": {
+            "ru": "Одинаковое вычитание сохраняет строгий порядок.",
+            "kk": "Бірдей азайту қатаң ретті сақтайды.",
+            "en": "Equal subtraction preserves strict order."
+          },
+          "result": {
+            "ru": "x<3",
+            "kk": "x<3",
+            "en": "x<3"
+          }
+        },
+        {
+          "action": {
+            "ru": "Выберем допустимые числа из списка.",
+            "kk": "Тізімнен жарамды сандарды таңдаймыз.",
+            "en": "Select allowed values from the list."
+          },
+          "why": {
+            "ru": "Число 3 исключено, поскольку равенство не разрешено.",
+            "kk": "Теңдікке рұқсат жоқ, сондықтан 3 кірмейді.",
+            "en": "Three is excluded because equality is not allowed."
+          },
+          "result": {
+            "ru": "1,2",
+            "kk": "1,2",
+            "en": "1,2"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим наибольшее из них и границу.",
+            "kk": "Олардың ең үлкенін және шекті тексереміз.",
+            "en": "Check the greatest allowed value and the boundary."
+          },
+          "why": {
+            "ru": "Двойка даёт 4, строго меньше 5. Тройка даёт ровно 5 и не подходит.",
+            "kk": "Екі 4 береді, 5-тен кіші. Үш дәл 5 береді және сәйкес емес.",
+            "en": "Two gives 4, strictly below 5; three gives exactly 5 and fails."
+          },
+          "result": {
+            "ru": "2+2=4<5; 3+2=5",
+            "kk": "2+2=4<5; 3+2=5",
+            "en": "2+2=4<5; 3+2=5"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R122-TRANSFER-005",
+      "parent_question_id": "BP-SAT-M-R92-005",
+      "sat_skill_id": "percentages",
+      "prompt": {
+        "ru": "25% неизвестного числа равны 18. Найдите исходное число.",
+        "kk": "Белгісіз санның 25%-ы 18-ге тең. Бастапқы санды табыңыз.",
+        "en": "25% of an unknown number is 18. Find the original number."
+      },
+      "answer": "72",
+      "transfer_reason": {
+        "ru": "Теперь известна часть, а не целое. Обратная операция восстанавливает первоначальную величину.",
+        "kk": "Енді бүтін емес, бөлік белгілі. Кері амал бастапқы шаманы қалпына келтіреді.",
+        "en": "Now the part is known rather than the whole. An inverse operation recovers the original amount."
+      },
+      "hint": {
+        "ru": "25% — одна четверть. Сколько таких частей составляет целое?",
+        "kk": "25% — төрттен бір. Бүтін осындай неше бөліктен тұрады?",
+        "en": "25% is one quarter. How many such parts make the whole?"
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Заменим процент дробью.",
+            "kk": "Пайызды бөлшекпен алмастырамыз.",
+            "en": "Replace the percentage by a fraction."
+          },
+          "why": {
+            "ru": "25 частей из 100 равны одной части из четырёх.",
+            "kk": "100-ден 25 бөлік төрттен бір бөлікке тең.",
+            "en": "Twenty-five parts out of a hundred equal one out of four."
+          },
+          "result": {
+            "ru": "25/100=1/4",
+            "kk": "25/100=1/4",
+            "en": "25/100=1/4"
+          }
+        },
+        {
+          "action": {
+            "ru": "Обозначим исходное число x.",
+            "kk": "Бастапқы санды x деп белгілейміз.",
+            "en": "Let x be the original number."
+          },
+          "why": {
+            "ru": "По условию четверть неизвестного целого составляет 18.",
+            "kk": "Шарт бойынша белгісіз бүтіннің төрттен бірі 18-ге тең.",
+            "en": "One quarter of the unknown whole equals 18."
+          },
+          "result": {
+            "ru": "x/4=18",
+            "kk": "x/4=18",
+            "en": "x/4=18"
+          }
+        },
+        {
+          "action": {
+            "ru": "Умножим обе части на 4 и проверим.",
+            "kk": "Екі жақты 4-ке көбейтіп, тексереміз.",
+            "en": "Multiply both sides by 4 and check."
+          },
+          "why": {
+            "ru": "Четыре равные четверти составляют целое.",
+            "kk": "Төрт тең ширек бүтінді құрайды.",
+            "en": "Four equal quarters make the whole."
+          },
+          "result": {
+            "ru": "x=18×4=72; 72/4=18",
+            "kk": "x=18×4=72; 72/4=18",
+            "en": "x=18×4=72; 72/4=18"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R122-TRANSFER-008",
+      "parent_question_id": "BP-SAT-M-R92-008",
+      "sat_skill_id": "right_triangle_trig",
+      "prompt": {
+        "ru": "Гипотенуза прямоугольного треугольника равна 13, один катет — 5. Найдите другой катет.",
+        "kk": "Тікбұрышты үшбұрыштың гипотенузасы 13, бір катеті 5. Екінші катетті табыңыз.",
+        "en": "A right triangle has hypotenuse 13 and one leg 5. Find the other leg."
+      },
+      "answer": "12",
+      "transfer_reason": {
+        "ru": "В исходной задаче искали гипотенузу. Теперь известна гипотенуза, поэтому квадрат известного катета вычитается.",
+        "kk": "Бастапқы есепте гипотенуза ізделді. Енді гипотенуза белгілі, сондықтан белгілі катеттің квадраты азайтылады.",
+        "en": "The original task asked for the hypotenuse; now it is known, so subtract the known leg's square."
+      },
+      "hint": {
+        "ru": "Запишите теорему Пифагора и оставьте квадрат неизвестного катета отдельно.",
+        "kk": "Пифагор теоремасын жазып, белгісіз катеттің квадратын жеке қалдырыңыз.",
+        "en": "Write Pythagoras and isolate the unknown leg's square."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим неизвестный катет b и запишем формулу.",
+            "kk": "Белгісіз катетті b деп белгілеп, формуланы жазамыз.",
+            "en": "Let b be the unknown leg and write the formula."
+          },
+          "why": {
+            "ru": "Гипотенуза стоит отдельно в равенстве квадратов.",
+            "kk": "Гипотенуза квадраттар теңдігінде жеке тұрады.",
+            "en": "The hypotenuse stands alone in the squared-length equation."
+          },
+          "result": {
+            "ru": "5²+b²=13²",
+            "kk": "5²+b²=13²",
+            "en": "5²+b²=13²"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем квадрат известного катета.",
+            "kk": "Белгілі катеттің квадратын азайтамыз.",
+            "en": "Subtract the known leg's square."
+          },
+          "why": {
+            "ru": "Это выделяет квадрат неизвестной длины.",
+            "kk": "Бұл белгісіз ұзындықтың квадратын жеке қалдырады.",
+            "en": "This isolates the square of the unknown length."
+          },
+          "result": {
+            "ru": "b²=169−25=144",
+            "kk": "b²=169−25=144",
+            "en": "b²=169−25=144"
+          }
+        },
+        {
+          "action": {
+            "ru": "Извлечём положительный корень и проверим.",
+            "kk": "Оң түбір алып, тексереміз.",
+            "en": "Take the positive root and check."
+          },
+          "why": {
+            "ru": "Длина положительна, а сумма квадратов катетов должна равняться квадрату гипотенузы.",
+            "kk": "Ұзындық оң, катеттер квадраттарының қосындысы гипотенуза квадратына тең болуы тиіс.",
+            "en": "Length is positive, and the leg squares must sum to the hypotenuse square."
+          },
+          "result": {
+            "ru": "b=12; 25+144=169",
+            "kk": "b=12; 25+144=169",
+            "en": "b=12; 25+144=169"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    }
+  ]
+}
