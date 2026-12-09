@@ -205,21 +205,23 @@
       "id": "common_denominator",
       "skills": [
         "fractions",
-        "fraction_operations"
+        "fraction_operations",
+        "proportion",
+        "percentages"
       ],
       "prerequisites": [
         "P06",
         "P07"
       ],
       "title": {
-        "ru": "Общий знаменатель",
-        "kk": "Ортақ бөлім",
-        "en": "Common denominator"
+        "ru": "Равные дроби и общий знаменатель",
+        "kk": "Тең бөлшектер және ортақ бөлім",
+        "en": "Equivalent fractions and common denominators"
       },
       "when": {
-        "ru": "Для сложения, вычитания и сравнения дробей.",
-        "kk": "Бөлшектерді қосу, азайту және салыстыру үшін.",
-        "en": "For adding, subtracting and comparing fractions."
+        "ru": "Для сокращения, сложения, вычитания и сравнения дробей; для записи отношений и процентов дробями.",
+        "kk": "Бөлшектерді қысқарту, қосу, азайту, салыстыру; қатынас пен пайызды бөлшекпен жазу үшін.",
+        "en": "For reducing, adding, subtracting and comparing fractions, or expressing ratios and percentages as fractions."
       },
       "caution": {
         "ru": "При изменении знаменателя менять числитель тем же множителем.",
@@ -685,6 +687,146 @@
         "ru": "Высота делит основание пополам именно в равнобедренном случае из вершины.",
         "kk": "Төбеден түсірілген биіктік теңбүйірлі жағдайда табанды тең бөледі.",
         "en": "The apex altitude bisects the base in the isosceles case."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "congruence_proof",
+      "skills": [
+        "angles",
+        "similarity",
+        "pythagoras"
+      ],
+      "prerequisites": [
+        "P37"
+      ],
+      "title": {
+        "ru": "Доказательство равенства треугольников",
+        "kk": "Үшбұрыштардың теңдігін дәлелдеу",
+        "en": "Triangle congruence proof"
+      },
+      "when": {
+        "ru": "Когда известны достаточные признаки равенства.",
+        "kk": "Теңдікке жеткілікті белгілер белгілі болғанда.",
+        "en": "When sufficient congruence conditions are known."
+      },
+      "caution": {
+        "ru": "Равенство трёх углов не доказывает равенства размеров.",
+        "kk": "Үш бұрыштың теңдігі өлшемдердің теңдігін дәлелдемейді.",
+        "en": "Three equal angles do not establish congruence."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "compass_construction",
+      "skills": [
+        "circles",
+        "angles"
+      ],
+      "prerequisites": [
+        "P23",
+        "P21"
+      ],
+      "title": {
+        "ru": "Построение циркулем и линейкой",
+        "kk": "Циркуль және сызғышпен салу",
+        "en": "Compass-and-straightedge construction"
+      },
+      "when": {
+        "ru": "Для построения точек по равным расстояниям.",
+        "kk": "Тең қашықтықтар бойынша нүктелер салу үшін.",
+        "en": "To construct points using equal distances."
+      },
+      "caution": {
+        "ru": "Линейка без делений не измеряет длину; пересечения должны существовать.",
+        "kk": "Бөліксіз сызғыш ұзындықты өлшемейді; қиылысулар бар болуы тиіс.",
+        "en": "An unmarked straightedge does not measure lengths; intersections must exist."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "converse_pythagoras",
+      "skills": [
+        "pythagoras",
+        "circles"
+      ],
+      "prerequisites": [
+        "P19",
+        "P15"
+      ],
+      "title": {
+        "ru": "Обратная теорема Пифагора",
+        "kk": "Пифагордың кері теоремасы",
+        "en": "Converse of Pythagoras"
+      },
+      "when": {
+        "ru": "Когда известны все три стороны треугольника.",
+        "kk": "Үшбұрыштың үш қабырғасы белгілі болғанда.",
+        "en": "When all three triangle sides are known."
+      },
+      "caution": {
+        "ru": "Сначала проверь существование треугольника и выбери самую длинную сторону.",
+        "kk": "Алдымен үшбұрыштың бар болуын тексеріп, ең ұзын қабырғаны таңда.",
+        "en": "Check triangle existence and identify the longest side first."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "auxiliary_line",
+      "skills": [
+        "angles",
+        "area",
+        "similarity",
+        "pythagoras"
+      ],
+      "prerequisites": [
+        "P36",
+        "P37",
+        "P38"
+      ],
+      "title": {
+        "ru": "Вспомогательное построение",
+        "kk": "Көмекші салу",
+        "en": "Auxiliary construction"
+      },
+      "when": {
+        "ru": "Когда дополнительная линия создаёт знакомые фигуры.",
+        "kk": "Қосымша сызық таныс фигуралар құрайтын кезде.",
+        "en": "When an added line creates familiar shapes."
+      },
+      "caution": {
+        "ru": "Свойства новой линии нужно обосновать, а не считать очевидными по рисунку.",
+        "kk": "Жаңа сызықтың қасиеттерін суреттен жорамалдама, негізде.",
+        "en": "Justify the new line's properties; do not infer them from appearance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "counterexample",
+      "skills": [
+        "reasoning",
+        "nonroutine",
+        "angles",
+        "similarity"
+      ],
+      "prerequisites": [
+        "P01",
+        "P18"
+      ],
+      "title": {
+        "ru": "Контрпример",
+        "kk": "Қарсы мысал",
+        "en": "Counterexample"
+      },
+      "when": {
+        "ru": "Для проверки общего утверждения: достаточно одного случая, нарушающего его.",
+        "kk": "Жалпы тұжырымды тексеруде оны бұзатын бір мысал жеткілікті.",
+        "en": "To test a universal claim: one violating example suffices."
+      },
+      "caution": {
+        "ru": "Подтверждающие примеры не доказывают общее утверждение.",
+        "kk": "Растайтын мысалдар жалпы тұжырымды дәлелдемейді.",
+        "en": "Confirming examples do not prove a universal claim."
       },
       "status": "draft"
     }
