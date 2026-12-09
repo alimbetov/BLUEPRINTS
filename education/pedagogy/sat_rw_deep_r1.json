@@ -38,6 +38,11 @@
           "ru": "Проверьте, включает ли вариант обе части без новых утверждений.",
           "kk": "Нұсқа екі бөлікті де жаңа тұжырым қоспай қамти ма, тексеріңіз.",
           "en": "Check whether the option includes both parts without introducing new claims."
+        },
+        {
+          "ru": "Therefore связывает мастерские с наблюдаемым результатом программы. Ответ должен сообщать и помощь в ремонте, и решение организовать занятия, а не только наличие инструментов.",
+          "kk": "Therefore шеберлік сабақтарын бағдарламаның байқалған нәтижесімен байланыстырады. Жауап тек құралдарды емес, жөндеуге көмекті және сабақ ұйымдастыру шешімін айтуы тиіс.",
+          "en": "Therefore connects workshops to the program's reported outcome. Include both help with repairs and the decision to offer workshops, not merely tools."
         }
       ],
       "option_reviews": [
@@ -138,6 +143,11 @@
           "ru": "Ограничьте вывод двумя материалами и испытанными условиями; не используйте абсолютные утверждения.",
           "kk": "Қорытындыны екі материалмен және сыналған шарттармен шектеңіз; абсолют тұжырым қолданбаңыз.",
           "en": "Limit the conclusion to the two materials and tested conditions; avoid absolutes."
+        },
+        {
+          "ru": "При одинаковом старте более высокая конечная температура означает меньшую потерю тепла за 30 минут. Это сравнительный результат опыта, а не гарантия для любых температур и материалов.",
+          "kk": "Бірдей бастапқы температурада жоғары соңғы температура 30 минуттағы жылу жоғалуы аз екенін білдіреді. Бұл тәжірибенің салыстырмалы нәтижесі, барлық температура мен материалға кепіл емес.",
+          "en": "With the same starting temperature, a warmer final cup lost less heat over 30 minutes. This is a comparison under the tested conditions, not a universal guarantee."
         }
       ],
       "option_reviews": [
@@ -238,6 +248,11 @@
           "ru": "Вычислите разность 34−27=7°C и найдите вариант, явно показывающий снижение.",
           "kk": "34−27=7°C айырмасын есептеп, төмендеуді анық көрсететін нұсқаны табыңыз.",
           "en": "Compute the difference, 34−27=7°C, and find the option explicitly showing a decrease."
+        },
+        {
+          "ru": "Не сравнивайте отражающее покрытие только с прозрачным: тезис требует показать уменьшение относительно модели без покрытия. 34°C и 27°C дают нужное прямое сравнение.",
+          "kk": "Шағылыстырғыш жабынды тек мөлдір жабынмен салыстырмаңыз: тезис жабынсыз модельге қатысты кемуді көрсетуді талап етеді. 34°C және 27°C тікелей салыстыру береді.",
+          "en": "Do not compare the reflective cover only with the clear cover; the claim is about reduction versus no cover. The 34°C and 27°C readings give that comparison."
         }
       ],
       "option_reviews": [
@@ -338,6 +353,11 @@
           "ru": "Замените неизвестное слово каждым вариантом и проверьте, сохраняется ли смысл экономности объяснения.",
           "kk": "Белгісіз сөзді әр нұсқамен алмастырып, түсіндірменің үнемділік мағынасы сақтала ма, тексеріңіз.",
           "en": "Substitute each option and test whether it preserves the idea of explanatory economy."
+        },
+        {
+          "ru": "Economical здесь означает экономный по допущениям, а не дешёвый в денежном смысле. Проверка замены: explanation ... with fewer assumptions сохраняет этот смысл.",
+          "kk": "Economical мұнда ақшалай арзан емес, болжамдары аз дегенді білдіреді. Алмастыруды тексеру: explanation ... with fewer assumptions осы мағынаны сақтайды.",
+          "en": "Economical here means using fewer assumptions, not being inexpensive. The phrase with fewer assumptions confirms that meaning."
         }
       ],
       "option_reviews": [
@@ -438,6 +458,11 @@
           "ru": "Сформулируйте роль последнего предложения, не делая вывода об окончательном результате испытаний.",
           "kk": "Соңғы сөйлемнің қызметін сынақтың соңғы нәтижесі туралы жорамалсыз тұжырымдаңыз.",
           "en": "State the role of the final sentence without inventing the final test result."
+        },
+        {
+          "ru": "Циклы замерзания и оттаивания проверяют долговечность материала, в отличие от начальной проверки несущей способности. Последняя фраза сообщает дополнительную процедуру, не её результат.",
+          "kk": "Қату және еру циклдері бастапқы жүк көтеру тексерісінен бөлек материалдың ұзаққа төзімділігін тексереді. Соңғы сөйлем нәтиже емес, қосымша рәсімді айтады.",
+          "en": "Freeze-thaw cycles test durability rather than initial load capacity. The final sentence reports an additional procedure, not its outcome."
         }
       ],
       "option_reviews": [
@@ -538,6 +563,11 @@
           "ru": "Ищите частичное согласие с оговоркой, а не полное опровержение.",
           "kk": "Толық теріске шығаруды емес, ескертпемен ішінара келісімді іздеңіз.",
           "en": "Look for partial agreement with a qualification, not outright rejection."
+        },
+        {
+          "ru": "Слова may и sometimes ограничивают утверждения. Второй автор допускает сокращение поездок, но не считает, что всё сэкономленное время обязательно становится личным.",
+          "kk": "May және sometimes тұжырымдарды шектейді. Екінші автор сапардың қысқаруын мойындайды, бірақ үнемделген уақыттың бәрі міндетті түрде жеке уақыт болады демейді.",
+          "en": "May and sometimes limit the claims. Text 2 accepts reduced commuting but does not assume that all saved time becomes personal time."
         }
       ],
       "option_reviews": [
@@ -638,6 +668,11 @@
           "ru": "Проверьте, названы ли обе установки, оба значения и одинаковый период сравнения.",
           "kk": "Екі қондырғы, екі мән және бірдей салыстыру кезеңі аталғанын тексеріңіз.",
           "en": "Check that both installations, both figures and the same period are stated."
+        },
+        {
+          "ru": "Both in their first year — общий период, а kWh — общая единица. Вариант с whereas правильно сопоставляет 40 000 и 25 000 без вывода о годовой эффективности одной панели.",
+          "kk": "Both in their first year — ортақ кезең, kWh — ортақ бірлік. Whereas бар нұсқа 40 000 мен 25 000-ды бір панельдің жылдық тиімділігі туралы қорытындысыз салыстырады.",
+          "en": "Both in their first year establishes the same period, and kWh the same unit. Whereas compares 40,000 and 25,000 without claiming per-panel efficiency."
         }
       ],
       "option_reviews": [
@@ -738,6 +773,11 @@
           "ru": "Определите связь как контраст между ожиданием и результатом; подберите союзный переход.",
           "kk": "Күтім мен нәтиже арасындағы байланысты қарама-қарсылық деп анықтап, байланыстырушы сөзді таңдаңыз.",
           "en": "Identify the relation as contrast between expectation and result; choose the transition."
+        },
+        {
+          "ru": "However подходит, потому что точность в лаборатории не сохранилась в полевых условиях. Следующее изменение корпуса подтверждает, что команда реагировала на обнаруженный недостаток.",
+          "kk": "However сәйкес, себебі зертханадағы дәлдік дала жағдайында сақталмады. Корпустың кейінгі өзгеруі топ анықталған кемшілікке жауап бергенін көрсетеді.",
+          "en": "However fits because laboratory accuracy did not carry over to field conditions. The subsequent housing revision confirms a response to the problem."
         }
       ],
       "option_reviews": [
@@ -838,6 +878,11 @@
           "ru": "Выберите знак, который разделяет независимые предложения без добавления неверного союза.",
           "kk": "Қате жалғаулық қоспай дербес сөйлемдерді ажырататын белгіні таңдаңыз.",
           "en": "Choose punctuation that separates independent clauses without adding an incorrect conjunction."
+        },
+        {
+          "ru": "После точки с запятой остаётся полная часть its battery lasted only two hours, которая далее соединяется с so the team redesigned. Точка с запятой не разрушает внутреннюю связь so.",
+          "kk": "Нүктелі үтірден кейін its battery lasted only two hours толық бөлігі қалады, кейін so the team redesigned жалғанады. Нүктелі үтір so ішкі байланысын бұзбайды.",
+          "en": "After the semicolon, its battery lasted only two hours is complete and is followed by so the team redesigned. The semicolon preserves that internal so relation."
         }
       ],
       "option_reviews": [
@@ -938,6 +983,11 @@
           "ru": "Results — множественное число; для настоящего времени нужен suggest без -s.",
           "kk": "Results көпше түрде; осы шақта -s жалғауынсыз suggest керек.",
           "en": "Results is plural; the present-tense verb is suggest without -s."
+        },
+        {
+          "ru": "Верните уточнения: The results of the survey, which included responses..., suggest that.... Глагол согласуется с results, а не с ближайшим residents или survey.",
+          "kk": "Нақтылауларды қайтарыңыз: The results of the survey, which included responses..., suggest that.... Етістік жақын residents не survey емес, results сөзімен қиысады.",
+          "en": "Restore the modifiers: The results of the survey, which included responses..., suggest that.... The verb agrees with results, not nearby residents or survey."
         }
       ],
       "option_reviews": [

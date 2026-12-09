@@ -38,6 +38,11 @@
           "ru": "Сформулируйте мысль: затенение помогло сохранить влагу. Не добавляйте причин, которых нет в тексте.",
           "kk": "Ойды тұжырымдаңыз: көлеңкелеу ылғалды сақтауға көмектесті. Мәтінде жоқ себептерді қоспаңыз.",
           "en": "Summarize: shading helped retain moisture. Do not add causes absent from the text."
+        },
+        {
+          "ru": "Выбор должен сохранять условие жары и наблюдаемый результат — сохранение влаги. Утверждение обо всех растениях или годах было бы шире данных.",
+          "kk": "Таңдау ыстық шартын және байқалған нәтижені — ылғалдың сақталуын — қамтуы тиіс. Барлық өсімдік не жылдар туралы тұжырым деректен кең болар еді.",
+          "en": "The answer must preserve the heat-wave condition and observed moisture retention. Claims about all plants or years exceed the data."
         }
       ],
       "option_reviews": [
@@ -138,6 +143,11 @@
           "ru": "Велосипедисты с большей вероятностью вступают в велоклуб; поэтому перенос доли на весь город не обоснован.",
           "kk": "Велосипедшілер велоклубқа жиірек қосылуы мүмкін; сондықтан үлесті бүкіл қалаға тарату негізсіз.",
           "en": "Frequent cyclists may be more likely to join the club, making citywide extrapolation questionable."
+        },
+        {
+          "ru": "Чтобы проверить вывод о городе, нужна выборка жителей, а не только участников клуба; большая доля внутри клуба не исправляет смещение отбора.",
+          "kk": "Қала туралы қорытындыны тексеру үшін тек үйірме мүшелері емес, тұрғындар іріктемесі керек; үйірме ішіндегі үлкен үлес іріктеу ығысуын түзетпейді.",
+          "en": "Testing a citywide claim requires sampling residents, not just club members; a high club proportion does not remove selection bias."
         }
       ],
       "option_reviews": [
@@ -238,6 +248,11 @@
           "ru": "Подставьте каждый вариант вместо robust и проверьте смысл.",
           "kk": "Әр нұсқаны robust орнына қойып, мағынасын тексеріңіз.",
           "en": "Substitute each choice for robust and test the meaning."
+        },
+        {
+          "ru": "Resilient означает способный сохранять или восстанавливать работу при нарушениях. Это точнее описывает требование инженера, чем внешние свойства конструкции.",
+          "kk": "Resilient бұзылу кезінде жұмысын сақтайтын не қалпына келтіретін дегенді білдіреді. Бұл инженер талабын құрылымның сыртқы қасиеттерінен дәлірек сипаттайды.",
+          "en": "Resilient means able to withstand or recover from disruption, matching the engineer's requirement rather than appearance."
         }
       ],
       "option_reviews": [
@@ -338,6 +353,11 @@
           "ru": "Сравните предметы исследования: создание изобретения и условия его распространения. Это альтернативные аналитические направления.",
           "kk": "Зерттеу нысандарын салыстырыңыз: өнертабыс және таралу шарттары. Бұл балама талдау бағыттары.",
           "en": "Compare the invention itself with conditions of its spread: alternative analytical focuses."
+        },
+        {
+          "ru": "Второе предложение не доказывает, что первый подход неверен: others обозначает иную исследовательскую перспективу, а не опровержение.",
+          "kk": "Екінші сөйлем бірінші тәсіл қате екенін дәлелдемейді: others басқа зерттеу көзқарасын білдіреді, теріске шығаруды емес.",
+          "en": "The second sentence does not disprove the first approach: others introduces a different perspective, not a refutation."
         }
       ],
       "option_reviews": [
@@ -438,6 +458,11 @@
           "ru": "Снижение расходов представлено как результат снижения потребления. Нужен переход со значением следствия.",
           "kk": "Шығынның төмендеуі тұтынудың азаю нәтижесі ретінде берілген. Салдар білдіретін сөз қажет.",
           "en": "Lower bills are presented as a consequence of reduced use. Choose a result transition."
+        },
+        {
+          "ru": "Consequently означает «в результате». Подставьте его: снижение счетов логично следует из уменьшения расхода энергии; противопоставление здесь не требуется.",
+          "kk": "Consequently «нәтижесінде» дегенді білдіреді. Оны қойыңыз: төлемнің кемуі энергия шығынының азаюынан шығады; қарама-қарсылық қажет емес.",
+          "en": "Consequently means as a result. Insert it: lower bills follow lower energy use; no contrast is needed."
         }
       ],
       "option_reviews": [
@@ -538,6 +563,11 @@
           "ru": "В правильном варианте обе величины связаны сравнением. Разница составляет 13 процентных пунктов, хотя её вычислять не обязательно.",
           "kk": "Дұрыс нұсқада екі шама салыстырылған. Айырма 13 пайыздық тармақ, оны есептеу міндетті емес.",
           "en": "The correct option compares both values. The difference is 13 percentage points, though calculation is unnecessary."
+        },
+        {
+          "ru": "Одинаковая длительность работы не является главной целью заметки. Сравнение 95% и 82% прямо отвечает вопросу о результативности фильтров.",
+          "kk": "Бірдей жұмыс ұзақтығы жазбаның негізгі мақсаты емес. 95% пен 82% салыстыруы сүзгілер нәтижелілігі туралы сұраққа тікелей жауап береді.",
+          "en": "Equal operating time is not the rhetorical goal. Comparing 95% and 82% directly addresses removal performance."
         }
       ],
       "option_reviews": [
@@ -638,6 +668,11 @@
           "ru": "Collection — единственное число; для пассивной конструкции stored требуется is.",
           "kk": "Collection жекеше түрде; stored ырықсыз құрылымына is қажет.",
           "en": "Collection is singular; the passive construction needs is."
+        },
+        {
+          "ru": "Восстановите полное предложение: The collection of old maps is stored. Слово maps находится внутри зависимой группы и не управляет формой глагола.",
+          "kk": "Толық сөйлемді қалпына келтіріңіз: The collection of old maps is stored. Maps тәуелді топта тұр және етістік түрін басқармайды.",
+          "en": "Restore the sentence: The collection of old maps is stored. Maps is inside a dependent phrase and does not govern agreement."
         }
       ],
       "option_reviews": [
@@ -738,6 +773,11 @@
           "ru": "Перед and, соединяющим эти самостоятельные части, ставим запятую. После and дополнительная запятая не нужна.",
           "kk": "Осы дербес бөліктерді қосатын and алдында үтір қоямыз. And кейін қосымша үтір қажет емес.",
           "en": "Place a comma before coordinating and between these clauses, not after it."
+        },
+        {
+          "ru": "Прочитайте соединённые части: collected ... in June, and it analyzed ... in July. Запятая перед сочинительным and отделяет две грамматические основы.",
+          "kk": "Біріккен бөліктерді оқыңыз: collected ... in June, and it analyzed ... in July. Салаластырушы and алдындағы үтір екі грамматикалық негізді бөледі.",
+          "en": "Read the joined clauses: collected ... in June, and it analyzed ... in July. The comma before coordinating and separates two clause cores."
         }
       ],
       "option_reviews": [
