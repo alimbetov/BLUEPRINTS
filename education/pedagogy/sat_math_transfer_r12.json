@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "source_ref": "fdc221e5fc8b1ccecc46a12757dd263476e7d285",
+  "records": [
+    {
+      "id": "BP-SAT-M-R12-TRANSFER-001",
+      "parent_question_id": "BP-SAT-M-R11-001",
+      "sat_skill_id": "linear_inequalities",
+      "prompt": {
+        "ru": "Тариф A: 18 долларов плюс 3 доллара за поездку. Тариф B: 5 долларов за поездку. При каком наименьшем целом количестве поездок A не дороже B?",
+        "kk": "A тарифі: 18 доллар және әр сапарға 3 доллар. B тарифі: әр сапарға 5 доллар. Сапарлардың ең аз қандай бүтін санында A тарифі B-дан қымбат емес?",
+        "en": "Plan A costs $18 plus $3 per trip. Plan B costs $5 per trip. What is the least integer number of trips for which A costs no more than B?"
+      },
+      "answer": "9",
+      "transfer_reason": {
+        "ru": "Заменяем строгое условие на нестрогое: равенство теперь разрешено.",
+        "kk": "Қатаң шартты қатаң емес шартқа ауыстырамыз: енді теңдікке рұқсат.",
+        "en": "Replace a strict comparison with an inclusive one: equality now counts."
+      },
+      "hint": {
+        "ru": "Запишем обе модели.",
+        "kk": "Екі модельді жазамыз.",
+        "en": "Write both models."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Запишем обе модели.",
+            "kk": "Екі модельді жазамыз.",
+            "en": "Write both models."
+          },
+          "why": {
+            "ru": "Фиксированную плату добавляем один раз.",
+            "kk": "Тұрақты төлемді бір рет қосамыз.",
+            "en": "Add the fixed fee once."
+          },
+          "result": {
+            "ru": "A=18+3n; B=5n",
+            "kk": "A=18+3n; B=5n",
+            "en": "A=18+3n; B=5n"
+          }
+        },
+        {
+          "action": {
+            "ru": "Составим нестрогое неравенство.",
+            "kk": "Қатаң емес теңсіздікті құрамыз.",
+            "en": "Form the inclusive inequality."
+          },
+          "why": {
+            "ru": "Слова «не дороже» допускают равные цены.",
+            "kk": "«Қымбат емес» сөздері тең бағаға рұқсат береді.",
+            "en": "No more than allows equal prices."
+          },
+          "result": {
+            "ru": "18+3n≤5n",
+            "kk": "18+3n≤5n",
+            "en": "18+3n≤5n"
+          }
+        },
+        {
+          "action": {
+            "ru": "Вычтем 3n и разделим на 2.",
+            "kk": "3n-ді азайтып, 2-ге бөлеміз.",
+            "en": "Subtract 3n and divide by 2."
+          },
+          "why": {
+            "ru": "Положительный делитель сохраняет направление знака.",
+            "kk": "Оң бөлгіш белгі бағытын сақтайды.",
+            "en": "A positive divisor preserves the inequality direction."
+          },
+          "result": {
+            "ru": "18≤2n; n≥9",
+            "kk": "18≤2n; n≥9",
+            "en": "18≤2n; n≥9"
+          }
+        },
+        {
+          "action": {
+            "ru": "Проверим границу и предыдущее целое.",
+            "kk": "Шек пен алдыңғы бүтін санды тексереміз.",
+            "en": "Check the boundary and previous integer."
+          },
+          "why": {
+            "ru": "При 9 условие выполняется, при 8 — нет; это доказывает минимальность с учётом n≥9.",
+            "kk": "9 кезінде шарт орындалады, 8 кезінде орындалмайды; n≥9 ескерсек, ең кіші сан дәлелденеді.",
+            "en": "Nine satisfies the condition and eight does not; with n≥9 this establishes minimality."
+          },
+          "result": {
+            "ru": "A(9)=45=B(9); A(8)=42>40=B(8)",
+            "kk": "A(9)=45=B(9); A(8)=42>40=B(8)",
+            "en": "A(9)=45=B(9); A(8)=42>40=B(8)"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R12-TRANSFER-002",
+      "parent_question_id": "BP-SAT-M-R11-002",
+      "sat_skill_id": "nonlinear_one",
+      "prompt": {
+        "ru": "Площадь прямоугольника 84, а его длинная сторона на 5 больше короткой. Найдите короткую сторону.",
+        "kk": "Тіктөртбұрыштың ауданы 84, ұзын қабырғасы қысқасынан 5-ке үлкен. Қысқа қабырғасын табыңыз.",
+        "en": "A rectangle has area 84 and its longer side is 5 greater than its shorter side. Find the shorter side."
+      },
+      "answer": "7",
+      "transfer_reason": {
+        "ru": "Вместо суммы сторон дана их разность. Снова используем площадь и квадратное уравнение, но исключаем отрицательный корень.",
+        "kk": "Қабырғалардың қосындысының орнына айырмасы берілген. Аудан мен квадрат теңдеуді қайта қолданамыз, бірақ теріс түбірді алып тастаймыз.",
+        "en": "A side difference replaces the side sum. Use area and a quadratic again, but reject the negative root."
+      },
+      "hint": {
+        "ru": "Обозначим короткую сторону x.",
+        "kk": "Қысқа қабырғаны x деп белгілейміз.",
+        "en": "Let x be the shorter side."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Обозначим короткую сторону x.",
+            "kk": "Қысқа қабырғаны x деп белгілейміз.",
+            "en": "Let x be the shorter side."
+          },
+          "why": {
+            "ru": "Длинная сторона больше на 5, а длина должна быть положительна.",
+            "kk": "Ұзын қабырға 5-ке артық, ұзындық оң болуы керек.",
+            "en": "The longer side is 5 greater and length must be positive."
+          },
+          "result": {
+            "ru": "x>0; y=x+5",
+            "kk": "x>0; y=x+5",
+            "en": "x>0; y=x+5"
+          }
+        },
+        {
+          "action": {
+            "ru": "Запишем площадь и раскроем скобки.",
+            "kk": "Ауданды жазып, жақшаны ашамыз.",
+            "en": "Write the area and expand."
+          },
+          "why": {
+            "ru": "Площадь равна произведению двух перпендикулярных сторон.",
+            "kk": "Аудан екі перпендикуляр қабырғаның көбейтіндісіне тең.",
+            "en": "Area is the product of perpendicular sides."
+          },
+          "result": {
+            "ru": "x(x+5)=84; x²+5x−84=0",
+            "kk": "x(x+5)=84; x²+5x−84=0",
+            "en": "x(x+5)=84; x²+5x−84=0"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разложим и найдём корни.",
+            "kk": "Көбейткіштерге жіктеп, түбірлерді табамыз.",
+            "en": "Factor and find the roots."
+          },
+          "why": {
+            "ru": "Числа 12 и −7 имеют сумму 5 и произведение −84.",
+            "kk": "12 және −7 сандарының қосындысы 5, көбейтіндісі −84.",
+            "en": "Twelve and negative seven sum to 5 and multiply to −84."
+          },
+          "result": {
+            "ru": "(x+12)(x−7)=0; x=−12 or x=7",
+            "kk": "(x+12)(x−7)=0; x=−12 or x=7",
+            "en": "(x+12)(x−7)=0; x=−12 or x=7"
+          }
+        },
+        {
+          "action": {
+            "ru": "Отбросим отрицательный корень и проверим.",
+            "kk": "Теріс түбірді алып тастап, тексереміз.",
+            "en": "Reject the negative root and verify."
+          },
+          "why": {
+            "ru": "Сторона не может быть отрицательной; найденная пара удовлетворяет обоим условиям.",
+            "kk": "Қабырға теріс бола алмайды; табылған жұп екі шартты да қанағаттандырады.",
+            "en": "A side cannot be negative; the resulting pair meets both conditions."
+          },
+          "result": {
+            "ru": "x=7; y=12; 7×12=84; 12−7=5",
+            "kk": "x=7; y=12; 7×12=84; 12−7=5",
+            "en": "x=7; y=12; 7×12=84; 12−7=5"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    },
+    {
+      "id": "BP-SAT-M-R12-TRANSFER-004",
+      "parent_question_id": "BP-SAT-M-R11-004",
+      "sat_skill_id": "probability",
+      "prompt": {
+        "ru": "Из 80 учеников 40 изучают физику, 35 информатику, 15 оба предмета. Из тех, кто изучает хотя бы один предмет, случайно выбирают ученика. Какова вероятность, что он изучает оба?",
+        "kk": "80 оқушының 40-ы физиканы, 35-і информатиканы, 15-і екі пәнді де оқиды. Кемінде бір пәнді оқитындардан кездейсоқ оқушы таңдалады. Екеуін де оқу ықтималдығы қандай?",
+        "en": "Of 80 students, 40 study physics, 35 computing, and 15 both. A student is selected at random from those studying at least one subject. What is the probability of studying both?"
+      },
+      "answer": "1/4",
+      "transfer_reason": {
+        "ru": "Знаменатель по-прежнему задаётся объединением, но благоприятное событие теперь пересечение, а не ровно один предмет.",
+        "kk": "Бөлім бұрынғыдай бірігумен анықталады, бірақ қолайлы оқиға енді дәл бір пән емес, қиылысу.",
+        "en": "The denominator is still the union, but the favourable event is now the intersection rather than exactly one."
+      },
+      "hint": {
+        "ru": "Сложим численности групп и вычтем пересечение.",
+        "kk": "Топтар сандарын қосып, қиылысуды азайтамыз.",
+        "en": "Add group sizes and subtract the overlap."
+      },
+      "steps": [
+        {
+          "action": {
+            "ru": "Сложим численности групп и вычтем пересечение.",
+            "kk": "Топтар сандарын қосып, қиылысуды азайтамыз.",
+            "en": "Add group sizes and subtract the overlap."
+          },
+          "why": {
+            "ru": "Иначе 15 учеников, изучающих оба предмета, будут посчитаны дважды.",
+            "kk": "Әйтпесе екі пәнді оқитын 15 оқушы екі рет саналады.",
+            "en": "Otherwise the 15 students studying both would be counted twice."
+          },
+          "result": {
+            "ru": "40+35−15=60",
+            "kk": "40+35−15=60",
+            "en": "40+35−15=60"
+          }
+        },
+        {
+          "action": {
+            "ru": "Найдём число благоприятных исходов.",
+            "kk": "Қолайлы нәтижелер санын табамыз.",
+            "en": "Count favourable outcomes."
+          },
+          "why": {
+            "ru": "В этот раз нужны именно ученики, изучающие оба предмета.",
+            "kk": "Бұл жолы дәл екі пәнді де оқитындар қажет.",
+            "en": "This time we need students taking both subjects."
+          },
+          "result": {
+            "ru": "15",
+            "kk": "15",
+            "en": "15"
+          }
+        },
+        {
+          "action": {
+            "ru": "Разделим на размер ограниченной группы.",
+            "kk": "Шектелген топтың санына бөлеміз.",
+            "en": "Divide by the restricted group size."
+          },
+          "why": {
+            "ru": "Выбор производится среди 60, не среди всех 80.",
+            "kk": "Таңдау барлық 80-нен емес, 60 адамның арасынан жасалады.",
+            "en": "Selection is from 60 rather than all 80."
+          },
+          "result": {
+            "ru": "15/60=1/4",
+            "kk": "15/60=1/4",
+            "en": "15/60=1/4"
+          }
+        }
+      ],
+      "status": "draft",
+      "admission": "staged_learning_only",
+      "family_policy": "paired practice; not independent reserve"
+    }
+  ]
+}
