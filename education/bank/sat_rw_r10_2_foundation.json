@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R102-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "central_ideas",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R102-1",
+      "prompt": {
+        "en": "A library extended its opening hours on weekends. During the following month, weekend visits increased. The library decided to keep the longer hours. Which choice best states the main idea?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        "The library shortened its weekend hours.",
+        "Longer weekend hours were followed by more visits, so the library kept them.",
+        "The library stopped recording visits.",
+        "Most visitors stopped using the library."
+      ],
+      "answer_index": 1,
+      "answer": "Longer weekend hours were followed by more visits, so the library kept them.",
+      "explanation": {
+        "ru": "Главная мысль объединяет событие и главный результат. Найдите действие: extended opening hours — увеличили время работы. Найдите результат: weekend visits increased — посещений стало больше. Последнее предложение сообщает решение сохранить новый график. Выберите вариант, объединяющий все три факта. Передаёт изменение, наблюдение и решение.",
+        "kk": "Негізгі ой оқиға мен басты нәтижені біріктіреді. Әрекетті табыңыз: extended opening hours — жұмыс уақытын ұзартты. Нәтижені табыңыз: weekend visits increased — келушілер саны артты. Соңғы сөйлем жаңа кестені сақтау шешімін айтады. Үш деректі біріктіретін нұсқаны таңдаңыз. Өзгерісті, бақылауды және шешімді жеткізеді.",
+        "en": "A main idea combines the event and its main outcome. Find the action: extended opening hours. Find the result: weekend visits increased. The final sentence reports the decision to retain the schedule. Choose the answer combining the three facts. Captures the change, observation, and decision."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R102-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "information_ideas",
+      "sat_skill_id": "inferences",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R102-2",
+      "prompt": {
+        "en": "Mia packed an umbrella before leaving home. Dark clouds had appeared, and the forecast predicted rain. Which inference is best supported?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        "Mia expected that it might rain.",
+        "Mia had lost her umbrella.",
+        "It had already rained all day.",
+        "The forecast predicted snow."
+      ],
+      "answer_index": 0,
+      "answer": "Mia expected that it might rain.",
+      "explanation": {
+        "ru": "Вывод должен опираться на текст, а не на придуманную деталь. Найдите признаки возможного дождя: тёмные облака и прогноз. Зонт подходит для защиты от дождя. Это связывает действие Мии с прогнозом. Вывод касается ожидания дождя, но не утверждает, что дождь действительно пошёл. Поддерживается всеми тремя деталями.",
+        "kk": "Қорытынды ойдан шығарылған дерекке емес, мәтінге негізделуі керек. Жаңбыр мүмкіндігінің белгілерін табыңыз: қара бұлттар және болжам. Қолшатыр жаңбырдан қорғайды. Бұл Мияның әрекетін болжаммен байланыстырады. Қорытынды жаңбырды күтуге қатысты, бірақ жаңбыр жауды деп айтпайды. Үш деректің бәрі қолдайды.",
+        "en": "An inference must be supported by the text, not invented detail. Find clues of possible rain: dark clouds and the forecast. An umbrella protects against rain, connecting Mia's action to the forecast. Infer an expectation of rain, not that rain actually occurred. Supported by all three clues."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R102-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "transitions",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R102-3",
+      "prompt": {
+        "en": "The first bus was full. ___, Lena waited for the next bus. Which transition best completes the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        "However",
+        "Therefore",
+        "For example",
+        "Similarly"
+      ],
+      "answer_index": 1,
+      "answer": "Therefore",
+      "explanation": {
+        "ru": "Переход может показывать причину и следствие. Первый автобус был переполнен — это причина. Лена ждала следующий автобус — это следствие. Therefore означает «поэтому» и связывает две мысли. Поэтому выражает следствие.",
+        "kk": "Байланыстырғыш себеп пен салдарды көрсете алады. Бірінші автобус толы болды — бұл себеп. Лена келесі автобусты күтті — бұл салдар. Therefore «сондықтан» дегенді білдіреді және екі ойды байланыстырады. Сондықтан салдарды білдіреді.",
+        "en": "A transition can indicate cause and effect. The first bus was full: the cause. Lena waited for the next bus: the effect. Therefore means as a result and connects the two ideas. Therefore expresses the consequence."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R102-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R102-4",
+      "prompt": {
+        "en": "The rain stopped___ the children went outside. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        ",",
+        ";",
+        "",
+        "; and,"
+      ],
+      "answer_index": 1,
+      "answer": ";",
+      "explanation": {
+        "ru": "Самостоятельное предложение содержит законченную мысль. Две такие части можно разделить точкой с запятой. Найдите первое подлежащее и сказуемое: rain stopped. Найдите вторую основу: children went. Она тоже самостоятельна. Точка с запятой корректно разделяет две самостоятельные части. Точка с запятой допустима между полными предложениями.",
+        "kk": "Дербес сөйлем аяқталған ойды қамтиды. Мұндай екі бөлікті нүктелі үтірмен бөлуге болады. Бірінші бастауыш пен баяндауышты табыңыз: rain stopped. Екінші негізді табыңыз: children went. Ол да дербес. Нүктелі үтір екі дербес бөлікті дұрыс бөледі. Нүктелі үтір толық сөйлемдер арасында жарамды.",
+        "en": "An independent clause expresses a complete thought. A semicolon can separate two such clauses. Identify the first subject and verb: rain stopped. Identify the second subject and verb: children went. It is also independent. A semicolon properly separates the independent clauses. A semicolon is valid between complete clauses."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R102-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "form_structure_sense",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R102-5",
+      "prompt": {
+        "en": "The students ___ their notebooks every morning. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        "opens",
+        "open",
+        "opening",
+        "has opened"
+      ],
+      "answer_index": 1,
+      "answer": "open",
+      "explanation": {
+        "ru": "В настоящем простом времени глагол после подлежащего во множественном числе употребляется в базовой форме. Найдите подлежащее students. Это множественное число. Every morning обозначает повторяющееся действие, для которого подходит simple present. Подставьте open: The students open their notebooks every morning. Open согласуется с students и описывает привычку.",
+        "kk": "Жай осы шақта көпше бастауыштан кейін етістік негізгі түрде қолданылады. Students бастауышын табыңыз. Ол көпше түрде. Every morning қайталанатын әрекетті білдіреді, оған simple present сәйкес. Open қойыңыз: The students open their notebooks every morning. Open students-пен қиысып, әдетті сипаттайды.",
+        "en": "In the simple present, a plural subject takes the base verb form. Find the subject students. It is plural. Every morning signals a habitual action, suitable for the simple present. Insert open: The students open their notebooks every morning. Open agrees with students and describes a habit."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R102-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R102-6",
+      "prompt": {
+        "en": "Text 1: A scholar argues that early printed manuals enabled artisans to transmit techniques across regions, reducing dependence on local apprenticeship. Text 2: A historian finds that artisans who owned manuals often still sought experienced mentors when unfamiliar materials changed the results of a procedure. The historian does not dispute that manuals spread knowledge, but emphasizes that their instructions rarely captured every local variation. Which choice best describes the relationship between the texts?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английское условие, выберите ответ, затем разберите все варианты.",
+        "kk": "Ағылшын шартын оқып, жауап таңдап, кейін барлық нұсқаны талдаңыз.",
+        "en": "Read the English prompt, choose an answer, then review every option."
+      },
+      "options": [
+        "Text 2 rejects the existence of printed manuals.",
+        "Text 2 extends Text 1's argument by identifying circumstances in which transmitted instructions still require practical judgment.",
+        "Text 2 shows that manuals always prevented artisans from adapting techniques.",
+        "Text 2 agrees that apprenticeship became completely unnecessary."
+      ],
+      "answer_index": 1,
+      "answer": "Text 2 extends Text 1's argument by identifying circumstances in which transmitted instructions still require practical judgment.",
+      "explanation": {
+        "ru": "Уточнение аргумента может сохранять его исходный тезис, одновременно ограничивая область применимости. Текст 1: руководства расширили передачу знаний и уменьшили зависимость от местных наставников. Слово reducing не означает полное устранение. Текст 2: новые материалы могут менять результат, поэтому некоторые мастера всё ещё обращались к наставникам. Фраза does not dispute явно сохраняет общий тезис первого автора. Нужен ответ, совмещающий передачу знаний и необходимость практического суждения в некоторых обстоятельствах. Точно передаёт уточнение области применимости первого тезиса.",
+        "kk": "Аргументті нақтылау бастапқы тезисті сақтап, оның қолданылу аясын шектей алады. 1-мәтін: нұсқаулықтар білім беруді кеңейтіп, жергілікті тәлімгерлерге тәуелділікті азайтты. Reducing толық жою деген емес. 2-мәтін: жаңа материалдар нәтижені өзгертуі мүмкін, сондықтан кей шеберлер әлі тәлімгерге жүгінген. Does not dispute тіркесі бірінші автордың ортақ тезисін анық сақтайды. Білім беруді және кей жағдайда тәжірибелік пайым қажеттігін біріктіретін жауап керек. Бірінші тезистің қолданылу аясын нақтылауды дәл жеткізеді.",
+        "en": "A qualification may preserve the original claim while limiting its scope. Text 1: manuals broadened knowledge transfer and reduced dependence on mentors. Reducing does not mean eliminating. Text 2: unfamiliar materials can change results, so some artisans still consulted mentors. Does not dispute explicitly preserves the shared claim. Choose the answer combining knowledge transmission with practical judgment under some conditions. Accurately captures the qualification of the first claim."
+      },
+      "status": "draft"
+    }
+  ]
+}
