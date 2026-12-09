@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "question_id": "BP-M-G06-PROPORTION-L4-01",
+      "source_ref": "c7bdf0f9b50cccb558876a850b3b9e383a144182",
+      "source_path": "education/bank/math_level_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "В коробке красные и синие карандаши в отношении 2:3. После добавления 10 красных отношение стало 4:3. Сколько карандашей было первоначально?",
+        "kk": "Қораптағы қызыл және көк қарындаштардың қатынасы 2:3. 10 қызыл қарындаш қосылғаннан кейін қатынас 4:3 болды. Бастапқыда неше қарындаш болды?",
+        "en": "Red and blue pencils in a box are in the ratio 2:3. After adding 10 red pencils, the ratio becomes 4:3. How many pencils were there originally?"
+      },
+      "source_answer": "25",
+      "grade": 6,
+      "explanation_grade": 5,
+      "primary_skill": "proportion",
+      "secondary_skills": [
+        "division",
+        "multiplication",
+        "addition",
+        "subtraction",
+        "linear_equations"
+      ],
+      "status": "draft",
+      "goal": {
+        "ru": "Найти общее количество карандашей ДО добавления десяти.",
+        "kk": "Он қарындаш қосылғанға ДЕЙІНГІ барлық қарындаш санын табу.",
+        "en": "Find the total number of pencils BEFORE ten were added."
+      },
+      "given": {
+        "ru": "Сначала красные и синие относятся как 2:3. Добавили только 10 красных. Стало 4:3.",
+        "kk": "Бастапқы қатынас 2:3. Тек 10 қызыл қарындаш қосылды. Жаңа қатынас 4:3.",
+        "en": "The initial red-to-blue ratio is 2:3. Only 10 red pencils are added. The new ratio is 4:3."
+      },
+      "prerequisites": [
+        {
+          "skill": "division",
+          "recap": {
+            "ru": "Если две одинаковые группы содержат вместе 10 предметов, в одной группе 10÷2=5 предметов.",
+            "kk": "Екі бірдей топта барлығы 10 зат болса, бір топта 10÷2=5 зат бар.",
+            "en": "If two equal groups contain 10 objects, each group contains 10÷2=5."
+          }
+        },
+        {
+          "skill": "proportion",
+          "recap": {
+            "ru": "Отношение 2:3 означает две равные доли красных и три такие же доли синих. Доля — группа с одинаковым количеством предметов, а не один предмет.",
+            "kk": "2:3 қатынасы қызылдың екі тең үлесі және көктің сондай үш үлесі дегенді білдіреді. Үлес — саны бірдей заттар тобы, бір зат емес.",
+            "en": "A ratio of 2:3 means two equal-sized parts red and three equally sized parts blue. A part is a group, not necessarily one object."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "bar_model",
+          "title": {
+            "ru": "Метод равных долей",
+            "kk": "Тең үлестер әдісі",
+            "en": "Equal-parts model"
+          },
+          "when": {
+            "ru": "Удобно, когда одна из величин не меняется.",
+            "kk": "Шамалардың бірі өзгермесе ыңғайлы.",
+            "en": "Useful when one quantity remains unchanged."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Нарисуем две клетки для красных и три для синих.",
+                "kk": "Қызылға екі, көкке үш ұяшық саламыз.",
+                "en": "Draw two boxes for red and three for blue."
+              },
+              "why": {
+                "ru": "Каждая клетка означает одинаковое, пока неизвестное число карандашей.",
+                "kk": "Әр ұяшық әзірге белгісіз, бірақ бірдей қарындаш санын білдіреді.",
+                "en": "Each box stands for the same unknown number of pencils."
+              },
+              "result": {
+                "ru": "Красные: □□; синие: □□□.",
+                "kk": "Қызыл: □□; көк: □□□.",
+                "en": "Red: □□; blue: □□□."
+              }
+            },
+            {
+              "action": {
+                "ru": "Сравним картинку после добавления.",
+                "kk": "Қосқаннан кейінгі суретпен салыстырамыз.",
+                "en": "Compare the picture after adding pencils."
+              },
+              "why": {
+                "ru": "Синие не менялись, поэтому три синие доли по-прежнему означают то же количество. Размер доли одинаков до и после.",
+                "kk": "Көк қарындаштар өзгермеді, сондықтан үш көк үлес бұрынғы санды білдіреді. Үлес мөлшері өзгермейді.",
+                "en": "The blue pencils are unchanged, so three blue parts still mean the same quantity; the part size is unchanged."
+              },
+              "result": {
+                "ru": "Красные: □□□□; синие: □□□.",
+                "kk": "Қызыл: □□□□; көк: □□□.",
+                "en": "Red: □□□□; blue: □□□."
+              }
+            },
+            {
+              "action": {
+                "ru": "Посчитаем, сколько красных долей добавилось.",
+                "kk": "Неше қызыл үлес қосылғанын санаймыз.",
+                "en": "Count the added red parts."
+              },
+              "why": {
+                "ru": "Было две доли, стало четыре. Все десять новых карандашей находятся в этих двух новых долях.",
+                "kk": "Екі үлес еді, төрт үлес болды. Он жаңа қарындаш осы екі жаңа үлесте.",
+                "en": "There were two parts, now four. All ten new pencils belong to the two added parts."
+              },
+              "result": {
+                "ru": "4−2=2",
+                "kk": "4−2=2",
+                "en": "4−2=2"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём количество карандашей в одной доле.",
+                "kk": "Бір үлестегі қарындаш санын табамыз.",
+                "en": "Find the number of pencils in one part."
+              },
+              "why": {
+                "ru": "Десять карандашей разделены на две одинаковые группы.",
+                "kk": "Он қарындаш екі бірдей топқа бөлінген.",
+                "en": "Ten pencils are split into two equal groups."
+              },
+              "result": {
+                "ru": "10÷2=5",
+                "kk": "10÷2=5",
+                "en": "10÷2=5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Найдём исходное число красных и синих.",
+                "kk": "Бастапқы қызыл және көк қарындаш санын табамыз.",
+                "en": "Find the original red and blue counts."
+              },
+              "why": {
+                "ru": "В каждой исходной доле пять карандашей.",
+                "kk": "Әр бастапқы үлесте бес қарындаш бар.",
+                "en": "Every original part contains five pencils."
+              },
+              "result": {
+                "ru": "2×5=10; 3×5=15",
+                "kk": "2×5=10; 3×5=15",
+                "en": "2×5=10; 3×5=15"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим исходные количества.",
+                "kk": "Бастапқы сандарды қосамыз.",
+                "en": "Add the original counts."
+              },
+              "why": {
+                "ru": "Вопрос о всех карандашах до добавления, поэтому новые десять не включаем.",
+                "kk": "Сұрақ қосқанға дейінгі барлық қарындаш туралы, сондықтан жаңа он қарындашты қоспаймыз.",
+                "en": "The question asks for all pencils before the addition, so do not include the ten new ones."
+              },
+              "result": {
+                "ru": "10+15=25",
+                "kk": "10+15=25",
+                "en": "10+15=25"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "После добавления красных 20, синих 15. 20:15=4:3. До добавления 10:15=2:3. Оба условия выполнены.",
+            "kk": "Қосқаннан кейін қызыл 20, көк 15. 20:15=4:3. Бұрын 10:15=2:3. Екі шарт орындалды.",
+            "en": "After adding, red=20 and blue=15, so 20:15=4:3. Before adding, 10:15=2:3. Both conditions hold."
+          }
+        },
+        {
+          "id": "equation",
+          "title": {
+            "ru": "Метод уравнения",
+            "kk": "Теңдеу әдісі",
+            "en": "Equation method"
+          },
+          "when": {
+            "ru": "Удобно, если умеешь обозначать неизвестное буквой. Буква x означает количество в одной доле.",
+            "kk": "Белгісізді әріппен белгілей алсаң ыңғайлы. x — бір үлестегі сан.",
+            "en": "Useful if you can represent an unknown using a letter. x is the number in one part."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обозначим размер доли буквой x.",
+                "kk": "Үлес мөлшерін x әрпімен белгілейміз.",
+                "en": "Let x be the size of one part."
+              },
+              "why": {
+                "ru": "Буква заменяет неизвестное число.",
+                "kk": "Әріп белгісіз санды алмастырады.",
+                "en": "A letter stands for an unknown number."
+              },
+              "result": {
+                "ru": "red=2x; blue=3x",
+                "kk": "red=2x; blue=3x",
+                "en": "red=2x; blue=3x"
+              }
+            },
+            {
+              "action": {
+                "ru": "Запишем число красных после добавления двумя способами.",
+                "kk": "Қосқаннан кейінгі қызыл санын екі тәсілмен жазамыз.",
+                "en": "Write the new red count in two ways."
+              },
+              "why": {
+                "ru": "К старым 2x добавили 10; по новому отношению это 4x, потому что синие 3x не менялись.",
+                "kk": "Бұрынғы 2x-ке 10 қосылды; жаңа қатынас бойынша 4x, себебі көк 3x өзгермеді.",
+                "en": "Adding 10 to 2x gives the new four parts; blue 3x is unchanged."
+              },
+              "result": {
+                "ru": "2x+10=4x",
+                "kk": "2x+10=4x",
+                "en": "2x+10=4x"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычтем 2x из обеих частей.",
+                "kk": "Екі жақтан да 2x-ті азайтамыз.",
+                "en": "Subtract 2x from both sides."
+              },
+              "why": {
+                "ru": "Равенство сохраняется, если из обеих частей вычесть одно и то же.",
+                "kk": "Екі жағынан бірдей санды азайтсақ, теңдік сақталады.",
+                "en": "Subtracting the same quantity from both sides preserves equality."
+              },
+              "result": {
+                "ru": "10=2x",
+                "kk": "10=2x",
+                "en": "10=2x"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим обе части на 2.",
+                "kk": "Екі жағын 2-ге бөлеміз.",
+                "en": "Divide both sides by 2."
+              },
+              "why": {
+                "ru": "Чтобы получить одну долю, делим две доли пополам.",
+                "kk": "Бір үлес алу үшін екі үлесті екіге бөлеміз.",
+                "en": "To find one part, halve two parts."
+              },
+              "result": {
+                "ru": "x=5",
+                "kk": "x=5",
+                "en": "x=5"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычислим исходное количество.",
+                "kk": "Бастапқы санды есептейміз.",
+                "en": "Calculate the original total."
+              },
+              "why": {
+                "ru": "До добавления было пять равных долей.",
+                "kk": "Қосқанға дейін бес тең үлес болды.",
+                "en": "There were five equal parts before adding."
+              },
+              "result": {
+                "ru": "2x+3x=5×5=25",
+                "kk": "2x+3x=5×5=25",
+                "en": "2x+3x=5×5=25"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Подстановка x=5 даёт 2×5+10=4×5. Ответ 25.",
+            "kk": "x=5 қойсақ, 2×5+10=4×5. Жауап 25.",
+            "en": "Substituting x=5 gives 2×5+10=4×5. Answer 25."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Какие карандаши не изменились?",
+          "kk": "Қай қарындаштардың саны өзгермеді?",
+          "en": "Which pencils stayed unchanged?"
+        },
+        {
+          "ru": "Сколько новых красных долей появилось?",
+          "kk": "Неше жаңа қызыл үлес пайда болды?",
+          "en": "How many red parts were added?"
+        },
+        {
+          "ru": "Раздели 10 на количество новых долей.",
+          "kk": "10-ды жаңа үлестер санына бөл.",
+          "en": "Divide 10 by the number of new parts."
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Принять 2:3 за пять карандашей.",
+            "kk": "2:3 қатынасын бес қарындаш деп қабылдау.",
+            "en": "Treat 2:3 as exactly five pencils."
+          },
+          "correction": {
+            "ru": "Это пять долей; размер доли надо найти.",
+            "kk": "Бұл бес үлес; үлес мөлшерін табу керек.",
+            "en": "These are five parts; find the part size."
+          }
+        },
+        {
+          "error": {
+            "ru": "Ответить 35 вместо 25.",
+            "kk": "25 орнына 35 деп жауап беру.",
+            "en": "Answer 35 instead of 25."
+          },
+          "correction": {
+            "ru": "35 — количество после добавления, а спрашивали до.",
+            "kk": "35 — қосқаннан кейінгі сан, ал сұрақ бұрынғы сан туралы.",
+            "en": "35 is the new total, but the question asks for the original."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Если часть отношения не меняется, сравни доли изменившейся величины.",
+        "kk": "Қатынастың бір бөлігі өзгермесе, өзгерген шаманың үлестерін салыстыр.",
+        "en": "When one ratio quantity stays fixed, compare the parts of the changed quantity."
+      },
+      "self_explanation": {
+        "ru": "Почему можно считать, что одна доля до и после содержит одинаковое число карандашей?",
+        "kk": "Неліктен қосқанға дейін және кейін бір үлестегі қарындаш саны бірдей?",
+        "en": "Why does one part contain the same number of pencils before and after?"
+      }
+    },
+    {
+      "question_id": "BP-M-R22-LADDER-025",
+      "source_ref": "c7bdf0f9b50cccb558876a850b3b9e383a144182",
+      "source_path": "education/bank/math_r22_ladders.json",
+      "source_revision": 1,
+      "source_prompt": {
+        "ru": "Корни x²−kx+12=0 — положительные целые числа, один в 3 раза больше другого. Найдите k.",
+        "kk": "x²−kx+12=0 теңдеуінің түбірлері оң бүтін сандар, біреуі екіншісінен 3 есе үлкен. k мәнін табыңыз.",
+        "en": "The roots of x²−kx+12=0 are positive integers, one three times the other. Find k."
+      },
+      "source_answer": "8",
+      "grade": 9,
+      "explanation_grade": 8,
+      "primary_skill": "quadratics",
+      "secondary_skills": [
+        "multiplication",
+        "powers_roots",
+        "polynomials",
+        "linear_equations"
+      ],
+      "status": "draft",
+      "goal": {
+        "ru": "Найти коэффициент k, зная произведение и соотношение двух корней.",
+        "kk": "Екі түбірдің көбейтіндісі мен қатынасы арқылы k коэффициентін табу.",
+        "en": "Find coefficient k using the product and relationship of the roots."
+      },
+      "given": {
+        "ru": "Уравнение x²−kx+12=0. Оба корня — положительные целые числа, один втрое больше другого.",
+        "kk": "x²−kx+12=0. Екі түбір де оң бүтін сан, бірі екіншісінен үш есе үлкен.",
+        "en": "Equation x²−kx+12=0. Both roots are positive integers; one is three times the other."
+      },
+      "prerequisites": [
+        {
+          "skill": "polynomials",
+          "recap": {
+            "ru": "При умножении (x−a)(x−b) получаем x²−(a+b)x+ab. Это следует из раскрытия скобок.",
+            "kk": "(x−a)(x−b) көбейтіндісі x²−(a+b)x+ab болады. Бұл жақшаны ашудан шығады.",
+            "en": "Expanding (x−a)(x−b) gives x²−(a+b)x+ab."
+          }
+        },
+        {
+          "skill": "powers_roots",
+          "recap": {
+            "ru": "r² означает r×r. Положительное число, квадрат которого 4, равно 2.",
+            "kk": "r² дегеніміз r×r. Квадраты 4 болатын оң сан — 2.",
+            "en": "r² means r×r. The positive number whose square is 4 is 2."
+          }
+        }
+      ],
+      "methods": [
+        {
+          "id": "factor_pairs",
+          "title": {
+            "ru": "Перебор пар множителей",
+            "kk": "Көбейткіштер жұптарын қарастыру",
+            "en": "Factor-pair method"
+          },
+          "when": {
+            "ru": "Когда корни — положительные целые, а произведение невелико.",
+            "kk": "Түбірлер оң бүтін және көбейтінді аз болғанда.",
+            "en": "When roots are positive integers and the product is small."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Вспомним, что корень обращает уравнение в ноль.",
+                "kk": "Түбір теңдеуді нөлге айналдыратынын еске түсіреміз.",
+                "en": "Recall that a root makes the equation equal to zero."
+              },
+              "why": {
+                "ru": "Если корни a и b, выражение с ведущим коэффициентом 1 можно записать как произведение двух скобок.",
+                "kk": "Түбірлер a және b болса, бас коэффициенті 1 болатын өрнекті екі жақшаның көбейтіндісі түрінде жазуға болады.",
+                "en": "With roots a and b and leading coefficient 1, the expression factors into two binomials."
+              },
+              "result": {
+                "ru": "(x−a)(x−b)=x²−(a+b)x+ab",
+                "kk": "(x−a)(x−b)=x²−(a+b)x+ab",
+                "en": "(x−a)(x−b)=x²−(a+b)x+ab"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сравним свободные члены.",
+                "kk": "Бос мүшелерді салыстырамыз.",
+                "en": "Compare the constant terms."
+              },
+              "why": {
+                "ru": "В исходном уравнении свободный член 12. В раскрытых скобках это произведение ab.",
+                "kk": "Бастапқы теңдеуде бос мүше 12. Жақшаны ашқанда ол ab көбейтіндісі.",
+                "en": "The original constant is 12; in the expansion it is the product ab."
+              },
+              "result": {
+                "ru": "ab=12",
+                "kk": "ab=12",
+                "en": "ab=12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Перечислим все положительные пары множителей 12.",
+                "kk": "12 санының барлық оң көбейткіш жұптарын тіземіз.",
+                "en": "List every positive factor pair of 12."
+              },
+              "why": {
+                "ru": "Корни целые, поэтому не нужно пробовать дроби; достаточно пар без повторения порядка.",
+                "kk": "Түбірлер бүтін, сондықтан бөлшектерді қарастыру қажет емес; реті қайталанбайтын жұптар жеткілікті.",
+                "en": "Roots are integers, so list unordered integer pairs only."
+              },
+              "result": {
+                "ru": "1×12=12; 2×6=12; 3×4=12",
+                "kk": "1×12=12; 2×6=12; 3×4=12",
+                "en": "1×12=12; 2×6=12; 3×4=12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Проверим отношение большего числа к меньшему.",
+                "kk": "Үлкен санның кіші санға қатынасын тексереміз.",
+                "en": "Check the ratio of larger to smaller in each pair."
+              },
+              "why": {
+                "ru": "По условию отношение должно быть ровно 3.",
+                "kk": "Шарт бойынша қатынас дәл 3 болуы керек.",
+                "en": "The ratio must be exactly 3."
+              },
+              "result": {
+                "ru": "12/1=12; 6/2=3; 4/3≠3",
+                "kk": "12/1=12; 6/2=3; 4/3≠3",
+                "en": "12/1=12; 6/2=3; 4/3≠3"
+              }
+            },
+            {
+              "action": {
+                "ru": "Сложим подходящие корни.",
+                "kk": "Сәйкес түбірлерді қосамыз.",
+                "en": "Add the matching roots."
+              },
+              "why": {
+                "ru": "Сравнение коэффициентов при x в раскрытых скобках даёт k=a+b.",
+                "kk": "Жақшалар ашылғанда x коэффициенттерін салыстыру k=a+b екенін көрсетеді.",
+                "en": "Comparing x coefficients in the expansion gives k=a+b."
+              },
+              "result": {
+                "ru": "k=2+6=8",
+                "kk": "k=2+6=8",
+                "en": "k=2+6=8"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "x²−8x+12=(x−2)(x−6). Корни 2 и 6 положительны, целые, 6=3×2.",
+            "kk": "x²−8x+12=(x−2)(x−6). 2 және 6 оң бүтін түбірлер, 6=3×2.",
+            "en": "x²−8x+12=(x−2)(x−6). Roots 2 and 6 are positive integers and 6=3×2."
+          }
+        },
+        {
+          "id": "vieta",
+          "title": {
+            "ru": "Метод Виета с обозначением меньшего корня",
+            "kk": "Кіші түбірді белгілеу арқылы Виет әдісі",
+            "en": "Vieta with a variable"
+          },
+          "when": {
+            "ru": "Удобно, если известна связь между корнями и их произведение.",
+            "kk": "Түбірлер арасындағы байланыс пен көбейтінді белгілі болса ыңғайлы.",
+            "en": "Useful when the relationship and product of the roots are known."
+          },
+          "steps": [
+            {
+              "action": {
+                "ru": "Обозначим меньший корень r.",
+                "kk": "Кіші түбірді r деп белгілейміз.",
+                "en": "Call the smaller root r."
+              },
+              "why": {
+                "ru": "Второй в три раза больше, то есть r+r+r.",
+                "kk": "Екінші түбір үш есе үлкен, яғни r+r+r.",
+                "en": "The other is three times as large, meaning r+r+r."
+              },
+              "result": {
+                "ru": "r; 3r",
+                "kk": "r; 3r",
+                "en": "r; 3r"
+              }
+            },
+            {
+              "action": {
+                "ru": "Запишем произведение корней.",
+                "kk": "Түбірлердің көбейтіндісін жазамыз.",
+                "en": "Write the product of the roots."
+              },
+              "why": {
+                "ru": "По формуле Виета для x²−kx+12 произведение равно 12; это видно из раскрытия скобок.",
+                "kk": "x²−kx+12 үшін Виет формуласы бойынша көбейтінді 12-ге тең; бұл жақшаны ашудан көрінеді.",
+                "en": "By Vieta, the product is 12; this also follows from expansion."
+              },
+              "result": {
+                "ru": "r×3r=12 ⇒ 3r²=12",
+                "kk": "r×3r=12 ⇒ 3r²=12",
+                "en": "r×3r=12 ⇒ 3r²=12"
+              }
+            },
+            {
+              "action": {
+                "ru": "Разделим на 3.",
+                "kk": "3-ке бөлеміз.",
+                "en": "Divide by 3."
+              },
+              "why": {
+                "ru": "Деление обеих частей равенства на одно ненулевое число сохраняет равенство.",
+                "kk": "Екі жағын бір нөлден өзге санға бөлу теңдікті сақтайды.",
+                "en": "Dividing both sides by the same nonzero number preserves equality."
+              },
+              "result": {
+                "ru": "r²=4",
+                "kk": "r²=4",
+                "en": "r²=4"
+              }
+            },
+            {
+              "action": {
+                "ru": "Выберем положительный корень.",
+                "kk": "Оң түбірді таңдаймыз.",
+                "en": "Choose the positive square root."
+              },
+              "why": {
+                "ru": "И 2, и −2 дают квадрат 4, но условие требует положительные числа.",
+                "kk": "2 мен −2 квадраттары 4, бірақ шарт оң сандарды талап етеді.",
+                "en": "Both 2 and −2 square to 4, but the roots must be positive."
+              },
+              "result": {
+                "ru": "r=2; 3r=6",
+                "kk": "r=2; 3r=6",
+                "en": "r=2; 3r=6"
+              }
+            },
+            {
+              "action": {
+                "ru": "Вычислим сумму корней.",
+                "kk": "Түбірлер қосындысын есептейміз.",
+                "en": "Calculate the sum of roots."
+              },
+              "why": {
+                "ru": "Коэффициент перед x равен −k, поэтому сумма корней равна k, а не −k.",
+                "kk": "x алдындағы коэффициент −k, сондықтан түбірлер қосындысы −k емес, k.",
+                "en": "The x coefficient is −k, so the sum is k, not −k."
+              },
+              "result": {
+                "ru": "k=2+6=8",
+                "kk": "k=2+6=8",
+                "en": "k=2+6=8"
+              }
+            }
+          ],
+          "verification": {
+            "ru": "Подстановка: 2²−8×2+12=0; 6²−8×6+12=0.",
+            "kk": "Орнына қою: 2²−8×2+12=0; 6²−8×6+12=0.",
+            "en": "Substitute: 2²−8×2+12=0; 6²−8×6+12=0."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "ru": "Что получится, если раскрыть (x−a)(x−b)?",
+          "kk": "(x−a)(x−b) жақшаларын ашсақ не шығады?",
+          "en": "What happens when you expand (x−a)(x−b)?"
+        },
+        {
+          "ru": "Какие два положительных числа дают произведение 12?",
+          "kk": "Қандай екі оң санның көбейтіндісі 12?",
+          "en": "Which two positive integers multiply to 12?"
+        },
+        {
+          "ru": "Какая пара удовлетворяет отношению 1:3?",
+          "kk": "Қай жұп 1:3 қатынасына сәйкес?",
+          "en": "Which pair has ratio 1:3?"
+        }
+      ],
+      "mistakes": [
+        {
+          "error": {
+            "ru": "Выбрать k=12, перепутав сумму и произведение.",
+            "kk": "Қосынды мен көбейтіндіні шатастырып k=12 таңдау.",
+            "en": "Choose k=12 by confusing sum and product."
+          },
+          "correction": {
+            "ru": "Произведение равно 12, сумма — k. Сначала найди корни.",
+            "kk": "Көбейтінді 12, қосынды k. Алдымен түбірлерді тап.",
+            "en": "The product is 12 and the sum is k. Find the roots first."
+          }
+        },
+        {
+          "error": {
+            "ru": "Записать k=−8.",
+            "kk": "k=−8 деп жазу.",
+            "en": "Write k=−8."
+          },
+          "correction": {
+            "ru": "При раскрытии коэффициент равен −(2+6)=−8, а он уже записан как −k. Поэтому k=8.",
+            "kk": "Жақшаны ашқанда коэффициент −(2+6)=−8, ол −k түрінде жазылған. Сондықтан k=8.",
+            "en": "The expanded coefficient is −8 and is already written as −k. Thus k=8."
+          }
+        }
+      ],
+      "takeaway": {
+        "ru": "Если известны произведение и связь корней, найди оба корня, затем их сумму.",
+        "kk": "Көбейтінді мен түбірлер байланысы белгілі болса, екі түбірді тауып, қосындысын есепте.",
+        "en": "Given the product and relationship, find both roots and then their sum."
+      },
+      "self_explanation": {
+        "ru": "Почему в методе Виета нельзя выбрать отрицательный корень r=−2?",
+        "kk": "Виет әдісінде неліктен r=−2 теріс түбірін таңдауға болмайды?",
+        "en": "Why can we not choose r=−2 in the Vieta method?"
+      }
+    }
+  ]
+}
