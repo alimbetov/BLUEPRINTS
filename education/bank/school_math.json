@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-M-G01-1",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "addition",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "7 + 5 = ?",
+        "kk": "7 + 5 = ?",
+        "en": "7 + 5 = ?"
+      },
+      "answer": "12",
+      "explanation": {
+        "ru": "Решение: 7 + 3 + 2 = 12",
+        "kk": "Шешуі: 7 + 3 + 2 = 12",
+        "en": "Solution: 7 + 3 + 2 = 12"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G01-2",
+      "track": "school_math",
+      "grade": 1,
+      "skill": "subtraction",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Было 15 яблок, 6 съели. Сколько осталось?",
+        "kk": "15 алма болды, 6 алма желінді. Қанша алма қалды?",
+        "en": "There were 15 apples. Six were eaten. How many remain?"
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Решение: 15 − 6 = 9",
+        "kk": "Шешуі: 15 − 6 = 9",
+        "en": "Solution: 15 − 6 = 9"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G02-1",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "multiplication",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "4 × 6 = ?",
+        "kk": "4 × 6 = ?",
+        "en": "4 × 6 = ?"
+      },
+      "answer": "24",
+      "explanation": {
+        "ru": "Решение: 6 + 6 + 6 + 6 = 24",
+        "kk": "Шешуі: 6 + 6 + 6 + 6 = 24",
+        "en": "Solution: 6 + 6 + 6 + 6 = 24"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G02-2",
+      "track": "school_math",
+      "grade": 2,
+      "skill": "division",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "28 карандашей разложили поровну в 4 коробки. Сколько в каждой?",
+        "kk": "28 қарындаш 4 қорапқа тең бөлінді. Әр қорапта неше қарындаш бар?",
+        "en": "Share 28 pencils equally among 4 boxes. How many per box?"
+      },
+      "answer": "7",
+      "explanation": {
+        "ru": "Решение: 28 ÷ 4 = 7",
+        "kk": "Шешуі: 28 ÷ 4 = 7",
+        "en": "Solution: 28 ÷ 4 = 7"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G03-1",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "order_operations",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "8 + 3 × 5 = ?",
+        "kk": "8 + 3 × 5 = ?",
+        "en": "8 + 3 × 5 = ?"
+      },
+      "answer": "23",
+      "explanation": {
+        "ru": "Решение: 8 + 15 = 23",
+        "kk": "Шешуі: 8 + 15 = 23",
+        "en": "Solution: 8 + 15 = 23"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G03-2",
+      "track": "school_math",
+      "grade": 3,
+      "skill": "perimeter",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите периметр прямоугольника 7 см на 4 см (в см).",
+        "kk": "Қабырғалары 7 см және 4 см болатын тіктөртбұрыштың периметрін табыңыз (см).",
+        "en": "Find the perimeter of a 7 cm by 4 cm rectangle (in cm)."
+      },
+      "answer": "22",
+      "explanation": {
+        "ru": "Решение: 2(7 + 4) = 22",
+        "kk": "Шешуі: 2(7 + 4) = 22",
+        "en": "Solution: 2(7 + 4) = 22"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G04-1",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "large_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "240 × 30 = ?",
+        "kk": "240 × 30 = ?",
+        "en": "240 × 30 = ?"
+      },
+      "answer": "7200",
+      "explanation": {
+        "ru": "Решение: 24 × 3 × 100 = 7200",
+        "kk": "Шешуі: 24 × 3 × 100 = 7200",
+        "en": "Solution: 24 × 3 × 100 = 7200"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G04-2",
+      "track": "school_math",
+      "grade": 4,
+      "skill": "area",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Площадь прямоугольника 72 см², ширина 8 см. Найдите длину (в см).",
+        "kk": "Тіктөртбұрыштың ауданы 72 см², ені 8 см. Ұзындығын табыңыз (см).",
+        "en": "A rectangle has area 72 cm² and width 8 cm. Find its length (in cm)."
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Решение: 72 ÷ 8 = 9",
+        "kk": "Шешуі: 72 ÷ 8 = 9",
+        "en": "Solution: 72 ÷ 8 = 9"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G05-1",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "fractions",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "3/4 + 1/8 = ?",
+        "kk": "3/4 + 1/8 = ?",
+        "en": "3/4 + 1/8 = ?"
+      },
+      "answer": "7/8",
+      "explanation": {
+        "ru": "Решение: 6/8 + 1/8 = 7/8",
+        "kk": "Шешуі: 6/8 + 1/8 = 7/8",
+        "en": "Solution: 6/8 + 1/8 = 7/8"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G05-2",
+      "track": "school_math",
+      "grade": 5,
+      "skill": "decimals",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "2,4 × 1,5 = ?",
+        "kk": "2,4 × 1,5 = ?",
+        "en": "2.4 × 1.5 = ?"
+      },
+      "answer": "3.6",
+      "explanation": {
+        "ru": "Решение: 24 × 15 / 100 = 3.6",
+        "kk": "Шешуі: 24 × 15 / 100 = 3.6",
+        "en": "Solution: 24 × 15 / 100 = 3.6"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-1",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "rational_numbers",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "−12 + 7 − (−4) = ?",
+        "kk": "−12 + 7 − (−4) = ?",
+        "en": "−12 + 7 − (−4) = ?"
+      },
+      "answer": "-1",
+      "explanation": {
+        "ru": "Решение: −12 + 7 + 4 = −1",
+        "kk": "Шешуі: −12 + 7 + 4 = −1",
+        "en": "Solution: −12 + 7 + 4 = −1"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G06-2",
+      "track": "school_math",
+      "grade": 6,
+      "skill": "proportion",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "5 тетрадей стоят 750 тенге. Сколько стоят 8 таких тетрадей (в тенге)?",
+        "kk": "5 дәптер 750 теңге тұрады. Осындай 8 дәптер қанша тұрады (теңгемен)?",
+        "en": "Five notebooks cost 750 tenge. What is the cost of eight identical notebooks in tenge?"
+      },
+      "answer": "1200",
+      "explanation": {
+        "ru": "Решение: 750 ÷ 5 × 8 = 1200",
+        "kk": "Шешуі: 750 ÷ 5 × 8 = 1200",
+        "en": "Solution: 750 ÷ 5 × 8 = 1200"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G07-1",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "linear_functions",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Если y = 3x − 2, найдите y при x = −4.",
+        "kk": "y = 3x − 2 болса, x = −4 кезіндегі y мәнін табыңыз.",
+        "en": "If y = 3x − 2, find y when x = −4."
+      },
+      "answer": "-14",
+      "explanation": {
+        "ru": "Решение: 3(−4) − 2 = −14",
+        "kk": "Шешуі: 3(−4) − 2 = −14",
+        "en": "Solution: 3(−4) − 2 = −14"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G07-2",
+      "track": "school_math",
+      "grade": 7,
+      "skill": "angles",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Два угла треугольника равны 42° и 68°. Найдите третий (в градусах).",
+        "kk": "Үшбұрыштың екі бұрышы 42° және 68°. Үшінші бұрышты табыңыз (градуспен).",
+        "en": "Two angles of a triangle are 42° and 68°. Find the third in degrees."
+      },
+      "answer": "70",
+      "explanation": {
+        "ru": "Решение: 180 − 42 − 68 = 70",
+        "kk": "Шешуі: 180 − 42 − 68 = 70",
+        "en": "Solution: 180 − 42 − 68 = 70"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G08-1",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "quadratics",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите больший корень x² − 5x + 6 = 0.",
+        "kk": "x² − 5x + 6 = 0 теңдеуінің үлкен түбірін табыңыз.",
+        "en": "Find the larger root of x² − 5x + 6 = 0."
+      },
+      "answer": "3",
+      "explanation": {
+        "ru": "Решение: (x − 2)(x − 3) = 0; max(2,3) = 3",
+        "kk": "Шешуі: (x − 2)(x − 3) = 0; max(2,3) = 3",
+        "en": "Solution: (x − 2)(x − 3) = 0; max(2,3) = 3"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G08-2",
+      "track": "school_math",
+      "grade": 8,
+      "skill": "pythagoras",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Катеты равны 9 и 12. Найдите гипотенузу.",
+        "kk": "Катеттері 9 және 12. Гипотенузаны табыңыз.",
+        "en": "A right triangle has legs 9 and 12. Find its hypotenuse."
+      },
+      "answer": "15",
+      "explanation": {
+        "ru": "Решение: √(81 + 144) = 15",
+        "kk": "Шешуі: √(81 + 144) = 15",
+        "en": "Solution: √(81 + 144) = 15"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-1",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "sequences",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В арифметической прогрессии a₁ = 4, d = 3. Найдите a₁₂.",
+        "kk": "Арифметикалық прогрессияда a₁ = 4, d = 3. a₁₂ мәнін табыңыз.",
+        "en": "An arithmetic sequence has a₁ = 4 and d = 3. Find a₁₂."
+      },
+      "answer": "37",
+      "explanation": {
+        "ru": "Решение: 4 + 11 × 3 = 37",
+        "kk": "Шешуі: 4 + 11 × 3 = 37",
+        "en": "Solution: 4 + 11 × 3 = 37"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G09-2",
+      "track": "school_math",
+      "grade": 9,
+      "skill": "probability",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "В мешке 4 красных и 6 синих шаров. Два извлекают случайно без возвращения. Вероятность двух красных?",
+        "kk": "Қапта 4 қызыл және 6 көк шар бар. Екі шар кездейсоқ қайтарусыз алынады. Екі қызыл шар шығу ықтималдығы қандай?",
+        "en": "A bag has 4 red and 6 blue balls. Two are drawn randomly without replacement. Find the probability both are red."
+      },
+      "answer": "2/15",
+      "explanation": {
+        "ru": "Решение: (4/10)(3/9) = 2/15",
+        "kk": "Шешуі: (4/10)(3/9) = 2/15",
+        "en": "Solution: (4/10)(3/9) = 2/15"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G10-1",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "trigonometry",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Найдите sin 30°.",
+        "kk": "sin 30° мәнін табыңыз.",
+        "en": "Find sin 30°."
+      },
+      "answer": "1/2",
+      "explanation": {
+        "ru": "Решение: sin 30° = 1/2",
+        "kk": "Шешуі: sin 30° = 1/2",
+        "en": "Solution: sin 30° = 1/2"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G10-2",
+      "track": "school_math",
+      "grade": 10,
+      "skill": "derivatives",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Для f(x) = x³ − 2x найдите f′(2).",
+        "kk": "f(x) = x³ − 2x функциясы үшін f′(2) мәнін табыңыз.",
+        "en": "For f(x) = x³ − 2x, find f′(2)."
+      },
+      "answer": "10",
+      "explanation": {
+        "ru": "Решение: f′(x) = 3x² − 2; f′(2) = 10",
+        "kk": "Шешуі: f′(x) = 3x² − 2; f′(2) = 10",
+        "en": "Solution: f′(x) = 3x² − 2; f′(2) = 10"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G11-1",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "logarithms",
+      "difficulty": 1,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Решите log₂(x − 1) = 3.",
+        "kk": "log₂(x − 1) = 3 теңдеуін шешіңіз.",
+        "en": "Solve log₂(x − 1) = 3."
+      },
+      "answer": "9",
+      "explanation": {
+        "ru": "Решение: x − 1 = 2³; x = 9 > 1",
+        "kk": "Шешуі: x − 1 = 2³; x = 9 > 1",
+        "en": "Solution: x − 1 = 2³; x = 9 > 1"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-M-G11-2",
+      "track": "school_math",
+      "grade": 11,
+      "skill": "integrals",
+      "difficulty": 2,
+      "format": "numeric",
+      "prompt": {
+        "ru": "Вычислите ∫₀² 3x² dx.",
+        "kk": "∫₀² 3x² dx интегралын есептеңіз.",
+        "en": "Evaluate ∫₀² 3x² dx."
+      },
+      "answer": "8",
+      "explanation": {
+        "ru": "Решение: [x³]₀² = 8",
+        "kk": "Шешуі: [x³]₀² = 8",
+        "en": "Solution: [x³]₀² = 8"
+      },
+      "status": "draft"
+    }
+  ]
+}
