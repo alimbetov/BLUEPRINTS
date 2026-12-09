@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "BP-SAT-RW-R103-B-001",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "text_purpose",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-1",
+      "prompt": {
+        "en": "The archive's catalogue listed a series of letters as anonymous. Paper analysis linked several letters to one workshop, whereas handwriting analysis suggested that several people used its supplies. The researchers therefore cautioned against treating common materials as proof of common authorship. What is the function of the final sentence?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "To draw a methodological conclusion from the preceding evidence.",
+        "To establish every writer's identity.",
+        "To dismiss paper analysis as useless.",
+        "To explain why the letters were never catalogued."
+      ],
+      "answer_index": 0,
+      "answer": "To draw a methodological conclusion from the preceding evidence.",
+      "explanation": {
+        "ru": "Последнее предложение может устанавливать границы вывода из доказательств. Общая бумага указывает на мастерскую, а различный почерк — на возможных разных авторов. Therefore вводит методологический вывод: общий материал не доказывает общего автора. Нужен вариант о функции вывода, а не новое утверждение о личности автора. Верно: ограничивает интерпретацию доказательств.",
+        "kk": "Соңғы сөйлем дәлелден шығатын қорытындының шегін белгілей алады. Ортақ қағаз шеберхананы, әртүрлі қолтаңба ықтимал әртүрлі авторларды көрсетеді. Therefore әдістемелік қорытынды енгізеді: ортақ материал ортақ авторды дәлелдемейді. Автор тұлғасы туралы жаңа тұжырым емес, қорытынды қызметі туралы нұсқа керек. Дұрыс: дәлелдерді түсіндіруді шектейді.",
+        "en": "A final sentence can establish limits on inference. Shared paper links the workshop, whereas handwriting suggests multiple writers. Therefore introduces a methodological conclusion: shared material does not prove shared authorship. Select the function of the conclusion, not a new identification claim. Correct: it limits interpretation of evidence."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-002",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-2",
+      "prompt": {
+        "en": "Text 1: Walking to school can give children daily exercise. Text 2: Walking to school provides a regular opportunity for physical activity. How are the texts related?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "They describe a similar benefit of walking.",
+        "Text 2 denies that walking is exercise.",
+        "Both discuss the cost of buses.",
+        "Text 1 argues that children should never walk."
+      ],
+      "answer_index": 0,
+      "answer": "They describe a similar benefit of walking.",
+      "explanation": {
+        "ru": "Выделяем основную мысль каждого текста и сравниваем смысл. Первый текст связывает ходьбу с упражнениями. Второй говорит о регулярной физической активности. Exercise и physical activity обозначают сходную пользу. Оба описывают пользу ходьбы.",
+        "kk": "Әр мәтіннің негізгі ойын бөліп, мағынасын салыстырамыз. Бірінші мәтін жүруді жаттығумен байланыстырады. Екінші тұрақты дене белсенділігін айтады. Exercise және physical activity ұқсас пайданы білдіреді. Екеуі де жүру пайдасын сипаттайды.",
+        "en": "Identify each main idea and compare meanings. Text 1 connects walking and exercise. Text 2 describes regular physical activity. Exercise and physical activity indicate a similar benefit. Both describe walking's benefit."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-003",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "craft_structure",
+      "sat_skill_id": "cross_text",
+      "difficulty": 3,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-3",
+      "prompt": {
+        "en": "Text 1: Recorded lectures allow students to review difficult explanations. Text 2: A teacher observes that some students postpone reviewing recordings unless weekly assignments require them to use the recordings. How would the teacher most likely respond to Text 1?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "Recordings cannot contain useful explanations.",
+        "The usefulness of recordings may depend partly on whether students are encouraged to review them.",
+        "All assignments should be eliminated.",
+        "Every student reviews recordings immediately."
+      ],
+      "answer_index": 1,
+      "answer": "The usefulness of recordings may depend partly on whether students are encouraged to review them.",
+      "explanation": {
+        "ru": "Уточнение признаёт потенциальную пользу, но добавляет условие её реализации. Первый текст говорит о возможности повторения. Второй отличает доступность записей от фактического использования. Ищем ответ, совмещающий пользу с условием использования. Учитывает оба текста.",
+        "kk": "Нақтылау ықтимал пайданы мойындап, іске асыру шартын қосады. Бірінші мәтін қайталау мүмкіндігін айтады. Екінші жазбалардың қолжетімділігі мен нақты қолданылуын ажыратады. Пайда мен қолдану шартын біріктіретін жауап іздейміз. Екі мәтінді де ескереді.",
+        "en": "A qualification accepts a potential benefit while adding a condition. Text 1 identifies a review opportunity. Text 2 distinguishes availability from actual use. Choose the option combining benefit and usage conditions. Accounts for both texts."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-004",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 1,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-4",
+      "prompt": {
+        "en": "Notes: The school garden opened in 2022. It contains ten planting beds. The student wants to state when the garden opened. Which choice best uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "The garden contains ten planting beds.",
+        "The school garden opened in 2022.",
+        "The garden is the largest in the country.",
+        "The garden opened in 2012."
+      ],
+      "answer_index": 1,
+      "answer": "The school garden opened in 2022.",
+      "explanation": {
+        "ru": "Выбираем факт, который непосредственно отвечает заявленной цели. Цель — назвать время открытия, не размер сада. Заметки дают дату 2022. Передаём дату без добавления новых фактов. Точно сообщает дату.",
+        "kk": "Берілген мақсатқа тікелей жауап беретін деректі таңдаймыз. Мақсат — бақ көлемін емес, ашылған уақытын атау. Жазбалар 2022 жылды береді. Жаңа дерек қоспай датаны жеткіземіз. Датаны дәл айтады.",
+        "en": "Select the fact that directly meets the stated goal. The goal is opening time, not size. The notes give 2022. Report the date without inventing facts. Reports the exact date."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-005",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-5",
+      "prompt": {
+        "en": "Notes: Route A is 12 kilometers long. Route B is 9 kilometers long. Both connect the same two villages. The student wants to compare distances. Which choice best uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "Both routes connect villages.",
+        "Route B is 3 kilometers shorter than Route A.",
+        "Route A is 3 kilometers shorter than Route B.",
+        "Route B takes exactly 9 minutes."
+      ],
+      "answer_index": 1,
+      "answer": "Route B is 3 kilometers shorter than Route A.",
+      "explanation": {
+        "ru": "Сравниваем величины в одинаковых единицах и правильном направлении. Длины равны 12 и 9 км. 12−9=3 км, маршрут B короче. Выбираем сравнение длины, не времени. Верная разность и направление.",
+        "kk": "Шамаларды бірдей бірлікпен және дұрыс бағытта салыстырамыз. Ұзындықтар 12 және 9 км. 12−9=3 км, B бағыты қысқа. Уақыт емес, ұзындық салыстыруын таңдаймыз. Дұрыс айырма мен бағыт.",
+        "en": "Compare quantities in matching units and correct direction. The lengths are 12 and 9 km. 12−9=3 km; B is shorter. Select distance, not time. Correct difference and direction."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-006",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "rhetorical_synthesis",
+      "difficulty": 4,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-6",
+      "prompt": {
+        "en": "Notes: An old machine produces 80 parts per hour and uses 10 kWh per hour. A new machine produces 100 parts per hour and uses 10 kWh per hour. The student wants to emphasize improved energy efficiency per part. Which choice best uses the notes?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "Both machines use 10 kWh per hour.",
+        "The new machine uses 0.1 kWh per part, compared with 0.125 kWh per part for the old machine.",
+        "The new machine uses 25% more energy per hour.",
+        "The old machine produces more parts per hour."
+      ],
+      "answer_index": 1,
+      "answer": "The new machine uses 0.1 kWh per part, compared with 0.125 kWh per part for the old machine.",
+      "explanation": {
+        "ru": "Энергоэффективность на единицу продукции требует деления расхода энергии на выпуск. Нужная единица — кВт·ч на изделие. Старый станок: 10/80=0,125; новый: 10/100=0,1. Меньший расход на изделие подтверждает улучшение. Точное сравнение на единицу продукции.",
+        "kk": "Өнім бірлігіне тиімділік энергия шығынын өнім санына бөлуді талап етеді. Қажетті бірлік — бұйымға кВт·сағ. Ескі станок: 10/80=0,125; жаңа: 10/100=0,1. Бұйымға аз шығын жақсаруды растайды. Өнім бірлігіне дәл салыстыру.",
+        "en": "Energy use per unit requires dividing energy by output. The target unit is kWh per part. Old: 10/80=0.125; new: 10/100=0.1. Lower energy per part supports improvement. Correct per-unit comparison."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-007",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "expression_ideas",
+      "sat_skill_id": "transitions",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-7",
+      "prompt": {
+        "en": "Residents living near parks reported greater neighborhood satisfaction. Researchers noted, however, that people who value outdoor activities might choose homes near parks. ___, the findings should not be interpreted as proof that park proximity alone increases satisfaction. Which transition best completes the text?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        "Similarly",
+        "For instance",
+        "Accordingly",
+        "Nevertheless"
+      ],
+      "answer_index": 2,
+      "answer": "Accordingly",
+      "explanation": {
+        "ru": "Переход определяется связью соседних предложений. Первая фраза описывает связь, а не причину. Вторая вводит возможный самоотбор по предпочтениям. Последняя выводит ограничение причинности из второго предложения; accordingly выражает следствие. Точно выражает вывод.",
+        "kk": "Байланыстырғыш көрші сөйлемдердің байланысымен анықталады. Бірінші сөйлем себепті емес, байланысты сипаттайды. Екінші қалауға байланысты ықтимал өзіндік іріктеуді енгізеді. Соңғы сөйлем екіншіден себептілік шектеуін шығарады; accordingly салдарды білдіреді. Қорытындыны дәл білдіреді.",
+        "en": "A transition follows the relation between adjacent sentences. The first sentence reports an association, not causation. The second introduces possible self-selection. The last sentence draws a causal limitation from the second; accordingly signals consequence. Accurately signals the conclusion."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-008",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 2,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-8",
+      "prompt": {
+        "en": "The team collected three samples___ water, soil, and air. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        ":",
+        ";",
+        "",
+        "and"
+      ],
+      "answer_index": 0,
+      "answer": ":",
+      "explanation": {
+        "ru": "Двоеточие вводит поясняющий перечень после законченной части. До пропуска team — подлежащее, collected — сказуемое, three samples — дополнение. После пропуска список, а не самостоятельное предложение. Двоеточие связывает общее название с перечнем. Вводит перечень корректно.",
+        "kk": "Қос нүкте аяқталған бөліктен кейін түсіндіруші тізімді енгізеді. Бос орынға дейін team бастауыш, collected баяндауыш, three samples толықтауыш. Бос орыннан кейін дербес сөйлем емес, тізім бар. Қос нүкте жалпы атауды тізіммен байланыстырады. Тізімді дұрыс енгізеді.",
+        "en": "A colon introduces an explanatory list after a complete clause. Before the blank are subject team, verb collected, object three samples. A list, not an independent clause, follows. A colon connects the general label to its list. Correctly introduces the list."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "BP-SAT-RW-R103-B-009",
+      "track": "sat_rw",
+      "grade": null,
+      "skill": "standard_english_conventions",
+      "sat_skill_id": "boundaries",
+      "difficulty": 5,
+      "format": "mcq",
+      "family_id": "SAT-R103-B-9",
+      "prompt": {
+        "en": "The new sensor, designed to operate at low temperatures, produced reliable readings in the laboratory___ however, its accuracy decreased when exposed to repeated temperature changes. Which choice completes the text according to Standard English conventions?"
+      },
+      "instruction": {
+        "ru": "Прочитайте английский текст, выберите ответ и проверьте каждый вариант.",
+        "kk": "Ағылшын мәтінін оқып, жауап таңдап, әр нұсқаны тексеріңіз.",
+        "en": "Read the English text, choose an answer, and check every option."
+      },
+      "options": [
+        ",",
+        ";",
+        "",
+        ",:"
+      ],
+      "answer_index": 1,
+      "answer": ";",
+      "explanation": {
+        "ru": "However — связующее наречие, не сочинительный союз. Независимым частям нужна корректная граница. Уберите вставку designed to operate at low temperatures. Первая основа: sensor produced readings. Вторая основа: its accuracy decreased. Это независимая часть. Ставим точку с запятой перед however; после него запятая уже дана. Точка с запятой разделяет независимые части.",
+        "kk": "However салаластырушы жалғаулық емес, байланыстырушы үстеу. Дербес бөліктерге дұрыс шекара қажет. Designed to operate at low temperatures кірістірмесін алып тастаңыз. Бірінші негіз: sensor produced readings. Екінші негіз: its accuracy decreased. Бұл дербес бөлік. However алдына нүктелі үтір қоямыз; одан кейін үтір берілген. Нүктелі үтір дербес бөліктерді бөледі.",
+        "en": "However is a conjunctive adverb, not a coordinating conjunction; independent clauses need a proper boundary. Remove the insertion. The first core is sensor produced readings. The second core is its accuracy decreased, an independent clause. Use a semicolon before however; its following comma is supplied. The semicolon separates independent clauses."
+      },
+      "status": "draft"
+    }
+  ]
+}
