@@ -22,11 +22,12 @@
       ],
       "answer_index": 1,
       "explanation": {
-        "ru": "Решение: 4x = 32; x = 8",
-        "kk": "Шешуі: 4x = 32; x = 8",
-        "en": "Solution: 4x = 32; x = 8"
+        "ru": "Чтобы оставить переменную отдельно, применяйте обратные операции к обеим частям равенства. Прибавьте 9 к обеим частям: −9 исчезает. 4x=23+9=32. Разделите обе части на 4: x умножен на 4. x=32/4=8.",
+        "kk": "Айнымалыны жеке қалдыру үшін теңдіктің екі жағына кері амалдар қолданыңыз. Екі жаққа 9 қосыңыз: −9 жойылады. 4x=23+9=32. Екі жағын 4-ке бөліңіз: x 4-ке көбейтілген. x=32/4=8.",
+        "en": "To isolate the variable, apply inverse operations to both sides. Add 9 to both sides to cancel −9. 4x=23+9=32. Divide both sides by 4 because x is multiplied by 4. x=32/4=8."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "linear_one"
     },
     {
       "id": "BP-SAT-M-2",
@@ -49,11 +50,12 @@
       ],
       "answer_index": 2,
       "explanation": {
-        "ru": "Решение: (16 − 7)/(5 − 2) = 3",
-        "kk": "Шешуі: (16 − 7)/(5 − 2) = 3",
-        "en": "Solution: (16 − 7)/(5 − 2) = 3"
+        "ru": "Угловой коэффициент — изменение y, делённое на изменение x, при ненулевом изменении x. Вычтите ординаты в порядке вторая минус первая. Δy=16−7=9. В том же порядке вычтите абсциссы; порядок должен совпадать. Δx=5−2=3. Разделите вертикальное изменение на горизонтальное. m=9/3=3.",
+        "kk": "Бұрыштық коэффициент — x өзгерісі нөл емес кезде y өзгерісінің x өзгерісіне қатынасы. Ординаталарды екінші минус бірінші ретімен азайтыңыз. Δy=16−7=9. Сол ретпен абсциссаларды азайтыңыз; реті бірдей болуы керек. Δx=5−2=3. Тік өзгерісті көлденең өзгеріске бөліңіз. m=9/3=3.",
+        "en": "Slope is change in y divided by change in x when the x-change is nonzero. Subtract y-coordinates in second-minus-first order. Δy=16−7=9. Subtract x-coordinates in the same order. Δx=5−2=3. Divide vertical change by horizontal change. m=9/3=3."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "linear_functions"
     },
     {
       "id": "BP-SAT-M-3",
@@ -76,11 +78,12 @@
       ],
       "answer_index": 1,
       "explanation": {
-        "ru": "Решение: (x − 4)² ≥ 0; f(4) = 7",
-        "kk": "Шешуі: (x − 4)² ≥ 0; f(4) = 7",
-        "en": "Solution: (x − 4)² ≥ 0; f(4) = 7"
+        "ru": "Квадрат действительного числа неотрицателен, а его минимальное значение равно нулю. Определите нижнюю границу квадрата. (x−4)²≥0. Квадрат равен нулю именно при x=4. (4−4)²=0. Прибавьте постоянное слагаемое 7; это значение функции, а не x. f(4)=7.",
+        "kk": "Нақты сан квадраты теріс емес, ең кіші мәні нөл. Квадраттың төменгі шегін анықтаңыз. (x−4)²≥0. Квадрат дәл x=4 кезінде нөл. (4−4)²=0. 7 тұрақты қосылғышын қосыңыз; бұл x емес, функция мәні. f(4)=7.",
+        "en": "A real square is nonnegative and has minimum zero. Identify the lower bound of the squared term. (x−4)²≥0. The square is zero exactly when x=4. (4−4)²=0. Add the constant 7; this is the function value, not x. f(4)=7."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "nonlinear_functions"
     },
     {
       "id": "BP-SAT-M-4",
@@ -96,11 +99,12 @@
       },
       "answer": "16",
       "explanation": {
-        "ru": "Решение: 64 − 4k = 0; k = 16",
-        "kk": "Шешуі: 64 − 4k = 0; k = 16",
-        "en": "Solution: 64 − 4k = 0; k = 16"
+        "ru": "Квадратное уравнение имеет ровно один различный действительный корень при D=b²−4ac=0. Выделите коэффициенты, включая знак −8. a=1; b=−8; c=k. Вычислите дискриминант и приравняйте к нулю. D=64−4k=0. Перенесите 4k вправо и разделите на 4. k=64/4=16.",
+        "kk": "Квадрат теңдеуде D=b²−4ac=0 кезінде дәл бір әртүрлі нақты түбір болады. −8 таңбасын қоса коэффициенттерді белгілеңіз. a=1; b=−8; c=k. Дискриминантты есептеп, нөлге теңестіріңіз. D=64−4k=0. 4k-ны оң жаққа өткізіп, 4-ке бөліңіз. k=64/4=16.",
+        "en": "A quadratic has exactly one distinct real root when D=b²−4ac=0. Identify coefficients, including the sign of −8. a=1; b=−8; c=k. Calculate the discriminant and set it to zero. D=64−4k=0. Isolate 4k and divide by 4. k=64/4=16."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "nonlinear_one"
     },
     {
       "id": "BP-SAT-M-5",
@@ -123,11 +127,12 @@
       ],
       "answer_index": 2,
       "explanation": {
-        "ru": "Решение: (92 − 80)/80 × 100 = 15",
-        "kk": "Шешуі: (92 − 80)/80 × 100 = 15",
-        "en": "Solution: (92 − 80)/80 × 100 = 15"
+        "ru": "Процент роста равен изменению, делённому на исходную величину, умноженному на 100. Вычтите первоначальную цену из новой. 92−80=12. Разделите рост на исходную цену, потому что она является базой сравнения. 12/80=0.15. Умножьте долю на 100, чтобы выразить её в процентах. 0.15×100=15.",
+        "kk": "Өсу пайызы өзгерісті бастапқы шамаға бөліп, 100-ге көбейткенге тең. Жаңа бағадан бастапқы бағаны азайтыңыз. 92−80=12. Өсімді бастапқы бағаға бөліңіз, себебі ол салыстыру негізі. 12/80=0.15. Үлесті пайызбен көрсету үшін 100-ге көбейтіңіз. 0.15×100=15.",
+        "en": "Percent increase is change divided by original amount, times 100. Subtract the initial price from the new price. 92−80=12. Divide the increase by the original price, the comparison base. 12/80=0.15. Multiply the proportion by 100 to express it as a percentage. 0.15×100=15."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "percentages"
     },
     {
       "id": "BP-SAT-M-6",
@@ -143,11 +148,12 @@
       },
       "answer": "435",
       "explanation": {
-        "ru": "Решение: 58/200 × 1500 = 435",
-        "kk": "Шешуі: 58/200 × 1500 = 435",
-        "en": "Solution: 58/200 × 1500 = 435"
+        "ru": "Долю случайной выборки можно использовать для приблизительной оценки доли в совокупности; это не точный подсчёт. Найдите долю пешеходов в выборке. 58/200=0.29. Умножьте долю на размер всей группы. 0.29×1500=435. Уточните смысл: это оценка, а не гарантированное число. 435.",
+        "kk": "Кездейсоқ іріктеме үлесін жиындағы үлесті жуық бағалауға қолдануға болады; бұл нақты санақ емес. Іріктемедегі жаяу жүретіндер үлесін табыңыз. 58/200=0.29. Үлесті барлық топ санына көбейтіңіз. 0.29×1500=435. Мағынасын нақтылаңыз: бұл кепілді сан емес, бағалау. 435.",
+        "en": "A random sample proportion can estimate the population proportion; it is not an exact count. Find the sample proportion walking. 58/200=0.29. Multiply the proportion by the population size. 0.29×1500=435. Interpret the result as an estimate, not a guaranteed count. 435."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "sample_inference"
     },
     {
       "id": "BP-SAT-M-7",
@@ -170,11 +176,12 @@
       ],
       "answer_index": 3,
       "explanation": {
-        "ru": "Решение: A = πr² = 36π",
-        "kk": "Шешуі: A = πr² = 36π",
-        "en": "Solution: A = πr² = 36π"
+        "ru": "Площадь круга равна πr², где r — расстояние от центра до границы. Подставьте радиус 6 в формулу площади. A=π×6². Возведите радиус в квадрат: умножьте его на себя. 6²=36. Прочитайте коэффициент перед π; его и просят. A=36π; n=36.",
+        "kk": "Дөңгелек ауданы πr², r — центрден шекараға дейінгі қашықтық. Аудан формуласына 6 радиусын қойыңыз. A=π×6². Радиусты квадраттаңыз: өзіне көбейтіңіз. 6²=36. π алдындағы коэффициентті оқыңыз; сол сұралған. A=36π; n=36.",
+        "en": "Disk area equals πr², with r the distance from center to boundary. Substitute radius 6 into the area formula. A=π×6². Square the radius: multiply it by itself. 6²=36. Read the coefficient of π; that is what is requested. A=36π; n=36."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "circles"
     },
     {
       "id": "BP-SAT-M-8",
@@ -197,11 +204,12 @@
       ],
       "answer_index": 1,
       "explanation": {
-        "ru": "Решение: BC = √(169 − 144) = 5; sin A = 5/13",
-        "kk": "Шешуі: BC = √(169 − 144) = 5; sin A = 5/13",
-        "en": "Solution: BC = √(169 − 144) = 5; sin A = 5/13"
+        "ru": "Синус острого угла — противолежащий катет, делённый на гипотенузу. Неизвестный катет находим по Пифагору. Определите гипотенузу AB, так как она напротив прямого угла C. AB=13; AC=12. Найдите катет BC, вычитая квадрат AC из квадрата AB. BC²=169−144=25; BC=5. Для угла A противоположная сторона BC, поэтому делим BC на AB. sin A=5/13.",
+        "kk": "Сүйір бұрыш синусы — қарсы катеттің гипотенузаға қатынасы. Белгісіз катетті Пифагор бойынша табамыз. AB гипотенузасын анықтаңыз, ол C тік бұрышына қарсы. AB=13; AC=12. AB квадратынан AC квадратын азайтып, BC катетін табыңыз. BC²=169−144=25; BC=5. A бұрышына қарсы BC қабырғасы, сондықтан BC-ны AB-ға бөлеміз. sin A=5/13.",
+        "en": "Sine is opposite leg over hypotenuse. Find the missing leg using Pythagoras. Identify AB as the hypotenuse opposite right angle C. AB=13; AC=12. Find BC by subtracting AC squared from AB squared. BC²=169−144=25; BC=5. BC is opposite angle A, so divide BC by AB. sin A=5/13."
       },
-      "status": "draft"
+      "status": "draft",
+      "sat_skill_id": "right_triangle_trig"
     }
   ]
 }
